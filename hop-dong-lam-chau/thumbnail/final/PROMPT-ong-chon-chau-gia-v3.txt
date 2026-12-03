@@ -1,0 +1,26 @@
+Use case: ads-marketing.
+Create ONE finished cinematic 16:9 YouTube thumbnail for the Vietnamese family drama "HỢP ĐỒNG LÀM CHÁU". New art direction: THE WRONG GRANDSON IS WELCOMED HOME. The viewer should instantly wonder why the grandfather welcomes a stranger while his real grandson is left looking in. Strong emotional storytelling and clean mobile-readable design.
+
+Reference roles, preserve these exact actors rather than inventing actors:
+1 dat-do-v3.jpg: Đạt, rented grandson, youthful Vietnamese man 25, clean-shaven, slightly rounded natural face, dark short tousled hair, wide expressive eyes. SAME red quilted puffer over light grey hoodie as the reference, not an olive jacket.
+2 minh-den-v3.jpg: Minh, real grandson 28, distinct angular Vietnamese face, neatly side-parted black hair, faint moustache and chin stubble, small healed chin scar. SAME black wool overcoat, charcoal turtleneck, dark backpack straps as reference, not a cream sweater.
+3 ong-thinh-xanh-v3.jpg: grandfather Thịnh, 76, slim weathered Vietnamese man, fine white moustache, white eyebrows, deeply lined expressive face, SAME navy quilted traditional jacket, brown beret, wooden walking cane.
+4 02-04.jpg: additional grandfather facial-identity reference only, ignore the brown costume. All actors must look Vietnamese and natural, with unretouched skin, true age and recognisable facial structure.
+
+Story context: grandmother secretly pays Đạt 15 million VND to act as the grandson during Tet. Minh, the real grandson absent for ten years, returns unexpectedly. Grandfather looks at both and calls Đạt by Minh's name, inviting him to breakfast. Is he confused, or deliberately choosing the substitute? Do not reveal the ending. Neither young man is an evil villain.
+
+Scene and composition: a single beautifully photographed scene at a weathered northern Vietnamese countryside house doorway on the morning before Tet. View from the shaded wooden veranda toward the courtyard and old brick gate. The right two-thirds contain an intimate, layered three-character composition. Grandfather and Đạt dominate the foreground, both faces large and clearly seen in three-quarter view; grandfather is just right of center, Đạt farther right. Grandfather gently places one hand on Đạt's upper arm, welcoming him further inside, with a quietly unreadable expression: tenderness mixed with grief, no broad grin. His other hand rests on his wooden cane. Đạt glances back toward the arriving real grandson with a tense, caught-off-guard expression and slightly parted lips; he holds a small folded cream contract paper low against his red jacket, with no readable text.
+Minh is alone in the open gateway in the middle depth, just to the left of the grandfather, visibly smaller (his face about 55 percent the height of the foreground faces) but with readable hurt and disbelief, staring at the grandfather's hand on the other man's arm. His black coat and backpack contrast with the welcomed man's red jacket. The doorway and warm interior create the feeling of someone being included and someone being left outside. All three faces visible and distinct, no overlaid heads, no split-screen, no duplicates. No extra family members or crowds.
+Left 34-38 percent is uncluttered dark old timber/plaster negative space for the text. Keep the scene coherent and naturally staged, with no hard artificial partition. Hint of one defocused red lantern and sparse pale peach blossoms near the top edge, an old tiled roof in soft depth; very few decorations. Rich wood browns, navy, worn brick-red, olive-grey courtyard, gentle winter sunlight, subtle warm highlights on real skin. Natural Vietnamese cinema, restrained colour and fine film grain. Never glossy neon, HDR, cartoon faces, exaggerated tears or slapstick.
+
+Professionally designed Vietnamese typography with all correct diacritics, safe margins, not covering any face:
+Main curiosity hook on the LEFT in two lines, verbatim:
+"ÔNG CHỌN"
+"CHÁU GIẢ?"
+Large confident ivory hand-lettered cinematic display serif, weighty strokes, elegant and easily read on a phone; the second line a little larger. A restrained cinnabar brush underline beneath "GIẢ?" suggests a contract annotation. Serious emotional drama, avoid copying the huge industrial condensed lettering from the previous science-fiction thumbnail.
+Smaller film logo at lower LEFT, exact two lines:
+"HỢP ĐỒNG"
+"LÀM CHÁU"
+Elegant Vietnamese brush calligraphy with thoughtful fine-to-thick strokes, warm ivory ink, one fine signature-like flourish and a tiny restrained peach twig accent. About 25 percent image width. Beautiful, legible, clearly secondary to the question. No large parchment sheet blocking the image.
+Only readable text anywhere should be the main question and the film logo. No money amount, no true/fake labels on the people, no quotes, no English, no subtitles, no episode number, no 4K badge, no logo watermark.
+Frame edge to edge in 16:9, no cinematic black bars. Keep the crowns of all three heads and all typography within 5 percent safe margins. Bottom-right safe for the YouTube duration overlay. Preserve natural hand anatomy. Premium emotional movie key art, expressive faces, nuanced tension, inviting cinematic lighting.

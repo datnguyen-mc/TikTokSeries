@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Lora,46,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,1,0,1,2,1,7,60,60,46,1
+Style: Part,DejaVu Sans,30,&H00E8E8E8,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,2,1,7,62,60,108,1
+Style: Sub,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.6,1,2,80,80,52,1
+Style: Next,Lora,40,&H0090D8F0,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,1,0,1,2,1,9,60,60,50,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:07.00,Title,,0,0,0,,{\fad(400,500)}NGƯỜI ĐÀN BÀ GÁNH CẢ NHÀ CHỒNG
+Dialogue: 0,0:00:00.60,0:00:07.00,Part,,0,0,0,,{\fad(400,500)}Phần 4/4 · Mâm cơm có chồng
+Dialogue: 0,0:00:09.20,0:00:13.60,Sub,,0,0,0,,Người nhà bà Thìn à? Chưa đủ thì\Nkhoa chưa xếp lịch mổ được đâu.
+Dialogue: 0,0:00:14.25,0:00:17.70,Sub,,0,0,0,,Chị cố lên. Bà cụ không chờ được lâu nữa đâu.
+Dialogue: 0,0:00:18.20,0:00:20.80,Sub,,0,0,0,,Bác sĩ cho em thêm một hôm.
+Dialogue: 0,0:00:25.20,0:00:26.50,Sub,,0,0,0,,Na à?
+Dialogue: 0,0:00:28.20,0:00:32.30,Sub,,0,0,0,,Mẹ ơi, em Bách mệt lắm, bố không về.
+Dialogue: 0,0:00:33.20,0:00:35.90,Sub,,0,0,0,,Con gọi bố mãi không được.
+Dialogue: 0,0:00:40.20,0:00:44.20,Sub,,0,0,0,,Con lấy khăn ướt chườm cho\Nem. Mẹ nhờ người sang ngay.
+Dialogue: 0,0:01:02.20,0:01:03.30,Sub,,0,0,0,,Mẹ…
+Dialogue: 0,0:01:05.20,0:01:07.60,Sub,,0,0,0,,Ngoan, chú đây. Mẹ cháu sắp về.
+Dialogue: 0,0:01:12.70,0:01:14.80,Sub,,0,0,0,,Mày đến đòi nợ à?
+Dialogue: 0,0:01:16.70,0:01:18.90,Sub,,0,0,0,,Mày đọc đi. Toàn tên mày đấy.
+Dialogue: 0,0:01:20.70,0:01:23.10,Sub,,0,0,0,,Mày lôi tao vào chứ ai.
+Dialogue: 0,0:01:23.70,0:01:27.50,Sub,,0,0,0,,Ừ, tao sai. Nhưng vợ mày đang\Nngủ chiếu hành lang viện đấy.
+Dialogue: 0,0:01:32.70,0:01:36.50,Sub,,0,0,0,,Tao bảo vợ mày như cái máy.\NMáy cũng có lúc hỏng đấy.
+Dialogue: 0,0:01:37.70,0:01:40.80,Sub,,0,0,0,,Con mày sốt cả đêm. Mày ngồi đây hát với ai?
+Dialogue: 0,0:02:11.70,0:02:13.20,Sub,,0,0,0,,Mẹ… mẹ ơi…
+Dialogue: 0,0:02:14.70,0:02:16.50,Sub,,0,0,0,,Con xin lỗi mẹ.
+Dialogue: 0,0:02:19.60,0:02:22.30,Sub,,0,0,0,,Mẹ không cần con xin lỗi mẹ.
+Dialogue: 0,0:02:23.70,0:02:26.60,Sub,,0,0,0,,Mẹ nợ vợ mày một đời.
+Dialogue: 0,0:02:35.20,0:02:37.60,Sub,,0,0,0,,Em… em định bỏ anh à?
+Dialogue: 0,0:02:39.20,0:02:42.70,Sub,,0,0,0,,Em không giận anh nữa. Em chỉ không gánh nữa.
+Dialogue: 0,0:03:07.20,0:03:09.10,Sub,,0,0,0,,Anh cầm lấy. Nhẫn của chị ấy.
+Dialogue: 0,0:03:11.20,0:03:14.20,Sub,,0,0,0,,Sổ đỏ nhà mẹ anh. Em không giữ nữa.
+Dialogue: 0,0:03:16.20,0:03:17.50,Sub,,0,0,0,,Sao em…
+Dialogue: 0,0:03:19.20,0:03:22.50,Sub,,0,0,0,,Em cũng từng bị bỏ như chị ấy. Em biết.
+Dialogue: 0,0:03:24.20,0:03:27.00,Sub,,0,0,0,,Chị ấy đi sáng mai đấy. Bến đò.
+Dialogue: 0,0:03:30.45,0:03:31.45,Sub,,0,0,0,,Hạnh…
+Dialogue: 0,0:03:46.95,0:03:48.45,Sub,,0,0,0,,Em… cầm lấy.
+Dialogue: 0,0:03:51.95,0:03:53.45,Sub,,0,0,0,,Anh giữ lấy.
+Dialogue: 0,0:03:55.95,0:03:58.85,Sub,,0,0,0,,Khi nào anh biết đường về thì đeo.
+Dialogue: 0,0:04:24.25,0:04:26.35,Sub,,0,0,0,,Nguội mất con ạ.
+Dialogue: 0,0:04:28.25,0:04:30.65,Sub,,0,0,0,,Con đợi thêm tí nữa mẹ.
+Dialogue: 0,0:04:36.25,0:04:37.65,Sub,,0,0,0,,Bố ơi…

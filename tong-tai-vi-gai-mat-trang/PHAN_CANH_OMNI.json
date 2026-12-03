@@ -1,0 +1,4026 @@
+{
+ "series": "tong-tai-vi-gai-mat-trang",
+ "title": "Tổng Tài Vì Gái Mất Trắng",
+ "clip_seconds": 15,
+ "language": "vi-nam",
+ "style": "Photorealistic live-action Vietnamese family drama set in Sài Gòn today; glossy golden luxury in the villa, cold blue glass in the office and penthouse, grey rain on the day of the seizure, flat fluorescent light in the rented room, warm morning sun at the rice stall; natural skin texture, subtle 35mm film grain, shallow depth of field.",
+ "lighting": "Naturalistic lighting: warm golden chandelier light in the villa, cool blue-white glass light in the CEO office and the penthouse, overcast grey rain at the villa gate, harsh single fluorescent tube in the rented room, warm low morning sun and charcoal smoke at the rice stall, soft yellow lamp light in the small house at the end.",
+ "voice_common": "every character speaks natural Southern Sài Gòn Vietnamese (never Northern or Central accents), says each word once and clearly, and sounds clearly different from the other speaker in pitch, age and texture.",
+ "characters": {
+  "@Diep": {
+   "name": "Diệp",
+   "anchor": "Diệp, 38, gentle home-maker wife and former co-founder of a furniture company; slim, warm oval face, shoulder-length black hair tied in a low ponytail, kind tired dark eyes, almost no makeup; soft cream silk blouse, beige linen trousers, small gold stud earrings, simple flat sandals.",
+   "voice": "woman of 38, soft warm alto, gentle Southern Sài Gòn accent, steady and quiet",
+   "rate": 4.0
+  },
+  "@Khang": {
+   "name": "Khang",
+   "anchor": "Khang, 42, proud CEO of a furniture company; tall and broad-shouldered, slicked-back black hair greying at the temples, clean-shaven, confident heavy-lidded eyes; tailored navy suit, white open-collar shirt, a big gold wristwatch, polished brown shoes.",
+   "voice": "man of 42, deep resonant baritone, Southern Sài Gòn accent, loud and self-assured",
+   "rate": 4.0
+  },
+  "@Tuyet": {
+   "name": "Tuyết",
+   "anchor": "Tuyết, 27, glamorous livestream seller; slender, long glossy honey-brown wavy hair, big doe eyes with lash extensions, glossy red lips; fitted red satin slip dress, thin diamond necklace, nude stiletto heels, small quilted black handbag with no logo.",
+   "voice": "young woman of 27, sweet high soprano with a sing-song Sài Gòn lilt that can turn cold and flat",
+   "rate": 4.0
+  },
+  "@BaHao": {
+   "name": "Bà Hảo",
+   "anchor": "Bà Hảo, 66, Khang's proud mother; plump, short permed grey hair, round face with sharp eyes, pearl earrings; purple floral silk blouse, black trousers, a jade bangle, black loafers.",
+   "voice": "old woman of 66, sharp nasal mezzo, quick Southern Sài Gòn chatter, sour and theatrical",
+   "rate": 3.8
+  },
+  "@Linh": {
+   "name": "Linh",
+   "anchor": "Linh, 14, the couple's daughter; tall and thin for her age, long straight black hair in a high ponytail, serious dark eyes; white short-sleeve school shirt, navy pleated skirt, white sneakers.",
+   "voice": "girl of 14, clear bright teenage voice, Southern accent, quick and sharp",
+   "rate": 4.0
+  },
+  "@Bong": {
+   "name": "Bống",
+   "anchor": "Bống, 6, the couple's little son; small, chubby cheeks, short black bowl haircut, big round eyes; plain yellow T-shirt, blue shorts, small sandals.",
+   "voice": "boy of 6, high small child's voice, Southern accent, earnest",
+   "rate": 3.8
+  },
+  "@ChuTu": {
+   "name": "Chú Tư",
+   "anchor": "Chú Tư, 58, loyal chief accountant; thin, short grey hair, gentle lined face, wire-rimmed glasses; pale blue short-sleeve shirt tucked into grey trousers, an old leather watch, a worn brown ledger under his arm.",
+   "voice": "man of 58, calm dry tenor, unhurried Southern speech, plain and honest",
+   "rate": 4.0
+  },
+  "@BaPhuong": {
+   "name": "Bà Phượng",
+   "anchor": "Bà Phượng, 52, a tycoon's formidable wife; tall, sleek black bob, sharp cheekbones, dark red lipstick; black tailored dress, a pearl necklace, cream structured handbag with no logo.",
+   "voice": "woman of 52, low cool contralto, crisp Southern Sài Gòn accent, unhurried and icy",
+   "rate": 4.0
+  }
+ },
+ "scenes": [
+  {
+   "num": 1,
+   "title": "Ngày Bị Đuổi Khỏi Nhà",
+   "time_label": "Chiều mưa, trước biệt thự Thảo Điền (00:00–01:00)",
+   "location": "Cổng biệt thự trắng ở Thảo Điền, chiều mưa; cửa gỗ dán niêm phong. Cảnh mở đầu ở hiện tại.",
+   "axis": "Máy quay ở sân đá nhìn vào biệt thự: cửa gỗ dán niêm phong ở giữa, hàng cau bên trái, xích đu bên phải, ba vali ở tiền cảnh.",
+   "props": "Giấy niêm phong trên cửa, nồi cơm điện cũ, ba chiếc vali, gấu bông của Bống, chiếc dù đen.",
+   "setting": "The front gate and courtyard of a white modern villa in Thảo Điền, Sài Gòn, on a grey rainy afternoon: a tall carved wooden front door with paper seal strips across it, wet stone paving, a row of areca palms, a child's swing in the garden, puddles reflecting the villa, three suitcases standing in the rain.",
+   "clips": [
+    {
+     "id": "01.1",
+     "chars": [
+      "@Bong",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Bong",
+       "line": "Mẹ ơi, sao cửa nhà mình có giấy dán vậy? Ai dán vô vậy mẹ?",
+       "pace": "normal",
+       "tone": "puzzled, small voice"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Nhà mình không còn là nhà mình nữa rồi con. Con đứng sát vô mẹ nè.",
+       "pace": "slow",
+       "tone": "quiet, holding back tears"
+      },
+      {
+       "speaker": "@Bong",
+       "line": "Vậy gấu bông của con với cái xích đu ngoài sân có được đem theo không?",
+       "pace": "fast",
+       "tone": "anxious rush"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "steady rain on stone paving and palm leaves, distant thunder, water dripping from the gate, a car passing on the wet street",
+     "wardrobe": {
+      "@Diep": "a grey cardigan over a cream blouse and beige trousers, damp from the rain, clutching an old white rice cooker"
+     },
+     "steps": [
+      "@Bong hugs a brown teddy bear under a black umbrella and points at the sealed carved door, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Bong keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Bong keeps speaking at an even pace, one hand moving with the words.",
+      "@Bong keeps speaking at an even pace, leaning slightly forward.",
+      "@Bong says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep holds an old rice cooker against her chest and draws the boy closer with one arm, speaking slowly and softly, while @Bong listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Bong.",
+      "@Diep says the last words, then closes the mouth and looks at @Bong.",
+      "@Bong tugs at his mother's sleeve and points at the garden swing, speaking quickly, while @Diep listens with mouth closed.",
+      "@Bong keeps speaking quickly, one hand moving with the words.",
+      "@Bong keeps speaking quickly, leaning slightly forward.",
+      "@Bong says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep looks at the sealed door in the rain, mouth closed, rain dripping from the umbrella."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the little boy, locked off"
+      },
+      {
+       "until": 10,
+       "camera": "40mm over-the-shoulder shot from behind the little boy onto the mother, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the little boy, locked off"
+      }
+     ]
+    },
+    {
+     "id": "01.2",
+     "chars": [
+      "@Linh",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Linh",
+       "line": "Ba đâu rồi mẹ? Ba có biết hôm nay mẹ con mình bị đuổi ra đường không?",
+       "pace": "fast",
+       "tone": "furious, voice cracking"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Ba biết. Ba nhắn là hôm nay ba bận, ba không tới được đâu con.",
+       "pace": "slow",
+       "tone": "flat and tired"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Bận gì mà bận! Nhà mất rồi mà ba còn bận được hả mẹ?",
+       "pace": "fast",
+       "tone": "near tears"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "steady rain on stone paving and palm leaves, distant thunder, water dripping from the gate, a car passing on the wet street",
+     "wardrobe": {
+      "@Diep": "a grey cardigan over a cream blouse and beige trousers, damp from the rain, clutching an old white rice cooker",
+      "@Linh": "a white school shirt and navy skirt under a clear raincoat, pulling two suitcases"
+     },
+     "steps": [
+      "@Linh lets go of the two suitcases and turns to her mother, speaking quickly, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking quickly, eyes fixed on @Diep.",
+      "@Linh keeps speaking quickly, one hand moving with the words.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep looks down at her phone screen, then puts it away, speaking slowly and softly, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh stamps one foot in a puddle beside the suitcases, speaking quickly, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking quickly, eyes fixed on @Diep.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "@Linh wipes rain and tears from her cheek with the back of her hand, mouth closed.",
+      "Nobody speaks; @Linh and @Diep hold still, mouths closed, as the moment settles.",
+      "Nobody speaks; @Linh and @Diep hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the teenage girl, gentle handheld drift"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the mother, gentle handheld drift"
+      },
+      {
+       "until": 13,
+       "camera": "85mm close-up of the teenage girl, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the teenage girl and the mother, gentle handheld drift"
+      }
+     ]
+    },
+    {
+     "id": "01.3",
+     "chars": [
+      "@Bong",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Bong",
+       "line": "Vậy tối nay mình ngủ ở đâu mẹ? Ở đâu có giường cho con không?",
+       "pace": "normal",
+       "tone": "small and worried"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Chỗ nào có cái nồi cơm của mẹ, chỗ đó là nhà mình, con đừng sợ.",
+       "pace": "slow",
+       "tone": "warm, steadying"
+      },
+      {
+       "speaker": "@Bong",
+       "line": "Vậy mẹ ôm cái nồi cho chặt nha mẹ, đừng để nó rớt xuống đất nha.",
+       "pace": "fast",
+       "tone": "earnest"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "steady rain on stone paving and palm leaves, distant thunder, water dripping from the gate, a car passing on the wet street",
+     "wardrobe": {
+      "@Diep": "a grey cardigan over a cream blouse and beige trousers, damp from the rain, clutching an old white rice cooker"
+     },
+     "steps": [
+      "@Bong looks up at his mother from under the umbrella, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Bong keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Bong keeps speaking at an even pace, one hand moving with the words.",
+      "@Bong keeps speaking at an even pace, leaning slightly forward.",
+      "@Bong says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep kneels down to his height with the rice cooker in her arms, speaking slowly and softly, while @Bong listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Bong.",
+      "@Diep says the last words, then closes the mouth and looks at @Bong.",
+      "@Bong pats the lid of the rice cooker with his small hand, speaking quickly, while @Diep listens with mouth closed.",
+      "@Bong keeps speaking quickly, one hand moving with the words.",
+      "@Bong keeps speaking quickly, leaning slightly forward.",
+      "@Bong says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep hugs the boy and the rice cooker together, eyes closed, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "50mm medium shot of the little boy, slow dolly to the side"
+      },
+      {
+       "until": 10,
+       "camera": "85mm close-up of the mother, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the little boy, slow dolly to the side"
+      }
+     ]
+    },
+    {
+     "id": "01.4",
+     "chars": [
+      "@Linh",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Linh",
+       "line": "Mẹ ơi, sao nhà mình lại ra nông nỗi vầy, hả mẹ ơi?",
+       "pace": "slow",
+       "tone": "breaking"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Con còn nhớ sáu tháng trước không con? Hồi đó nhà này còn đủ người.",
+       "pace": "slow",
+       "tone": "far away"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Con nhớ chứ. Hồi đó tối nào ba cũng về ăn cơm, còn chở con đi học nữa.",
+       "pace": "normal",
+       "tone": "remembering"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "steady rain on stone paving and palm leaves, distant thunder, water dripping from the gate, a car passing on the wet street",
+     "wardrobe": {
+      "@Diep": "a grey cardigan over a cream blouse and beige trousers, damp from the rain, clutching an old white rice cooker",
+      "@Linh": "a white school shirt and navy skirt under a clear raincoat, pulling two suitcases"
+     },
+     "steps": [
+      "@Linh stands beside the suitcases, rain on her hair, staring at the villa, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking slowly and softly, eyes fixed on @Diep.",
+      "@Linh keeps speaking slowly and softly, one hand moving with the words.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep gazes up at the dark windows of the villa, speaking slowly and softly, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh looks at the swing moving slightly in the wind, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Linh keeps speaking at an even pace, one hand moving with the words.",
+      "@Linh keeps speaking at an even pace, leaning slightly forward.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "Rain runs down the paper seals on the carved door while @Diep and @Linh stand silent, mouths closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the teenage girl, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the mother, slow pull-back"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the teenage girl, slow pull-back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Phiên Livestream Năm Trăm Triệu",
+   "time_label": "Sáu tháng trước, văn phòng tổng giám đốc (01:00–02:00)",
+   "location": "Văn phòng tổng giám đốc công ty nội thất, tầng cao nhìn ra Sài Gòn, ban ngày.",
+   "axis": "Máy quay đặt cạnh cửa kính: bàn gỗ óc chó ở giữa, cửa ra vào bên trái, mẫu sofa bên phải, thành phố ở hậu cảnh.",
+   "props": "Điện thoại trên chân máy nhỏ, đồng hồ vàng của Khang, cuốn sổ nâu của chú Tư, hộp son mỹ phẩm.",
+   "setting": "A furniture company CEO's office high in a Sài Gòn tower: a large walnut desk, a black leather executive chair, a sleek showroom sofa prototype, shelves of wood samples, floor-to-ceiling windows over the city, cool blue-white daylight.",
+   "clips": [
+    {
+     "id": "02.1",
+     "chars": [
+      "@Tuyet",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Cả nhà ơi, em đang ngồi trong văn phòng tổng tài nè, son này chốt đơn liền đi!",
+       "pace": "fast",
+       "tone": "bubbly selling voice"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Em livestream ngay phòng anh luôn hả? Nhân viên ngoài kia nhìn vô kìa.",
+       "pace": "normal",
+       "tone": "amused, half scolding"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Kệ người ta đi anh! Có tổng tài ngồi sau lưng, đơn mới lên được.",
+       "pace": "fast",
+       "tone": "teasing"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "air conditioning hum, muffled office chatter beyond the glass, phone notification chimes, a soft click of a keyboard",
+     "steps": [
+      "@Tuyet perches on the edge of the big desk, talks brightly into a phone on a small tripod and holds up a lipstick, speaking quickly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking quickly, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking quickly, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang leans back in the leather chair and glances toward the glass wall, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, leaning slightly forward.",
+      "@Khang keeps speaking at an even pace, head tilting a little.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet turns the phone so its camera sees him and winks, speaking quickly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking quickly, brows drawn together as the words come.",
+      "@Tuyet keeps speaking quickly, eyes fixed on @Khang.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang laughs without a sound and shakes his head, mouth closed.",
+      "Nobody speaks; @Tuyet and @Khang hold still, mouths closed, as the moment settles.",
+      "Nobody speaks; @Tuyet and @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the young woman, slow push-in"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the man in his forties, slow push-in"
+      },
+      {
+       "until": 12,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the young woman and the man in his forties, slow push-in"
+      }
+     ]
+    },
+    {
+     "id": "02.2",
+     "chars": [
+      "@Khang",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Được, anh chốt hết cả kho của em luôn, năm trăm triệu, chuyển khoản liền!",
+       "pace": "fast",
+       "tone": "showing off"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Trời ơi, tổng tài chơi lớn dữ vậy! Cả nhà thấy chưa, ảnh chốt hết rồi nè!",
+       "pace": "fast",
+       "tone": "squealing"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Đồng hồ này hai tỷ, năm trăm triệu đối với anh chỉ là tiền cà phê thôi.",
+       "pace": "normal",
+       "tone": "smug"
+      }
+     ],
+     "continuity": "continuous",
+     "sfx": "air conditioning hum, muffled office chatter beyond the glass, phone notification chimes, a soft click of a keyboard",
+     "steps": [
+      "@Khang taps his phone and raises his wrist so the gold watch catches the light, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet spins the phone toward him and claps her hands, speaking quickly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking quickly, leaning slightly forward.",
+      "@Tuyet keeps speaking quickly, head tilting a little.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang leans back and taps the face of his gold watch, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet blows a kiss toward the phone camera, mouth then closed, while @Khang grins.",
+      "Nobody speaks; @Khang and @Tuyet hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "continuing straight from the previous frame, 50mm medium shot of the man in his forties, locked off"
+      },
+      {
+       "until": 8,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "40mm over-the-shoulder shot from behind the young woman onto the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the man in his forties and the young woman, locked off"
+      }
+     ]
+    },
+    {
+     "id": "02.3",
+     "chars": [
+      "@ChuTu",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@ChuTu",
+       "line": "Anh Khang, tháng này anh rút quỹ quảng cáo năm trăm triệu cho cô này rồi đó.",
+       "pace": "normal",
+       "tone": "polite but firm"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Chú Tư, chuyện truyền thông bây giờ chú không hiểu đâu, chú ra ngoài đi.",
+       "pace": "fast",
+       "tone": "irritated"
+      },
+      {
+       "speaker": "@ChuTu",
+       "line": "Tôi không hiểu truyền thông, nhưng tôi hiểu sổ sách. Sổ đang âm đó anh.",
+       "pace": "slow",
+       "tone": "quiet warning"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "air conditioning hum, muffled office chatter beyond the glass, phone notification chimes, a soft click of a keyboard",
+     "steps": [
+      "@ChuTu stands in the doorway holding his worn brown ledger open, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@ChuTu keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@ChuTu keeps speaking at an even pace, one hand moving with the words.",
+      "@ChuTu keeps speaking at an even pace, leaning slightly forward.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang waves a hand toward the door without looking up, speaking quickly, while @ChuTu listens with mouth closed.",
+      "@Khang keeps speaking quickly, head tilting a little.",
+      "@Khang keeps speaking quickly, brows drawn together as the words come.",
+      "@Khang says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu closes the ledger and holds it against his chest, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@ChuTu keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@ChuTu keeps speaking slowly and softly, one hand moving with the words.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Khang.",
+      "@ChuTu nods once and steps back through the doorway, mouth closed; @Khang turns his chair to the window.",
+      "Nobody speaks; @ChuTu and @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the grey-haired accountant, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "40mm over-the-shoulder shot from behind the grey-haired accountant onto the man in his forties, gentle handheld drift"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the grey-haired accountant, gentle handheld drift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Kỷ Niệm Mười Lăm Năm",
+   "time_label": "Tối, phòng ăn biệt thự (02:00–03:00)",
+   "location": "Phòng ăn biệt thự ven sông, tối kỷ niệm mười lăm năm ngày cưới.",
+   "axis": "Máy quay ở đầu bàn đá: Diệp và Bống bên trái, ghế của Khang bên phải còn trống, cửa kính ra hồ bơi ở hậu cảnh.",
+   "props": "Mâm cơm nhà nấu, hai cây nến, chiếc khăn lụa gói vội, điện thoại của Khang.",
+   "setting": "The dining room of a luxurious riverside villa in Thảo Điền: a long marble dining table, a crystal chandelier, a glass wine cabinet, tall glass doors opening onto a pool and the river beyond, warm golden light.",
+   "clips": [
+    {
+     "id": "03.1",
+     "chars": [
+      "@Khang",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Họp với đối tác tới giờ này, mệt muốn chết. Em dọn cơm làm gì nhiều vậy?",
+       "pace": "fast",
+       "tone": "careless"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Chín giờ rồi anh. Nhà to mấy mà không ai về ăn cơm thì cũng chỉ là cái hộp.",
+       "pace": "slow",
+       "tone": "soft but cutting"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Em lại nói chuyện văn chương. Thôi, anh có quà cho em đây.",
+       "pace": "normal",
+       "tone": "brushing it off"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a ticking wall clock, the soft clink of chopsticks, crickets outside by the pool, the hum of the fridge",
+     "steps": [
+      "@Khang walks in loosening his collar, phone in hand, speaking quickly, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @Diep.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep sits very still at the table beside the burnt-down candles, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang fishes a small wrapped package out of his jacket, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang keeps speaking at an even pace, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep looks at the package, mouth closed, as @Khang drops into a chair."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the man in his forties, slow dolly to the side"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the mother, slow dolly to the side"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      }
+     ]
+    },
+    {
+     "id": "03.2",
+     "chars": [
+      "@Khang",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Quà kỷ niệm của em nè. Khăn lụa đó, anh lựa kỹ lắm đó nha.",
+       "pace": "normal",
+       "tone": "offhand"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Khăn này ngoài chợ bán đầy, mười lăm năm rồi, anh lựa ở đâu vậy anh?",
+       "pace": "slow",
+       "tone": "quietly hurt"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Quà là tấm lòng, em đừng soi giá cả. Thôi anh lên tắm, mệt quá rồi.",
+       "pace": "fast",
+       "tone": "defensive"
+      }
+     ],
+     "continuity": "continuous",
+     "sfx": "a ticking wall clock, the soft clink of chopsticks, crickets outside by the pool, the hum of the fridge",
+     "steps": [
+      "@Khang slides the package across the marble table, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep unfolds a thin cheap silk scarf and looks at it for a long moment, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang stands up and leaves his phone face up on the table, speaking quickly, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @Diep.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep folds the scarf neatly on the table, mouth closed, alone with the candles.",
+      "Nobody speaks; @Khang and @Diep hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "continuing straight from the previous frame, 50mm medium shot of the man in his forties, slow pull-back"
+      },
+      {
+       "until": 10,
+       "camera": "85mm close-up of the mother, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the man in his forties, slow pull-back"
+      }
+     ]
+    },
+    {
+     "id": "03.3",
+     "chars": [
+      "@Linh",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Linh",
+       "line": "Ba ơi, điện thoại ba mới sáng hình cái túi hàng hiệu, gửi cho em bé nào vậy ba?",
+       "pace": "fast",
+       "tone": "accusing"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Đưa đây cho ba! Quà của đối tác, con nít đừng có tò mò!",
+       "pace": "fast",
+       "tone": "caught out"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Đối tác mà ba lưu tên là em bé hả ba? Mẹ ngồi đợi ba từ sáu giờ đó.",
+       "pace": "slow",
+       "tone": "cold"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a ticking wall clock, the soft clink of chopsticks, crickets outside by the pool, the hum of the fridge",
+     "steps": [
+      "@Linh holds up her father's glowing phone at the foot of the stairs, speaking quickly, while @Khang listens with mouth closed.",
+      "@Linh keeps speaking quickly, eyes fixed on @Khang.",
+      "@Linh keeps speaking quickly, one hand moving with the words.",
+      "@Linh keeps speaking quickly, leaning slightly forward.",
+      "@Linh says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang strides back and takes the phone out of her hand, speaking quickly, while @Linh listens with mouth closed.",
+      "@Khang keeps speaking quickly, head tilting a little.",
+      "@Khang says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh folds her arms and stares at him, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Linh keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Linh keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@Linh keeps speaking slowly and softly, one hand moving with the words.",
+      "@Linh keeps speaking slowly and softly, leaning slightly forward.",
+      "@Linh says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang pockets the phone and looks away, mouth closed, while @Linh keeps staring."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the teenage girl, locked off"
+      },
+      {
+       "until": 8,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the man in his forties, slow push-in"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the teenage girl, slow push-in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Căn Penthouse Đứng Tên Em",
+   "time_label": "Đêm, penthouse nhìn ra sông Sài Gòn (03:00–04:00)",
+   "location": "Căn penthouse trống nhìn ra sông Sài Gòn, ban đêm.",
+   "axis": "Máy quay ở giữa phòng khách: cửa kính và sông ở hậu cảnh, đảo bếp đá bên phải, sofa nhung bên trái.",
+   "props": "Giấy tờ mua nhà, cây bút ký, hai ly rượu vang, chìa khoá thẻ từ.",
+   "setting": "A glamorous penthouse overlooking the Sài Gòn river at night: a velvet sofa, a glass display cabinet of handbags, a marble kitchen island, floor-to-ceiling windows full of city lights, cool blue light with warm lamp accents.",
+   "clips": [
+    {
+     "id": "04.1",
+     "chars": [
+      "@Tuyet",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Nhưng em muốn căn này đứng tên em, cho em yên tâm. Em sợ lắm anh.",
+       "pace": "normal",
+       "tone": "soft, wheedling"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Đứng tên em thì có sao đâu. Của anh thì cũng là của em mà, em lo gì.",
+       "pace": "normal",
+       "tone": "indulgent"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Anh hứa nha. Sau này có chuyện gì, anh cũng không đòi lại đó.",
+       "pace": "slow",
+       "tone": "sweet, deliberate"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "distant traffic far below, a soft air-conditioning hum, the clink of wine glasses, faint fireworks far across the river",
+     "steps": [
+      "@Tuyet turns from the window and plays with the button of his jacket, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet keeps speaking at an even pace, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang laughs and taps her chin, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, head tilting a little.",
+      "@Khang keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @Tuyet.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet holds out her little finger for a pinky promise, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang hooks his little finger around hers, both mouths closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the young woman, locked off"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the young woman, locked off"
+      }
+     ]
+    },
+    {
+     "id": "04.2",
+     "chars": [
+      "@Khang",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Mà nói thiệt đi, em thương anh vì cái gì? Vì anh đẹp trai hả?",
+       "pace": "normal",
+       "tone": "fishing for praise"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Anh còn tiền thì còn duyên. Anh hết tiền rồi thì hết duyên đó.",
+       "pace": "normal",
+       "tone": "half joking, eyes cool"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Ha, em giỡn hoài! Anh mà hết tiền á? Cả đời này không có ngày đó đâu!",
+       "pace": "fast",
+       "tone": "laughing loudly"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "distant traffic far below, a soft air-conditioning hum, the clink of wine glasses, faint fireworks far across the river",
+     "steps": [
+      "@Khang swirls the wine in his glass and grins at her, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet smiles over the rim of her glass without blinking, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, leaning slightly forward.",
+      "@Tuyet keeps speaking at an even pace, head tilting a little.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang throws his head back laughing and spreads his arms toward the view, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking quickly, brows drawn together as the words come.",
+      "@Khang keeps speaking quickly, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet keeps smiling while her eyes stay flat, mouth closed, watching him laugh.",
+      "Nobody speaks; @Khang and @Tuyet hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "50mm medium shot of the man in his forties, gentle handheld drift"
+      },
+      {
+       "until": 9,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "40mm over-the-shoulder shot from behind the young woman onto the man in his forties, gentle handheld drift"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the man in his forties and the young woman, gentle handheld drift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Mẹ Chồng Đứng Về Phía Con Trai",
+   "time_label": "Chiều, phòng ăn biệt thự (04:00–05:00)",
+   "location": "Phòng ăn biệt thự buổi chiều; bà Hảo ghé chơi.",
+   "axis": "Máy quay ở đầu bàn đá: bà Hảo ngồi ghế chủ, Diệp đứng bên trái, cửa ra vào ở hậu cảnh bên phải.",
+   "props": "Ấm trà, đĩa trái cây, hộp sâm Hàn bọc giấy đỏ, chiếc khăn lụa rẻ tiền.",
+   "setting": "The dining room of a luxurious riverside villa in Thảo Điền: a long marble dining table, a crystal chandelier, a glass wine cabinet, tall glass doors opening onto a pool and the river beyond, warm golden light.",
+   "clips": [
+    {
+     "id": "05.1",
+     "chars": [
+      "@BaHao",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@BaHao",
+       "line": "Tại cô giữ chồng không nổi! Suốt ngày ở nhà nấu cơm, đầu tóc vậy đó!",
+       "pace": "fast",
+       "tone": "scornful"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Con ở nhà là vì hồi đó má biểu con nghỉ việc nuôi cháu mà má.",
+       "pace": "slow",
+       "tone": "hurt, quiet"
+      },
+      {
+       "speaker": "@BaHao",
+       "line": "Biểu nghỉ thì nghỉ, chứ ai biểu cô để chồng chán? Đàn bà phải biết giữ.",
+       "pace": "normal",
+       "tone": "lecturing"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an afternoon breeze through the glass doors, a pool filter humming, a teaspoon against china, a doorbell chime",
+     "steps": [
+      "@BaHao points at her daughter-in-law's plain ponytail, speaking quickly, while @Diep listens with mouth closed.",
+      "@BaHao keeps speaking quickly, eyes fixed on @Diep.",
+      "@BaHao keeps speaking quickly, one hand moving with the words.",
+      "@BaHao says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep touches her own hair and lowers her eyes, speaking slowly and softly, while @BaHao listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao sips her tea with her little finger raised, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@BaHao keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@BaHao keeps speaking at an even pace, one hand moving with the words.",
+      "@BaHao keeps speaking at an even pace, leaning slightly forward.",
+      "@BaHao says the last words, then closes the mouth and looks at @Diep.",
+      "The doorbell rings; @Diep and @BaHao both turn toward the door, mouths closed."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "85mm close-up of the old woman, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "40mm over-the-shoulder shot from behind the old woman onto the mother, slow dolly to the side"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the old woman, slow dolly to the side"
+      }
+     ]
+    },
+    {
+     "id": "05.2",
+     "chars": [
+      "@Tuyet",
+      "@BaHao"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Dạ con chào bác. Con làm bên công ty anh Khang, con biếu bác hộp sâm Hàn nè.",
+       "pace": "normal",
+       "tone": "sugary, polite"
+      },
+      {
+       "speaker": "@BaHao",
+       "line": "Trời đất, con nhỏ này lễ phép quá ta. Ngồi đi con, ngồi đi.",
+       "pace": "normal",
+       "tone": "charmed"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Dạ bác còn trẻ quá, con tưởng bác là chị của anh Khang chứ!",
+       "pace": "fast",
+       "tone": "flattering"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an afternoon breeze through the glass doors, a pool filter humming, a teaspoon against china, a doorbell chime",
+     "steps": [
+      "@Tuyet bows slightly in the doorway holding a red-wrapped ginseng box with both hands, speaking at an even pace, while @BaHao listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @BaHao.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet keeps speaking at an even pace, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao takes the ginseng box and pats the chair beside her, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@BaHao keeps speaking at an even pace, head tilting a little.",
+      "@BaHao keeps speaking at an even pace, brows drawn together as the words come.",
+      "@BaHao says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet sits down and clasps the old woman's hands, speaking quickly, while @BaHao listens with mouth closed.",
+      "@Tuyet keeps speaking quickly, eyes fixed on @BaHao.",
+      "@Tuyet keeps speaking quickly, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao beams and touches her pearl earring, mouth closed, while @Tuyet smiles sweetly.",
+      "Nobody speaks; @Tuyet and @BaHao hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the old woman onto the young woman, slow pull-back"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the old woman, slow pull-back"
+      },
+      {
+       "until": 13,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the young woman and the old woman, slow pull-back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Đơn Ly Hôn Trên Bàn Ăn",
+   "time_label": "Tối, phòng ăn biệt thự (05:00–06:00)",
+   "location": "Phòng ăn biệt thự buổi tối; Khang đặt đơn ly hôn lên bàn.",
+   "axis": "Máy quay ở hông bàn đá: Khang bên phải, Diệp bên trái, cầu thang lên lầu ở hậu cảnh.",
+   "props": "Tờ đơn ly hôn, cây bút, chén cơm nguội, cầu thang gỗ.",
+   "setting": "The dining room of a luxurious riverside villa in Thảo Điền: a long marble dining table, a crystal chandelier, a glass wine cabinet, tall glass doors opening onto a pool and the river beyond, warm golden light.",
+   "clips": [
+    {
+     "id": "06.1",
+     "chars": [
+      "@Khang",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Nhà này để anh lo. Em dọn ra ngoài, tháng nào anh cũng gửi tiền cho.",
+       "pace": "fast",
+       "tone": "businesslike"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Nhà này em với anh đóng từng cái ghế từ cái xưởng gỗ mà anh.",
+       "pace": "slow",
+       "tone": "aching"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Chuyện cũ rồi. Bây giờ công ty là của anh, nhà cũng là của anh.",
+       "pace": "normal",
+       "tone": "cold"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "rain starting on the glass doors, the chandelier humming, a chair scraping on marble",
+     "steps": [
+      "@Khang spreads his hands over the marble table, speaking quickly, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @Diep.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep runs her palm along the wooden back of her chair, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang leans back and folds his arms, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep grips the back of the chair, knuckles white, mouth closed.",
+      "Nobody speaks; @Khang and @Diep hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "50mm medium shot of the man in his forties, slow push-in"
+      },
+      {
+       "until": 9,
+       "camera": "85mm close-up of the mother, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the man in his forties, slow push-in"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the man in his forties and the mother, slow push-in"
+      }
+     ]
+    },
+    {
+     "id": "06.2",
+     "chars": [
+      "@Linh",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Linh",
+       "line": "Ba bỏ mẹ vì con nhỏ livestream đó phải không? Con thấy hết rồi ba ơi!",
+       "pace": "fast",
+       "tone": "shouting"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Người lớn nói chuyện, con nít lên phòng! Ai cho con xen vô chuyện của ba?",
+       "pace": "fast",
+       "tone": "barking"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Ba la con được, nhưng ba nhìn mẹ đi. Mẹ chưa ăn miếng cơm nào hết.",
+       "pace": "slow",
+       "tone": "trembling"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "rain starting on the glass doors, the chandelier humming, a chair scraping on marble",
+     "steps": [
+      "@Linh stands halfway down the staircase gripping the rail, speaking quickly, while @Khang listens with mouth closed.",
+      "@Linh keeps speaking quickly, eyes fixed on @Khang.",
+      "@Linh keeps speaking quickly, one hand moving with the words.",
+      "@Linh says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang half rises from his chair and points up the stairs, speaking quickly, while @Linh listens with mouth closed.",
+      "@Khang keeps speaking quickly, leaning slightly forward.",
+      "@Khang keeps speaking quickly, head tilting a little.",
+      "@Khang says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh looks past him toward her mother's untouched bowl, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Linh keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Linh keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@Linh keeps speaking slowly and softly, one hand moving with the words.",
+      "@Linh says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang sits back down, jaw tight, mouth closed; @Linh does not move from the stairs.",
+      "Nobody speaks; @Linh and @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "85mm close-up of the teenage girl, locked off"
+      },
+      {
+       "until": 8,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the man in his forties, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "50mm medium shot of the teenage girl, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "24mm wide shot of the long marble dining room, locked off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Chú Tư Bị Đuổi",
+   "time_label": "Sáng, văn phòng tổng giám đốc (06:00–07:00)",
+   "location": "Văn phòng tổng giám đốc buổi sáng; chú Tư mang sổ sách lên.",
+   "axis": "Máy quay sau lưng ghế giám đốc: bàn gỗ ở tiền cảnh, chú Tư đứng trước bàn, cửa ra hành lang ở hậu cảnh.",
+   "props": "Cuốn sổ nâu, xấp sao kê ngân hàng, hợp đồng thế chấp, điện thoại.",
+   "setting": "A furniture company CEO's office high in a Sài Gòn tower: a large walnut desk, a black leather executive chair, a sleek showroom sofa prototype, shelves of wood samples, floor-to-ceiling windows over the city, cool blue-white daylight.",
+   "clips": [
+    {
+     "id": "07.1",
+     "chars": [
+      "@ChuTu",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@ChuTu",
+       "line": "Biệt thự đã thế chấp cho khoản vay tháng trước. Chị Diệp không hay biết gì.",
+       "pace": "slow",
+       "tone": "grave"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Vay để mở rộng thôi, chú lo cái gì! Có tiền về là chuộc lại liền.",
+       "pace": "fast",
+       "tone": "dismissive"
+      },
+      {
+       "speaker": "@ChuTu",
+       "line": "Tiền về đâu anh? Tiền đang chảy qua tài khoản cô livestream đó hết rồi.",
+       "pace": "normal",
+       "tone": "blunt"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a printer whirring outside, the air conditioner, papers rustling, a phone vibrating on wood",
+     "steps": [
+      "@ChuTu slides a mortgage contract across the desk, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@ChuTu keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@ChuTu keeps speaking slowly and softly, one hand moving with the words.",
+      "@ChuTu keeps speaking slowly and softly, leaning slightly forward.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang flicks the contract aside without reading it, speaking quickly, while @ChuTu listens with mouth closed.",
+      "@Khang keeps speaking quickly, head tilting a little.",
+      "@Khang keeps speaking quickly, brows drawn together as the words come.",
+      "@Khang says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu taps a column of figures in the ledger, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@ChuTu keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@ChuTu keeps speaking at an even pace, one hand moving with the words.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang stands and turns to the window, mouth closed; @ChuTu waits.",
+      "Nobody speaks; @ChuTu and @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the grey-haired accountant, gentle handheld drift"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the man in his forties, gentle handheld drift"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the grey-haired accountant, locked off"
+      }
+     ]
+    },
+    {
+     "id": "07.2",
+     "chars": [
+      "@ChuTu",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@ChuTu",
+       "line": "Tôi theo anh từ hồi cái xưởng gỗ còn lợp tôn. Anh dừng lại đi anh Khang.",
+       "pace": "slow",
+       "tone": "heartfelt"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Chú nghỉ đi! Từ mai khỏi lên công ty nữa, lương tháng này tôi trả đủ.",
+       "pace": "fast",
+       "tone": "cutting him off"
+      },
+      {
+       "speaker": "@ChuTu",
+       "line": "Lương thì anh giữ lại mà trả nợ. Tôi đi, nhưng anh nhớ lời tôi nói.",
+       "pace": "normal",
+       "tone": "sad and calm"
+      }
+     ],
+     "continuity": "continuous",
+     "sfx": "a printer whirring outside, the air conditioner, papers rustling, a phone vibrating on wood",
+     "steps": [
+      "@ChuTu takes off his glasses and holds them in his hand, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@ChuTu keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@ChuTu keeps speaking slowly and softly, one hand moving with the words.",
+      "@ChuTu keeps speaking slowly and softly, leaning slightly forward.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang points at the door without turning around, speaking quickly, while @ChuTu listens with mouth closed.",
+      "@Khang keeps speaking quickly, head tilting a little.",
+      "@Khang keeps speaking quickly, brows drawn together as the words come.",
+      "@Khang says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu closes the ledger and tucks it under his arm, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@ChuTu keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@ChuTu keeps speaking at an even pace, one hand moving with the words.",
+      "@ChuTu keeps speaking at an even pace, leaning slightly forward.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Khang.",
+      "@ChuTu walks out through the glass door, mouth closed; @Khang does not turn."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "continuing straight from the previous frame, 50mm medium shot of the grey-haired accountant, slow dolly to the side"
+      },
+      {
+       "until": 10,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the grey-haired accountant, slow dolly to the side"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Linh Gặp Tiểu Tam",
+   "time_label": "Chiều, trung tâm thương mại (07:00–08:00)",
+   "location": "Sảnh trung tâm thương mại sang trọng; Linh tan học chặn Tuyết.",
+   "axis": "Máy quay ở giữa sảnh: Tuyết bên phải với túi mua sắm, Linh bên trái, cửa hàng mờ ở hậu cảnh.",
+   "props": "Túi mua sắm, cặp sách của Linh, thẻ tín dụng đen.",
+   "setting": "The bright atrium of a luxury Sài Gòn shopping mall: a glossy marble floor, blurred designer shop windows with no readable signs, a small café counter, shoppers far away and out of focus.",
+   "clips": [
+    {
+     "id": "08.1",
+     "chars": [
+      "@Linh",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Linh",
+       "line": "Chị đứng lại! Chị là người đang phá nhà tôi đó, chị biết không?",
+       "pace": "fast",
+       "tone": "shaking with anger"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Ủa, em là con gái anh Khang hả? Nhìn kỹ thì giống ba em, dễ thương ghê.",
+       "pace": "normal",
+       "tone": "amused"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Đừng có gọi ba tôi bằng cái giọng đó! Chị trả ba lại cho tôi!",
+       "pace": "fast",
+       "tone": "fierce"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "echoing footsteps on marble, soft mall music, distant chatter, a fountain trickling",
+     "steps": [
+      "@Linh steps in front of the young woman with her school backpack on, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Linh keeps speaking quickly, eyes fixed on @Tuyet.",
+      "@Linh keeps speaking quickly, one hand moving with the words.",
+      "@Linh says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet lowers her sunglasses and looks the girl up and down, shopping bags in hand, speaking at an even pace, while @Linh listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, leaning slightly forward.",
+      "@Tuyet keeps speaking at an even pace, head tilting a little.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh clenches the straps of her backpack, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Linh keeps speaking quickly, brows drawn together as the words come.",
+      "@Linh keeps speaking quickly, eyes fixed on @Tuyet.",
+      "@Linh says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet raises one eyebrow, mouth closed, while @Linh breathes hard.",
+      "Nobody speaks; @Linh and @Tuyet hold still, mouths closed, as the moment settles.",
+      "Nobody speaks; @Linh and @Tuyet hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "85mm close-up of the teenage girl, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the young woman, slow pull-back"
+      },
+      {
+       "until": 12,
+       "camera": "50mm medium shot of the teenage girl, slow pull-back"
+      },
+      {
+       "until": 15,
+       "camera": "24mm wide shot of the mall atrium, slow pull-back"
+      }
+     ]
+    },
+    {
+     "id": "08.2",
+     "chars": [
+      "@Tuyet",
+      "@Linh"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Em còn nhỏ, em chưa hiểu đâu. Ba em giờ là của chị rồi, bé à.",
+       "pace": "slow",
+       "tone": "condescending"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Không bao giờ! Ba tôi sẽ tỉnh lại, rồi chị sẽ trắng tay cho coi!",
+       "pace": "fast",
+       "tone": "defiant"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Vậy em cứ chờ đi. Chị đi mua túi đây, ba em quẹt thẻ rồi.",
+       "pace": "normal",
+       "tone": "breezy"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "echoing footsteps on marble, soft mall music, distant chatter, a fountain trickling",
+     "steps": [
+      "@Tuyet leans down to the girl's eye level, speaking slowly and softly, while @Linh listens with mouth closed.",
+      "@Tuyet keeps speaking slowly and softly, eyes fixed on @Linh.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh steps back with her fists at her sides, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Linh keeps speaking quickly, head tilting a little.",
+      "@Linh keeps speaking quickly, brows drawn together as the words come.",
+      "@Linh says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet turns away swinging her shopping bags, speaking at an even pace, while @Linh listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @Linh.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh stands frozen in the middle of the shining atrium, mouth closed, as the young woman walks off.",
+      "Nobody speaks; @Tuyet and @Linh hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the young woman, slow push-in"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the teenage girl, slow push-in"
+      },
+      {
+       "until": 13,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the young woman and the teenage girl, slow push-in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Thẩm Mỹ Viện Của Em",
+   "time_label": "Tuần sau, penthouse (08:00–09:00)",
+   "location": "Penthouse buổi tối; Tuyết trải bản vẽ thẩm mỹ viện; bà Hảo dọn tới ở.",
+   "axis": "Máy quay cạnh đảo bếp: bản vẽ trên mặt đá, sofa nhung bên trái, cửa ra vào bên phải.",
+   "props": "Bản vẽ chuỗi thẩm mỹ viện, máy tính bảng, vali của bà Hảo, máy massage.",
+   "setting": "A glamorous penthouse overlooking the Sài Gòn river at night: a velvet sofa, a glass display cabinet of handbags, a marble kitchen island, floor-to-ceiling windows full of city lights, cool blue light with warm lamp accents.",
+   "clips": [
+    {
+     "id": "09.1",
+     "chars": [
+      "@Khang",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Công ty đang kẹt tiền hàng, tháng này anh phải trả lương cả ngàn công nhân.",
+       "pace": "fast",
+       "tone": "hesitant"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Tổng tài mà kẹt hai mươi tỷ hả anh? Hay là anh không thương em nữa?",
+       "pace": "slow",
+       "tone": "wounded act"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Được rồi, được rồi. Anh rút từ quỹ xuất khẩu, mai em có tiền.",
+       "pace": "normal",
+       "tone": "giving in"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "city traffic far below, a soft lounge playlist from a speaker, paper rustling, a suitcase rolling on marble",
+     "steps": [
+      "@Khang sets the glass down and scratches the back of his neck, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet turns her face away and pouts, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet keeps speaking slowly and softly, head tilting a little.",
+      "@Tuyet keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang lifts both hands in surrender, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet throws her arms in the air with a soundless squeal, then her mouth closes in a satisfied smile.",
+      "Nobody speaks; @Khang and @Tuyet hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "50mm medium shot of the man in his forties, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "40mm over-the-shoulder shot from behind the young woman onto the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the man in his forties and the young woman, locked off"
+      }
+     ]
+    },
+    {
+     "id": "09.2",
+     "chars": [
+      "@BaHao",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@BaHao",
+       "line": "Má qua đây ở với tụi con cho vui. Ở biệt thự với con Diệp, má ngột ngạt quá.",
+       "pace": "normal",
+       "tone": "complaining"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Dạ bác cứ ở. Phòng bên kia con dọn sẵn rồi, có máy massage luôn.",
+       "pace": "normal",
+       "tone": "too sweet"
+      },
+      {
+       "speaker": "@BaHao",
+       "line": "Đó, thấy chưa! Con nhỏ này biết điều hơn con dâu nhà tui nhiều!",
+       "pace": "fast",
+       "tone": "delighted"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "city traffic far below, a soft lounge playlist from a speaker, paper rustling, a suitcase rolling on marble",
+     "steps": [
+      "@BaHao wheels a floral suitcase through the front door, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@BaHao keeps speaking at an even pace, eyes fixed on @Tuyet.",
+      "@BaHao keeps speaking at an even pace, one hand moving with the words.",
+      "@BaHao keeps speaking at an even pace, leaning slightly forward.",
+      "@BaHao keeps speaking at an even pace, head tilting a little.",
+      "@BaHao says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet takes the suitcase handle and gestures down the hallway, speaking at an even pace, while @BaHao listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @BaHao.",
+      "@Tuyet says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao claps her hands together, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@BaHao keeps speaking quickly, one hand moving with the words.",
+      "@BaHao keeps speaking quickly, leaning slightly forward.",
+      "@BaHao says the last words, then closes the mouth and looks at @Tuyet.",
+      "@BaHao settles onto the velvet sofa with a happy sigh, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "85mm close-up of the old woman, locked off"
+      },
+      {
+       "until": 10,
+       "camera": "40mm over-the-shoulder shot from behind the old woman onto the young woman, gentle handheld drift"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the old woman, gentle handheld drift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Phú Quốc Đúng Ngày Ký Hợp Đồng",
+   "time_label": "Hoàng hôn, du thuyền Phú Quốc và phòng họp công ty (09:00–10:00)",
+   "location": "Du thuyền ngoài khơi Phú Quốc lúc hoàng hôn; cùng lúc ở Sài Gòn, đối tác Nhật chờ trong phòng họp.",
+   "axis": "Du thuyền: máy quay ở đuôi tàu, ghế nằm ở giữa, biển và mặt trời ở hậu cảnh. Phòng họp: chú Tư đầu bàn, ghế giám đốc trống ở giữa.",
+   "props": "Hai ly sâm panh, điện thoại của Khang, bộ hợp đồng chưa ký, ghế giám đốc trống.",
+   "setting": "The rear deck of a white yacht off Phú Quốc island at sunset: cream sun loungers, two champagne glasses on a low table, a turquoise sea and a golden sky.",
+   "clips": [
+    {
+     "id": "10.1",
+     "chars": [
+      "@Tuyet",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Hôm nay anh tắt máy đi. Ở đây chỉ có biển với em thôi nha anh.",
+       "pace": "normal",
+       "tone": "silky"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Chiều nay anh có hẹn ký hợp đồng với bên Nhật, ba năm đó em!",
+       "pace": "fast",
+       "tone": "uneasy"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Lại công việc! Anh hứa với em chuyến này không có công việc rồi mà!",
+       "pace": "fast",
+       "tone": "sulking"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "waves lapping the hull, a soft sea breeze, gulls far off, glasses clinking",
+     "steps": [
+      "@Tuyet lounges on a sun lounger with a glass of champagne, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet keeps speaking at an even pace, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang checks the time on his gold watch, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking quickly, head tilting a little.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet sits up and crosses her arms, speaking quickly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking quickly, brows drawn together as the words come.",
+      "@Tuyet keeps speaking quickly, eyes fixed on @Khang.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang looks at his ringing phone, then at her, mouth closed.",
+      "Nobody speaks; @Tuyet and @Khang hold still, mouths closed, as the moment settles.",
+      "Nobody speaks; @Tuyet and @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the young woman, slow dolly to the side"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the man in his forties, slow dolly to the side"
+      },
+      {
+       "until": 12,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the young woman and the man in his forties, slow dolly to the side"
+      }
+     ]
+    },
+    {
+     "id": "10.2",
+     "chars": [
+      "@Khang",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Thôi được rồi, anh tắt máy luôn. Ký hợp đồng thì dời qua tuần sau.",
+       "pace": "normal",
+       "tone": "caving"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Vậy mới là tổng tài của em chứ. Tiền thì lúc nào cũng có mà anh.",
+       "pace": "slow",
+       "tone": "purring"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Đúng rồi! Người Nhật chờ anh được, chứ em thì anh không để chờ một giây nào!",
+       "pace": "fast",
+       "tone": "reckless"
+      }
+     ],
+     "continuity": "continuous",
+     "sfx": "waves lapping the hull, a soft sea breeze, gulls far off, glasses clinking",
+     "steps": [
+      "@Khang holds down the power button until the phone screen goes dark, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet takes the dark phone from him and drops it into her bag, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet keeps speaking slowly and softly, head tilting a little.",
+      "@Tuyet keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang raises his champagne glass to the sunset, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang keeps speaking quickly, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Khang and @Tuyet clink glasses against the orange sky, mouths closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "continuing straight from the previous frame, 50mm medium shot of the man in his forties, slow pull-back"
+      },
+      {
+       "until": 10,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the young woman onto the man in his forties, slow pull-back"
+      }
+     ]
+    },
+    {
+     "id": "10.3",
+     "chars": [
+      "@ChuTu"
+     ],
+     "turns": [
+      {
+       "speaker": "@ChuTu",
+       "line": "Dạ, tôi hiểu, tôi hiểu. Quý vị không làm việc với người không tới. Hợp đồng ba năm, công nhân cả ngàn người trông vào, vậy là đi hết rồi. Anh Khang ơi, anh đang ở đâu, anh có biết anh vừa làm mất cái gì không?",
+       "pace": "slow",
+       "tone": "crushed"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "waves lapping the hull, a soft sea breeze, gulls far off, glasses clinking",
+     "setting": "A furniture company meeting room in the afternoon: a long dark wooden table with untouched glasses of tea, empty leather chairs, a sample sofa in the corner, a large window over the city, flat afternoon light.",
+     "extras": "two Japanese businessmen in dark suits close their folders and walk out of the room, out of focus",
+     "steps": [
+      "@ChuTu watches the guests close their folders and stand, speaking slowly and softly.",
+      "@ChuTu keeps speaking slowly and softly, eyes moving around the room.",
+      "@ChuTu keeps speaking slowly and softly, one hand moving with the words.",
+      "@ChuTu keeps speaking slowly and softly, leaning slightly forward.",
+      "@ChuTu keeps speaking slowly and softly, head tilting a little.",
+      "@ChuTu keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@ChuTu keeps speaking slowly and softly, eyes moving around the room.",
+      "@ChuTu keeps speaking slowly and softly, one hand moving with the words.",
+      "@ChuTu keeps speaking slowly and softly, leaning slightly forward.",
+      "@ChuTu keeps speaking slowly and softly, head tilting a little.",
+      "@ChuTu keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@ChuTu keeps speaking slowly and softly, eyes moving around the room.",
+      "@ChuTu keeps speaking slowly and softly, one hand moving with the words.",
+      "@ChuTu says the last words, then closes the mouth.",
+      "@ChuTu sits down alone at the long table among the cold cups of tea, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 7,
+       "camera": "85mm close-up of the grey-haired accountant, locked off"
+      },
+      {
+       "until": 11,
+       "camera": "50mm medium shot of the grey-haired accountant, slow push-in"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the grey-haired accountant, locked off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Hợp Đồng Đổ Vỡ",
+   "time_label": "Hôm sau, văn phòng tổng giám đốc (10:00–11:00)",
+   "location": "Văn phòng tổng giám đốc sáng hôm sau; Khang vừa mở máy.",
+   "axis": "Máy quay cạnh cửa kính: Khang ở bàn, chú Tư đứng gần cửa, thành phố xám ở hậu cảnh.",
+   "props": "Điện thoại đầy cuộc gọi nhỡ, cuốn sổ nâu, chìa khoá kho hàng, đồng hồ vàng.",
+   "setting": "A furniture company CEO's office high in a Sài Gòn tower: a large walnut desk, a black leather executive chair, a sleek showroom sofa prototype, shelves of wood samples, floor-to-ceiling windows over the city, cool blue-white daylight.",
+   "clips": [
+    {
+     "id": "11.1",
+     "chars": [
+      "@Khang",
+      "@ChuTu"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Chú Tư! Sao điện thoại tôi có cả trăm cuộc gọi nhỡ? Chuyện gì vậy chú?",
+       "pace": "fast",
+       "tone": "alarmed"
+      },
+      {
+       "speaker": "@ChuTu",
+       "line": "Bên Nhật hủy hợp đồng rồi. Hàng làm xong rồi, giờ không ai nhận hết anh.",
+       "pace": "slow",
+       "tone": "flat"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Gọi lại cho họ! Tôi bay ra liền, tôi xin lỗi trực tiếp cũng được!",
+       "pace": "fast",
+       "tone": "panicking"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a phone buzzing again and again, a distant siren, the air conditioner, a chair creaking",
+     "steps": [
+      "@Khang scrolls through his phone with a pale face, speaking quickly, while @ChuTu listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @ChuTu.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu sets a ring of warehouse keys on the desk, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@ChuTu keeps speaking slowly and softly, leaning slightly forward.",
+      "@ChuTu keeps speaking slowly and softly, head tilting a little.",
+      "@ChuTu keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang jumps up from his chair, speaking quickly, while @ChuTu listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @ChuTu.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu shakes his head slowly, mouth closed.",
+      "Nobody speaks; @Khang and @ChuTu hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "40mm over-the-shoulder shot from behind the grey-haired accountant onto the man in his forties, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the grey-haired accountant, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the man in his forties and the grey-haired accountant, locked off"
+      }
+     ]
+    },
+    {
+     "id": "11.2",
+     "chars": [
+      "@Khang",
+      "@ChuTu"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Alô, ngân hàng hả? Gọi nợ trước hạn? Sao lại vậy, hợp đồng vay còn hai năm mà.",
+       "pace": "normal",
+       "tone": "forcing calm"
+      },
+      {
+       "speaker": "@ChuTu",
+       "line": "Ngân hàng biết hợp đồng Nhật bị hủy rồi anh. Họ sợ, họ đòi trước.",
+       "pace": "slow",
+       "tone": "quiet"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Bốn mươi tỷ trong ba mươi ngày? Lấy đâu ra bây giờ, chú nói tôi nghe đi!",
+       "pace": "fast",
+       "tone": "desperate"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a phone buzzing again and again, a distant siren, the air conditioner, a chair creaking",
+     "steps": [
+      "@Khang answers his phone and presses it hard to his ear, speaking at an even pace, while @ChuTu listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @ChuTu.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang keeps speaking at an even pace, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu watches him from beside the door, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@ChuTu keeps speaking slowly and softly, head tilting a little.",
+      "@ChuTu keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@ChuTu keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang lowers the phone and spreads his empty hands, speaking quickly, while @ChuTu listens with mouth closed.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang keeps speaking quickly, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu says nothing, mouth closed, holding the ledger to his chest."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "50mm medium shot of the man in his forties, gentle handheld drift"
+      },
+      {
+       "until": 10,
+       "camera": "85mm close-up of the grey-haired accountant, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the grey-haired accountant onto the man in his forties, gentle handheld drift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "title": "Tiền Đứng Tên Em",
+   "time_label": "Tối, penthouse (11:00–12:00)",
+   "location": "Penthouse buổi tối; Khang đến đòi lại tiền.",
+   "axis": "Máy quay cạnh sofa nhung: đảo bếp ở giữa, tủ túi xách bên trái, cửa phòng bà Hảo bên phải.",
+   "props": "Tủ túi xách, chìa khoá xe, bộ hồ sơ thẩm mỹ viện, cửa phòng bà Hảo.",
+   "setting": "A glamorous penthouse overlooking the Sài Gòn river at night: a velvet sofa, a glass display cabinet of handbags, a marble kitchen island, floor-to-ceiling windows full of city lights, cool blue light with warm lamp accents.",
+   "clips": [
+    {
+     "id": "12.1",
+     "chars": [
+      "@Tuyet",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Xe đứng tên em, chi nhánh cũng đứng tên em. Anh nhớ không anh?",
+       "pace": "normal",
+       "tone": "patient, as to a child"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Đứng tên em nhưng là tiền của anh! Công ty anh sắp sập rồi đó em!",
+       "pace": "fast",
+       "tone": "raising his voice"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Tiền đứng tên em là tiền của em. Chính anh nói, của anh cũng là của em mà.",
+       "pace": "slow",
+       "tone": "icy"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "rain against the tall windows, a soft lounge playlist cut off, heels on marble",
+     "steps": [
+      "@Tuyet sets the nail file down and stands, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang throws his hands up, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking quickly, leaning slightly forward.",
+      "@Khang keeps speaking quickly, head tilting a little.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet picks up the car keys and drops them into her handbag, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Tuyet keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang stares at the handbag, mouth closed, rain streaking the glass behind him."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 8,
+       "camera": "40mm over-the-shoulder shot from behind the young woman onto the man in his forties, slow dolly to the side"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the young woman, slow dolly to the side"
+      }
+     ]
+    },
+    {
+     "id": "12.2",
+     "chars": [
+      "@Khang",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Tuyết, nhìn thẳng anh nè. Em thương anh thiệt, hay thương tiền của anh?",
+       "pace": "slow",
+       "tone": "hoarse"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Anh hỏi câu đó làm gì? Hồi đầu em nói rồi, anh nhớ lại đi.",
+       "pace": "normal",
+       "tone": "bored"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Em nói còn tiền thì còn duyên. Anh tưởng em giỡn, trời ơi anh tưởng em giỡn!",
+       "pace": "fast",
+       "tone": "laughing bitterly"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "rain against the tall windows, a soft lounge playlist cut off, heels on marble",
+     "steps": [
+      "@Khang catches her by the wrist, gently, and turns her to face him, speaking slowly and softly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking slowly and softly, one hand moving with the words.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet slides her wrist free and checks her reflection in the window, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, head tilting a little.",
+      "@Tuyet keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang presses both hands over his face, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking quickly, eyes fixed on @Tuyet.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet walks past him toward the bedroom, mouth closed; @Khang stays bent over the island.",
+      "Nobody speaks; @Khang and @Tuyet hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the young woman onto the man in his forties, slow pull-back"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the young woman, slow pull-back"
+      },
+      {
+       "until": 13,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the man in his forties and the young woman, slow pull-back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "title": "Hành Lang Toà Án",
+   "time_label": "Tháng sau, hành lang toà án (12:00–13:00)",
+   "location": "Hành lang toà án Sài Gòn; Diệp và Khang chờ phiên xử ly hôn.",
+   "axis": "Máy quay ở cuối hành lang: ghế dài gỗ dọc tường, Diệp ngồi đầu trái, Khang ngồi đầu phải, cửa phòng xử ở giữa.",
+   "props": "Tập hồ sơ ly hôn, quyết định của toà, túi xách cũ của Diệp.",
+   "setting": "A quiet courthouse corridor in Sài Gòn: long wooden benches against a cream wall, the closed heavy wooden doors of a hearing room, cold white ceiling light, a tiled floor.",
+   "clips": [
+    {
+     "id": "13.1",
+     "chars": [
+      "@Diep",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Diep",
+       "line": "Biệt thự thế chấp, công ty mang nợ. Em chỉ xin tòa cho em nuôi hai đứa nhỏ.",
+       "pace": "slow",
+       "tone": "steady"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Anh sẽ gửi tiền nuôi con mỗi tháng, anh hứa với em mà.",
+       "pace": "normal",
+       "tone": "earnest"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Anh còn tiền đâu mà gửi. Anh lo trả nợ cho xong đi đã anh.",
+       "pace": "normal",
+       "tone": "matter-of-fact"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "echoing footsteps, a door opening and closing far away, a ceiling fan ticking, low murmurs",
+     "steps": [
+      "@Diep holds up the court decision with both hands, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang leans forward with his elbows on his knees, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep slides the paper back into the folder, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Diep keeps speaking at an even pace, one hand moving with the words.",
+      "@Diep keeps speaking at an even pace, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang lowers his head, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "50mm medium shot of the mother, slow push-in"
+      },
+      {
+       "until": 10,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the mother, slow push-in"
+      }
+     ]
+    },
+    {
+     "id": "13.2",
+     "chars": [
+      "@Khang",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Diệp ơi, anh, sau này anh còn được gặp hai đứa nhỏ không em?",
+       "pace": "slow",
+       "tone": "small voice"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Con là con anh. Chủ nhật nào muốn thì anh tới, đừng dắt người ta theo.",
+       "pace": "normal",
+       "tone": "fair"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Mười lăm năm rồi, em đi trước đây. Anh ở lại mà tính tiếp đi anh.",
+       "pace": "slow",
+       "tone": "quiet goodbye"
+      }
+     ],
+     "continuity": "continuous",
+     "sfx": "echoing footsteps, a door opening and closing far away, a ceiling fan ticking, low murmurs",
+     "steps": [
+      "@Khang looks up at her as she stands, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, eyes fixed on @Diep.",
+      "@Khang keeps speaking slowly and softly, one hand moving with the words.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep stands and puts her old handbag on her shoulder, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, head tilting a little.",
+      "@Diep keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Diep turns and starts walking down the corridor, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang sits alone on the long bench, mouth closed, as her footsteps fade."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "continuing straight from the previous frame, 85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the mother, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the mother, locked off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "title": "Niêm Phong",
+   "time_label": "Chiều mưa, trước biệt thự Thảo Điền (quay lại cảnh mở đầu) (13:00–14:00)",
+   "location": "Cổng biệt thự dưới mưa, đúng khoảnh khắc cảnh 01, lần này thấy cả Khang đứng xa.",
+   "axis": "Máy quay ở sân đá như cảnh 01; Khang đứng dưới gốc cau phía bên phải, xa mẹ con Diệp.",
+   "props": "Giấy niêm phong, nồi cơm điện cũ, ba vali, gấu bông, dù đen.",
+   "setting": "The front gate and courtyard of a white modern villa in Thảo Điền, Sài Gòn, on a grey rainy afternoon: a tall carved wooden front door with paper seal strips across it, wet stone paving, a row of areca palms, a child's swing in the garden, puddles reflecting the villa, three suitcases standing in the rain.",
+   "clips": [
+    {
+     "id": "14.1",
+     "chars": [
+      "@Khang",
+      "@Bong"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Bống, Bống ơi, ba xin lỗi con. Ba, ba không biết nói gì hết.",
+       "pace": "slow",
+       "tone": "choked"
+      },
+      {
+       "speaker": "@Bong",
+       "line": "Ba ơi, vậy tối nay ba có về ăn cơm với mẹ con với chị Linh không ba?",
+       "pace": "normal",
+       "tone": "hopeful"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Ba, tối nay ba không về được. Con đi với mẹ, ngoan nghe con.",
+       "pace": "normal",
+       "tone": "breaking"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "steady rain on stone paving and palm leaves, distant thunder, water dripping from the gate",
+     "wardrobe": {
+      "@Khang": "a rain-soaked navy suit with a crumpled white shirt, hair flattened by rain, gold wristwatch"
+     },
+     "steps": [
+      "@Khang takes two steps out from under the palms, soaked, and crouches, speaking slowly and softly, while @Bong listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, eyes fixed on @Bong.",
+      "@Khang keeps speaking slowly and softly, one hand moving with the words.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Bong.",
+      "@Bong holds out the small umbrella toward his father, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Bong keeps speaking at an even pace, head tilting a little.",
+      "@Bong keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Bong keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Bong says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang pushes the umbrella gently back toward the boy, speaking at an even pace, while @Bong listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang keeps speaking at an even pace, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Bong.",
+      "@Khang stays crouched in the rain, mouth closed, unable to answer more."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the little boy onto the man in his forties, gentle handheld drift"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the little boy, gentle handheld drift"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      }
+     ]
+    },
+    {
+     "id": "14.2",
+     "chars": [
+      "@Diep",
+      "@Linh"
+     ],
+     "turns": [
+      {
+       "speaker": "@Diep",
+       "line": "Đi thôi các con. Nồi cơm mẹ ôm rồi, vali chị Linh kéo rồi.",
+       "pace": "normal",
+       "tone": "decisive"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Mẹ ơi, mình đi đâu bây giờ hả mẹ? Mình đâu còn nhà nữa.",
+       "pace": "slow",
+       "tone": "lost"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Mẹ thuê được một phòng nhỏ trong hẻm. Có nồi cơm, có ba mẹ con, là có nhà.",
+       "pace": "slow",
+       "tone": "warm resolve"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "steady rain on stone paving and palm leaves, distant thunder, water dripping from the gate",
+     "wardrobe": {
+      "@Diep": "a grey cardigan over a cream blouse and beige trousers, damp from the rain, clutching an old white rice cooker",
+      "@Linh": "a white school shirt and navy skirt under a clear raincoat, pulling two suitcases"
+     },
+     "steps": [
+      "@Diep lifts the rice cooker higher against her chest, speaking at an even pace, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, eyes fixed on @Linh.",
+      "@Diep keeps speaking at an even pace, one hand moving with the words.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh looks back once at the sealed door, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking slowly and softly, leaning slightly forward.",
+      "@Linh keeps speaking slowly and softly, head tilting a little.",
+      "@Linh keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep starts walking toward the gate, speaking slowly and softly, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Linh.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Diep and @Linh walk out through the gate into the rain with the suitcases, mouths closed."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "50mm medium shot of the mother, slow dolly to the side"
+      },
+      {
+       "until": 9,
+       "camera": "85mm close-up of the teenage girl, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the mother, slow dolly to the side"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "title": "Phòng Trọ Mười Hai Mét",
+   "time_label": "Đêm, phòng trọ trong hẻm và tiệm cầm đồ (14:00–15:00)",
+   "location": "Phòng trọ mười hai mét trong hẻm, đêm đầu tiên; cùng đêm, Khang ở tiệm cầm đồ.",
+   "axis": "Phòng trọ: máy quay ở cửa sắt nhìn vào, nệm dưới sàn ở giữa, bếp ga mini bên phải, nồi cơm cắm sát tường bên trái.",
+   "props": "Nồi cơm điện cũ, nệm mỏng, quạt đứng, đồng hồ vàng của Khang.",
+   "setting": "A cramped twelve-square-metre rented room in a Sài Gòn alley at night: a thin mattress on the tiled floor, a mini gas stove, an old rice cooker, a standing fan, a metal door, a single fluorescent tube light, clothes hanging on a wall hook.",
+   "clips": [
+    {
+     "id": "15.1",
+     "chars": [
+      "@Diep",
+      "@Bong"
+     ],
+     "turns": [
+      {
+       "speaker": "@Diep",
+       "line": "Cắm nồi cơm vô là mình có nhà rồi nè. Chút nữa là có cơm ăn.",
+       "pace": "normal",
+       "tone": "brave and bright"
+      },
+      {
+       "speaker": "@Bong",
+       "line": "Phòng nhỏ xíu à mẹ! Vậy tối nay con nằm ở đâu, nằm dưới đất hả?",
+       "pace": "fast",
+       "tone": "curious"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Con nằm giữa mẹ với chị Linh. Chật một chút mà ấm, con thấy không?",
+       "pace": "slow",
+       "tone": "tender"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a rice cooker clicking and hissing, a standing fan whirring, neighbours' TV through the wall, motorbikes in the alley",
+     "wardrobe": {
+      "@Diep": "a faded grey T-shirt and dark cotton trousers, hair tied back loosely"
+     },
+     "steps": [
+      "@Diep kneels on the tiled floor and plugs in the old rice cooker, speaking at an even pace, while @Bong listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, eyes fixed on @Bong.",
+      "@Diep keeps speaking at an even pace, one hand moving with the words.",
+      "@Diep keeps speaking at an even pace, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Bong.",
+      "@Bong turns in a circle in the tiny room, speaking quickly, while @Diep listens with mouth closed.",
+      "@Bong keeps speaking quickly, head tilting a little.",
+      "@Bong keeps speaking quickly, brows drawn together as the words come.",
+      "@Bong says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep pats the thin mattress beside her, speaking slowly and softly, while @Bong listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Bong.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep says the last words, then closes the mouth and looks at @Bong.",
+      "@Bong flops onto the mattress and giggles silently, and @Diep smiles, mouth closed.",
+      "Nobody speaks; @Diep and @Bong hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the mother, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the little boy, slow pull-back"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the mother, slow pull-back"
+      }
+     ]
+    },
+    {
+     "id": "15.2",
+     "chars": [
+      "@Diep",
+      "@Linh"
+     ],
+     "turns": [
+      {
+       "speaker": "@Diep",
+       "line": "Mẹ với ba con đóng ghế từ hai bàn tay trắng. Giờ mẹ làm lại, từ cái nồi cơm này.",
+       "pace": "slow",
+       "tone": "resolute"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Mẹ tính làm gì? Mẹ nghỉ việc mười mấy năm rồi mà.",
+       "pace": "normal",
+       "tone": "doubtful"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Mẹ nấu cơm ngon nhất xóm. Mai mẹ ra đầu hẻm bán cơm tấm.",
+       "pace": "normal",
+       "tone": "a small smile"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a rice cooker clicking and hissing, a standing fan whirring, neighbours' TV through the wall, motorbikes in the alley",
+     "wardrobe": {
+      "@Diep": "a faded grey T-shirt and dark cotton trousers, hair tied back loosely",
+      "@Linh": "a plain white T-shirt and faded jeans, hair in a high ponytail"
+     },
+     "steps": [
+      "@Diep holds up her two open hands, speaking slowly and softly, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Linh.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh lifts her head from her mother's shoulder, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Linh keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep nods toward the steaming rice cooker, speaking at an even pace, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, one hand moving with the words.",
+      "@Diep keeps speaking at an even pace, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh looks at the rice cooker, then at her mother, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the mother, slow push-in"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the teenage girl, slow push-in"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the mother, locked off"
+      }
+     ]
+    },
+    {
+     "id": "15.3",
+     "chars": [
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Em ơi em, anh cầm cái đồng hồ này. Hai tỷ anh mua, giờ bao nhiêu cũng được. Anh cần trả lương cho công nhân. Tụi nó làm cho anh mấy năm nay rồi, anh không thể để tụi nó trắng tay giống như anh được.",
+       "pace": "slow",
+       "tone": "hollow"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a rice cooker clicking and hissing, a standing fan whirring, neighbours' TV through the wall, motorbikes in the alley",
+     "setting": "A small pawnshop at night: a glass counter with old watches and gold chains, a metal grille, a single bright lamp, dim walls.",
+     "wardrobe": {
+      "@Khang": "a crumpled navy suit and an untucked white shirt, gold wristwatch"
+     },
+     "extras": "a pawnshop clerk behind the glass counter, seen from behind, out of focus",
+     "steps": [
+      "@Khang unbuckles his gold watch and lays it on the glass counter, speaking slowly and softly.",
+      "@Khang keeps speaking slowly and softly, eyes moving around the room.",
+      "@Khang keeps speaking slowly and softly, one hand moving with the words.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang keeps speaking slowly and softly, head tilting a little.",
+      "@Khang keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Khang keeps speaking slowly and softly, eyes moving around the room.",
+      "@Khang keeps speaking slowly and softly, one hand moving with the words.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang keeps speaking slowly and softly, head tilting a little.",
+      "@Khang keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Khang keeps speaking slowly and softly, eyes moving around the room.",
+      "@Khang says the last words, then closes the mouth.",
+      "@Khang stares at his bare wrist, mouth closed.",
+      "Nobody speaks; @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 7,
+       "camera": "50mm medium shot of the man in his forties, locked off"
+      },
+      {
+       "until": 11,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the man in his forties, locked off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 16,
+   "title": "Tiểu Tam Đá Tổng Tài",
+   "time_label": "Tối mưa, hành lang trước penthouse (15:00–16:00)",
+   "location": "Hành lang đá cẩm thạch trước cửa penthouse; Tuyết đã đổi khoá.",
+   "axis": "Máy quay ở giữa hành lang: cửa penthouse bên trái, thang máy ở cuối hành lang bên phải.",
+   "props": "Khoá số trên cửa, thùng đồ của Khang, vali hoa của bà Hảo, hộp sâm Hàn, áo khoác lông của Tuyết.",
+   "setting": "The private marble hallway outside a penthouse door at night: a heavy dark door with a digital keypad lock, cold strip lights, a polished floor, an elevator lobby at the far end.",
+   "clips": [
+    {
+     "id": "16.1",
+     "chars": [
+      "@Tuyet",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Em nói với anh từ đầu rồi mà. Anh hết tiền rồi thì hết duyên.",
+       "pace": "slow",
+       "tone": "almost kind"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Anh mất công ty, mất nhà, mất vợ con, tất cả là vì em đó Tuyết!",
+       "pace": "fast",
+       "tone": "shouting"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Đâu phải vì em. Là anh tự chọn, em đâu có ép anh cái gì.",
+       "pace": "normal",
+       "tone": "unbothered"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an electronic lock beeping a refusal, rain beyond the hallway window, an elevator chime",
+     "wardrobe": {
+      "@Khang": "a crumpled navy suit, no watch, damp from the rain"
+     },
+     "steps": [
+      "@Tuyet tilts her head and studies him, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang jabs a finger toward the door, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking quickly, head tilting a little.",
+      "@Khang keeps speaking quickly, brows drawn together as the words come.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet shrugs one shoulder, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang stares at her, chest heaving, mouth closed.",
+      "Nobody speaks; @Tuyet and @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "40mm over-the-shoulder shot from behind the young woman onto the man in his forties, gentle handheld drift"
+      },
+      {
+       "until": 13,
+       "camera": "50mm medium shot of the young woman, gentle handheld drift"
+      },
+      {
+       "until": 15,
+       "camera": "24mm wide shot of the marble hallway, gentle handheld drift"
+      }
+     ]
+    },
+    {
+     "id": "16.2",
+     "chars": [
+      "@Tuyet",
+      "@BaHao"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Bác cũng về đi. Vali của bác đây, hộp sâm bác cũng cầm theo luôn.",
+       "pace": "normal",
+       "tone": "brisk"
+      },
+      {
+       "speaker": "@BaHao",
+       "line": "Con nói vậy mà nghe được hả? Má ở đây chăm nhà cho con cả tháng nay!",
+       "pace": "fast",
+       "tone": "outraged"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Con đâu có nhờ bác. Nhà này của con, con muốn ở một mình.",
+       "pace": "slow",
+       "tone": "final"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an electronic lock beeping a refusal, rain beyond the hallway window, an elevator chime",
+     "steps": [
+      "@Tuyet wheels the floral suitcase out and sets the red ginseng box on top of it, speaking at an even pace, while @BaHao listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @BaHao.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao stands in the hallway clutching her handbag, speaking quickly, while @Tuyet listens with mouth closed.",
+      "@BaHao keeps speaking quickly, leaning slightly forward.",
+      "@BaHao keeps speaking quickly, head tilting a little.",
+      "@BaHao keeps speaking quickly, brows drawn together as the words come.",
+      "@BaHao says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet steps back inside, speaking slowly and softly, while @BaHao listens with mouth closed.",
+      "@Tuyet keeps speaking slowly and softly, eyes fixed on @BaHao.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao stares at the closed door and the ginseng box, mouth closed.",
+      "Nobody speaks; @Tuyet and @BaHao hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the old woman onto the young woman, slow dolly to the side"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the old woman, slow dolly to the side"
+      },
+      {
+       "until": 13,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the young woman and the old woman, slow dolly to the side"
+      }
+     ]
+    },
+    {
+     "id": "16.3",
+     "chars": [
+      "@Tuyet",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Anh Lực ơi, đợi em với! Em xong rồi nè, mình đi ăn tối thôi anh!",
+       "pace": "fast",
+       "tone": "bright, flirtatious"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Ông đó là ai? Em mới đá anh chưa được một tiếng đồng hồ mà.",
+       "pace": "slow",
+       "tone": "dazed"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Anh Lực có ba công ty, chưa có công ty nào sập. Chào anh nha.",
+       "pace": "normal",
+       "tone": "breezy"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an electronic lock beeping a refusal, rain beyond the hallway window, an elevator chime",
+     "wardrobe": {
+      "@Khang": "a crumpled navy suit, no watch, damp from the rain"
+     },
+     "extras": "a heavy-set older man in a grey suit waits by the elevator at the far end of the hallway, out of focus",
+     "steps": [
+      "@Tuyet comes out in a fur coat and waves toward the elevator, speaking quickly, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking quickly, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking quickly, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang watches her walk past him, speaking slowly and softly, while @Tuyet listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang keeps speaking slowly and softly, head tilting a little.",
+      "@Khang keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Khang says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet glances back over her shoulder, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang stands frozen beside his box of clothes, mouth closed, as the elevator doors close.",
+      "Nobody speaks; @Tuyet and @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "50mm medium shot of the young woman, slow pull-back"
+      },
+      {
+       "until": 9,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the young woman, slow pull-back"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the young woman and the man in his forties, slow pull-back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 17,
+   "title": "Mẹ Chồng Gõ Cửa Phòng Trọ",
+   "time_label": "Đêm mưa, dãy phòng trọ (16:00–17:00)",
+   "location": "Hành lang dãy phòng trọ đêm mưa; bà Hảo tìm tới.",
+   "axis": "Máy quay ở đầu hành lang: dãy cửa sắt bên trái, mưa hắt bên phải, cửa phòng Diệp ở giữa.",
+   "props": "Vali hoa ướt, nồi cháo, nệm mỏng, chăn.",
+   "setting": "The narrow open-air corridor of a row of rented rooms on a rainy night: identical metal doors side by side, washing lines, potted plants, rain splashing from the roof edge, a dim yellow bulb.",
+   "clips": [
+    {
+     "id": "17.1",
+     "chars": [
+      "@BaHao",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@BaHao",
+       "line": "Diệp ơi, Diệp ơi, má đây con. Mở cửa cho má vô với con.",
+       "pace": "slow",
+       "tone": "small and wet"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Má! Trời ơi, sao má ướt hết vầy nè? Má đi đâu mà giờ này mới tới?",
+       "pace": "normal",
+       "tone": "alarmed"
+      },
+      {
+       "speaker": "@BaHao",
+       "line": "Má đi bộ từ bên kia sông qua đây. Má hết chỗ đi rồi con.",
+       "pace": "normal",
+       "tone": "exhausted"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "heavy rain drumming on a tin roof, water gurgling in a gutter, a metal door creaking, a TV murmuring next door",
+     "wardrobe": {
+      "@BaHao": "a rain-soaked purple floral blouse and black trousers, wet grey hair",
+      "@Diep": "a faded grey T-shirt and dark cotton trousers, hair tied back loosely"
+     },
+     "steps": [
+      "@BaHao knocks on the metal door, soaked, her floral suitcase beside her, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@BaHao keeps speaking slowly and softly, eyes fixed on @Diep.",
+      "@BaHao keeps speaking slowly and softly, one hand moving with the words.",
+      "@BaHao keeps speaking slowly and softly, leaning slightly forward.",
+      "@BaHao says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep opens the door in her T-shirt and stares, speaking at an even pace, while @BaHao listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, head tilting a little.",
+      "@Diep keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Diep keeps speaking at an even pace, eyes fixed on @BaHao.",
+      "@Diep says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao lowers her head, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@BaHao keeps speaking at an even pace, one hand moving with the words.",
+      "@BaHao keeps speaking at an even pace, leaning slightly forward.",
+      "@BaHao says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep takes the suitcase handle, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the old woman, locked off"
+      },
+      {
+       "until": 10,
+       "camera": "40mm over-the-shoulder shot from behind the old woman onto the mother, slow push-in"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the old woman, slow push-in"
+      }
+     ]
+    },
+    {
+     "id": "17.2",
+     "chars": [
+      "@BaHao",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@BaHao",
+       "line": "Má nói con giữ chồng không nổi. Má mới là người giữ con trai không nổi.",
+       "pace": "slow",
+       "tone": "broken"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Thôi má, chuyện qua rồi. Má ăn cháo đi, nguội bây giờ.",
+       "pace": "normal",
+       "tone": "soft"
+      },
+      {
+       "speaker": "@BaHao",
+       "line": "Con nhỏ đó nó lấy hết. Giờ chỉ còn con dâu má là còn mở cửa cho má.",
+       "pace": "normal",
+       "tone": "humbled"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "heavy rain drumming on a tin roof, water gurgling in a gutter, a metal door creaking, a TV murmuring next door",
+     "setting": "A cramped twelve-square-metre rented room in a Sài Gòn alley at night: a thin mattress on the tiled floor, a mini gas stove, an old rice cooker, a standing fan, a metal door, a single fluorescent tube light, clothes hanging on a wall hook.",
+     "wardrobe": {
+      "@BaHao": "a dry oversized grey T-shirt with a towel around her shoulders, wet grey hair",
+      "@Diep": "a faded grey T-shirt and dark cotton trousers, hair tied back loosely"
+     },
+     "steps": [
+      "@BaHao holds a bowl of rice porridge in both hands, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@BaHao keeps speaking slowly and softly, eyes fixed on @Diep.",
+      "@BaHao keeps speaking slowly and softly, one hand moving with the words.",
+      "@BaHao keeps speaking slowly and softly, leaning slightly forward.",
+      "@BaHao says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep blows on a spoonful and holds it out, speaking at an even pace, while @BaHao listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, head tilting a little.",
+      "@Diep keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao takes the spoon with shaking fingers, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@BaHao keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@BaHao keeps speaking at an even pace, one hand moving with the words.",
+      "@BaHao keeps speaking at an even pace, leaning slightly forward.",
+      "@BaHao says the last words, then closes the mouth and looks at @Diep.",
+      "@BaHao eats slowly while @Diep watches, both mouths closed, the fan whirring."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the old woman, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the mother, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the old woman, locked off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 18,
+   "title": "Gánh Cơm Đầu Hẻm",
+   "time_label": "Sáng sớm, đầu hẻm (17:00–18:00)",
+   "location": "Gánh cơm tấm đầu hẻm, buổi sáng đầu tiên Diệp đi bán.",
+   "axis": "Máy quay ở lề đường: bếp than bên phải, bàn gấp và ghế nhựa ở giữa, hẻm ở hậu cảnh.",
+   "props": "Bếp than, sườn nướng, nồi cơm tấm, khay đồ chua, ghế nhựa, cuốn sổ nâu của chú Tư.",
+   "setting": "A small cơm tấm rice stall at the mouth of a Sài Gòn alley in the morning: a charcoal grill with pork chops smoking, a big pot of broken rice, trays of pickles, low plastic stools and a folding table, motorbikes passing, warm morning sun.",
+   "clips": [
+    {
+     "id": "18.1",
+     "chars": [
+      "@Diep",
+      "@BaHao"
+     ],
+     "turns": [
+      {
+       "speaker": "@Diep",
+       "line": "Được tám dĩa rồi má. Tám dĩa thôi, mà con mừng muốn khóc luôn đó má.",
+       "pace": "slow",
+       "tone": "moved"
+      },
+      {
+       "speaker": "@BaHao",
+       "line": "Hồi đó con nấu ngon vậy mà má không khen câu nào. Má xin lỗi con.",
+       "pace": "normal",
+       "tone": "regretful"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Thôi má. Má khen bây giờ cũng được mà, con nghe là con vui rồi.",
+       "pace": "normal",
+       "tone": "smiling"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "pork chops sizzling over charcoal, motorbikes passing, a rooster far off, plates clinking in a basin",
+     "wardrobe": {
+      "@Diep": "a plain grey T-shirt, dark trousers and a dark-green cloth apron, hair tied back under a cotton scarf",
+      "@BaHao": "a plain brown cotton blouse, black trousers, rubber sandals, grey hair pinned back"
+     },
+     "steps": [
+      "@Diep counts the small stack of money in her apron pocket, speaking slowly and softly, while @BaHao listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @BaHao.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao stands up and dries her hands on a towel, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@BaHao keeps speaking at an even pace, head tilting a little.",
+      "@BaHao keeps speaking at an even pace, brows drawn together as the words come.",
+      "@BaHao keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@BaHao says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep lays a pork chop on a plate of rice for her, speaking at an even pace, while @BaHao listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, one hand moving with the words.",
+      "@Diep keeps speaking at an even pace, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @BaHao.",
+      "@BaHao takes a first bite and nods slowly, mouth closed, eyes wet."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "50mm medium shot of the mother, gentle handheld drift"
+      },
+      {
+       "until": 10,
+       "camera": "85mm close-up of the old woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the old woman onto the mother, gentle handheld drift"
+      }
+     ]
+    },
+    {
+     "id": "18.2",
+     "chars": [
+      "@ChuTu",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@ChuTu",
+       "line": "Chị Diệp, cho tôi một dĩa sườn bì chả. Tôi làm sổ sách cho chị, không lấy tiền.",
+       "pace": "normal",
+       "tone": "warm"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Ủa, sao chú biết con ở đây? Gánh cơm nhỏ xíu, có sổ sách gì đâu chú.",
+       "pace": "slow",
+       "tone": "surprised, touched"
+      },
+      {
+       "speaker": "@ChuTu",
+       "line": "Cái xưởng gỗ hồi đó cũng nhỏ xíu vậy đó chị.",
+       "pace": "slow",
+       "tone": "a quiet smile"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "pork chops sizzling over charcoal, motorbikes passing, a rooster far off, plates clinking in a basin",
+     "wardrobe": {
+      "@Diep": "a plain grey T-shirt, dark trousers and a dark-green cloth apron, hair tied back under a cotton scarf"
+     },
+     "steps": [
+      "@ChuTu sits down on a low plastic stool with his brown ledger, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@ChuTu keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@ChuTu keeps speaking at an even pace, one hand moving with the words.",
+      "@ChuTu keeps speaking at an even pace, leaning slightly forward.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep stops turning the meat and stares at him, speaking slowly and softly, while @ChuTu listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @ChuTu.",
+      "@Diep says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu opens the ledger to a clean page, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@ChuTu keeps speaking slowly and softly, one hand moving with the words.",
+      "@ChuTu keeps speaking slowly and softly, leaning slightly forward.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep laughs softly through the smoke, mouth then closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the grey-haired accountant, locked off"
+      },
+      {
+       "until": 11,
+       "camera": "40mm over-the-shoulder shot from behind the grey-haired accountant onto the mother, slow dolly to the side"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the grey-haired accountant, slow dolly to the side"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 19,
+   "title": "Livestream Thật",
+   "time_label": "Chiều và sáng hôm sau, gánh cơm đầu hẻm (18:00–19:00)",
+   "location": "Gánh cơm đầu hẻm; Linh cầm điện thoại livestream mẹ bán cơm.",
+   "axis": "Máy quay ngang bếp than: Linh cầm điện thoại bên trái, Diệp nướng sườn bên phải, khách xếp hàng ở hậu cảnh.",
+   "props": "Điện thoại của Linh, bếp than, nồi cơm, khay sườn.",
+   "setting": "A small cơm tấm rice stall at the mouth of a Sài Gòn alley in the morning: a charcoal grill with pork chops smoking, a big pot of broken rice, trays of pickles, low plastic stools and a folding table, motorbikes passing, warm morning sun.",
+   "clips": [
+    {
+     "id": "19.1",
+     "chars": [
+      "@Diep",
+      "@Linh"
+     ],
+     "turns": [
+      {
+       "speaker": "@Diep",
+       "line": "Vì nhà mất rồi, nhưng mà cái nồi cơm vẫn còn, thì mình phải nấu tiếp thôi.",
+       "pace": "slow",
+       "tone": "simple truth"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Mẹ ơi, có người khóc kìa. Họ nói họ cũng giống mẹ.",
+       "pace": "slow",
+       "tone": "hushed"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Vậy con nói giùm mẹ, ai giống mẹ thì cứ tới đây, mẹ mời một dĩa cơm.",
+       "pace": "normal",
+       "tone": "warm"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "charcoal crackling, a phone chiming with comments, customers chatting, motorbikes stopping",
+     "wardrobe": {
+      "@Diep": "a plain grey T-shirt, dark trousers and a dark-green cloth apron, hair tied back under a cotton scarf",
+      "@Linh": "a plain white T-shirt and faded jeans, hair in a high ponytail"
+     },
+     "steps": [
+      "@Diep rests the tongs on the grill and speaks into the phone, speaking slowly and softly, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Linh.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh turns the screen so her mother can see the comments, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking slowly and softly, head tilting a little.",
+      "@Linh keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep smiles at the phone and lifts a plate of rice, speaking at an even pace, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, eyes fixed on @Linh.",
+      "@Diep keeps speaking at an even pace, one hand moving with the words.",
+      "@Diep keeps speaking at an even pace, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh lowers the phone and hugs her mother from the side, mouths closed."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the mother, slow pull-back"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the teenage girl, slow pull-back"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the mother, locked off"
+      }
+     ]
+    },
+    {
+     "id": "19.2",
+     "chars": [
+      "@ChuTu",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@ChuTu",
+       "line": "Chị Diệp ơi, hết sườn rồi! Mới mười giờ sáng mà khách xếp hàng tới cuối hẻm!",
+       "pace": "fast",
+       "tone": "delighted"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Thiệt hả chú? Vậy chú chạy ra chợ mua thêm chục ký sườn giùm con.",
+       "pace": "normal",
+       "tone": "flustered"
+      },
+      {
+       "speaker": "@ChuTu",
+       "line": "Chị cười rồi kìa. Nửa năm nay, lần đầu tôi thấy chị cười đó.",
+       "pace": "slow",
+       "tone": "tender"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "charcoal crackling, a phone chiming with comments, customers chatting, motorbikes stopping",
+     "wardrobe": {
+      "@Diep": "a plain grey T-shirt, dark trousers and a dark-green cloth apron, hair tied back under a cotton scarf"
+     },
+     "extras": "a long line of customers stretches down the alley behind them, out of focus",
+     "steps": [
+      "@ChuTu hurries up waving the empty meat tray, speaking quickly, while @Diep listens with mouth closed.",
+      "@ChuTu keeps speaking quickly, eyes fixed on @Diep.",
+      "@ChuTu keeps speaking quickly, one hand moving with the words.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep turns to look at the long line down the alley, speaking at an even pace, while @ChuTu listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, leaning slightly forward.",
+      "@Diep keeps speaking at an even pace, head tilting a little.",
+      "@Diep keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @ChuTu.",
+      "@ChuTu stops and points at her face, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@ChuTu keeps speaking slowly and softly, eyes fixed on @Diep.",
+      "@ChuTu keeps speaking slowly and softly, one hand moving with the words.",
+      "@ChuTu says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep laughs out loud without a sound, then bites her lip, mouth closed.",
+      "Nobody speaks; @ChuTu and @Diep hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "50mm medium shot of the grey-haired accountant, slow push-in"
+      },
+      {
+       "until": 9,
+       "camera": "85mm close-up of the mother, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the grey-haired accountant, slow push-in"
+      },
+      {
+       "until": 15,
+       "camera": "35mm medium two-shot of the grey-haired accountant and the mother, slow push-in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 20,
+   "title": "Chính Thất Của Người Khác",
+   "time_label": "Sáng, penthouse (19:00–20:00)",
+   "location": "Penthouse buổi sáng; vợ ông Lực tìm tới.",
+   "axis": "Máy quay ở cửa ra vào: Tuyết đứng giữa phòng khách, bà Phượng ở cửa, tủ túi xách bên trái.",
+   "props": "Tủ túi xách, nhẫn kim cương, chìa khoá xe, tập hồ sơ của luật sư.",
+   "setting": "A glamorous penthouse overlooking the Sài Gòn river at night: a velvet sofa, a glass display cabinet of handbags, a marble kitchen island, floor-to-ceiling windows full of city lights, cool blue light with warm lamp accents.",
+   "clips": [
+    {
+     "id": "20.1",
+     "chars": [
+      "@BaPhuong",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@BaPhuong",
+       "line": "Cô là Tuyết phải không? Tôi là vợ của ông Lực. Tôi vô được chứ?",
+       "pace": "normal",
+       "tone": "polite steel"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Chị tự tiện vô nhà người ta vậy hả? Ai cho chị lên tới đây?",
+       "pace": "fast",
+       "tone": "rattled"
+      },
+      {
+       "speaker": "@BaPhuong",
+       "line": "Bảo vệ cho tôi lên. Tòa nhà này, chồng tôi là cổ đông lớn mà cô.",
+       "pace": "slow",
+       "tone": "unhurried"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a doorbell, heels clicking on marble, the hum of the city, a drawer sliding",
+     "steps": [
+      "@BaPhuong walks in without waiting, sunglasses in hand, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@BaPhuong keeps speaking at an even pace, eyes fixed on @Tuyet.",
+      "@BaPhuong keeps speaking at an even pace, one hand moving with the words.",
+      "@BaPhuong says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet steps back in a silk robe, clutching it closed, speaking quickly, while @BaPhuong listens with mouth closed.",
+      "@Tuyet keeps speaking quickly, leaning slightly forward.",
+      "@Tuyet keeps speaking quickly, head tilting a little.",
+      "@Tuyet says the last words, then closes the mouth and looks at @BaPhuong.",
+      "@BaPhuong sets her cream handbag on the marble island, speaking slowly and softly, while @Tuyet listens with mouth closed.",
+      "@BaPhuong keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@BaPhuong keeps speaking slowly and softly, eyes fixed on @Tuyet.",
+      "@BaPhuong keeps speaking slowly and softly, one hand moving with the words.",
+      "@BaPhuong says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet glances at the door behind her, mouth closed.",
+      "Nobody speaks; @BaPhuong and @Tuyet hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the woman in black, locked off"
+      },
+      {
+       "until": 8,
+       "camera": "40mm over-the-shoulder shot from behind the woman in black onto the young woman, locked off"
+      },
+      {
+       "until": 13,
+       "camera": "50mm medium shot of the woman in black, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "24mm wide shot of the penthouse living room, locked off"
+      }
+     ]
+    },
+    {
+     "id": "20.2",
+     "chars": [
+      "@BaPhuong",
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@BaPhuong",
+       "line": "Đứng tên cô, nhưng tiền là của người khác. Chuyện đó cô phải rõ nhất chứ.",
+       "pace": "slow",
+       "tone": "knowing"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Chị, chị nói vậy là sao? Căn này là anh Khang mua cho em.",
+       "pace": "normal",
+       "tone": "faltering"
+      },
+      {
+       "speaker": "@BaPhuong",
+       "line": "Tôi biết. Ông Khang đang kiện đòi lại đó. Thẩm mỹ viện của cô cũng đang bị tố cáo.",
+       "pace": "normal",
+       "tone": "closing the trap"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a doorbell, heels clicking on marble, the hum of the city, a drawer sliding",
+     "steps": [
+      "@BaPhuong sets the handbag down and looks her in the eye, speaking slowly and softly, while @Tuyet listens with mouth closed.",
+      "@BaPhuong keeps speaking slowly and softly, eyes fixed on @Tuyet.",
+      "@BaPhuong keeps speaking slowly and softly, one hand moving with the words.",
+      "@BaPhuong keeps speaking slowly and softly, leaning slightly forward.",
+      "@BaPhuong says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet backs up against the kitchen island, speaking at an even pace, while @BaPhuong listens with mouth closed.",
+      "@Tuyet keeps speaking at an even pace, head tilting a little.",
+      "@Tuyet keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Tuyet says the last words, then closes the mouth and looks at @BaPhuong.",
+      "@BaPhuong slides a folder of papers across the marble, speaking at an even pace, while @Tuyet listens with mouth closed.",
+      "@BaPhuong keeps speaking at an even pace, eyes fixed on @Tuyet.",
+      "@BaPhuong keeps speaking at an even pace, one hand moving with the words.",
+      "@BaPhuong keeps speaking at an even pace, leaning slightly forward.",
+      "@BaPhuong says the last words, then closes the mouth and looks at @Tuyet.",
+      "@Tuyet opens the folder with trembling fingers, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the young woman onto the woman in black, gentle handheld drift"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the young woman, gentle handheld drift"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the woman in black, locked off"
+      }
+     ]
+    },
+    {
+     "id": "20.3",
+     "chars": [
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Anh Lực, anh Lực ơi! Vợ anh tới lấy hết đồ của em rồi, anh nói gì đi chứ!",
+       "pace": "normal",
+       "tone": "desperate"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Anh nói sao? Anh hết tiền rồi thì hết duyên hả anh? Anh lấy câu của em nói với em hả?",
+       "pace": "slow",
+       "tone": "hollow disbelief"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Alô? Alô! Anh cúp máy rồi hả?",
+       "pace": "fast",
+       "tone": "panicked"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a doorbell, heels clicking on marble, the hum of the city, a drawer sliding",
+     "setting": "The private marble hallway outside a penthouse door at night: a heavy dark door with a digital keypad lock, cold strip lights, a polished floor, an elevator lobby at the far end.",
+     "wardrobe": {
+      "@Tuyet": "a plain black dress, no jewellery, hair loose, carrying a small suitcase"
+     },
+     "steps": [
+      "@Tuyet presses her phone to her ear in the marble hallway, one suitcase beside her, speaking at an even pace.",
+      "@Tuyet keeps speaking at an even pace, eyes moving around the room.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet keeps speaking at an even pace, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet lowers the phone slightly and stares at nothing, speaking slowly and softly.",
+      "@Tuyet keeps speaking slowly and softly, head tilting a little.",
+      "@Tuyet keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Tuyet keeps speaking slowly and softly, eyes moving around the room.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet shakes the phone and calls into it, speaking quickly.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet stands alone in the hallway with one suitcase as the penthouse door clicks shut behind her, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "50mm medium shot of the young woman, slow dolly to the side"
+      },
+      {
+       "until": 12,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the young woman, slow dolly to the side"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 21,
+   "title": "Tổng Tài Đi Giao Hàng",
+   "time_label": "Trưa, đường phố và quán cơm của Diệp (20:00–21:00)",
+   "location": "Khang chạy xe giao hàng, nhận đơn tới quán cơm mới của Diệp.",
+   "axis": "Quán cơm: máy quay ở cửa quán, quầy và bếp than bên phải, bàn ghế gỗ ở giữa, Khang dựng xe ở tiền cảnh.",
+   "props": "Xe máy giao hàng, mũ bảo hiểm, hai mươi phần cơm đóng hộp, chiếc xe gỗ đồ chơi.",
+   "setting": "A neat new cơm tấm restaurant in Sài Gòn: wooden tables, an open kitchen with a charcoal grill, potted plants, warm light through a wide shop front, customers out of focus.",
+   "clips": [
+    {
+     "id": "21.1",
+     "chars": [
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Ồ, đơn mới nè, quán cơm tấm cô Diệp, hai mươi phần, giao trong ba mươi phút cho kịp giờ trưa.",
+       "pace": "normal",
+       "tone": "reading the order"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Cô Diệp, chắc là trùng tên thôi. Sài Gòn này đâu thiếu gì người tên Diệp. Mà nếu là cổ thật thì sao đây trời?",
+       "pace": "slow",
+       "tone": "unsettled"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "lunchtime chatter, a charcoal grill hissing, motorbike engines idling, a delivery app ping",
+     "setting": "A busy Sài Gòn street at noon: rows of motorbikes, street trees, shop fronts with no readable signs, bright hard sunlight.",
+     "wardrobe": {
+      "@Khang": "an orange delivery-rider jacket with no logo over a grey T-shirt, dark jeans, worn sneakers, bare wrist, a motorbike helmet"
+     },
+     "steps": [
+      "@Khang sits on his motorbike at a red light, reading his phone in its holder, speaking at an even pace.",
+      "@Khang keeps speaking at an even pace, eyes moving around the room.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang keeps speaking at an even pace, leaning slightly forward.",
+      "@Khang keeps speaking at an even pace, head tilting a little.",
+      "@Khang says the last words, then closes the mouth.",
+      "@Khang looks up from the phone into the traffic, speaking slowly and softly.",
+      "@Khang keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Khang keeps speaking slowly and softly, eyes moving around the room.",
+      "@Khang keeps speaking slowly and softly, one hand moving with the words.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang keeps speaking slowly and softly, head tilting a little.",
+      "@Khang says the last words, then closes the mouth.",
+      "@Khang pulls on his helmet as the light turns, mouth closed.",
+      "Nobody speaks; @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the man in his forties, slow pull-back"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      }
+     ]
+    },
+    {
+     "id": "21.2",
+     "chars": [
+      "@Bong",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Bong",
+       "line": "Ba ơi! Ba ơi! Ba đi giao đồ ăn hả ba? Ba mặc áo đẹp ghê!",
+       "pace": "fast",
+       "tone": "overjoyed"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Bống, quán này là quán của mẹ con hả? Quán đẹp quá con.",
+       "pace": "slow",
+       "tone": "stunned"
+      },
+      {
+       "speaker": "@Bong",
+       "line": "Dạ! Mẹ con bán cơm ngon nhất Sài Gòn luôn đó ba, ai cũng nói vậy hết!",
+       "pace": "normal",
+       "tone": "proud"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "lunchtime chatter, a charcoal grill hissing, motorbike engines idling, a delivery app ping",
+     "wardrobe": {
+      "@Khang": "an orange delivery-rider jacket with no logo over a grey T-shirt, dark jeans, worn sneakers, bare wrist, a motorbike helmet"
+     },
+     "steps": [
+      "@Bong runs out of the busy restaurant toward the motorbike, speaking quickly, while @Khang listens with mouth closed.",
+      "@Bong keeps speaking quickly, eyes fixed on @Khang.",
+      "@Bong keeps speaking quickly, one hand moving with the words.",
+      "@Bong says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang takes off his helmet and stares at the restaurant, speaking slowly and softly, while @Bong listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang keeps speaking slowly and softly, head tilting a little.",
+      "@Khang says the last words, then closes the mouth and looks at @Bong.",
+      "@Bong tugs his father's sleeve toward the door, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Bong keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Bong keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Bong keeps speaking at an even pace, one hand moving with the words.",
+      "@Bong says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang crouches and holds the boy's shoulders, mouth closed.",
+      "Nobody speaks; @Bong and @Khang hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the little boy, slow push-in"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the man in his forties, slow push-in"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the little boy, locked off"
+      }
+     ]
+    },
+    {
+     "id": "21.3",
+     "chars": [
+      "@Linh",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Linh",
+       "line": "Hai mươi phần đây, ba kiểm lại đi. Đơn này của công ty cũ của ba đặt đó.",
+       "pace": "normal",
+       "tone": "even"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Linh, con cao hơn rồi đó. Con còn giận ba nhiều lắm không con?",
+       "pace": "slow",
+       "tone": "careful"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Con không giận nữa. Con chỉ không biết phải thương ba kiểu nào thôi.",
+       "pace": "slow",
+       "tone": "honest"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "lunchtime chatter, a charcoal grill hissing, motorbike engines idling, a delivery app ping",
+     "wardrobe": {
+      "@Khang": "an orange delivery-rider jacket with no logo over a grey T-shirt, dark jeans, worn sneakers, bare wrist, a motorbike helmet",
+      "@Linh": "a plain white T-shirt and faded jeans, hair in a high ponytail"
+     },
+     "steps": [
+      "@Linh sets a tall stack of boxed meals on the counter, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Linh keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Linh keeps speaking at an even pace, one hand moving with the words.",
+      "@Linh keeps speaking at an even pace, leaning slightly forward.",
+      "@Linh says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang takes the boxes with both hands, speaking slowly and softly, while @Linh listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, head tilting a little.",
+      "@Khang keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Khang keeps speaking slowly and softly, eyes fixed on @Linh.",
+      "@Khang says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh looks at him for a long moment, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Linh keeps speaking slowly and softly, one hand moving with the words.",
+      "@Linh keeps speaking slowly and softly, leaning slightly forward.",
+      "@Linh says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang nods slowly, holding the boxes, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "50mm medium shot of the teenage girl, locked off"
+      },
+      {
+       "until": 10,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the teenage girl, locked off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 22,
+   "title": "Xin Về",
+   "time_label": "Chiều tàn, quán cơm vắng khách (21:00–22:00)",
+   "location": "Quán cơm vắng sau giờ trưa; Khang quay lại.",
+   "axis": "Máy quay ở góc quán: Diệp lau bàn ở giữa, Khang đứng ở cửa, bếp than đã tàn ở hậu cảnh.",
+   "props": "Khăn lau bàn, dĩa cơm tấm, mũ bảo hiểm, ghế gỗ.",
+   "setting": "A neat new cơm tấm restaurant in Sài Gòn: wooden tables, an open kitchen with a charcoal grill, potted plants, warm light through a wide shop front, customers out of focus.",
+   "clips": [
+    {
+     "id": "22.1",
+     "chars": [
+      "@Khang",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Diệp, anh sai rồi. Anh mất hết mới hiểu ra. Anh xin về, được không em?",
+       "pace": "slow",
+       "tone": "raw"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Anh về đâu? Biệt thự đâu còn. Phòng trọ của em không có chỗ cho anh.",
+       "pace": "normal",
+       "tone": "steady"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Anh làm lại từ đầu! Anh hứa với em, anh sẽ làm lại hết, nhà, xe, công ty!",
+       "pace": "fast",
+       "tone": "begging"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an empty restaurant, a broom on tiles, the last coals ticking, a motorbike passing slowly",
+     "wardrobe": {
+      "@Khang": "an orange delivery-rider jacket with no logo over a grey T-shirt, dark jeans, worn sneakers, bare wrist, a motorbike helmet",
+      "@Diep": "a plain grey T-shirt, dark trousers and a dark-green cloth apron, hair tied back under a cotton scarf"
+     },
+     "steps": [
+      "@Khang stands in the doorway holding his helmet, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, eyes fixed on @Diep.",
+      "@Khang keeps speaking slowly and softly, one hand moving with the words.",
+      "@Khang keeps speaking slowly and softly, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep keeps wiping the wooden table, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, head tilting a little.",
+      "@Diep keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Diep keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang steps inside toward her, speaking quickly, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking quickly, one hand moving with the words.",
+      "@Khang keeps speaking quickly, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep folds the cloth and sets it down, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 10,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the mother, gentle handheld drift"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the man in his forties, gentle handheld drift"
+      }
+     ]
+    },
+    {
+     "id": "22.2",
+     "chars": [
+      "@Diep",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Diep",
+       "line": "Nhà mình mất không phải vì hết tiền. Mất từ hôm anh không về ăn cơm.",
+       "pace": "slow",
+       "tone": "the heart of it"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Anh nhớ rồi. Hôm kỷ niệm, em đợi anh tới chín giờ, cơm nguội hết.",
+       "pace": "normal",
+       "tone": "ashamed"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Cơm nguội thì hâm lại được. Nhưng người ngồi đợi thì nguội luôn rồi anh.",
+       "pace": "normal",
+       "tone": "no anger left"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an empty restaurant, a broom on tiles, the last coals ticking, a motorbike passing slowly",
+     "wardrobe": {
+      "@Khang": "an orange delivery-rider jacket with no logo over a grey T-shirt, dark jeans, worn sneakers, bare wrist, a motorbike helmet",
+      "@Diep": "a plain grey T-shirt, dark trousers and a dark-green cloth apron, hair tied back under a cotton scarf"
+     },
+     "steps": [
+      "@Diep sits down across from him, speaking slowly and softly, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, eyes fixed on @Khang.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang stares at his empty hands on the table, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, head tilting a little.",
+      "@Khang keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep lays her hands flat on the table, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Diep keeps speaking at an even pace, one hand moving with the words.",
+      "@Diep keeps speaking at an even pace, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang covers his eyes with one hand, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the mother, slow dolly to the side"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the man in his forties, slow dolly to the side"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the mother, locked off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 23,
+   "title": "Livestream Ba Người Xem",
+   "time_label": "Nửa đêm, phòng trọ rẻ tiền của Tuyết (22:00–23:00)",
+   "location": "Phòng trọ rẻ tiền; Tuyết livestream bán son xả kho lúc nửa đêm.",
+   "axis": "Máy quay sau lưng điện thoại trên chân máy: Tuyết ngồi giữa giường hẹp, đèn vòng bên trái, vali bên phải.",
+   "props": "Đèn vòng, điện thoại trên chân máy, thùng son xả kho, vali.",
+   "setting": "A cheap rented room at midnight: bare walls, a narrow bed, a cardboard box of lipsticks, a ring light on a stand, a phone on a small tripod, one suitcase, a dim desk lamp.",
+   "clips": [
+    {
+     "id": "23.1",
+     "chars": [
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Có bình luận nè: chị ơi, sao chị không live ở văn phòng tổng tài nữa vậy?",
+       "pace": "normal",
+       "tone": "reading aloud"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Ai vậy? Ai nói vậy? Bạn là ai mà biết chuyện văn phòng?",
+       "pace": "fast",
+       "tone": "rattled"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Bạn nói bạn là con gái anh Khang. Ba bạn bây giờ đi giao cơm cho mẹ bạn.",
+       "pace": "slow",
+       "tone": "stunned"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a buzzing ring light, a dog barking far off, a motorbike in the alley, the hum of a cheap fan",
+     "wardrobe": {
+      "@Tuyet": "an old faded white T-shirt, grey sweatpants, no makeup, hair in a messy bun"
+     },
+     "steps": [
+      "@Tuyet reads from the phone screen with a frown, speaking at an even pace.",
+      "@Tuyet keeps speaking at an even pace, eyes moving around the room.",
+      "@Tuyet keeps speaking at an even pace, one hand moving with the words.",
+      "@Tuyet keeps speaking at an even pace, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet lifts the phone off the tripod, speaking quickly.",
+      "@Tuyet keeps speaking quickly, head tilting a little.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet stares at the screen in her hands, speaking slowly and softly.",
+      "@Tuyet keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Tuyet keeps speaking slowly and softly, eyes moving around the room.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet sets the phone face down on the bed, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "50mm medium shot of the young woman, slow pull-back"
+      },
+      {
+       "until": 8,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "50mm medium shot of the young woman, slow pull-back"
+      }
+     ]
+    },
+    {
+     "id": "23.2",
+     "chars": [
+      "@Tuyet"
+     ],
+     "turns": [
+      {
+       "speaker": "@Tuyet",
+       "line": "Mẹ mình ở quê từng nói, cái gì giật được của người ta thì cũng có người giật lại.",
+       "pace": "slow",
+       "tone": "remembering"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Hồi đó mình cười mẹ quê mùa. Bây giờ mình mới biết là mẹ nói đúng.",
+       "pace": "normal",
+       "tone": "quietly"
+      },
+      {
+       "speaker": "@Tuyet",
+       "line": "Tại mình đặt hết vô một người, mà người đó giống mình.",
+       "pace": "slow",
+       "tone": "the last honest thing"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "a buzzing ring light, a dog barking far off, a motorbike in the alley, the hum of a cheap fan",
+     "wardrobe": {
+      "@Tuyet": "an old faded white T-shirt, grey sweatpants, no makeup, hair in a messy bun"
+     },
+     "steps": [
+      "@Tuyet looks at a small faded photo of an old village woman tucked in the suitcase lid, speaking slowly and softly.",
+      "@Tuyet keeps speaking slowly and softly, eyes moving around the room.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet keeps speaking slowly and softly, head tilting a little.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet touches the photo with one finger, speaking at an even pace.",
+      "@Tuyet keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Tuyet keeps speaking at an even pace, eyes moving around the room.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet reaches up and switches off the ring light, speaking slowly and softly.",
+      "@Tuyet keeps speaking slowly and softly, one hand moving with the words.",
+      "@Tuyet keeps speaking slowly and softly, leaning slightly forward.",
+      "@Tuyet says the last words, then closes the mouth.",
+      "@Tuyet sits in the dark room lit only by the alley lamp through the window, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "85mm close-up of the young woman, locked off"
+      },
+      {
+       "until": 11,
+       "camera": "50mm medium shot of the young woman, slow push-in"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the young woman, locked off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 24,
+   "title": "Sinh Nhật Bống",
+   "time_label": "Chủ nhật, tối, căn nhà nhỏ thuê mới (23:00–24:00)",
+   "location": "Căn nhà nhỏ thuê mới trong hẻm; sinh nhật bảy tuổi của Bống.",
+   "axis": "Máy quay ở cửa: mâm cơm trên chiếu ở giữa, bàn thờ nhỏ bên trái, cửa sổ có chậu hoa bên phải.",
+   "props": "Bánh kem có nến, mâm cơm, chiếc xe gỗ đồ chơi, chiếc khăn lụa năm xưa.",
+   "setting": "A small rented house in a Sài Gòn alley in the evening: a family meal laid out on a mat on the tiled floor, a small ancestor altar, a window with a pot of flowers, a birthday cake with lit candles, warm yellow lamp light.",
+   "clips": [
+    {
+     "id": "24.1",
+     "chars": [
+      "@Khang",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Khang",
+       "line": "Diệp, anh trả lại em cái khăn này. Em nhớ nó không?",
+       "pace": "slow",
+       "tone": "careful"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Sao anh còn giữ nó? Em tưởng em bỏ lại ở biệt thự hôm đó rồi.",
+       "pace": "normal",
+       "tone": "surprised"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Anh lượm lại hôm niêm phong. Món rẻ nhất, mà người nhận lại là người quý nhất đó em.",
+       "pace": "normal",
+       "tone": "plain"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "children laughing, a birthday song hummed by neighbours, chopsticks on bowls, a fan turning",
+     "wardrobe": {
+      "@Khang": "an orange delivery-rider jacket with no logo over a grey T-shirt, dark jeans, worn sneakers, bare wrist, a motorbike helmet",
+      "@Diep": "a simple light-blue blouse and dark trousers, hair down"
+     },
+     "steps": [
+      "@Khang takes the cheap silk scarf from his jacket pocket, speaking slowly and softly, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, eyes fixed on @Diep.",
+      "@Khang keeps speaking slowly and softly, one hand moving with the words.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep looks at the folded scarf without taking it, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, leaning slightly forward.",
+      "@Diep keeps speaking at an even pace, head tilting a little.",
+      "@Diep keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang lays the scarf on the mat beside her, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Khang keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Khang keeps speaking at an even pace, one hand moving with the words.",
+      "@Khang keeps speaking at an even pace, leaning slightly forward.",
+      "@Khang says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep picks up the scarf and folds it once more, mouth closed."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the man in his forties, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "50mm medium shot of the mother, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      }
+     ]
+    },
+    {
+     "id": "24.2",
+     "chars": [
+      "@Bong",
+      "@Khang"
+     ],
+     "turns": [
+      {
+       "speaker": "@Bong",
+       "line": "Ba ơi, bữa nay ba ở lại ăn cơm với con hả ba? Ăn hết bữa luôn nha?",
+       "pace": "normal",
+       "tone": "hopeful"
+      },
+      {
+       "speaker": "@Khang",
+       "line": "Ừ, ba ăn cơm với con. Ăn hết bữa luôn, ba cất điện thoại rồi nè.",
+       "pace": "slow",
+       "tone": "promise"
+      },
+      {
+       "speaker": "@Bong",
+       "line": "Vậy con thổi nến nha! Con ước, con ước nhà mình ăn cơm chung hoài!",
+       "pace": "fast",
+       "tone": "excited"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "children laughing, a birthday song hummed by neighbours, chopsticks on bowls, a fan turning",
+     "wardrobe": {
+      "@Khang": "an orange delivery-rider jacket with no logo over a grey T-shirt, dark jeans, worn sneakers, bare wrist, a motorbike helmet"
+     },
+     "steps": [
+      "@Bong climbs into his father's lap in front of the cake, speaking at an even pace, while @Khang listens with mouth closed.",
+      "@Bong keeps speaking at an even pace, eyes fixed on @Khang.",
+      "@Bong keeps speaking at an even pace, one hand moving with the words.",
+      "@Bong keeps speaking at an even pace, leaning slightly forward.",
+      "@Bong says the last words, then closes the mouth and looks at @Khang.",
+      "@Khang puts his phone into his jacket and zips the pocket, speaking slowly and softly, while @Bong listens with mouth closed.",
+      "@Khang keeps speaking slowly and softly, head tilting a little.",
+      "@Khang keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Khang keeps speaking slowly and softly, eyes fixed on @Bong.",
+      "@Khang says the last words, then closes the mouth and looks at @Bong.",
+      "@Bong leans over the cake with puffed cheeks, speaking quickly, while @Khang listens with mouth closed.",
+      "@Bong keeps speaking quickly, one hand moving with the words.",
+      "@Bong keeps speaking quickly, leaning slightly forward.",
+      "@Bong says the last words, then closes the mouth and looks at @Khang.",
+      "@Bong blows out the candles, and @Khang hugs him, both mouths closed."
+     ],
+     "shots": [
+      {
+       "until": 6,
+       "camera": "50mm medium shot of the little boy, gentle handheld drift"
+      },
+      {
+       "until": 11,
+       "camera": "85mm close-up of the man in his forties, locked off"
+      },
+      {
+       "until": 15,
+       "camera": "40mm over-the-shoulder shot from behind the man in his forties onto the little boy, gentle handheld drift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 25,
+   "title": "Nhà Nhỏ Đủ Người Ăn Cơm",
+   "time_label": "Một năm sau, quán cơm thứ ba và căn nhà nhỏ (24:00–25:00)",
+   "location": "Một năm sau: Diệp khai trương quán thứ ba; tối, cả nhà ăn cơm trong căn nhà nhỏ.",
+   "axis": "Quán: máy quay ở quầy, Diệp và chú Tư ở giữa. Nhà nhỏ: mâm cơm giữa nhà, cửa ra hẻm bên phải.",
+   "props": "Cuốn sổ nâu, điện thoại livestream, mâm cơm, chiếc khăn lụa trên vai Diệp.",
+   "setting": "A neat new cơm tấm restaurant in Sài Gòn: wooden tables, an open kitchen with a charcoal grill, potted plants, warm light through a wide shop front, customers out of focus.",
+   "clips": [
+    {
+     "id": "25.1",
+     "chars": [
+      "@Linh",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Linh",
+       "line": "Mẹ ơi, livestream bữa nay mười nghìn người coi luôn đó! Mẹ nói gì đi mẹ!",
+       "pace": "fast",
+       "tone": "thrilled"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Đông mấy cũng vậy con. Cơm phải ngon trước, rồi mới tới người ta coi.",
+       "pace": "slow",
+       "tone": "grounded"
+      },
+      {
+       "speaker": "@Linh",
+       "line": "Có người hỏi mẹ còn buồn ba không. Mẹ trả lời thiệt lòng nha mẹ.",
+       "pace": "normal",
+       "tone": "careful"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an opening-day crowd, firecracker-free cheers, the grill roaring, then a quiet house with chopsticks and laughter",
+     "wardrobe": {
+      "@Diep": "a crisp white shirt, black trousers, hair in a neat low bun",
+      "@Linh": "a plain white T-shirt and faded jeans, hair in a high ponytail"
+     },
+     "steps": [
+      "@Linh holds up her phone toward her mother, speaking quickly, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking quickly, eyes fixed on @Diep.",
+      "@Linh keeps speaking quickly, one hand moving with the words.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep tastes the sauce from a small spoon, speaking slowly and softly, while @Linh listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep keeps speaking slowly and softly, head tilting a little.",
+      "@Diep keeps speaking slowly and softly, brows drawn together as the words come.",
+      "@Diep says the last words, then closes the mouth and looks at @Linh.",
+      "@Linh reads the question from the screen, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Linh keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Linh keeps speaking at an even pace, one hand moving with the words.",
+      "@Linh says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep looks into the phone, thinks, and gives a small honest smile, mouth closed.",
+      "Nobody speaks; @Linh and @Diep hold still, mouths closed, as the moment settles."
+     ],
+     "shots": [
+      {
+       "until": 4,
+       "camera": "85mm close-up of the teenage girl, locked off"
+      },
+      {
+       "until": 9,
+       "camera": "40mm over-the-shoulder shot from behind the teenage girl onto the mother, slow dolly to the side"
+      },
+      {
+       "until": 13,
+       "camera": "50mm medium shot of the teenage girl, slow dolly to the side"
+      },
+      {
+       "until": 15,
+       "camera": "24mm wide shot of the busy little restaurant, slow dolly to the side"
+      }
+     ]
+    },
+    {
+     "id": "25.2",
+     "chars": [
+      "@Bong",
+      "@Diep"
+     ],
+     "turns": [
+      {
+       "speaker": "@Bong",
+       "line": "Mẹ ơi, sao nhà mình bây giờ nhỏ vậy mẹ? Hồi xưa nhà mình to lắm mà.",
+       "pace": "normal",
+       "tone": "curious"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Hồi xưa nhà to, mà tối nào cũng thiếu một người ăn cơm, con nhớ không?",
+       "pace": "normal",
+       "tone": "remembering"
+      },
+      {
+       "speaker": "@Diep",
+       "line": "Bây giờ nhà nhỏ, mà đủ người ăn cơm. Vậy là nhà rồi con.",
+       "pace": "slow",
+       "tone": "the last word"
+      }
+     ],
+     "continuity": "cut",
+     "sfx": "an opening-day crowd, firecracker-free cheers, the grill roaring, then a quiet house with chopsticks and laughter",
+     "setting": "A small rented house in a Sài Gòn alley in the evening: a family meal laid out on a mat on the tiled floor, a small ancestor altar, a window with a pot of flowers, a birthday cake with lit candles, warm yellow lamp light.",
+     "wardrobe": {
+      "@Diep": "a soft light-blue blouse with an old cheap silk scarf around her shoulders, hair in a low bun"
+     },
+     "steps": [
+      "@Bong looks around the small lamp-lit room with a bowl in his hands, speaking at an even pace, while @Diep listens with mouth closed.",
+      "@Bong keeps speaking at an even pace, eyes fixed on @Diep.",
+      "@Bong keeps speaking at an even pace, one hand moving with the words.",
+      "@Bong keeps speaking at an even pace, leaning slightly forward.",
+      "@Bong says the last words, then closes the mouth and looks at @Diep.",
+      "@Diep puts a piece of fish into his bowl, speaking at an even pace, while @Bong listens with mouth closed.",
+      "@Diep keeps speaking at an even pace, head tilting a little.",
+      "@Diep keeps speaking at an even pace, brows drawn together as the words come.",
+      "@Diep keeps speaking at an even pace, eyes fixed on @Bong.",
+      "@Diep says the last words, then closes the mouth and looks at @Bong.",
+      "@Diep looks around the mat at everyone eating, speaking slowly and softly, while @Bong listens with mouth closed.",
+      "@Diep keeps speaking slowly and softly, one hand moving with the words.",
+      "@Diep keeps speaking slowly and softly, leaning slightly forward.",
+      "@Diep says the last words, then closes the mouth and looks at @Bong.",
+      "@Diep and @Bong eat together in the warm lamp light, mouths closed, the old cheap silk scarf around her shoulders."
+     ],
+     "shots": [
+      {
+       "until": 5,
+       "camera": "40mm over-the-shoulder shot from behind the mother onto the little boy, slow pull-back"
+      },
+      {
+       "until": 10,
+       "camera": "50mm medium shot of the mother, slow pull-back"
+      },
+      {
+       "until": 15,
+       "camera": "85mm close-up of the mother, locked off"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

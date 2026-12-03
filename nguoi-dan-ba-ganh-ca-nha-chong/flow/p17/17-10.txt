@@ -1,0 +1,22 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] A frame from a premium Vietnamese arthouse family drama, shot on ARRI Alexa 35 with vintage spherical lenses, 24 fps, 16:9 full frame without letterbox bars: real film actors with natural sun-worn skin, pores and micro-expressions, quiet restrained performances like an award-winning Asian festival film; deliberate blocking with foreground elements and layered depth, motivated natural available light only, soft haze in the air, muted earthy palette, gentle halation, fine 35mm film grain, shallow depth of field. A poor Northern Vietnamese village, honest and unglamorous — never CGI, never a TV-soap look, never an advertisement. Colour: cheap saturated pink-and-red LED light, smoky, sickly and seductive.
+
+[PLACE] A cheap roadside drinking shack at the edge of a village at night: red plastic tables and low stools, stacked beer crates, a karaoke screen glowing with only abstract colours, peanut shells on the concrete floor, drifting cigarette smoke; cold grey morning daylight, the LED strips switched off. The attached image "Bối cảnh · Quán nhậu" shows this exact set: match its architecture, furniture and props, seen from this shot's camera angle, with the light described here; never show the reference image itself.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly; only face and clothes come from it, never its background.
+- @HaiRong = Hai Rong, Tùng's drinking buddy: a 36-year-old Vietnamese village man with a big beer belly, a round sunburnt face, a thin moustache, small laughing eyes; wears a stretched grey tank top over his beer belly, baggy shorts, plastic slippers, a small towel slung over one shoulder. Attached image: "Hai Rong · Ba lỗ khăn vai".
+Each named person appears exactly once. Nobody else is in focus.
+
+[CAMERA] 85mm close-up on @HaiRong (Tùng's drinking buddy), eyes in sharp focus, background soft; locked off on a tripod, perfectly still.
+
+[ACTION] Hai Rong leans down to him.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Hà Nội Northern Vietnamese accent; spoken exactly once, on camera:
+- 0.3s–3.4s, @HaiRong (man of 36, loud quick voice, cackling laugh; speaking slowly and softly with small natural pauses; low, bitter): Tao bảo vợ mày như cái máy. Máy cũng có lúc hỏng đấy.
+Only @HaiRong moves the lips. 
+After the last word nobody speaks until 5.0s. A real actor recorded close on set with natural breaths, never a voice-over; never read these directions aloud.
+
+[SOUND] clinking beer bottles, a muffled karaoke beat with no melody, laughter at the next table. No music.
+
+[AVOID] On-screen text, burned-in subtitles or captions, a TV channel logo or broadcaster bug in any corner of the frame, logos, watermarks, readable writing on paper, money, booklets, screens or signs; any cut or second camera angle; the same person appearing twice, twins, clones or look-alike doubles; extra people in focus; extra or disembodied hands, more than two hands on one person, distorted hands or fused fingers; props that appear, vanish, duplicate or change colour within the shot; cartoon motion lines, vibration marks or graphic effects; face, hair or costume changes; plastic or waxy skin; glossy TV-drama lighting; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; film crew, cameras, light stands or microphones; robotic or text-to-speech sounding voices; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

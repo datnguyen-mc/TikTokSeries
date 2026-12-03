@@ -1,0 +1,12 @@
+# Cảnh 02: Phiên Livestream Năm Trăm Triệu (3 Clips × 15s = 45s)
+
+- **Thời gian:** Sáu tháng trước, văn phòng tổng giám đốc (01:00–02:00)
+- **Bối cảnh:** Văn phòng tổng giám đốc công ty nội thất, tầng cao nhìn ra Sài Gòn, ban ngày.
+- **Trục không gian cố định:** Máy quay đặt cạnh cửa kính: bàn gỗ óc chó ở giữa, cửa ra vào bên trái, mẫu sofa bên phải, thành phố ở hậu cảnh.
+- **Đạo cụ chính:** Điện thoại trên chân máy nhỏ, đồng hồ vàng của Khang, cuốn sổ nâu của chú Tư, hộp son mỹ phẩm.
+
+| Clip | Nhân Vật | Giọng | Nhịp | Âm tiết | Khung thoại | Lời Thoại | Camera | Cách tạo trên Flow |
+|---|---|---|---|---|---|---|---|---|
+| [**Clip 1**](clip-1.md) | `@Tuyet`, `@Khang` | `LIPSYNC:@Tuyet+@Khang+@Tuyet` | nhanh → vừa → nhanh | **47** | `0.4–11.9s` | "@Tuyet: Cả nhà ơi, em đang ngồi trong văn phòng tổng tài nè, son này chốt đơn liền đi! / @Khang: Em livestream ngay phòng anh luôn hả? Nhân viên ngoài kia nhìn vô kìa. / @Tuyet: Kệ người ta đi anh! Có tổng tài ngồi sau lưng, đơn mới lên được." | 4 cảnh quay: 40mm over-the-shoulder shot from behind the man in his forties onto the young woman → 50mm medium shot of the man in his forties → 85mm close-up of the young woman → 35mm medium two-shot of the young woman and the man in his forties | Ingredients: ảnh nhân vật |
+| [**Clip 2**](clip-2.md) | `@Khang`, `@Tuyet` | `LIPSYNC:@Khang+@Tuyet+@Khang` | nhanh → nhanh → vừa | **49** | `0.4–12.5s` | "@Khang: Được, anh chốt hết cả kho của em luôn, năm trăm triệu, chuyển khoản liền! / @Tuyet: Trời ơi, tổng tài chơi lớn dữ vậy! Cả nhà thấy chưa, ảnh chốt hết rồi nè! / @Khang: Đồng hồ này hai tỷ, năm trăm triệu đối với anh chỉ là tiền cà phê thôi." | 4 cảnh quay: continuing straight from the previous frame → 85mm close-up of the young woman → 40mm over-the-shoulder shot from behind the young woman onto the man in his forties → 35mm medium two-shot of the man in his forties and the young woman | Frames: nối khung cuối clip trước |
+| [**Clip 3**](clip-3.md) | `@ChuTu`, `@Khang` | `LIPSYNC:@ChuTu+@Khang+@ChuTu` | vừa → nhanh → chậm | **47** | `0.4–13.1s` | "@ChuTu: Anh Khang, tháng này anh rút quỹ quảng cáo năm trăm triệu cho cô này rồi đó. / @Khang: Chú Tư, chuyện truyền thông bây giờ chú không hiểu đâu, chú ra ngoài đi. / @ChuTu: Tôi không hiểu truyền thông, nhưng tôi hiểu sổ sách. Sổ đang âm đó anh." | 3 cảnh quay: 85mm close-up of the grey-haired accountant → 40mm over-the-shoulder shot from behind the grey-haired accountant onto the man in his forties → 50mm medium shot of the grey-haired accountant | Ingredients: ảnh nhân vật |

@@ -1,0 +1,3398 @@
+[
+ {
+  "id": "01-01",
+  "scene": "01",
+  "name": "Ngón tay gõ",
+  "secs": 5,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c01/01-01.txt",
+  "output": "film/clips/01-01.mp4"
+ },
+ {
+  "id": "01-02",
+  "scene": "01",
+  "name": "Vành móng ngựa",
+  "secs": 6,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c01/01-02.txt",
+  "output": "film/clips/01-02.mp4"
+ },
+ {
+  "id": "01-03",
+  "scene": "01",
+  "name": "Khai họ tên",
+  "secs": 6,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c01/01-03.txt",
+  "output": "film/clips/01-03.mp4"
+ },
+ {
+  "id": "01-04",
+  "scene": "01",
+  "name": "Nghề nghiệp",
+  "secs": 6,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c01/01-04.txt",
+  "output": "film/clips/01-04.mp4"
+ },
+ {
+  "id": "01-05",
+  "scene": "01",
+  "name": "Mẹ ở hàng ghế",
+  "secs": 5,
+  "place": "PTOA",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ",
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c01/01-05.txt",
+  "output": "film/clips/01-05.mp4"
+ },
+ {
+  "id": "01-06",
+  "scene": "01",
+  "name": "Chủ tịch",
+  "secs": 5,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c01/01-06.txt",
+  "output": "film/clips/01-06.mp4"
+ },
+ {
+  "id": "01-07",
+  "scene": "01",
+  "name": "Gói xôi",
+  "secs": 5,
+  "place": "PTOA",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c01/01-07.txt",
+  "output": "film/clips/01-07.mp4"
+ },
+ {
+  "id": "01-08",
+  "scene": "01",
+  "name": "Thu và An",
+  "secs": 4,
+  "place": "PTOA",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám",
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c01/01-08.txt",
+  "output": "film/clips/01-08.mp4"
+ },
+ {
+  "id": "01-09",
+  "scene": "01",
+  "name": "Cô Hạnh nhìn",
+  "secs": 5,
+  "place": "PTOA",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c01/01-09.txt",
+  "output": "film/clips/01-09.mp4"
+ },
+ {
+  "id": "01-10",
+  "scene": "01",
+  "name": "Bàn tay nắm lại",
+  "secs": 4,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c01/01-10.txt",
+  "output": "film/clips/01-10.mp4"
+ },
+ {
+  "id": "01-11",
+  "scene": "01",
+  "name": "Hơi xôi",
+  "secs": 4,
+  "place": "PNGO",
+  "attach": [],
+  "prompt": "film/c01/01-11.txt",
+  "output": "film/clips/01-11.mp4"
+ },
+ {
+  "id": "02-01",
+  "scene": "02",
+  "name": "Rạng sáng đầu ngõ",
+  "secs": 5,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c02/02-01.txt",
+  "output": "film/clips/02-01.mp4"
+ },
+ {
+  "id": "02-02",
+  "scene": "02",
+  "name": "Tay gói lá",
+  "secs": 4,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c02/02-02.txt",
+  "output": "film/clips/02-02.mp4"
+ },
+ {
+  "id": "02-03",
+  "scene": "02",
+  "name": "Ghi sổ nhé",
+  "secs": 6,
+  "place": "PNGO",
+  "attach": [
+   "Ông Tư · Mũ len",
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c02/02-03.txt",
+  "output": "film/clips/02-03.mp4"
+ },
+ {
+  "id": "02-04",
+  "scene": "02",
+  "name": "Cuốn sổ",
+  "secs": 4,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c02/02-04.txt",
+  "output": "film/clips/02-04.mp4"
+ },
+ {
+  "id": "02-05",
+  "scene": "02",
+  "name": "Trả nợ tuần trước",
+  "secs": 6,
+  "place": "PNGO",
+  "attach": [
+   "Ông Tư · Mũ len",
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c02/02-05.txt",
+  "output": "film/clips/02-05.mp4"
+ },
+ {
+  "id": "02-06",
+  "scene": "02",
+  "name": "Thừa một nghìn",
+  "secs": 6,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c02/02-06.txt",
+  "output": "film/clips/02-06.mp4"
+ },
+ {
+  "id": "02-07",
+  "scene": "02",
+  "name": "Ông ấy có biết đâu",
+  "secs": 8,
+  "place": "PNGO",
+  "attach": [
+   "Tín 19 · Áo len xám",
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c02/02-07.txt",
+  "output": "film/clips/02-07.mp4"
+ },
+ {
+  "id": "02-08",
+  "scene": "02",
+  "name": "Chạy theo",
+  "secs": 6,
+  "place": "PNGO",
+  "attach": [
+   "Tín 19 · Áo len xám",
+   "Ông Tư · Mũ len"
+  ],
+  "prompt": "film/c02/02-08.txt",
+  "output": "film/clips/02-08.mp4"
+ },
+ {
+  "id": "02-09",
+  "scene": "02",
+  "name": "Một nghìn ai mà nhớ",
+  "secs": 7,
+  "place": "PNGO",
+  "attach": [
+   "Tín 19 · Áo len xám",
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c02/02-09.txt",
+  "output": "film/clips/02-09.mp4"
+ },
+ {
+  "id": "02-10",
+  "scene": "02",
+  "name": "Mất chữ tín",
+  "secs": 9,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c02/02-10.txt",
+  "output": "film/clips/02-10.mp4"
+ },
+ {
+  "id": "02-11",
+  "scene": "02",
+  "name": "Mẹ đặt tên con là Tín",
+  "secs": 8,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c02/02-11.txt",
+  "output": "film/clips/02-11.mp4"
+ },
+ {
+  "id": "02-12",
+  "scene": "02",
+  "name": "Mẹ nhìn theo",
+  "secs": 5,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c02/02-12.txt",
+  "output": "film/clips/02-12.mp4"
+ },
+ {
+  "id": "03-01",
+  "scene": "03",
+  "name": "Mưa trên mái tôn",
+  "secs": 5,
+  "place": "PGAC",
+  "attach": [
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c03/03-01.txt",
+  "output": "film/clips/03-01.mp4"
+ },
+ {
+  "id": "03-02",
+  "scene": "03",
+  "name": "Mẹ lên gác",
+  "secs": 5,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c03/03-02.txt",
+  "output": "film/clips/03-02.mp4"
+ },
+ {
+  "id": "03-03",
+  "scene": "03",
+  "name": "Cái hộp này",
+  "secs": 6,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c03/03-03.txt",
+  "output": "film/clips/03-03.mp4"
+ },
+ {
+  "id": "03-04",
+  "scene": "03",
+  "name": "Nợ mẹ một cái máy tính",
+  "secs": 7,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c03/03-04.txt",
+  "output": "film/clips/03-04.mp4"
+ },
+ {
+  "id": "03-05",
+  "scene": "03",
+  "name": "Mua bán trên mạng",
+  "secs": 9,
+  "place": "PGAC",
+  "attach": [
+   "Tín 19 · Áo len xám",
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c03/03-05.txt",
+  "output": "film/clips/03-05.mp4"
+ },
+ {
+  "id": "03-06",
+  "scene": "03",
+  "name": "Lấy gì mà tin nhau",
+  "secs": 7,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c03/03-06.txt",
+  "output": "film/clips/03-06.mp4"
+ },
+ {
+  "id": "03-07",
+  "scene": "03",
+  "name": "Người đứng giữa",
+  "secs": 8,
+  "place": "PGAC",
+  "attach": [
+   "Tín 19 · Áo len xám",
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c03/03-07.txt",
+  "output": "film/clips/03-07.mp4"
+ },
+ {
+  "id": "03-08",
+  "scene": "03",
+  "name": "Giữ Hộ",
+  "secs": 9,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c03/03-08.txt",
+  "output": "film/clips/03-08.mp4"
+ },
+ {
+  "id": "03-09",
+  "scene": "03",
+  "name": "Tên nghe quê",
+  "secs": 6,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c03/03-09.txt",
+  "output": "film/clips/03-09.mp4"
+ },
+ {
+  "id": "03-10",
+  "scene": "03",
+  "name": "Một đồng cũng không được đụng",
+  "secs": 8,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c03/03-10.txt",
+  "output": "film/clips/03-10.mp4"
+ },
+ {
+  "id": "03-11",
+  "scene": "03",
+  "name": "Ăn đi đã",
+  "secs": 6,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/c03/03-11.txt",
+  "output": "film/clips/03-11.mp4"
+ },
+ {
+  "id": "03-12",
+  "scene": "03",
+  "name": "Mẹ xuống cầu thang",
+  "secs": 5,
+  "place": "PGAC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c03/03-12.txt",
+  "output": "film/clips/03-12.mp4"
+ },
+ {
+  "id": "04-01",
+  "scene": "04",
+  "name": "Phòng trọ nóng",
+  "secs": 5,
+  "place": "PTROD",
+  "attach": [
+   "Tín 22 · Sơ mi ca rô",
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c04/04-01.txt",
+  "output": "film/clips/04-01.mp4"
+ },
+ {
+  "id": "04-02",
+  "scene": "04",
+  "name": "Ba tháng rồi",
+  "secs": 7,
+  "place": "PTROD",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c04/04-02.txt",
+  "output": "film/clips/04-02.mp4"
+ },
+ {
+  "id": "04-03",
+  "scene": "04",
+  "name": "Tiền nhà",
+  "secs": 7,
+  "place": "PTROD",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c04/04-03.txt",
+  "output": "film/clips/04-03.mp4"
+ },
+ {
+  "id": "04-04",
+  "scene": "04",
+  "name": "Nằm vật",
+  "secs": 5,
+  "place": "PTROD",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c04/04-04.txt",
+  "output": "film/clips/04-04.mp4"
+ },
+ {
+  "id": "04-05",
+  "scene": "04",
+  "name": "Ting",
+  "secs": 5,
+  "place": "PTROD",
+  "attach": [
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c04/04-05.txt",
+  "output": "film/clips/04-05.mp4"
+ },
+ {
+  "id": "04-06",
+  "scene": "04",
+  "name": "Cộc đầu",
+  "secs": 4,
+  "place": "PTROD",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c04/04-06.txt",
+  "output": "film/clips/04-06.mp4"
+ },
+ {
+  "id": "04-07",
+  "scene": "04",
+  "name": "Có người trả tiền",
+  "secs": 8,
+  "place": "PTROD",
+  "attach": [
+   "Tín 22 · Sơ mi ca rô",
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c04/04-07.txt",
+  "output": "film/clips/04-07.mp4"
+ },
+ {
+  "id": "04-08",
+  "scene": "04",
+  "name": "Ôm nhau nhảy",
+  "secs": 5,
+  "place": "PTROD",
+  "attach": [
+   "Tín 22 · Sơ mi ca rô",
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c04/04-08.txt",
+  "output": "film/clips/04-08.mp4"
+ },
+ {
+  "id": "04-09",
+  "scene": "04",
+  "name": "Gọi bạn bán hàng",
+  "secs": 7,
+  "place": "PTROD",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c04/04-09.txt",
+  "output": "film/clips/04-09.mp4"
+ },
+ {
+  "id": "04-10",
+  "scene": "04",
+  "name": "Ông cụ non",
+  "secs": 8,
+  "place": "PTROD",
+  "attach": [
+   "Tín 22 · Sơ mi ca rô",
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c04/04-10.txt",
+  "output": "film/clips/04-10.mp4"
+ },
+ {
+  "id": "05-01",
+  "scene": "05",
+  "name": "Gõ cửa",
+  "secs": 7,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c05/05-01.txt",
+  "output": "film/clips/05-01.mp4"
+ },
+ {
+  "id": "05-02",
+  "scene": "05",
+  "name": "Giấu thùng mì",
+  "secs": 4,
+  "place": "PTRON",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c05/05-02.txt",
+  "output": "film/clips/05-02.mp4"
+ },
+ {
+  "id": "05-03",
+  "scene": "05",
+  "name": "Sổ sách đâu",
+  "secs": 7,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c05/05-03.txt",
+  "output": "film/clips/05-03.mp4"
+ },
+ {
+  "id": "05-04",
+  "scene": "05",
+  "name": "Cái hộp giày",
+  "secs": 5,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan"
+  ],
+  "prompt": "film/c05/05-04.txt",
+  "output": "film/clips/05-04.mp4"
+ },
+ {
+  "id": "05-05",
+  "scene": "05",
+  "name": "Ngồi xuống chiếu",
+  "secs": 5,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan"
+  ],
+  "prompt": "film/c05/05-05.txt",
+  "output": "film/clips/05-05.mp4"
+ },
+ {
+  "id": "05-06",
+  "scene": "05",
+  "name": "Đêm khuya",
+  "secs": 5,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c05/05-06.txt",
+  "output": "film/clips/05-06.mp4"
+ },
+ {
+  "id": "05-07",
+  "scene": "05",
+  "name": "Tiền nằm ở đâu",
+  "secs": 9,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c05/05-07.txt",
+  "output": "film/clips/05-07.mp4"
+ },
+ {
+  "id": "05-08",
+  "scene": "05",
+  "name": "Sổ sách là để nói thật",
+  "secs": 8,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan"
+  ],
+  "prompt": "film/c05/05-08.txt",
+  "output": "film/clips/05-08.mp4"
+ },
+ {
+  "id": "05-09",
+  "scene": "05",
+  "name": "Sổ nói dối",
+  "secs": 6,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c05/05-09.txt",
+  "output": "film/clips/05-09.mp4"
+ },
+ {
+  "id": "05-10",
+  "scene": "05",
+  "name": "Mẹ anh bán xôi",
+  "secs": 9,
+  "place": "PTRON",
+  "attach": [
+   "Tín 22 · Sơ mi ca rô",
+   "Thu 22 · Sơ mi trắng cardigan"
+  ],
+  "prompt": "film/c05/05-10.txt",
+  "output": "film/clips/05-10.mp4"
+ },
+ {
+  "id": "05-11",
+  "scene": "05",
+  "name": "Bao xôi sáng",
+  "secs": 9,
+  "place": "PTRON",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c05/05-11.txt",
+  "output": "film/clips/05-11.mp4"
+ },
+ {
+  "id": "06-01",
+  "scene": "06",
+  "name": "Lỗi rồi",
+  "secs": 7,
+  "place": "PTROR",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c06/06-01.txt",
+  "output": "film/clips/06-01.mp4"
+ },
+ {
+  "id": "06-02",
+  "scene": "06",
+  "name": "Hai mươi triệu",
+  "secs": 5,
+  "place": "PTROR",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c06/06-02.txt",
+  "output": "film/clips/06-02.mp4"
+ },
+ {
+  "id": "06-03",
+  "scene": "06",
+  "name": "Đập cửa",
+  "secs": 6,
+  "place": "PTROR",
+  "attach": [
+   "Tín 22 · Sơ mi ca rô",
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c06/06-03.txt",
+  "output": "film/clips/06-03.mp4"
+ },
+ {
+  "id": "06-04",
+  "scene": "06",
+  "name": "Trả tiền nhà, còn dư",
+  "secs": 6,
+  "place": "PTROR",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c06/06-04.txt",
+  "output": "film/clips/06-04.mp4"
+ },
+ {
+  "id": "06-05",
+  "scene": "06",
+  "name": "Coi như trời cho",
+  "secs": 7,
+  "place": "PTROR",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c06/06-05.txt",
+  "output": "film/clips/06-05.mp4"
+ },
+ {
+  "id": "06-06",
+  "scene": "06",
+  "name": "Em biết",
+  "secs": 7,
+  "place": "PTROR",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan"
+  ],
+  "prompt": "film/c06/06-06.txt",
+  "output": "film/clips/06-06.mp4"
+ },
+ {
+  "id": "06-07",
+  "scene": "06",
+  "name": "Nhìn mưa",
+  "secs": 5,
+  "place": "PTROR",
+  "attach": [
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c06/06-07.txt",
+  "output": "film/clips/06-07.mp4"
+ },
+ {
+  "id": "06-08",
+  "scene": "06",
+  "name": "Lơ lửng",
+  "secs": 4,
+  "place": "PTROR",
+  "attach": [],
+  "prompt": "film/c06/06-08.txt",
+  "output": "film/clips/06-08.mp4"
+ },
+ {
+  "id": "06-09",
+  "scene": "06",
+  "name": "Thì ra đường",
+  "secs": 7,
+  "place": "PTROR",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c06/06-09.txt",
+  "output": "film/clips/06-09.mp4"
+ },
+ {
+  "id": "06-10",
+  "scene": "06",
+  "name": "Ấn xuống",
+  "secs": 5,
+  "place": "PTROR",
+  "attach": [],
+  "prompt": "film/c06/06-10.txt",
+  "output": "film/clips/06-10.mp4"
+ },
+ {
+  "id": "06-11",
+  "scene": "06",
+  "name": "Thằng điên",
+  "secs": 5,
+  "place": "PTROR",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c06/06-11.txt",
+  "output": "film/clips/06-11.mp4"
+ },
+ {
+  "id": "06-12",
+  "scene": "06",
+  "name": "Ấn xong thì ngủ được",
+  "secs": 8,
+  "place": "PTROR",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c06/06-12.txt",
+  "output": "film/clips/06-12.mp4"
+ },
+ {
+  "id": "06-13",
+  "scene": "06",
+  "name": "Dọn đi",
+  "secs": 6,
+  "place": "PDUONG",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c06/06-13.txt",
+  "output": "film/clips/06-13.mp4"
+ },
+ {
+  "id": "06-14",
+  "scene": "06",
+  "name": "Thu đạp xe",
+  "secs": 4,
+  "place": "PDUONG",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan"
+  ],
+  "prompt": "film/c06/06-14.txt",
+  "output": "film/clips/06-14.mp4"
+ },
+ {
+  "id": "06-15",
+  "scene": "06",
+  "name": "Gác nhà mẹ không ai đuổi",
+  "secs": 7,
+  "place": "PNGOC",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu"
+  ],
+  "prompt": "film/c06/06-15.txt",
+  "output": "film/clips/06-15.mp4"
+ },
+ {
+  "id": "07-01",
+  "scene": "07",
+  "name": "Nâng chén",
+  "secs": 8,
+  "place": "PCUOI",
+  "attach": [
+   "Tuấn 23 · Sơ mi trắng chật"
+  ],
+  "prompt": "film/c07/07-01.txt",
+  "output": "film/clips/07-01.mp4"
+ },
+ {
+  "id": "07-02",
+  "scene": "07",
+  "name": "Mẹ kéo Thu ra",
+  "secs": 8,
+  "place": "PCUOI",
+  "attach": [
+   "Mẹ 50 · Áo dài nhung nâu",
+   "Thu 23 · Áo dài đỏ"
+  ],
+  "prompt": "film/c07/07-02.txt",
+  "output": "film/clips/07-02.mp4"
+ },
+ {
+  "id": "07-03",
+  "scene": "07",
+  "name": "Con hứa",
+  "secs": 5,
+  "place": "PCUOI",
+  "attach": [
+   "Thu 23 · Áo dài đỏ",
+   "Mẹ 50 · Áo dài nhung nâu"
+  ],
+  "prompt": "film/c07/07-03.txt",
+  "output": "film/clips/07-03.mp4"
+ },
+ {
+  "id": "07-04",
+  "scene": "07",
+  "name": "Nói xấu gì con",
+  "secs": 8,
+  "place": "PCUOI",
+  "attach": [
+   "Tín 23 · Vest cưới",
+   "Mẹ 50 · Áo dài nhung nâu"
+  ],
+  "prompt": "film/c07/07-04.txt",
+  "output": "film/clips/07-04.mp4"
+ },
+ {
+  "id": "07-05",
+  "scene": "07",
+  "name": "Ảnh cưới",
+  "secs": 5,
+  "place": "PCUOI",
+  "attach": [
+   "Tín 23 · Vest cưới",
+   "Thu 23 · Áo dài đỏ"
+  ],
+  "prompt": "film/c07/07-05.txt",
+  "output": "film/clips/07-05.mp4"
+ },
+ {
+  "id": "08-01",
+  "scene": "08",
+  "name": "Khách tin Giữ Hộ",
+  "secs": 7,
+  "place": "PGAC3",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá",
+   "Tín 22 · Sơ mi ca rô"
+  ],
+  "prompt": "film/c08/08-01.txt",
+  "output": "film/clips/08-01.mp4"
+ },
+ {
+  "id": "08-02",
+  "scene": "08",
+  "name": "Văn phòng nhỏ",
+  "secs": 5,
+  "place": "PVPN",
+  "attach": [
+   "Tuấn 22 · Áo phông xanh lá"
+  ],
+  "prompt": "film/c08/08-02.txt",
+  "output": "film/clips/08-02.mp4"
+ },
+ {
+  "id": "08-03",
+  "scene": "08",
+  "name": "Sổ cái đỏ",
+  "secs": 4,
+  "place": "PVPN",
+  "attach": [
+   "Thu 22 · Sơ mi trắng cardigan"
+  ],
+  "prompt": "film/c08/08-03.txt",
+  "output": "film/clips/08-03.mp4"
+ },
+ {
+  "id": "08-04",
+  "scene": "08",
+  "name": "Kế toán trưởng",
+  "secs": 4,
+  "place": "PKINHD",
+  "attach": [
+   "Thu 36 · Sơ mi kem"
+  ],
+  "prompt": "film/c08/08-04.txt",
+  "output": "film/clips/08-04.mp4"
+ },
+ {
+  "id": "08-05",
+  "scene": "08",
+  "name": "Áo vest",
+  "secs": 6,
+  "place": "PKINHN",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt",
+   "Thu 36 · Sơ mi kem"
+  ],
+  "prompt": "film/c08/08-05.txt",
+  "output": "film/clips/08-05.mp4"
+ },
+ {
+  "id": "08-06",
+  "scene": "08",
+  "name": "Tranh của con",
+  "secs": 4,
+  "place": "PKINHN",
+  "attach": [],
+  "prompt": "film/c08/08-06.txt",
+  "output": "film/clips/08-06.mp4"
+ },
+ {
+  "id": "08-07",
+  "scene": "08",
+  "name": "Hộp kính",
+  "secs": 6,
+  "place": "PKINHN",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c08/08-07.txt",
+  "output": "film/clips/08-07.mp4"
+ },
+ {
+  "id": "08-08",
+  "scene": "08",
+  "name": "Gấp ba",
+  "secs": 7,
+  "place": "PKINHN",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c08/08-08.txt",
+  "output": "film/clips/08-08.mp4"
+ },
+ {
+  "id": "08-09",
+  "scene": "08",
+  "name": "Được",
+  "secs": 5,
+  "place": "PKINHN",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c08/08-09.txt",
+  "output": "film/clips/08-09.mp4"
+ },
+ {
+  "id": "09-01",
+  "scene": "09",
+  "name": "Trường quay",
+  "secs": 6,
+  "place": "PTRUONG",
+  "attach": [
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c09/09-01.txt",
+  "output": "film/clips/09-01.mp4"
+ },
+ {
+  "id": "09-02",
+  "scene": "09",
+  "name": "Mai bước ra",
+  "secs": 7,
+  "place": "PTRUONG",
+  "attach": [
+   "Mai · Tạp dề nâu"
+  ],
+  "prompt": "film/c09/09-02.txt",
+  "output": "film/clips/09-02.mp4"
+ },
+ {
+  "id": "09-03",
+  "scene": "09",
+  "name": "Năm trăm triệu",
+  "secs": 6,
+  "place": "PTRUONG",
+  "attach": [
+   "Mai · Tạp dề nâu"
+  ],
+  "prompt": "film/c09/09-03.txt",
+  "output": "film/clips/09-03.mp4"
+ },
+ {
+  "id": "09-04",
+  "scene": "09",
+  "name": "Lợi thế là gì",
+  "secs": 6,
+  "place": "PTRUONG",
+  "attach": [
+   "Mai · Tạp dề nâu"
+  ],
+  "prompt": "film/c09/09-04.txt",
+  "output": "film/clips/09-04.mp4"
+ },
+ {
+  "id": "09-05",
+  "scene": "09",
+  "name": "Ba giờ sáng",
+  "secs": 7,
+  "place": "PTRUONG",
+  "attach": [
+   "Mai · Tạp dề nâu"
+  ],
+  "prompt": "film/c09/09-05.txt",
+  "output": "film/clips/09-05.mp4"
+ },
+ {
+  "id": "09-06",
+  "scene": "09",
+  "name": "Không đầu tư",
+  "secs": 6,
+  "place": "PTRUONG",
+  "attach": [
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c09/09-06.txt",
+  "output": "film/clips/09-06.mp4"
+ },
+ {
+  "id": "09-07",
+  "scene": "09",
+  "name": "Nồi gì",
+  "secs": 8,
+  "place": "PTRUONG",
+  "attach": [
+   "Tín 35 · Vest xanh đen",
+   "Mai · Tạp dề nâu"
+  ],
+  "prompt": "film/c09/09-07.txt",
+  "output": "film/clips/09-07.mp4"
+ },
+ {
+  "id": "09-08",
+  "scene": "09",
+  "name": "Mẹ tôi",
+  "secs": 8,
+  "place": "PTRUONG",
+  "attach": [
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c09/09-08.txt",
+  "output": "film/clips/09-08.mp4"
+ },
+ {
+  "id": "09-09",
+  "scene": "09",
+  "name": "Tôi tin em",
+  "secs": 8,
+  "place": "PTRUONG",
+  "attach": [
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c09/09-09.txt",
+  "output": "film/clips/09-09.mp4"
+ },
+ {
+  "id": "09-10",
+  "scene": "09",
+  "name": "Mai òa khóc",
+  "secs": 5,
+  "place": "PTRUONG",
+  "attach": [
+   "Mai · Tạp dề nâu"
+  ],
+  "prompt": "film/c09/09-10.txt",
+  "output": "film/clips/09-10.mp4"
+ },
+ {
+  "id": "09-11",
+  "scene": "09",
+  "name": "Hậu trường",
+  "secs": 7,
+  "place": "PHAUTRUONG",
+  "attach": [
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c09/09-11.txt",
+  "output": "film/clips/09-11.mp4"
+ },
+ {
+  "id": "09-12",
+  "scene": "09",
+  "name": "Trước gương",
+  "secs": 6,
+  "place": "PHAUTRUONG",
+  "attach": [
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c09/09-12.txt",
+  "output": "film/clips/09-12.mp4"
+ },
+ {
+  "id": "10-01",
+  "scene": "10",
+  "name": "Phố đi bộ",
+  "secs": 6,
+  "place": "PPHO",
+  "attach": [
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c10/10-01.txt",
+  "output": "film/clips/10-01.mp4"
+ },
+ {
+  "id": "10-02",
+  "scene": "10",
+  "name": "Thu giả giọng",
+  "secs": 6,
+  "place": "PCANHO",
+  "attach": [
+   "Thu 36 · Sơ mi kem",
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c10/10-02.txt",
+  "output": "film/clips/10-02.mp4"
+ },
+ {
+  "id": "10-03",
+  "scene": "10",
+  "name": "Tranh trên tủ lạnh",
+  "secs": 7,
+  "place": "PCANHO",
+  "attach": [
+   "Thu 36 · Sơ mi kem",
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c10/10-03.txt",
+  "output": "film/clips/10-03.mp4"
+ },
+ {
+  "id": "10-04",
+  "scene": "10",
+  "name": "Tự hào",
+  "secs": 4,
+  "place": "PCANHO",
+  "attach": [
+   "Tín 35 · Vest xanh đen"
+  ],
+  "prompt": "film/c10/10-04.txt",
+  "output": "film/clips/10-04.mp4"
+ },
+ {
+  "id": "11-01",
+  "scene": "11",
+  "name": "Cửa kính",
+  "secs": 5,
+  "place": "PKINHN",
+  "attach": [
+   "Tuấn 35 · Polo xanh rêu",
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c11/11-01.txt",
+  "output": "film/clips/11-01.mp4"
+ },
+ {
+  "id": "11-02",
+  "scene": "11",
+  "name": "Tắt bộ lọc",
+  "secs": 8,
+  "place": "PKINHN",
+  "attach": [
+   "Tuấn 35 · Polo xanh rêu",
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c11/11-02.txt",
+  "output": "film/clips/11-02.mp4"
+ },
+ {
+  "id": "11-03",
+  "scene": "11",
+  "name": "Cái gì chảy qua",
+  "secs": 8,
+  "place": "PKINHN",
+  "attach": [
+   "Tuấn 35 · Polo xanh rêu"
+  ],
+  "prompt": "film/c11/11-03.txt",
+  "output": "film/clips/11-03.mp4"
+ },
+ {
+  "id": "11-04",
+  "scene": "11",
+  "name": "Đường ống",
+  "secs": 8,
+  "place": "PKINHN",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c11/11-04.txt",
+  "output": "film/clips/11-04.mp4"
+ },
+ {
+  "id": "11-05",
+  "scene": "11",
+  "name": "Người đứng giữa",
+  "secs": 8,
+  "place": "PKINHN",
+  "attach": [
+   "Tuấn 35 · Polo xanh rêu"
+  ],
+  "prompt": "film/c11/11-05.txt",
+  "output": "film/clips/11-05.mp4"
+ },
+ {
+  "id": "11-06",
+  "scene": "11",
+  "name": "Giữ Hộ không còn nữa",
+  "secs": 6,
+  "place": "PKINHN",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c11/11-06.txt",
+  "output": "film/clips/11-06.mp4"
+ },
+ {
+  "id": "11-07",
+  "scene": "11",
+  "name": "Hai mươi triệu",
+  "secs": 8,
+  "place": "PKINHN",
+  "attach": [
+   "Tuấn 35 · Polo xanh rêu",
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c11/11-07.txt",
+  "output": "film/clips/11-07.mp4"
+ },
+ {
+  "id": "11-08",
+  "scene": "11",
+  "name": "Giàu hơn bây giờ",
+  "secs": 5,
+  "place": "PKINHN",
+  "attach": [
+   "Tuấn 35 · Polo xanh rêu"
+  ],
+  "prompt": "film/c11/11-08.txt",
+  "output": "film/clips/11-08.mp4"
+ },
+ {
+  "id": "11-09",
+  "scene": "11",
+  "name": "Tháo thẻ",
+  "secs": 7,
+  "place": "PKINHN",
+  "attach": [
+   "Tuấn 35 · Polo xanh rêu"
+  ],
+  "prompt": "film/c11/11-09.txt",
+  "output": "film/clips/11-09.mp4"
+ },
+ {
+  "id": "11-10",
+  "scene": "11",
+  "name": "Nhật ký bộ lọc",
+  "secs": 7,
+  "place": "PKINHN",
+  "attach": [
+   "Tuấn 35 · Polo xanh rêu",
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c11/11-10.txt",
+  "output": "film/clips/11-10.mp4"
+ },
+ {
+  "id": "11-11",
+  "scene": "11",
+  "name": "Cứ để thế",
+  "secs": 8,
+  "place": "PKINHN",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c11/11-11.txt",
+  "output": "film/clips/11-11.mp4"
+ },
+ {
+  "id": "12-01",
+  "scene": "12",
+  "name": "Mâm cơm",
+  "secs": 5,
+  "place": "PNHA",
+  "attach": [
+   "Mẹ 63 · Áo cánh nâu",
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c12/12-01.txt",
+  "output": "film/clips/12-01.mp4"
+ },
+ {
+  "id": "12-02",
+  "scene": "12",
+  "name": "Căn hộ bên hồ",
+  "secs": 8,
+  "place": "PNHA",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt",
+   "Mẹ 63 · Áo cánh nâu"
+  ],
+  "prompt": "film/c12/12-02.txt",
+  "output": "film/clips/12-02.mp4"
+ },
+ {
+  "id": "12-03",
+  "scene": "12",
+  "name": "Ai giữ chìa khóa",
+  "secs": 8,
+  "place": "PNHA",
+  "attach": [
+   "Mẹ 63 · Áo cánh nâu",
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c12/12-03.txt",
+  "output": "film/clips/12-03.mp4"
+ },
+ {
+  "id": "12-04",
+  "scene": "12",
+  "name": "Cái sổ của mẹ",
+  "secs": 8,
+  "place": "PNHA",
+  "attach": [
+   "Mẹ 63 · Áo cánh nâu"
+  ],
+  "prompt": "film/c12/12-04.txt",
+  "output": "film/clips/12-04.mp4"
+ },
+ {
+  "id": "12-05",
+  "scene": "12",
+  "name": "Xóa sổ đi",
+  "secs": 7,
+  "place": "PNHA",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt",
+   "Mẹ 63 · Áo cánh nâu"
+  ],
+  "prompt": "film/c12/12-05.txt",
+  "output": "film/clips/12-05.mp4"
+ },
+ {
+  "id": "12-06",
+  "scene": "12",
+  "name": "Không được xóa",
+  "secs": 8,
+  "place": "PNHA",
+  "attach": [
+   "Mẹ 63 · Áo cánh nâu"
+  ],
+  "prompt": "film/c12/12-06.txt",
+  "output": "film/clips/12-06.mp4"
+ },
+ {
+  "id": "12-07",
+  "scene": "12",
+  "name": "Quên mình nợ ai",
+  "secs": 7,
+  "place": "PNHA",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt",
+   "Mẹ 63 · Áo cánh nâu"
+  ],
+  "prompt": "film/c12/12-07.txt",
+  "output": "film/clips/12-07.mp4"
+ },
+ {
+  "id": "12-08",
+  "scene": "12",
+  "name": "Tin nhiều nợ nhiều",
+  "secs": 8,
+  "place": "PNHA",
+  "attach": [
+   "Mẹ 63 · Áo cánh nâu"
+  ],
+  "prompt": "film/c12/12-08.txt",
+  "output": "film/clips/12-08.mp4"
+ },
+ {
+  "id": "12-09",
+  "scene": "12",
+  "name": "Con phải đi",
+  "secs": 5,
+  "place": "PNHA",
+  "attach": [
+   "Tín 35 · Sơ mi xanh nhạt"
+  ],
+  "prompt": "film/c12/12-09.txt",
+  "output": "film/clips/12-09.mp4"
+ },
+ {
+  "id": "12-10",
+  "scene": "12",
+  "name": "Bát cơm đầy",
+  "secs": 5,
+  "place": "PNHA",
+  "attach": [
+   "Mẹ 63 · Áo cánh nâu"
+  ],
+  "prompt": "film/c12/12-10.txt",
+  "output": "film/clips/12-10.mp4"
+ },
+ {
+  "id": "12-11",
+  "scene": "12",
+  "name": "Đói thứ khác",
+  "secs": 8,
+  "place": "PNHA",
+  "attach": [
+   "Thu 36 · Sơ mi kem",
+   "Mẹ 63 · Áo cánh nâu"
+  ],
+  "prompt": "film/c12/12-11.txt",
+  "output": "film/clips/12-11.mp4"
+ },
+ {
+  "id": "13-01",
+  "scene": "13",
+  "name": "Sân khấu",
+  "secs": 9,
+  "place": "PTIEC",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c13/13-01.txt",
+  "output": "film/clips/13-01.mp4"
+ },
+ {
+  "id": "13-02",
+  "scene": "13",
+  "name": "Giữ chữ tín",
+  "secs": 6,
+  "place": "PTIEC",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c13/13-02.txt",
+  "output": "film/clips/13-02.mp4"
+ },
+ {
+  "id": "13-03",
+  "scene": "13",
+  "name": "Thu vỗ tay",
+  "secs": 4,
+  "place": "PTIEC",
+  "attach": [
+   "Thu 36 · Sơ mi kem"
+  ],
+  "prompt": "film/c13/13-03.txt",
+  "output": "film/clips/13-03.mp4"
+ },
+ {
+  "id": "13-04",
+  "scene": "13",
+  "name": "Người vỗ tay chậm",
+  "secs": 5,
+  "place": "PTIEC",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu"
+  ],
+  "prompt": "film/c13/13-04.txt",
+  "output": "film/clips/13-04.mp4"
+ },
+ {
+  "id": "13-05",
+  "scene": "13",
+  "name": "Ly rượu",
+  "secs": 7,
+  "place": "PBANCONG",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c13/13-05.txt",
+  "output": "film/clips/13-05.mp4"
+ },
+ {
+  "id": "13-06",
+  "scene": "13",
+  "name": "Hai vạn học viên",
+  "secs": 8,
+  "place": "PBANCONG",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu"
+  ],
+  "prompt": "film/c13/13-06.txt",
+  "output": "film/clips/13-06.mp4"
+ },
+ {
+  "id": "13-07",
+  "scene": "13",
+  "name": "Cổng của anh",
+  "secs": 7,
+  "place": "PBANCONG",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c13/13-07.txt",
+  "output": "film/clips/13-07.mp4"
+ },
+ {
+  "id": "13-08",
+  "scene": "13",
+  "name": "Dạy người ta tin",
+  "secs": 4,
+  "place": "PBANCONG",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu"
+  ],
+  "prompt": "film/c13/13-08.txt",
+  "output": "film/clips/13-08.mp4"
+ },
+ {
+  "id": "13-09",
+  "scene": "13",
+  "name": "Chỉ cần đứng giữa",
+  "secs": 8,
+  "place": "PBANCONG",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c13/13-09.txt",
+  "output": "film/clips/13-09.mp4"
+ },
+ {
+  "id": "13-10",
+  "scene": "13",
+  "name": "Thu nhìn qua kính",
+  "secs": 5,
+  "place": "PBANCONG",
+  "attach": [
+   "Tín 42 · Vest may đo",
+   "Thu 36 · Sơ mi kem"
+  ],
+  "prompt": "film/c13/13-10.txt",
+  "output": "film/clips/13-10.mp4"
+ },
+ {
+  "id": "14-01",
+  "scene": "14",
+  "name": "Mời bị hại",
+  "secs": 6,
+  "place": "PTOA",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c14/14-01.txt",
+  "output": "film/clips/14-01.mp4"
+ },
+ {
+  "id": "14-02",
+  "scene": "14",
+  "name": "Dạy văn ba mươi năm",
+  "secs": 7,
+  "place": "PTOA",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c14/14-02.txt",
+  "output": "film/clips/14-02.mp4"
+ },
+ {
+  "id": "14-03",
+  "scene": "14",
+  "name": "Mặt anh ấy hiền",
+  "secs": 8,
+  "place": "PTOA",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c14/14-03.txt",
+  "output": "film/clips/14-03.mp4"
+ },
+ {
+  "id": "14-04",
+  "scene": "14",
+  "name": "Mảnh vườn",
+  "secs": 8,
+  "place": "PTOA",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c14/14-04.txt",
+  "output": "film/clips/14-04.mp4"
+ },
+ {
+  "id": "14-05",
+  "scene": "14",
+  "name": "Tín cúi đầu",
+  "secs": 4,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c14/14-05.txt",
+  "output": "film/clips/14-05.mp4"
+ },
+ {
+  "id": "14-06",
+  "scene": "14",
+  "name": "Mẹ nhắm mắt",
+  "secs": 4,
+  "place": "PTOA",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c14/14-06.txt",
+  "output": "film/clips/14-06.mp4"
+ },
+ {
+  "id": "15-01",
+  "scene": "15",
+  "name": "Lỗ ba trăm tỷ",
+  "secs": 8,
+  "place": "PKINHD",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c15/15-01.txt",
+  "output": "film/clips/15-01.mp4"
+ },
+ {
+  "id": "15-02",
+  "scene": "15",
+  "name": "Danh thiếp đen",
+  "secs": 5,
+  "place": "PKINHD",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c15/15-02.txt",
+  "output": "film/clips/15-02.mp4"
+ },
+ {
+  "id": "15-03",
+  "scene": "15",
+  "name": "Hồ sơ bìa xanh",
+  "secs": 8,
+  "place": "PKINHD",
+  "attach": [
+   "Thu 36 · Sơ mi kem",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c15/15-03.txt",
+  "output": "film/clips/15-03.mp4"
+ },
+ {
+  "id": "15-04",
+  "scene": "15",
+  "name": "Không phải công an",
+  "secs": 6,
+  "place": "PKINHD",
+  "attach": [
+   "Tín 42 · Vest may đo",
+   "Thu 36 · Sơ mi kem"
+  ],
+  "prompt": "film/c15/15-04.txt",
+  "output": "film/clips/15-04.mp4"
+ },
+ {
+  "id": "15-05",
+  "scene": "15",
+  "name": "Người đứng giữa",
+  "secs": 8,
+  "place": "PKINHD",
+  "attach": [
+   "Thu 36 · Sơ mi kem",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c15/15-05.txt",
+  "output": "film/clips/15-05.mp4"
+ },
+ {
+  "id": "15-06",
+  "scene": "15",
+  "name": "Thu quay ra",
+  "secs": 4,
+  "place": "PKINHD",
+  "attach": [
+   "Thu 36 · Sơ mi kem"
+  ],
+  "prompt": "film/c15/15-06.txt",
+  "output": "film/clips/15-06.mp4"
+ },
+ {
+  "id": "15-07",
+  "scene": "15",
+  "name": "Thanh toán bảo chứng",
+  "secs": 8,
+  "place": "PKHA",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c15/15-07.txt",
+  "output": "film/clips/15-07.mp4"
+ },
+ {
+  "id": "15-08",
+  "scene": "15",
+  "name": "Hai chữ ấy là một",
+  "secs": 8,
+  "place": "PKHA",
+  "attach": [
+   "Tín 42 · Vest may đo",
+   "Kha · Vest nhung đỏ rượu"
+  ],
+  "prompt": "film/c15/15-08.txt",
+  "output": "film/clips/15-08.mp4"
+ },
+ {
+  "id": "15-09",
+  "scene": "15",
+  "name": "Ký",
+  "secs": 5,
+  "place": "PKHA",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c15/15-09.txt",
+  "output": "film/clips/15-09.mp4"
+ },
+ {
+  "id": "16-01",
+  "scene": "16",
+  "name": "Phát hành token",
+  "secs": 8,
+  "place": "PKINHD",
+  "attach": [
+   "Lâm · Hoodie đen",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c16/16-01.txt",
+  "output": "film/clips/16-01.mp4"
+ },
+ {
+  "id": "16-02",
+  "scene": "16",
+  "name": "Bán niềm tin",
+  "secs": 9,
+  "place": "PKINHD",
+  "attach": [
+   "Lâm · Hoodie đen"
+  ],
+  "prompt": "film/c16/16-02.txt",
+  "output": "film/clips/16-02.mp4"
+ },
+ {
+  "id": "16-03",
+  "scene": "16",
+  "name": "Bán kiểu gì",
+  "secs": 8,
+  "place": "PKINHD",
+  "attach": [
+   "Tín 42 · Vest may đo",
+   "Lâm · Hoodie đen"
+  ],
+  "prompt": "film/c16/16-03.txt",
+  "output": "film/clips/16-03.mp4"
+ },
+ {
+  "id": "16-04",
+  "scene": "16",
+  "name": "Mặt trên kính",
+  "secs": 6,
+  "place": "PKINHD",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c16/16-04.txt",
+  "output": "film/clips/16-04.mp4"
+ },
+ {
+  "id": "16-05",
+  "scene": "16",
+  "name": "Chẳng ai muốn tin",
+  "secs": 7,
+  "place": "PKINHD",
+  "attach": [
+   "Lâm · Hoodie đen"
+  ],
+  "prompt": "film/c16/16-05.txt",
+  "output": "film/clips/16-05.mp4"
+ },
+ {
+  "id": "16-06",
+  "scene": "16",
+  "name": "Đến lượt các bạn",
+  "secs": 8,
+  "place": "PSAN",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c16/16-06.txt",
+  "output": "film/clips/16-06.mp4"
+ },
+ {
+  "id": "16-07",
+  "scene": "16",
+  "name": "Đám đông",
+  "secs": 4,
+  "place": "PSAN",
+  "attach": [],
+  "prompt": "film/c16/16-07.txt",
+  "output": "film/clips/16-07.mp4"
+ },
+ {
+  "id": "16-08",
+  "scene": "16",
+  "name": "Gấp ba rồi",
+  "secs": 7,
+  "place": "PSAN",
+  "attach": [
+   "Lâm · Hoodie đen",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c16/16-08.txt",
+  "output": "film/clips/16-08.mp4"
+ },
+ {
+  "id": "17-01",
+  "scene": "17",
+  "name": "Tưới hoa",
+  "secs": 5,
+  "place": "PHANHD",
+  "attach": [
+   "Cô Hạnh · Áo len be",
+   "Khoa 18 · Áo phông trắng"
+  ],
+  "prompt": "film/c17/17-01.txt",
+  "output": "film/clips/17-01.mp4"
+ },
+ {
+  "id": "17-02",
+  "scene": "17",
+  "name": "Lãi tám phần trăm",
+  "secs": 9,
+  "place": "PHANHD",
+  "attach": [
+   "Khoa 18 · Áo phông trắng",
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c17/17-02.txt",
+  "output": "film/clips/17-02.mp4"
+ },
+ {
+  "id": "17-03",
+  "scene": "17",
+  "name": "Chú tôi tin em",
+  "secs": 9,
+  "place": "PHANHD",
+  "attach": [
+   "Khoa 18 · Áo phông trắng"
+  ],
+  "prompt": "film/c17/17-03.txt",
+  "output": "film/clips/17-03.mp4"
+ },
+ {
+  "id": "17-04",
+  "scene": "17",
+  "name": "Tivi",
+  "secs": 6,
+  "place": "PHANHD",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c17/17-04.txt",
+  "output": "film/clips/17-04.mp4"
+ },
+ {
+  "id": "17-05",
+  "scene": "17",
+  "name": "Mảnh vườn của ông",
+  "secs": 6,
+  "place": "PHANHD",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c17/17-05.txt",
+  "output": "film/clips/17-05.mp4"
+ },
+ {
+  "id": "17-06",
+  "scene": "17",
+  "name": "Mặt hiền",
+  "secs": 8,
+  "place": "PHANHD",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c17/17-06.txt",
+  "output": "film/clips/17-06.mp4"
+ },
+ {
+  "id": "17-07",
+  "scene": "17",
+  "name": "Một nửa thôi",
+  "secs": 8,
+  "place": "PHANHD",
+  "attach": [
+   "Cô Hạnh · Áo len be",
+   "Khoa 18 · Áo phông trắng"
+  ],
+  "prompt": "film/c17/17-07.txt",
+  "output": "film/clips/17-07.mp4"
+ },
+ {
+  "id": "17-08",
+  "scene": "17",
+  "name": "Xong rồi",
+  "secs": 6,
+  "place": "PHANHD",
+  "attach": [
+   "Khoa 18 · Áo phông trắng"
+  ],
+  "prompt": "film/c17/17-08.txt",
+  "output": "film/clips/17-08.mp4"
+ },
+ {
+  "id": "17-09",
+  "scene": "17",
+  "name": "Hoàng hôn",
+  "secs": 8,
+  "place": "PHANHD",
+  "attach": [
+   "Cô Hạnh · Áo len be",
+   "Khoa 18 · Áo phông trắng"
+  ],
+  "prompt": "film/c17/17-09.txt",
+  "output": "film/clips/17-09.mp4"
+ },
+ {
+  "id": "18-01",
+  "scene": "18",
+  "name": "Hai chồng sổ",
+  "secs": 5,
+  "place": "PKETOAN",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c18/18-01.txt",
+  "output": "film/clips/18-01.mp4"
+ },
+ {
+  "id": "18-02",
+  "scene": "18",
+  "name": "Mai kiểm toán",
+  "secs": 7,
+  "place": "PKETOAN",
+  "attach": [
+   "Tín 42 · Vest may đo",
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c18/18-02.txt",
+  "output": "film/clips/18-02.mp4"
+ },
+ {
+  "id": "18-03",
+  "scene": "18",
+  "name": "Doanh thu",
+  "secs": 8,
+  "place": "PKETOAN",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c18/18-03.txt",
+  "output": "film/clips/18-03.mp4"
+ },
+ {
+  "id": "18-04",
+  "scene": "18",
+  "name": "Ký bộ nào",
+  "secs": 8,
+  "place": "PKETOAN",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c18/18-04.txt",
+  "output": "film/clips/18-04.mp4"
+ },
+ {
+  "id": "18-05",
+  "scene": "18",
+  "name": "Bộ đẹp",
+  "secs": 7,
+  "place": "PKETOAN",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c18/18-05.txt",
+  "output": "film/clips/18-05.mp4"
+ },
+ {
+  "id": "18-06",
+  "scene": "18",
+  "name": "Căn phòng chín mét",
+  "secs": 10,
+  "place": "PKETOAN",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c18/18-06.txt",
+  "output": "film/clips/18-06.mp4"
+ },
+ {
+  "id": "18-07",
+  "scene": "18",
+  "name": "Ba nghìn người",
+  "secs": 9,
+  "place": "PKETOAN",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c18/18-07.txt",
+  "output": "film/clips/18-07.mp4"
+ },
+ {
+  "id": "18-08",
+  "scene": "18",
+  "name": "Mất nhiều hơn",
+  "secs": 5,
+  "place": "PKETOAN",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c18/18-08.txt",
+  "output": "film/clips/18-08.mp4"
+ },
+ {
+  "id": "18-09",
+  "scene": "18",
+  "name": "Đặt bút",
+  "secs": 8,
+  "place": "PKETOAN",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c18/18-09.txt",
+  "output": "film/clips/18-09.mp4"
+ },
+ {
+  "id": "18-10",
+  "scene": "18",
+  "name": "Em nói rồi đấy",
+  "secs": 8,
+  "place": "PKETOAN",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám",
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c18/18-10.txt",
+  "output": "film/clips/18-10.mp4"
+ },
+ {
+  "id": "18-11",
+  "scene": "18",
+  "name": "Phó phòng",
+  "secs": 7,
+  "place": "PKETOAN",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c18/18-11.txt",
+  "output": "film/clips/18-11.mp4"
+ },
+ {
+  "id": "19-01",
+  "scene": "19",
+  "name": "Tiền về",
+  "secs": 5,
+  "place": "PBEP",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c19/19-01.txt",
+  "output": "film/clips/19-01.mp4"
+ },
+ {
+  "id": "19-02",
+  "scene": "19",
+  "name": "Mẹ nghỉ",
+  "secs": 8,
+  "place": "PBEP",
+  "attach": [
+   "An 20 · Hoodie xám",
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c19/19-02.txt",
+  "output": "film/clips/19-02.mp4"
+ },
+ {
+  "id": "19-03",
+  "scene": "19",
+  "name": "Bố có mệt không",
+  "secs": 7,
+  "place": "PBEP",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ",
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c19/19-03.txt",
+  "output": "film/clips/19-03.mp4"
+ },
+ {
+  "id": "19-04",
+  "scene": "19",
+  "name": "Nói thật",
+  "secs": 7,
+  "place": "PBEP",
+  "attach": [
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c19/19-04.txt",
+  "output": "film/clips/19-04.mp4"
+ },
+ {
+  "id": "20-01",
+  "scene": "20",
+  "name": "Kha ướt mưa",
+  "secs": 8,
+  "place": "PKINHR",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu",
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c20/20-01.txt",
+  "output": "film/clips/20-01.mp4"
+ },
+ {
+  "id": "20-02",
+  "scene": "20",
+  "name": "Anh giữ hộ",
+  "secs": 9,
+  "place": "PKINHR",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ",
+   "Kha · Vest nhung đỏ rượu"
+  ],
+  "prompt": "film/c20/20-02.txt",
+  "output": "film/clips/20-02.mp4"
+ },
+ {
+  "id": "20-03",
+  "scene": "20",
+  "name": "Chia nhỏ ra",
+  "secs": 8,
+  "place": "PKINHR",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu"
+  ],
+  "prompt": "film/c20/20-03.txt",
+  "output": "film/clips/20-03.mp4"
+ },
+ {
+  "id": "20-04",
+  "scene": "20",
+  "name": "Không",
+  "secs": 4,
+  "place": "PKINHR",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c20/20-04.txt",
+  "output": "film/clips/20-04.mp4"
+ },
+ {
+  "id": "20-05",
+  "scene": "20",
+  "name": "Đồng TÍN chìm theo",
+  "secs": 8,
+  "place": "PKINHR",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu"
+  ],
+  "prompt": "film/c20/20-05.txt",
+  "output": "film/clips/20-05.mp4"
+ },
+ {
+  "id": "20-06",
+  "scene": "20",
+  "name": "Như cái tên anh",
+  "secs": 7,
+  "place": "PKINHR",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu",
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c20/20-06.txt",
+  "output": "film/clips/20-06.mp4"
+ },
+ {
+  "id": "20-07",
+  "scene": "20",
+  "name": "Lệnh soạn sẵn",
+  "secs": 6,
+  "place": "PKINHR",
+  "attach": [
+   "Kha · Vest nhung đỏ rượu"
+  ],
+  "prompt": "film/c20/20-07.txt",
+  "output": "film/clips/20-07.mp4"
+ },
+ {
+  "id": "20-08",
+  "scene": "20",
+  "name": "Mở hộp kính",
+  "secs": 6,
+  "place": "PKINHR",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c20/20-08.txt",
+  "output": "film/clips/20-08.mp4"
+ },
+ {
+  "id": "20-09",
+  "scene": "20",
+  "name": "Ngón tay run",
+  "secs": 5,
+  "place": "PKINHR",
+  "attach": [],
+  "prompt": "film/c20/20-09.txt",
+  "output": "film/clips/20-09.mp4"
+ },
+ {
+  "id": "20-10",
+  "scene": "20",
+  "name": "Ấn",
+  "secs": 5,
+  "place": "PKINHR",
+  "attach": [],
+  "prompt": "film/c20/20-10.txt",
+  "output": "film/clips/20-10.mp4"
+ },
+ {
+  "id": "20-11",
+  "scene": "20",
+  "name": "Ôm bàn phím",
+  "secs": 6,
+  "place": "PKINHR",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c20/20-11.txt",
+  "output": "film/clips/20-11.mp4"
+ },
+ {
+  "id": "21-01",
+  "scene": "21",
+  "name": "Quầy lễ tân",
+  "secs": 8,
+  "place": "PSANH",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-01.txt",
+  "output": "film/clips/21-01.mp4"
+ },
+ {
+  "id": "21-02",
+  "scene": "21",
+  "name": "Bác về đi",
+  "secs": 6,
+  "place": "PSANH",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-02.txt",
+  "output": "film/clips/21-02.mp4"
+ },
+ {
+  "id": "21-03",
+  "scene": "21",
+  "name": "Gửi nốt",
+  "secs": 8,
+  "place": "PSANH",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-03.txt",
+  "output": "film/clips/21-03.mp4"
+ },
+ {
+  "id": "21-04",
+  "scene": "21",
+  "name": "Nhìn tôi một lần",
+  "secs": 6,
+  "place": "PSANH",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-04.txt",
+  "output": "film/clips/21-04.mp4"
+ },
+ {
+  "id": "21-05",
+  "scene": "21",
+  "name": "Đi qua sảnh",
+  "secs": 5,
+  "place": "PSANH",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c21/21-05.txt",
+  "output": "film/clips/21-05.mp4"
+ },
+ {
+  "id": "21-06",
+  "scene": "21",
+  "name": "Cậu Tín ơi",
+  "secs": 5,
+  "place": "PSANH",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-06.txt",
+  "output": "film/clips/21-06.mp4"
+ },
+ {
+  "id": "21-07",
+  "scene": "21",
+  "name": "Cửa khép",
+  "secs": 5,
+  "place": "PSANH",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c21/21-07.txt",
+  "output": "film/clips/21-07.mp4"
+ },
+ {
+  "id": "21-08",
+  "scene": "21",
+  "name": "Ánh mắt",
+  "secs": 6,
+  "place": "PSANH",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-08.txt",
+  "output": "film/clips/21-08.mp4"
+ },
+ {
+  "id": "21-09",
+  "scene": "21",
+  "name": "Quay đi",
+  "secs": 5,
+  "place": "PSANH",
+  "attach": [
+   "Tín 42 · Vest may đo"
+  ],
+  "prompt": "film/c21/21-09.txt",
+  "output": "film/clips/21-09.mp4"
+ },
+ {
+  "id": "21-10",
+  "scene": "21",
+  "name": "Bậc thềm mưa",
+  "secs": 5,
+  "place": "PTHEM",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-10.txt",
+  "output": "film/clips/21-10.mp4"
+ },
+ {
+  "id": "21-11",
+  "scene": "21",
+  "name": "Khoa đến",
+  "secs": 8,
+  "place": "PTHEM",
+  "attach": [
+   "Khoa 21 · Áo giao hàng cam",
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-11.txt",
+  "output": "film/clips/21-11.mp4"
+ },
+ {
+  "id": "21-12",
+  "scene": "21",
+  "name": "Giao hàng cũng được",
+  "secs": 8,
+  "place": "PTHEM",
+  "attach": [
+   "Khoa 21 · Áo giao hàng cam",
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c21/21-12.txt",
+  "output": "film/clips/21-12.mp4"
+ },
+ {
+  "id": "22-01",
+  "scene": "22",
+  "name": "Kiểm sát viên",
+  "secs": 8,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c22/22-01.txt",
+  "output": "film/clips/22-01.mp4"
+ },
+ {
+  "id": "22-02",
+  "scene": "22",
+  "name": "Đề nghị",
+  "secs": 6,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c22/22-02.txt",
+  "output": "film/clips/22-02.mp4"
+ },
+ {
+  "id": "22-03",
+  "scene": "22",
+  "name": "Luật sư",
+  "secs": 10,
+  "place": "PTOA",
+  "attach": [
+   "Luật sư Quang · Vest đen"
+  ],
+  "prompt": "film/c22/22-03.txt",
+  "output": "film/clips/22-03.mp4"
+ },
+ {
+  "id": "22-04",
+  "scene": "22",
+  "name": "Lắc đầu",
+  "secs": 5,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa",
+   "Luật sư Quang · Vest đen"
+  ],
+  "prompt": "film/c22/22-04.txt",
+  "output": "film/clips/22-04.mp4"
+ },
+ {
+  "id": "22-05",
+  "scene": "22",
+  "name": "Mẹ nhìn lưng con",
+  "secs": 5,
+  "place": "PTOA",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c22/22-05.txt",
+  "output": "film/clips/22-05.mp4"
+ },
+ {
+  "id": "23-01",
+  "scene": "23",
+  "name": "Chuông cửa",
+  "secs": 6,
+  "place": "PBIETTHU",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c23/23-01.txt",
+  "output": "film/clips/23-01.mp4"
+ },
+ {
+  "id": "23-02",
+  "scene": "23",
+  "name": "Lệnh bắt",
+  "secs": 7,
+  "place": "PBIETTHU",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c23/23-02.txt",
+  "output": "film/clips/23-02.mp4"
+ },
+ {
+  "id": "23-03",
+  "scene": "23",
+  "name": "Hai phút",
+  "secs": 6,
+  "place": "PBIETTHU",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ",
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c23/23-03.txt",
+  "output": "film/clips/23-03.mp4"
+ },
+ {
+  "id": "23-04",
+  "scene": "23",
+  "name": "Có đúng không, bố",
+  "secs": 7,
+  "place": "PBIETTHU",
+  "attach": [
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c23/23-04.txt",
+  "output": "film/clips/23-04.mp4"
+ },
+ {
+  "id": "23-05",
+  "scene": "23",
+  "name": "Đúng",
+  "secs": 7,
+  "place": "PBIETTHU",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ"
+  ],
+  "prompt": "film/c23/23-05.txt",
+  "output": "film/clips/23-05.mp4"
+ },
+ {
+  "id": "23-06",
+  "scene": "23",
+  "name": "An chạy lên",
+  "secs": 4,
+  "place": "PBIETTHU",
+  "attach": [
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c23/23-06.txt",
+  "output": "film/clips/23-06.mp4"
+ },
+ {
+  "id": "23-07",
+  "scene": "23",
+  "name": "Em giữ hộ anh",
+  "secs": 7,
+  "place": "PBIETTHU",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ",
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c23/23-07.txt",
+  "output": "film/clips/23-07.mp4"
+ },
+ {
+  "id": "23-08",
+  "scene": "23",
+  "name": "Báo viết gì cũng đúng",
+  "secs": 9,
+  "place": "PBIETTHU",
+  "attach": [
+   "Tín 42 · Sơ mi trắng mở cổ",
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c23/23-08.txt",
+  "output": "film/clips/23-08.mp4"
+ },
+ {
+  "id": "23-09",
+  "scene": "23",
+  "name": "Cửa khép",
+  "secs": 5,
+  "place": "PBIETTHU",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám"
+  ],
+  "prompt": "film/c23/23-09.txt",
+  "output": "film/clips/23-09.mp4"
+ },
+ {
+  "id": "24-01",
+  "scene": "24",
+  "name": "Khách bỏ đi",
+  "secs": 6,
+  "place": "PNGO25",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c24/24-01.txt",
+  "output": "film/clips/24-01.mp4"
+ },
+ {
+  "id": "24-02",
+  "scene": "24",
+  "name": "Bà Hai",
+  "secs": 7,
+  "place": "PNGO25",
+  "attach": [
+   "Bà Hai · Áo len đỏ đô",
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c24/24-02.txt",
+  "output": "film/clips/24-02.mp4"
+ },
+ {
+  "id": "24-03",
+  "scene": "24",
+  "name": "Xôi không có tội",
+  "secs": 8,
+  "place": "PNGO25",
+  "attach": [
+   "Bà Hai · Áo len đỏ đô",
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c24/24-03.txt",
+  "output": "film/clips/24-03.mp4"
+ },
+ {
+  "id": "24-04",
+  "scene": "24",
+  "name": "Người nấu xôi",
+  "secs": 8,
+  "place": "PNGO25",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c24/24-04.txt",
+  "output": "film/clips/24-04.mp4"
+ },
+ {
+  "id": "24-05",
+  "scene": "24",
+  "name": "Phủ thúng",
+  "secs": 6,
+  "place": "PNGO25",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c24/24-05.txt",
+  "output": "film/clips/24-05.mp4"
+ },
+ {
+  "id": "24-06",
+  "scene": "24",
+  "name": "Trang trắng",
+  "secs": 5,
+  "place": "PNGO25",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c24/24-06.txt",
+  "output": "film/clips/24-06.mp4"
+ },
+ {
+  "id": "25-01",
+  "scene": "25",
+  "name": "Kê biên",
+  "secs": 8,
+  "place": "PTRAI",
+  "attach": [
+   "Luật sư Quang · Vest đen",
+   "Tín 46 · Áo trại"
+  ],
+  "prompt": "film/c25/25-01.txt",
+  "output": "film/clips/25-01.mp4"
+ },
+ {
+  "id": "25-02",
+  "scene": "25",
+  "name": "Ông Tuấn",
+  "secs": 5,
+  "place": "PTRAI",
+  "attach": [
+   "Luật sư Quang · Vest đen"
+  ],
+  "prompt": "film/c25/25-02.txt",
+  "output": "film/clips/25-02.mp4"
+ },
+ {
+  "id": "25-03",
+  "scene": "25",
+  "name": "Nó làm đúng",
+  "secs": 5,
+  "place": "PTRAI",
+  "attach": [
+   "Tín 46 · Áo trại"
+  ],
+  "prompt": "film/c25/25-03.txt",
+  "output": "film/clips/25-03.mp4"
+ },
+ {
+  "id": "25-04",
+  "scene": "25",
+  "name": "Truy nã",
+  "secs": 9,
+  "place": "PTRAI",
+  "attach": [
+   "Luật sư Quang · Vest đen"
+  ],
+  "prompt": "film/c25/25-04.txt",
+  "output": "film/clips/25-04.mp4"
+ },
+ {
+  "id": "25-05",
+  "scene": "25",
+  "name": "Tôi ấn nút",
+  "secs": 5,
+  "place": "PTRAI",
+  "attach": [
+   "Tín 46 · Áo trại"
+  ],
+  "prompt": "film/c25/25-05.txt",
+  "output": "film/clips/25-05.mp4"
+ },
+ {
+  "id": "25-06",
+  "scene": "25",
+  "name": "Đừng xin cho tôi",
+  "secs": 8,
+  "place": "PTRAI",
+  "attach": [
+   "Tín 46 · Áo trại",
+   "Luật sư Quang · Vest đen"
+  ],
+  "prompt": "film/c25/25-06.txt",
+  "output": "film/clips/25-06.mp4"
+ },
+ {
+  "id": "25-07",
+  "scene": "25",
+  "name": "Thư",
+  "secs": 6,
+  "place": "PTRAI",
+  "attach": [
+   "Luật sư Quang · Vest đen",
+   "Tín 46 · Áo trại"
+  ],
+  "prompt": "film/c25/25-07.txt",
+  "output": "film/clips/25-07.mp4"
+ },
+ {
+  "id": "25-08",
+  "scene": "25",
+  "name": "An viết thư",
+  "secs": 8,
+  "place": "PGAC26",
+  "attach": [
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c25/25-08.txt",
+  "output": "film/clips/25-08.mp4"
+ },
+ {
+  "id": "25-09",
+  "scene": "25",
+  "name": "Đọc thư",
+  "secs": 6,
+  "place": "PTRAI",
+  "attach": [
+   "Tín 46 · Áo trại"
+  ],
+  "prompt": "film/c25/25-09.txt",
+  "output": "film/clips/25-09.mp4"
+ },
+ {
+  "id": "25-10",
+  "scene": "25",
+  "name": "Bàn phím của bố",
+  "secs": 9,
+  "place": "PGAC26",
+  "attach": [
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c25/25-10.txt",
+  "output": "film/clips/25-10.mp4"
+ },
+ {
+  "id": "25-11",
+  "scene": "25",
+  "name": "Con chờ",
+  "secs": 9,
+  "place": "PGAC26",
+  "attach": [
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c25/25-11.txt",
+  "output": "film/clips/25-11.mp4"
+ },
+ {
+  "id": "25-12",
+  "scene": "25",
+  "name": "Áp thư lên trán",
+  "secs": 6,
+  "place": "PTRAI",
+  "attach": [
+   "Tín 46 · Áo trại"
+  ],
+  "prompt": "film/c25/25-12.txt",
+  "output": "film/clips/25-12.mp4"
+ },
+ {
+  "id": "26-01",
+  "scene": "26",
+  "name": "Ô đen ở cổng",
+  "secs": 6,
+  "place": "PHANHR",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-01.txt",
+  "output": "film/clips/26-01.mp4"
+ },
+ {
+  "id": "26-02",
+  "scene": "26",
+  "name": "Mẹ thằng Tín",
+  "secs": 7,
+  "place": "PHANHR",
+  "attach": [
+   "Cô Hạnh · Áo len be",
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-02.txt",
+  "output": "film/clips/26-02.mp4"
+ },
+ {
+  "id": "26-03",
+  "scene": "26",
+  "name": "Đến trả nợ",
+  "secs": 8,
+  "place": "PHANHR",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-03.txt",
+  "output": "film/clips/26-03.mp4"
+ },
+ {
+  "id": "26-04",
+  "scene": "26",
+  "name": "Gói khăn tay",
+  "secs": 8,
+  "place": "PHANHR",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ",
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c26/26-04.txt",
+  "output": "film/clips/26-04.mp4"
+ },
+ {
+  "id": "26-05",
+  "scene": "26",
+  "name": "Bao nhiêu năm",
+  "secs": 8,
+  "place": "PHANHR",
+  "attach": [
+   "Cô Hạnh · Áo len be",
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-05.txt",
+  "output": "film/clips/26-05.mp4"
+ },
+ {
+  "id": "26-06",
+  "scene": "26",
+  "name": "Không cầm tiền xôi",
+  "secs": 8,
+  "place": "PHANHR",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c26/26-06.txt",
+  "output": "film/clips/26-06.mp4"
+ },
+ {
+  "id": "26-07",
+  "scene": "26",
+  "name": "Nợ của tôi",
+  "secs": 5,
+  "place": "PHANHR",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-07.txt",
+  "output": "film/clips/26-07.mp4"
+ },
+ {
+  "id": "26-08",
+  "scene": "26",
+  "name": "Vào nhà đi",
+  "secs": 6,
+  "place": "PHANHR",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c26/26-08.txt",
+  "output": "film/clips/26-08.mp4"
+ },
+ {
+  "id": "26-09",
+  "scene": "26",
+  "name": "Hai chén trà",
+  "secs": 8,
+  "place": "PHANHR",
+  "attach": [
+   "Cô Hạnh · Áo len be",
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-09.txt",
+  "output": "film/clips/26-09.mp4"
+ },
+ {
+  "id": "26-10",
+  "scene": "26",
+  "name": "Tôi đặt tên nó",
+  "secs": 6,
+  "place": "PHANHR",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-10.txt",
+  "output": "film/clips/26-10.mp4"
+ },
+ {
+  "id": "26-11",
+  "scene": "26",
+  "name": "Khoa về",
+  "secs": 7,
+  "place": "PHANHR",
+  "attach": [
+   "Khoa 21 · Áo giao hàng cam",
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c26/26-11.txt",
+  "output": "film/clips/26-11.mp4"
+ },
+ {
+  "id": "26-12",
+  "scene": "26",
+  "name": "Mắt đỏ lên",
+  "secs": 4,
+  "place": "PHANHR",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-12.txt",
+  "output": "film/clips/26-12.mp4"
+ },
+ {
+  "id": "26-13",
+  "scene": "26",
+  "name": "Ở cổng",
+  "secs": 7,
+  "place": "PHANHR",
+  "attach": [
+   "Cô Hạnh · Áo len be",
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-13.txt",
+  "output": "film/clips/26-13.mp4"
+ },
+ {
+  "id": "26-14",
+  "scene": "26",
+  "name": "Ô đen trong mưa",
+  "secs": 5,
+  "place": "PHANHR",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c26/26-14.txt",
+  "output": "film/clips/26-14.mp4"
+ },
+ {
+  "id": "27-01",
+  "scene": "27",
+  "name": "Được nói lời sau cùng",
+  "secs": 8,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-01.txt",
+  "output": "film/clips/27-01.mp4"
+ },
+ {
+  "id": "27-02",
+  "scene": "27",
+  "name": "Im lặng",
+  "secs": 5,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-02.txt",
+  "output": "film/clips/27-02.mp4"
+ },
+ {
+  "id": "27-03",
+  "scene": "27",
+  "name": "Xin lỗi các bị hại",
+  "secs": 7,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-03.txt",
+  "output": "film/clips/27-03.mp4"
+ },
+ {
+  "id": "27-04",
+  "scene": "27",
+  "name": "Tôi đã quay đi",
+  "secs": 8,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-04.txt",
+  "output": "film/clips/27-04.mp4"
+ },
+ {
+  "id": "27-05",
+  "scene": "27",
+  "name": "Cô Hạnh ngồi thẳng",
+  "secs": 4,
+  "place": "PTOA2",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c27/27-05.txt",
+  "output": "film/clips/27-05.mp4"
+ },
+ {
+  "id": "27-06",
+  "scene": "27",
+  "name": "Cháu Khoa",
+  "secs": 6,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-06.txt",
+  "output": "film/clips/27-06.mp4"
+ },
+ {
+  "id": "27-07",
+  "scene": "27",
+  "name": "Tôi ấn nút",
+  "secs": 8,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-07.txt",
+  "output": "film/clips/27-07.mp4"
+ },
+ {
+  "id": "27-08",
+  "scene": "27",
+  "name": "Cũng ngón tay này",
+  "secs": 9,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-08.txt",
+  "output": "film/clips/27-08.mp4"
+ },
+ {
+  "id": "27-09",
+  "scene": "27",
+  "name": "Tôi ngủ được",
+  "secs": 5,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-09.txt",
+  "output": "film/clips/27-09.mp4"
+ },
+ {
+  "id": "27-10",
+  "scene": "27",
+  "name": "Thu và An",
+  "secs": 4,
+  "place": "PTOA2",
+  "attach": [
+   "Thu 44 · Len cổ lọ xám",
+   "An 20 · Hoodie xám"
+  ],
+  "prompt": "film/c27/27-10.txt",
+  "output": "film/clips/27-10.mp4"
+ },
+ {
+  "id": "27-11",
+  "scene": "27",
+  "name": "Cuốn sổ nợ",
+  "secs": 10,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-11.txt",
+  "output": "film/clips/27-11.mp4"
+ },
+ {
+  "id": "27-12",
+  "scene": "27",
+  "name": "Không xin giảm án",
+  "secs": 9,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-12.txt",
+  "output": "film/clips/27-12.mp4"
+ },
+ {
+  "id": "27-13",
+  "scene": "27",
+  "name": "Trả nợ sớm",
+  "secs": 6,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-13.txt",
+  "output": "film/clips/27-13.mp4"
+ },
+ {
+  "id": "27-14",
+  "scene": "27",
+  "name": "Nhìn mẹ",
+  "secs": 9,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-14.txt",
+  "output": "film/clips/27-14.mp4"
+ },
+ {
+  "id": "27-15",
+  "scene": "27",
+  "name": "Mẹ",
+  "secs": 4,
+  "place": "PTOA2",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c27/27-15.txt",
+  "output": "film/clips/27-15.mp4"
+ },
+ {
+  "id": "27-16",
+  "scene": "27",
+  "name": "Làm mất nó",
+  "secs": 8,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-16.txt",
+  "output": "film/clips/27-16.mp4"
+ },
+ {
+  "id": "27-17",
+  "scene": "27",
+  "name": "Mẹ mở sổ",
+  "secs": 6,
+  "place": "PTOA2",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c27/27-17.txt",
+  "output": "film/clips/27-17.mp4"
+ },
+ {
+  "id": "27-18",
+  "scene": "27",
+  "name": "Gật đầu",
+  "secs": 5,
+  "place": "PTOA2",
+  "attach": [
+   "Cô Hạnh · Áo len be"
+  ],
+  "prompt": "film/c27/27-18.txt",
+  "output": "film/clips/27-18.mp4"
+ },
+ {
+  "id": "27-19",
+  "scene": "27",
+  "name": "Nghị án",
+  "secs": 6,
+  "place": "PTOA2",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c27/27-19.txt",
+  "output": "film/clips/27-19.mp4"
+ },
+ {
+  "id": "28-01",
+  "scene": "28",
+  "name": "Ô lưới",
+  "secs": 6,
+  "place": "PXE",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c28/28-01.txt",
+  "output": "film/clips/28-01.mp4"
+ },
+ {
+  "id": "28-02",
+  "scene": "28",
+  "name": "Đầu ngõ",
+  "secs": 4,
+  "place": "PXE",
+  "attach": [],
+  "prompt": "film/c28/28-02.txt",
+  "output": "film/clips/28-02.mp4"
+ },
+ {
+  "id": "28-03",
+  "scene": "28",
+  "name": "Áp tay lên lưới",
+  "secs": 4,
+  "place": "PXE",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/c28/28-03.txt",
+  "output": "film/clips/28-03.mp4"
+ },
+ {
+  "id": "28-04",
+  "scene": "28",
+  "name": "Mẹ lên gác",
+  "secs": 5,
+  "place": "PGAC26",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c28/28-04.txt",
+  "output": "film/clips/28-04.mp4"
+ },
+ {
+  "id": "28-05",
+  "scene": "28",
+  "name": "Bàn phím trên bàn",
+  "secs": 6,
+  "place": "PGAC26",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c28/28-05.txt",
+  "output": "film/clips/28-05.mp4"
+ },
+ {
+  "id": "28-06",
+  "scene": "28",
+  "name": "Dòng đã gạch",
+  "secs": 8,
+  "place": "PGAC26",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c28/28-06.txt",
+  "output": "film/clips/28-06.mp4"
+ },
+ {
+  "id": "28-07",
+  "scene": "28",
+  "name": "Chưa trả",
+  "secs": 8,
+  "place": "PGAC26",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/c28/28-07.txt",
+  "output": "film/clips/28-07.mp4"
+ },
+ {
+  "id": "28-08",
+  "scene": "28",
+  "name": "Buồng giam",
+  "secs": 7,
+  "place": "PBUONG",
+  "attach": [
+   "Tín 46 · Áo trại"
+  ],
+  "prompt": "film/c28/28-08.txt",
+  "output": "film/clips/28-08.mp4"
+ }
+]

@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,DejaVu Sans,34,&H00FFFFFF,&H0,&H00000000,&H001E1ED2,1,0,0,0,100,100,2,0,3,10,0,8,50,50,360,1
+Style: Hook,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+Style: Sub,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: SubD,DejaVu Sans,46,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: Next,DejaVu Sans,44,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:58.04,Label,,0,0,0,,TỔNG TÀI VÌ GÁI MẤT TRẮNG  •  PHẦN 2
+Dialogue: 0,0:00:00.00,0:00:55.54,Hook,,0,0,0,,Tiểu tam livestream ở phòng sếp\N“Hết tiền thì hết duyên”
+Dialogue: 0,0:00:55.54,0:00:58.04,Next,,0,0,0,,CÒN TIẾP » PHẦN 3\NMẹ chồng bênh tiểu tam
+Dialogue: 0,0:00:00.31,0:00:04.43,Sub,,0,0,0,,Cả nhà ơi, em đang ngồi trong văn phòng tổng tài nè,\Nson này chốt đơn liền đi!
+Dialogue: 0,0:00:04.47,0:00:07.72,Sub,,0,0,0,,Em livestream ngay phòng anh luôn hả?\NNhân viên ngoài kia nhìn vô kìa.
+Dialogue: 0,0:00:09.60,0:00:11.84,Sub,,0,0,0,,Kệ người ta đi anh! Có tổng tài ngồi sau lưng,\Nđơn mới lên được.
+Dialogue: 0,0:00:13.25,0:00:16.70,Sub,,0,0,0,,Cả nhà ơi,\Ntổng tài vừa chốt nguyên kho son của em luôn rồi nè!
+Dialogue: 0,0:00:17.57,0:00:20.87,Sub,,0,0,0,,Lấy hết, năm trăm triệu anh cũng lấy.\NCoi như quà anh tặng em.
+Dialogue: 0,0:00:22.06,0:00:25.54,SubD,,0,0,0,,Điện thoại anh mới sáng.\NAi nhắn cảm ơn anh vì cái túi vậy?
+Dialogue: 0,0:00:26.45,0:00:28.89,Sub,,0,0,0,,Đối tác thôi! Chuyện làm ăn,\Nem đừng có tò mò.
+Dialogue: 0,0:00:30.51,0:00:34.17,Sub,,0,0,0,,Nhưng em muốn căn này đứng tên em,\Ncho em yên tâm. Em sợ lắm anh.
+Dialogue: 0,0:00:35.14,0:00:38.87,Sub,,0,0,0,,Đứng tên em thì có sao đâu.\NCủa anh thì cũng là của em mà, em lo gì.
+Dialogue: 0,0:00:40.55,0:00:42.92,Sub,,0,0,0,,Anh hứa nha. Sau này có chuyện gì,\Nanh cũng không đòi lại đó.
+Dialogue: 0,0:00:44.30,0:00:48.37,Sub,,0,0,0,,Mà nói thiệt đi, em thương anh vì cái gì?\NVì anh đẹp trai hả?
+Dialogue: 0,0:00:48.41,0:00:52.21,Sub,,0,0,0,,Anh còn tiền thì còn duyên.\NAnh hết tiền rồi thì hết duyên đó.
+Dialogue: 0,0:00:52.25,0:00:56.32,Sub,,0,0,0,,Ha, em giỡn hoài! Anh mà hết tiền á?\NCả đời này không có ngày đó đâu!

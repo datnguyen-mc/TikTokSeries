@@ -1,6 +1,6 @@
 # YOUTUBE – NGÃ RẼ (phim ngắn 25 phút)
 
-File đăng: `nga-re_phim_v9.mp4` (25:27, 16:9) · Trailer: `nga-re_trailer_v5.mp4` (1:36)
+File đăng: `phim/full/nga-re_phim_v11.mp4` (25:27, 16:9) · Trailer: `nga-re_trailer_v5.mp4` (1:36)
 
 ---
 
@@ -8,17 +8,17 @@ File đăng: `nga-re_phim_v9.mp4` (25:27, 16:9) · Trailer: `nga-re_trailer_v5.m
 
 ### Tiêu đề (chọn 1)
 
-1. **Chuẩn tìm kiếm:**
-   `NGÃ RẼ | Phim Ngắn Gia Đình Việt Nam (Full 25 Phút) – Khi Con Gái 9 Tuổi Đọc Được Tin Nhắn Của Bố`
-2. **Gây tò mò (khuyên dùng):**
-   `Con Gái 9 Tuổi Mở Điện Thoại Của Bố Và Thấy Tin Nhắn "Em Nhớ Anh" | NGÃ RẼ – Phim Ngắn Full`
-3. **Ngắn, điện ảnh:**
-   `NGÃ RẼ – Một Lời Nói Dối Làm Tổn Thương Bao Nhiêu Người? | Phim Ngắn Việt Nam`
+1. **Khuyên dùng — đi cùng bìa hai người phụ nữ đối mặt:**
+   `Vợ Tìm Đến Phòng Trọ Tiểu Tam, Chỉ Hỏi Một Câu Khiến Cô Sững Người | Ngã Rẽ – Drama Gia Đình`
+2. **Tình huống con gái phát hiện bí mật:**
+   `Con Gái 9 Tuổi Đọc Được Tin Nhắn Tiểu Tam, Bí Mật Của Bố Bị Lộ | Ngã Rẽ – Phim Gia Đình`
+3. **Lời hứa ly hôn của người chồng:**
+   `Chồng Hứa Sắp Ly Hôn Với Tiểu Tam, Người Vợ Tìm Đến Tận Cửa | Ngã Rẽ – Drama Gia Đình`
 
 ### Mô tả (copy nguyên khối)
 
 ```text
-NGÃ RẼ | Phim ngắn gia đình Việt Nam (Full 25 phút)
+Người vợ tìm đến tận phòng trọ tiểu tam. Cô chỉ hỏi: "Anh ấy nói gì với cô về tôi?"
 
 Diệp và Khang cưới nhau mười năm, có bé Sóc 9 tuổi. Cả hai đều bận: bữa cơm nào cũng có một chiếc điện thoại chen vào giữa, kỷ niệm ngày cưới thì chiếc bánh nằm nguyên trong tủ lạnh. Đúng lúc đó, ở công ty, Trâm – cô nhân viên trẻ sống một mình trong phòng trọ – mang cho Khang một ly cà phê kèm mẩu giấy "Cố lên sếp".
 
@@ -63,13 +63,13 @@ Phim có nội dung giáo dục về hôn nhân và gia đình, không có cản
 
 Nếu bạn thấy phim đáng để suy nghĩ, hãy để lại bình luận: theo bạn, ai là người tổn thương nhiều nhất?
 
-#ngare #phimngan #phimvietnam #phimgiadinh #honnhan #ngoaitinh #baihoccuocsong #phimAI
+#NgãRẽ #TiểuTam #DramaGiaĐình #PhimNgắn #PhimGiaĐình #NgoạiTình
 ```
 
 ### Thẻ (tags)
 
 ```text
-ngã rẽ, nga re, phim ngắn, phim ngắn việt nam, phim gia đình, phim hôn nhân, phim ngoại tình, phim tâm lý gia đình, bài học cuộc sống, phim ý nghĩa, phim cảm động, người thứ ba, hôn nhân gia đình, phim AI, phim ngắn AI, phim việt nam 2026
+ngã rẽ, nga re, tiểu tam, tieu tam, drama gia đình, drama gia dinh, vợ gặp tiểu tam, chồng ngoại tình, chính thất, người thứ ba, phim ngắn, phim ngắn việt nam, phim gia đình, phim hôn nhân, phim ngoại tình, phim tâm lý gia đình, hôn nhân gia đình, phim AI, phim ngắn AI, phim việt nam 2026
 ```
 
 ### Thiết lập khi đăng
@@ -78,7 +78,7 @@ ngã rẽ, nga re, phim ngắn, phim ngắn việt nam, phim gia đình, phim h�
 - **Đối tượng:** Không phải nội dung dành cho trẻ em.
 - **Nội dung đã chỉnh sửa/tạo bằng AI:** chọn **Có** (hình ảnh và giọng nói do AI tạo).
 - **Ngôn ngữ video:** Tiếng Việt.
-- **Ảnh thu nhỏ gợi ý:** khung hình bé Sóc cầm điện thoại của bố (khoảng 10:40) hoặc Diệp đứng trước cửa phòng trọ (khoảng 15:40), chữ "CON GÁI ĐỌC ĐƯỢC TIN NHẮN CỦA BỐ".
+- **Ảnh thu nhỏ:** `thumbnail/final/doi-mat-tieu-tam-youtube.jpg` (1280×720). Diệp và Trâm đối mặt trong phòng trọ, chữ "ANH ẤY NÓI GÌ VỀ TÔI?". Bản gốc: `thumbnail/final/doi-mat-tieu-tam-master.png`.
 - **Bình luận ghim:** `Theo bạn, trong câu chuyện này ai là người tổn thương nhiều nhất? 12 phần Shorts của phim có trong danh sách phát "Ngã Rẽ".`
 - **Màn hình kết thúc:** 12 giây cuối (lời kết + bảng tên) gắn trailer và danh sách phát Shorts.
 

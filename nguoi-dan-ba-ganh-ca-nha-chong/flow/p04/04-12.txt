@@ -1,0 +1,22 @@
+A single continuous 3-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] A frame from a premium Vietnamese arthouse family drama, shot on ARRI Alexa 35 with vintage spherical lenses, 24 fps, 16:9 full frame without letterbox bars: real film actors with natural sun-worn skin, pores and micro-expressions, quiet restrained performances like an award-winning Asian festival film; deliberate blocking with foreground elements and layered depth, motivated natural available light only, soft haze in the air, muted earthy palette, gentle halation, fine 35mm film grain, shallow depth of field. A poor Northern Vietnamese village, honest and unglamorous — never CGI, never a TV-soap look, never an advertisement. Colour: cheap saturated pink-and-red LED light, smoky, sickly and seductive.
+
+[PLACE] A cheap roadside drinking shack at the edge of a village at night: red plastic tables and low stools, stacked beer crates, a karaoke screen glowing with only abstract colours, peanut shells on the concrete floor, drifting cigarette smoke; harsh cheap pink-and-red LED strip light. The attached image "Bối cảnh · Quán nhậu" shows this exact set: match its architecture, furniture and props, seen from this shot's camera angle, with the light described here; never show the reference image itself.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly; only face and clothes come from it, never its background.
+- @Tung = Tùng, Hạnh's husband: a 34-year-old Vietnamese village man, handsome in a rough way, a ruddy flushed drinker's face, thick messy black hair, faint stubble, broad shoulders going soft; wears a loud short-sleeved floral shirt worn untucked and half unbuttoned, grey trousers, plastic slippers. Attached image: "Tùng · Sơ mi hoa đi nhậu".
+Each named person appears exactly once. Nobody else is in focus.
+
+[CAMERA] 85mm close-up on @Tung (Hạnh's husband), eyes in sharp focus, background soft; locked off on a tripod, perfectly still.
+
+[ACTION] Tùng grins with his eyes shut.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Hà Nội Northern Vietnamese accent; spoken exactly once, on camera:
+- 0.3s–1.1s, @Tung (man of 34, big baritone, loud and booming when drunk, mumbling when sober; speaking slowly and softly with small natural pauses; drunk, careless): Biết làm gì.
+Only @Tung moves the lips. 
+After the last word nobody speaks until 3.0s. A real actor recorded close on set with natural breaths, never a voice-over; never read these directions aloud.
+
+[SOUND] clinking beer bottles, a muffled karaoke beat with no melody, laughter at the next table. No music.
+
+[AVOID] On-screen text, burned-in subtitles or captions, a TV channel logo or broadcaster bug in any corner of the frame, logos, watermarks, readable writing on paper, money, booklets, screens or signs; any cut or second camera angle; the same person appearing twice, twins, clones or look-alike doubles; extra people in focus; extra or disembodied hands, more than two hands on one person, distorted hands or fused fingers; props that appear, vanish, duplicate or change colour within the shot; cartoon motion lines, vibration marks or graphic effects; face, hair or costume changes; plastic or waxy skin; glossy TV-drama lighting; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; film crew, cameras, light stands or microphones; robotic or text-to-speech sounding voices; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Brand,Lora,44,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,3,0,1,2,0,8,60,60,170,1
+Style: Hook,Roboto,64,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,8,60,60,280,1
+Style: Sub,Roboto,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,8,50,50,1300,1
+Style: End,Roboto,46,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:46.17,Brand,,0,0,0,,LỜI SAU CÙNG
+Dialogue: 0,0:00:00.00,0:01:46.17,Hook,,0,0,0,,{\fad(300,0)}Hệ thống lỗi, thừa 20 triệu tiền khách.\NKhông ai biết. Anh có trả lại không?
+Dialogue: 0,0:01:42.97,0:01:46.17,End,,0,0,0,,{\fad(300,0)}Xem trọn phim trên kênh
+Dialogue: 1,0:00:00.42,0:00:04.02,Sub,,0,0,0,,Sổ nói dối một lần, là cả\Nđời phải nói dối theo.
+Dialogue: 1,0:00:05.32,0:00:06.97,Sub,,0,0,0,,Mẹ anh cũng hay nói kiểu ấy.
+Dialogue: 1,0:00:07.65,0:00:09.36,Sub,,0,0,0,,Chắc mẹ anh làm kế toán giỏi.
+Dialogue: 1,0:00:10.29,0:00:11.39,Sub,,0,0,0,,Mẹ anh bán xôi.
+Dialogue: 1,0:00:12.61,0:00:16.78,Sub,,0,0,0,,Bán xôi mà ghi sổ nợ,\Nthì cũng là kế toán.\NLương em bao nhiêu ạ?
+Dialogue: 1,0:00:17.83,0:00:20.64,Sub,,0,0,0,,…Bao xôi sáng?
+Dialogue: 1,0:00:21.35,0:00:24.06,Sub,,0,0,0,,Tín. Lỗi rồi. Hệ thống trừ\Ntiền khách hai lần.
+Dialogue: 1,0:00:24.10,0:00:26.05,Sub,,0,0,0,,Bao nhiêu người?
+Dialogue: 1,0:00:27.36,0:00:30.50,Sub,,0,0,0,,Ba trăm khách. Thừa ra\Nhai mươi triệu.
+Dialogue: 1,0:00:31.81,0:00:36.32,Sub,,0,0,0,,Cậu Tín ơi! Ba tháng\Ntiền nhà rồi đấy!
+Dialogue: 1,0:00:37.80,0:00:43.09,Sub,,0,0,0,,Hai mươi triệu đấy, Tín. Đủ\Ntrả tiền phòng, còn dư.
+Dialogue: 1,0:00:43.25,0:00:47.97,Sub,,0,0,0,,Mỗi khách mất vài chục\Nnghìn. Không ai để ý đâu.\NCoi như trời cho.
+Dialogue: 1,0:00:49.32,0:00:55.00,Sub,,0,0,0,,Em biết. Không ai để ý. Nhưng\Nem biết. Anh Tín biết.
+Dialogue: 1,0:00:55.96,0:00:59.43,Sub,,0,0,0,,{\i1}Giữ hộ tiền người ta thì một\Nđồng cũng không được đụng vào.{\i0}
+Dialogue: 1,0:01:04.88,0:01:07.06,Sub,,0,0,0,,Mày ấn là cả lũ ra đường đấy.
+Dialogue: 1,0:01:07.35,0:01:08.35,Sub,,0,0,0,,Thì ra đường.
+Dialogue: 1,0:01:14.53,0:01:18.97,Sub,,0,0,0,,Thằng điên.
+Dialogue: 1,0:01:19.54,0:01:20.93,Sub,,0,0,0,,Anh không sợ à?
+Dialogue: 1,0:01:20.97,0:01:23.90,Sub,,0,0,0,,Sợ chứ. Nhưng ấn\Nxong thì ngủ được.
+Dialogue: 1,0:01:34.18,0:01:37.92,Sub,,0,0,0,,Lên gác mà làm. Gác nhà\Nmẹ không ai đuổi.
+Dialogue: 1,0:01:39.81,0:01:45.35,Sub,,0,0,0,,Nghe này: 'Lần đầu có\Ncông ty tự nhận sai với\Ntôi. Tôi tin Giữ Hộ.'

@@ -1,0 +1,19 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese drama spanning twenty-seven years of one man's life: shot on ARRI Alexa 35 with Cooke anamorphic/i lenses, 24 fps, 16:9 full frame without letterbox bars; deliberate blocking with foreground elements and layered depth; motivated practical light; rich true-to-life Vietnamese skin tones, gentle film halation and fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a soap opera, never an advertisement. Classic film coverage: over-the-shoulder reverses, profiles and three-quarter angles, locked-off frames or a slow dolly, small natural movements; never a flat frontal news-interview framing. This is a private cinema master, not a television broadcast: a clean picture with nothing overlaid on it, all four corners of the frame completely empty of any logo, channel bug, watermark, clock or text.
+
+[PLACE] A luxurious private office in dark wood: a heavy desk, ceramic vases, abstract oil paintings, warm amber lamps, thick curtains. No books with readable spines, no certificates, no readable text.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly.
+- @Tin42 = Tín, the protagonist at 42, the famous chairman of Tín Group (a Vietnamese man with a long angular face, high cheekbones, thick straight black eyebrows, bright quick single-lidded dark eyes, a straight nose and thin lips that he presses together when he thinks, thick black hair; 42 years old, a fleshier face with a slightly heavy jaw, glossy black hair swept back with gel, a slow self-assured half-smile, faint shadows under the eyes); wears a tailored dark navy suit, a crisp white shirt, no tie, polished black shoes, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery. Attached image: "Tín 42 · Vest may đo".
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 85mm close-up of the hand of @Tin42 above the contract, his face soft above.
+
+[ACTION] The smile fades from @Tin42's face; he picks up a black fountain pen and signs the out-of-focus page in one stroke. Nobody speaks.
+
+[DIALOGUE] None. Nobody speaks in this shot.
+
+[SOUND] a hushed private office: a clock ticking, thick carpet. No music.
+
+[AVOID] Flat frontal TV-interview framing with the camera staring straight at a face; on-screen text, burned-in subtitles or captions, a lower-third title showing a character's name or age, @-handles written on screen, a TV channel logo or broadcaster bug in any corner of the frame, logos, watermarks, brand names, readable writing on paper, documents, notebooks, signs, labels, phones, laptops or screens; letters or symbols on keyboard keys; a national emblem, a flag, a star emblem, police or military insignia, badges, epaulettes or uniforms with rank; rings on any finger, wristwatches, glasses; any cut or second camera angle; the same person appearing twice, twins, clones or look-alike doubles (a person seen in a mirror counts as their only appearance); children or teenagers in the background; extra people in focus; slapping, hitting, pushing, grabbing, handcuffs or any violence; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator or voice-over (only an off-screen voice listed in [DIALOGUE] may be heard); background music or singing with words; gliding or sliding movement, floating feet; letterbox bars; morphing faces or hands; Southern or Central Vietnamese accents.

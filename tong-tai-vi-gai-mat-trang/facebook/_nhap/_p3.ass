@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H0,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2.5,1,2,80,80,64,1
+Style: Tag,DejaVu Sans,22,&H0087C9E8,&H0,&H00000000,&H80000000,1,0,0,0,100,100,1,0,1,2,0,7,56,56,70,1
+Style: Next,DejaVu Sans,30,&H0087C9E8,&H0,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2.5,1,9,56,56,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:06.50,Tag,,0,0,0,,{\fad(400,400)}TỔNG TÀI VÌ GÁI MẤT TRẮNG  ·  PHẦN 3/3\N{\fs20\c&HFFFFFF&}Gánh cơm của vợ cũ và cái kết cho tiểu tam
+Dialogue: 0,0:00:06.40,0:00:09.69,Sub,,0,0,0,,Cơm tấm sườn bì chả đây cô chú ơi!\NSườn nướng than mới ra lò nè!
+Dialogue: 0,0:00:10.84,0:00:14.91,Sub,,0,0,0,,Ngày đầu tiên mà, từ từ con.\NMá rửa chén cho, con lo nướng đi.
+Dialogue: 0,0:00:16.83,0:00:18.79,Sub,,0,0,0,,Được tám dĩa rồi má. Con mừng muốn khóc.
+Dialogue: 0,0:00:20.04,0:00:22.62,Sub,,0,0,0,,Hồi đó con nấu ngon vậy\Nmà má không khen câu nào.
+Dialogue: 0,0:00:24.93,0:00:28.84,Sub,,0,0,0,,Chị Diệp, cho tôi một dĩa sườn bì chả.\NTôi làm sổ sách cho chị, không lấy tiền.
+Dialogue: 0,0:00:29.40,0:00:33.01,Sub,,0,0,0,,Cái xưởng gỗ hồi đó cũng nhỏ xíu vậy đó chị.
+Dialogue: 0,0:00:34.60,0:00:38.93,Sub,,0,0,0,,Cơm tấm mẹ em nấu nè, ngon lắm luôn!\NAi đói thì ghé hẻm này ăn nha!
+Dialogue: 0,0:00:39.59,0:00:42.71,Sub,,0,0,0,,Linh, con rao chi lớn vậy?\NMẹ đầu tóc lem luốc, ngại lắm.
+Dialogue: 0,0:00:44.39,0:00:49.35,Sub,,0,0,0,,Vì nhà mất rồi, nhưng mà cái nồi cơm vẫn còn,\Nthì mình phải nấu tiếp thôi.
+Dialogue: 0,0:00:50.67,0:00:53.44,Sub,,0,0,0,,Mẹ ơi, có người khóc kìa.\NHọ nói họ cũng giống mẹ.
+Dialogue: 0,0:01:00.84,0:01:04.17,Sub,,0,0,0,,Chị Diệp ơi, hết sườn rồi!\NMới mười giờ sáng mà khách xếp hàng tới cuối hẻm!
+Dialogue: 0,0:01:04.20,0:01:08.61,Sub,,0,0,0,,Chị cười rồi kìa. Nửa năm nay,\Nlần đầu tôi thấy chị cười đó.
+Dialogue: 0,0:01:15.07,0:01:18.51,Sub,,0,0,0,,Cô là Tuyết phải không?\NTôi là vợ của ông Lực. Tôi vô được chứ?
+Dialogue: 0,0:01:18.54,0:01:21.92,Sub,,0,0,0,,Chị tự tiện vô nhà người ta vậy hả?\NAi cho chị lên tới đây?
+Dialogue: 0,0:01:24.63,0:01:29.47,Sub,,0,0,0,,Chiếc xe dưới hầm, cái túi trên bàn, cái nhẫn trên tay cô,\Nchồng tôi mua bằng tiền công ty tôi.
+Dialogue: 0,0:01:30.62,0:01:32.98,Sub,,0,0,0,,Nhưng căn hộ này đứng tên em!\NChị không lấy được đâu chị!
+Dialogue: 0,0:01:34.61,0:01:36.53,Sub,,0,0,0,,Đứng tên cô, nhưng tiền là của người khác.
+Dialogue: 0,0:01:38.16,0:01:41.37,Sub,,0,0,0,,Ông Khang đang kiện đòi lại.\NThẩm mỹ viện của cô cũng đang bị tố cáo.
+Dialogue: 0,0:01:44.59,0:01:47.57,Sub,,0,0,0,,Anh Lực ơi! Vợ anh\Ntới lấy hết đồ của em rồi!
+Dialogue: 0,0:01:47.60,0:01:51.66,Sub,,0,0,0,,Anh nói sao?\NAnh hết tiền rồi thì hết duyên hả anh?
+Dialogue: 0,0:01:59.30,0:02:02.07,Sub,,0,0,0,,Đơn mới, quán cơm tấm cô Diệp,\Nhai mươi phần.
+Dialogue: 0,0:02:02.10,0:02:06.64,Sub,,0,0,0,,Cô Diệp, chắc trùng tên thôi.\NMà nếu là cổ thật thì sao đây trời?
+Dialogue: 0,0:02:09.43,0:02:13.55,Sub,,0,0,0,,Ba ơi! Ba ơi! Ba đi giao đồ ăn hả ba?\NBa mặc áo đẹp ghê!
+Dialogue: 0,0:02:13.58,0:02:16.90,Sub,,0,0,0,,Bống, quán này là quán của mẹ con hả?\NQuán đẹp quá con.
+Dialogue: 0,0:02:20.03,0:02:23.47,Sub,,0,0,0,,Hồi xưa ngày nào ba cũng có cơm mẹ nấu,\Nmà không biết quý.
+Dialogue: 0,0:02:23.50,0:02:26.37,Sub,,0,0,0,,Vậy bữa nay ba ở lại ăn đi ba!
+Dialogue: 0,0:02:27.89,0:02:31.60,Sub,,0,0,0,,Linh, ba xin lỗi con.\NCon còn giận ba nhiều lắm không con?
+Dialogue: 0,0:02:31.63,0:02:36.10,Sub,,0,0,0,,Con không giận nữa.\NCon chỉ không biết phải thương ba kiểu nào thôi.
+Dialogue: 0,0:02:37.63,0:02:40.26,Sub,,0,0,0,,Diệp, anh sai rồi.\NAnh xin về, được không em?
+Dialogue: 0,0:02:41.47,0:02:44.43,Sub,,0,0,0,,Anh về đâu? Biệt thự đâu còn.\NPhòng trọ em cũng không có chỗ cho anh.
+Dialogue: 0,0:02:47.91,0:02:51.79,Sub,,0,0,0,,Nhà mình mất không phải vì hết tiền.\NMất từ hôm anh không về ăn cơm.
+Dialogue: 0,0:02:52.57,0:02:56.02,Sub,,0,0,0,,Cơm nguội thì hâm lại được.\NNhưng người ngồi đợi thì nguội luôn rồi anh.
+Dialogue: 0,0:02:57.69,0:03:01.61,Sub,,0,0,0,,Thôi, anh ăn dĩa cơm này đi rồi đi giao tiếp.\NChủ nhật sinh nhật Bống.
+Dialogue: 0,0:03:01.64,0:03:05.57,Sub,,0,0,0,,Con thì lúc nào cũng có ba.\NChỉ có em là không còn chồng thôi.
+Dialogue: 0,0:03:15.85,0:03:18.71,Sub,,0,0,0,,Có bình luận nè: sao chị\Nkhông live ở văn phòng tổng tài nữa?
+Dialogue: 0,0:03:20.01,0:03:22.97,Sub,,0,0,0,,Bạn nói bạn là con gái anh Khang.\NBa bạn giờ đi giao cơm.
+Dialogue: 0,0:03:25.43,0:03:28.57,Sub,,0,0,0,,Còn mình thì sao? Ba người coi,\Nrồi hai người thoát ra luôn rồi!
+Dialogue: 0,0:03:28.60,0:03:34.01,Sub,,0,0,0,,Mình có penthouse, có xe, có túi.\NGiờ mình có một cái vali với cây son xả kho.
+Dialogue: 0,0:03:35.76,0:03:40.50,Sub,,0,0,0,,Mẹ mình từng nói,\Ncái gì giật được của người ta thì cũng có người giật lại.
+Dialogue: 0,0:03:40.53,0:03:42.93,Sub,,0,0,0,,Bây giờ mình mới biết mẹ nói đúng.
+Dialogue: 0,0:03:49.71,0:03:51.47,Sub,,0,0,0,,Khang, vô ăn chén cơm rồi về.
+Dialogue: 0,0:03:51.50,0:03:55.25,Sub,,0,0,0,,Nhà này nhỏ xíu,\Nnhưng không có ai đuổi con đâu.
+Dialogue: 0,0:03:57.41,0:04:01.01,Sub,,0,0,0,,Ba vô đi! Ba ngồi kế con nè!\NHôm nay con bảy tuổi rồi đó ba!
+Dialogue: 0,0:04:01.88,0:04:05.67,Sub,,0,0,0,,Bảy tuổi rồi hả? Ba có quà nè,\Nba tự tay làm cái xe gỗ cho con đó.
+Dialogue: 0,0:04:07.53,0:04:10.79,Sub,,0,0,0,,Diệp, anh trả lại em cái khăn này.\NEm nhớ nó không?
+Dialogue: 0,0:04:11.74,0:04:15.88,Sub,,0,0,0,,Anh lượm lại hôm niêm phong. Món rẻ nhất,\Nmà người nhận lại là người quý nhất đó em.
+Dialogue: 0,0:04:17.76,0:04:20.27,Sub,,0,0,0,,Mẹ ơi, sao nhà mình bây giờ nhỏ vậy mẹ?
+Dialogue: 0,0:04:20.30,0:04:24.10,Sub,,0,0,0,,Nhà nhỏ mà đủ người ăn cơm.\NVậy là nhà rồi con.
+Dialogue: 0,0:04:25.94,0:04:29.25,Sub,,0,0,0,,Ừ, ba ăn cơm với con. Ăn hết bữa luôn,\Nba cất điện thoại rồi nè.
+Dialogue: 0,0:04:30.72,0:04:34.25,Sub,,0,0,0,,Vậy con thổi nến nha! Con ước,\Ncon ước nhà mình ăn cơm chung hoài!
+Dialogue: 0,0:04:40.60,0:04:44.00,Sub,,0,0,0,,Mẹ ơi, bữa nay quán bán được ba trăm dĩa luôn đó!\NKỷ lục luôn mẹ ơi!
+Dialogue: 0,0:04:44.85,0:04:48.04,Sub,,0,0,0,,Đông mấy cũng vậy con. Cơm phải ngon trước,\Nrồi khách mới quay lại.

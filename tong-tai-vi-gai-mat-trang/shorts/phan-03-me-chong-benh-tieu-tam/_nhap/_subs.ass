@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,DejaVu Sans,34,&H00FFFFFF,&H0,&H00000000,&H001E1ED2,1,0,0,0,100,100,2,0,3,10,0,8,50,50,360,1
+Style: Hook,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+Style: Sub,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: SubD,DejaVu Sans,46,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: Next,DejaVu Sans,44,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:51.67,Label,,0,0,0,,TỔNG TÀI VÌ GÁI MẤT TRẮNG  •  PHẦN 3
+Dialogue: 0,0:00:00.00,0:00:49.17,Hook,,0,0,0,,Mẹ chồng bênh tiểu tam\NChồng đặt đơn ly hôn lên bàn ăn
+Dialogue: 0,0:00:49.17,0:00:51.67,Next,,0,0,0,,CÒN TIẾP » PHẦN 4\NĐuổi kế toán trung thành
+Dialogue: 0,0:00:00.27,0:00:04.11,Sub,,0,0,0,,Tại cô giữ chồng không nổi!\NSuốt ngày ở nhà nấu cơm, đầu tóc vậy đó!
+Dialogue: 0,0:00:04.86,0:00:07.68,SubD,,0,0,0,,Con ở nhà là vì hồi đó má\Nbiểu con nghỉ việc nuôi cháu mà má.
+Dialogue: 0,0:00:10.20,0:00:13.45,Sub,,0,0,0,,Biểu nghỉ thì nghỉ, chứ ai biểu cô để chồng chán?\NĐàn bà phải biết giữ.
+Dialogue: 0,0:00:14.99,0:00:19.56,Sub,,0,0,0,,Dạ con chào bác. Con làm bên công ty anh Khang,\Ncon biếu bác hộp sâm Hàn nè.
+Dialogue: 0,0:00:19.60,0:00:23.70,Sub,,0,0,0,,Trời đất, con nhỏ này lễ phép quá ta.\NNgồi đi con, ngồi đi.
+Dialogue: 0,0:00:23.74,0:00:27.32,Sub,,0,0,0,,Dạ bác còn trẻ quá,\Ncon tưởng bác là chị của anh Khang chứ!
+Dialogue: 0,0:00:28.56,0:00:32.13,Sub,,0,0,0,,Nhà này để anh lo. Em dọn ra ngoài,\Ntháng nào anh cũng gửi tiền cho.
+Dialogue: 0,0:00:33.05,0:00:36.02,SubD,,0,0,0,,Nhà này em với anh đóng từng\Ncái ghế từ cái xưởng gỗ mà anh.
+Dialogue: 0,0:00:37.98,0:00:41.15,Sub,,0,0,0,,Chuyện cũ rồi. Bây giờ công ty là của anh,\Nnhà cũng là của anh.
+Dialogue: 0,0:00:43.19,0:00:45.89,SubD,,0,0,0,,Mười lăm năm,\Nanh đổi lấy một cô gái livestream hả anh?
+Dialogue: 0,0:00:47.16,0:00:49.95,Sub,,0,0,0,,Anh ký rồi. Em ký đi,\Nđừng làm khó nhau nữa.

@@ -1,0 +1,4027 @@
+[
+ {
+  "id": "01-01",
+  "dur": 4,
+  "set": "Bối cảnh · Bếp rơm",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Bếp rơm"
+  ],
+  "line": "",
+  "n": 2835
+ },
+ {
+  "id": "01-02",
+  "dur": 4,
+  "set": "Bối cảnh · Bếp rơm",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bếp rơm",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3435
+ },
+ {
+  "id": "01-03",
+  "dur": 5,
+  "set": "Bối cảnh · Bếp rơm",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bếp rơm",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Hạnh: Để phần anh ấy. Về còn có cái ăn.",
+  "n": 3865
+ },
+ {
+  "id": "01-04",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3362
+ },
+ {
+  "id": "01-05",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3336
+ },
+ {
+  "id": "01-06",
+  "dur": 5,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Cô Thắm: Đêm qua chồng mày lại ngủ ở quán con Loan à?",
+  "n": 4065
+ },
+ {
+  "id": "01-07",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Hạnh: Anh ấy đi làm đêm chị ạ.",
+  "n": 3776
+ },
+ {
+  "id": "01-08",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng"
+  ],
+  "line": "Cô Thắm: Làm đêm… làm cái chai thì có.",
+  "n": 3474
+ },
+ {
+  "id": "01-09",
+  "dur": 3,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3313
+ },
+ {
+  "id": "01-10",
+  "dur": 3,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3329
+ },
+ {
+  "id": "01-11",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3275
+ },
+ {
+  "id": "01-12",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3241
+ },
+ {
+  "id": "01-13",
+  "dur": 4,
+  "set": "Bối cảnh · Bếp rơm",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bếp rơm",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3300
+ },
+ {
+  "id": "01-14",
+  "dur": 3,
+  "set": "Bối cảnh · Bếp rơm",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bếp rơm",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3318
+ },
+ {
+  "id": "01-15",
+  "dur": 3,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Sân giếng"
+  ],
+  "line": "",
+  "n": 2701
+ },
+ {
+  "id": "02-01",
+  "dur": 5,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Bà ba nâu đi chợ",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Hạnh: Anh ơi, dậy vào nhà. Sương ướt hết rồi.",
+  "n": 4188
+ },
+ {
+  "id": "02-02",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Đàn bà biết gì.",
+  "n": 3639
+ },
+ {
+  "id": "02-03",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3331
+ },
+ {
+  "id": "02-04",
+  "dur": 5,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà",
+   "Cu Bách · Ba lỗ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Bé Na · Áo hoa ở nhà",
+   "Cu Bách · Ba lỗ"
+  ],
+  "line": "Bé Na: Bố lại say rồi.",
+  "n": 3771
+ },
+ {
+  "id": "02-05",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu"
+  ],
+  "line": "",
+  "n": 2672
+ },
+ {
+  "id": "02-06",
+  "dur": 5,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Hai Rong: Vợ mày như cái máy, tội gì không chơi!",
+  "n": 3970
+ },
+ {
+  "id": "02-07",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Tùng: Máy nhà tao chạy bằng cơm, không tốn xăng!",
+  "n": 4028
+ },
+ {
+  "id": "02-08",
+  "dur": 5,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "Loan: Uống thế, mai lại nằm sân à anh?",
+  "n": 3572
+ },
+ {
+  "id": "02-09",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Nằm sân mát, con Hạnh nó lại khiêng vào!",
+  "n": 3614
+ },
+ {
+  "id": "02-10",
+  "dur": 5,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Loan: Anh hứa tháng này đưa em đủ đấy nhé.",
+  "n": 4054
+ },
+ {
+  "id": "02-11",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Vợ anh có tiền.",
+  "n": 3582
+ },
+ {
+  "id": "02-12",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3184
+ },
+ {
+  "id": "02-13",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3144
+ },
+ {
+  "id": "03-01",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3153
+ },
+ {
+  "id": "03-02",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Hạnh: Mẹ ơi, mẹ lại tức ngực à?",
+  "n": 4082
+ },
+ {
+  "id": "03-03",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Chết thế nào được. Cơm thì nguội, nhà thì bừa.",
+  "n": 3577
+ },
+ {
+  "id": "03-04",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3252
+ },
+ {
+  "id": "03-05",
+  "dur": 5,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hai Rong · Ba lỗ khăn vai",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Hai Rong: Bao giờ mày mời anh em cái mâm to đây?",
+  "n": 3933
+ },
+ {
+  "id": "03-06",
+  "dur": 4,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Sắp rồi. Tao sắp có vốn.",
+  "n": 3517
+ },
+ {
+  "id": "03-07",
+  "dur": 4,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Vốn của vợ mày chứ gì!",
+  "n": 3482
+ },
+ {
+  "id": "03-08",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3286
+ },
+ {
+  "id": "03-09",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3249
+ },
+ {
+  "id": "03-10",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Đủ tám mươi triệu rồi.",
+  "n": 3743
+ },
+ {
+  "id": "03-11",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Sang năm con đưa mẹ đi mổ tim.",
+  "n": 3692
+ },
+ {
+  "id": "03-12",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3216
+ },
+ {
+  "id": "03-13",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3179
+ },
+ {
+  "id": "03-14",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3163
+ },
+ {
+  "id": "04-01",
+  "dur": 3,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3223
+ },
+ {
+  "id": "04-02",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3220
+ },
+ {
+  "id": "04-03",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3174
+ },
+ {
+  "id": "04-04",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "line": "Bé Na: Mẹ ơi, sao mẹ chưa ngủ?",
+  "n": 3401
+ },
+ {
+  "id": "04-05",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Mẹ đan nốt cái rổ này. Con ngủ đi.",
+  "n": 3652
+ },
+ {
+  "id": "04-06",
+  "dur": 5,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà",
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Bé Na · Áo hoa ở nhà",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Bé Na: Mẹ ơi… bố có thương mẹ không?",
+  "n": 3945
+ },
+ {
+  "id": "04-07",
+  "dur": 3,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3131
+ },
+ {
+  "id": "04-08",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Có chứ. Bố bận thôi.",
+  "n": 3659
+ },
+ {
+  "id": "04-09",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Đêm nay anh say… vì ai…",
+  "n": 3609
+ },
+ {
+  "id": "04-10",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3178
+ },
+ {
+  "id": "04-11",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Loan: Anh hát hay thế, vợ anh có biết không?",
+  "n": 4007
+ },
+ {
+  "id": "04-12",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Biết làm gì.",
+  "n": 3570
+ },
+ {
+  "id": "04-13",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3106
+ },
+ {
+  "id": "04-14",
+  "dur": 5,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà",
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Bé Na · Áo hoa ở nhà",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Bé Na: Sao cô Loan… đeo nhẫn của mẹ…",
+  "n": 3979
+ },
+ {
+  "id": "04-15",
+  "dur": 3,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3188
+ },
+ {
+  "id": "05-01",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3289
+ },
+ {
+  "id": "05-02",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ",
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hạnh · Bà ba nâu đi chợ",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "Hạnh: Chị Loan, em trả nợ hộ anh Tùng.",
+  "n": 4145
+ },
+ {
+  "id": "05-03",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "Loan: Ôi, khổ thân em. Có bao nhiêu đâu.",
+  "n": 3598
+ },
+ {
+  "id": "05-04",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ",
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hạnh · Bà ba nâu đi chợ",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3629
+ },
+ {
+  "id": "05-05",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3231
+ },
+ {
+  "id": "05-06",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Hạnh: Cái nhẫn… chị mua ở đâu?",
+  "n": 3707
+ },
+ {
+  "id": "05-07",
+  "dur": 5,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "Loan: Anh Tùng bảo mua ngoài chợ. Đẹp không em?",
+  "n": 3596
+ },
+ {
+  "id": "05-08",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Hạnh: Đẹp.",
+  "n": 3695
+ },
+ {
+  "id": "05-09",
+  "dur": 5,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3197
+ },
+ {
+  "id": "05-10",
+  "dur": 5,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3194
+ },
+ {
+  "id": "05-11",
+  "dur": 5,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3228
+ },
+ {
+  "id": "05-12",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3281
+ },
+ {
+  "id": "05-13",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3270
+ },
+ {
+  "id": "05-14",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3211
+ },
+ {
+  "id": "05-15",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3278
+ },
+ {
+  "id": "06-01",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "Hạnh: Anh có lấy tiền trong hộp không?",
+  "n": 4108
+ },
+ {
+  "id": "06-02",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "Tùng: Tiền nào? Chắc trộm vào.",
+  "n": 3527
+ },
+ {
+  "id": "06-03",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Trộm biết chỗ dưới bàn thờ à anh?",
+  "n": 3672
+ },
+ {
+  "id": "06-04",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Giữ tiền không nên hồn, còn đổ cho chồng!",
+  "n": 3542
+ },
+ {
+  "id": "06-05",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3219
+ },
+ {
+  "id": "06-06",
+  "dur": 4,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 3092
+ },
+ {
+  "id": "06-07",
+  "dur": 4,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "Bé Na: Mai mẹ đóng tiền học cho con mà…",
+  "n": 3408
+ },
+ {
+  "id": "06-08",
+  "dur": 3,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 2981
+ },
+ {
+  "id": "06-09",
+  "dur": 5,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hạnh · Áo dài tím cũ",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hạnh · Áo dài tím cũ",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "",
+  "n": 3576
+ },
+ {
+  "id": "06-10",
+  "dur": 4,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Ơ, con Hạnh! Đi ăn cỗ về đấy à?",
+  "n": 3477
+ },
+ {
+  "id": "06-11",
+  "dur": 3,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hạnh · Áo dài tím cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hạnh · Áo dài tím cũ"
+  ],
+  "line": "Hạnh: Vâng, anh Hai.",
+  "n": 3591
+ },
+ {
+  "id": "06-12",
+  "dur": 5,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Tội thân mày… tiền ấy thằng Tùng nướng vào lô đề với quán con Loan hết rồi.",
+  "n": 3561
+ },
+ {
+  "id": "06-13",
+  "dur": 4,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Chết… tao nói gì thế này.",
+  "n": 3518
+ },
+ {
+  "id": "06-14",
+  "dur": 3,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hạnh · Áo dài tím cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hạnh · Áo dài tím cũ"
+  ],
+  "line": "",
+  "n": 3145
+ },
+ {
+  "id": "07-01",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo xám làm bếp",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo xám làm bếp",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "",
+  "n": 3575
+ },
+ {
+  "id": "07-02",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Anh Hai nói hết rồi.",
+  "n": 3661
+ },
+ {
+  "id": "07-03",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "Tùng: Nói gì? Thằng ấy say thì nói nhảm.",
+  "n": 3536
+ },
+ {
+  "id": "07-04",
+  "dur": 5,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Tiền mổ tim của mẹ đấy anh ạ.",
+  "n": 3735
+ },
+ {
+  "id": "07-05",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Ba lỗ ở nhà",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Ba lỗ ở nhà",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Tùng: Thì tôi trả. Lắm điều.",
+  "n": 4022
+ },
+ {
+  "id": "07-06",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "Tùng: Đợi tôi trúng một quả, trả cả gốc lẫn lãi.",
+  "n": 3550
+ },
+ {
+  "id": "07-07",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Anh trả bằng gì? Bằng chai rượu à?",
+  "n": 3699
+ },
+ {
+  "id": "07-08",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "Tùng: Đàn bà lắm mồm.",
+  "n": 3517
+ },
+ {
+  "id": "07-09",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3249
+ },
+ {
+  "id": "07-10",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3277
+ },
+ {
+  "id": "07-11",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3128
+ },
+ {
+  "id": "07-12",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3130
+ },
+ {
+  "id": "07-13",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Thằng Tùng… con ơi…",
+  "n": 3538
+ },
+ {
+  "id": "07-14",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3095
+ },
+ {
+  "id": "08-01",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3590
+ },
+ {
+  "id": "08-02",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3547
+ },
+ {
+  "id": "08-03",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Mẹ có lỗi với con.",
+  "n": 3549
+ },
+ {
+  "id": "08-04",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Mẹ đừng nói thế.",
+  "n": 3651
+ },
+ {
+  "id": "08-05",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Mười năm, mẹ chỉ biết bênh nó.",
+  "n": 3522
+ },
+ {
+  "id": "08-06",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Mẹ ăn thêm thìa nữa nhé.",
+  "n": 3701
+ },
+ {
+  "id": "08-07",
+  "dur": 5,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Nhà tao á? Vợ tao lo hết, tao chỉ việc sướng!",
+  "n": 3548
+ },
+ {
+  "id": "08-08",
+  "dur": 4,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Ừ… sướng.",
+  "n": 3507
+ },
+ {
+  "id": "08-09",
+  "dur": 4,
+  "set": "Bối cảnh · Chiếu trên đê",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chiếu trên đê",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "",
+  "n": 3104
+ },
+ {
+  "id": "08-10",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3179
+ },
+ {
+  "id": "08-11",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Bà Thìn: Của mẹ dành dụm. Con cầm lấy.",
+  "n": 4030
+ },
+ {
+  "id": "08-12",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Mẹ cất đi. Con còn lo được.",
+  "n": 3701
+ },
+ {
+  "id": "08-13",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Thế thì đừng để nó biết mẹ có cái này.",
+  "n": 3548
+ },
+ {
+  "id": "08-14",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3232
+ },
+ {
+  "id": "09-01",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Hạnh ơi… mẹ khó thở…",
+  "n": 3528
+ },
+ {
+  "id": "09-02",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3224
+ },
+ {
+  "id": "09-03",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3214
+ },
+ {
+  "id": "09-04",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Anh nghe máy đi… anh ơi…",
+  "n": 3688
+ },
+ {
+  "id": "09-05",
+  "dur": 5,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3535
+ },
+ {
+  "id": "09-06",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu",
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Bà Thìn · Áo cánh nâu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Bà Thìn: Bỏ mẹ xuống… con mệt rồi…",
+  "n": 3919
+ },
+ {
+  "id": "09-07",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Mẹ bám chặt vào con.",
+  "n": 3651
+ },
+ {
+  "id": "09-08",
+  "dur": 4,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã",
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3681
+ },
+ {
+  "id": "09-09",
+  "dur": 5,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã"
+  ],
+  "line": "Bác sĩ trạm xá: Tim yếu lắm rồi. Phải lên huyện mổ gấp.",
+  "n": 3286
+ },
+ {
+  "id": "09-10",
+  "dur": 4,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Mổ hết bao nhiêu hả bác?",
+  "n": 3560
+ },
+ {
+  "id": "09-11",
+  "dur": 4,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã"
+  ],
+  "line": "Bác sĩ trạm xá: Ít nhất cũng một trăm triệu.",
+  "n": 3291
+ },
+ {
+  "id": "09-12",
+  "dur": 4,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3139
+ },
+ {
+  "id": "09-13",
+  "dur": 4,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3156
+ },
+ {
+  "id": "09-14",
+  "dur": 3,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3120
+ },
+ {
+  "id": "10-01",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3174
+ },
+ {
+  "id": "10-02",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3238
+ },
+ {
+  "id": "10-03",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Đêm nay… vì ai…",
+  "n": 3552
+ },
+ {
+  "id": "10-04",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Đứa nào gọi mãi thế?",
+  "n": 3552
+ },
+ {
+  "id": "10-05",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "Loan: Nhầm số ấy mà.",
+  "n": 3533
+ },
+ {
+  "id": "10-06",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Nhầm gì mà nhầm cả chục cuộc.",
+  "n": 3554
+ },
+ {
+  "id": "10-07",
+  "dur": 5,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Loan: Anh ký vào đây, em cho vay tiếp.",
+  "n": 4021
+ },
+ {
+  "id": "10-08",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3136
+ },
+ {
+  "id": "10-09",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Sổ đỏ nhà mẹ anh…",
+  "n": 3570
+ },
+ {
+  "id": "10-10",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "Loan: Thì cầm tạm. Anh có định mất nhà đâu.",
+  "n": 3561
+ },
+ {
+  "id": "10-11",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Thằng này, mày điên à?",
+  "n": 3536
+ },
+ {
+  "id": "10-12",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3106
+ },
+ {
+  "id": "10-13",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "Loan: Anh yên tâm, em giữ cẩn thận.",
+  "n": 3608
+ },
+ {
+  "id": "10-14",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3113
+ },
+ {
+  "id": "10-15",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3156
+ },
+ {
+  "id": "11-01",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3256
+ },
+ {
+  "id": "11-02",
+  "dur": 3,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3225
+ },
+ {
+  "id": "11-03",
+  "dur": 5,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Hạnh: Chị Thắm, chị biết ai mua vàng không? Bông tai mẹ đẻ em cho.",
+  "n": 4053
+ },
+ {
+  "id": "11-04",
+  "dur": 3,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng"
+  ],
+  "line": "Cô Thắm: Mày bán cả cái này à?",
+  "n": 3463
+ },
+ {
+  "id": "11-05",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Hạnh: Mẹ chồng em phải mổ chị ạ.",
+  "n": 3692
+ },
+ {
+  "id": "11-06",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3513
+ },
+ {
+  "id": "11-07",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng"
+  ],
+  "line": "Cô Thắm: Cầm lấy. Không phải trả.",
+  "n": 3456
+ },
+ {
+  "id": "11-08",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng"
+  ],
+  "line": "Cô Thắm: Đàn bà mình khổ thì đỡ nhau.",
+  "n": 3452
+ },
+ {
+  "id": "11-09",
+  "dur": 4,
+  "set": "Bối cảnh · Chợ 4 giờ sáng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Chợ 4 giờ sáng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Hạnh: Em cảm ơn chị.",
+  "n": 3704
+ },
+ {
+  "id": "11-10",
+  "dur": 5,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3557
+ },
+ {
+  "id": "11-11",
+  "dur": 5,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Sân giếng"
+  ],
+  "line": "Ông trưởng thôn: Cô Hạnh à… nhà này anh Tùng cầm cho cô Loan rồi.",
+  "n": 3461
+ },
+ {
+  "id": "11-12",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "Hạnh: Cầm… cả nhà ạ?",
+  "n": 3724
+ },
+ {
+  "id": "11-13",
+  "dur": 3,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Sân giếng"
+  ],
+  "line": "",
+  "n": 3050
+ },
+ {
+  "id": "11-14",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Bà ba nâu đi chợ"
+  ],
+  "line": "",
+  "n": 3302
+ },
+ {
+  "id": "12-01",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3193
+ },
+ {
+  "id": "12-02",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Anh ngồi xuống đây.",
+  "n": 3731
+ },
+ {
+  "id": "12-03",
+  "dur": 3,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Gì nữa?",
+  "n": 3589
+ },
+ {
+  "id": "12-04",
+  "dur": 5,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Anh cầm cả cái nhà mẹ anh đang nằm.",
+  "n": 3745
+ },
+ {
+  "id": "12-05",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Nhà tôi, tôi cầm!",
+  "n": 3625
+ },
+ {
+  "id": "12-06",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Nhà mẹ anh. Mẹ anh sắp phải mổ đấy.",
+  "n": 3739
+ },
+ {
+  "id": "12-07",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3256
+ },
+ {
+  "id": "12-08",
+  "dur": 3,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Sân giếng"
+  ],
+  "line": "",
+  "n": 2704
+ },
+ {
+  "id": "12-09",
+  "dur": 3,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3181
+ },
+ {
+  "id": "12-10",
+  "dur": 3,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3312
+ },
+ {
+  "id": "12-11",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà",
+   "Cu Bách · Ba lỗ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Bé Na · Áo hoa ở nhà",
+   "Cu Bách · Ba lỗ"
+  ],
+  "line": "",
+  "n": 3273
+ },
+ {
+  "id": "12-12",
+  "dur": 3,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Cu Bách · Ba lỗ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Cu Bách · Ba lỗ"
+  ],
+  "line": "Cu Bách: Mẹ…",
+  "n": 3338
+ },
+ {
+  "id": "12-13",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "line": "",
+  "n": 3440
+ },
+ {
+  "id": "12-14",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "line": "Bé Na: Mẹ ơi… mình đi đi.",
+  "n": 3411
+ },
+ {
+  "id": "12-15",
+  "dur": 3,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3222
+ },
+ {
+  "id": "13-01",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3159
+ },
+ {
+  "id": "13-02",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Con tôi mất nết. Tôi xin lỗi các cụ.",
+  "n": 3574
+ },
+ {
+  "id": "13-03",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3141
+ },
+ {
+  "id": "13-04",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Ông ơi, tôi không dạy được con.",
+  "n": 3573
+ },
+ {
+  "id": "13-05",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Tùng ơi… về nhà đi con…",
+  "n": 3537
+ },
+ {
+  "id": "13-06",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3128
+ },
+ {
+  "id": "13-07",
+  "dur": 3,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3160
+ },
+ {
+  "id": "13-08",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Hạnh: Mẹ dậy đi, mẹ yếu lắm.",
+  "n": 4078
+ },
+ {
+  "id": "13-09",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "",
+  "n": 3592
+ },
+ {
+  "id": "13-10",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Năm mươi triệu. Đủ nửa ca mổ.",
+  "n": 3552
+ },
+ {
+  "id": "13-11",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Nửa còn lại… mẹ không cần.",
+  "n": 3528
+ },
+ {
+  "id": "13-12",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp"
+  ],
+  "line": "Hạnh: Không. Mẹ phải mổ.",
+  "n": 3701
+ },
+ {
+  "id": "13-13",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "Bà Thìn: Tay con chai hết cả rồi.",
+  "n": 3546
+ },
+ {
+  "id": "13-14",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo xám làm bếp",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo xám làm bếp",
+   "Bà Thìn · Áo cánh nâu"
+  ],
+  "line": "",
+  "n": 3647
+ },
+ {
+  "id": "14-01",
+  "dur": 4,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 3069
+ },
+ {
+  "id": "14-02",
+  "dur": 3,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 3026
+ },
+ {
+  "id": "14-03",
+  "dur": 4,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Tùng · Sơ mi hoa đi nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3477
+ },
+ {
+  "id": "14-04",
+  "dur": 3,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "Bé Na: Bố ơi! Bố ơi!",
+  "n": 3436
+ },
+ {
+  "id": "14-05",
+  "dur": 4,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3130
+ },
+ {
+  "id": "14-06",
+  "dur": 3,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 3021
+ },
+ {
+  "id": "14-07",
+  "dur": 4,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 3067
+ },
+ {
+  "id": "14-08",
+  "dur": 4,
+  "set": "Bối cảnh · Cổng trường làng",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Cổng trường làng",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 3003
+ },
+ {
+  "id": "14-09",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 3127
+ },
+ {
+  "id": "14-10",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "",
+  "n": 3062
+ },
+ {
+  "id": "14-11",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "Loan: Ơ… con ai đây?",
+  "n": 3557
+ },
+ {
+  "id": "14-12",
+  "dur": 5,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "Bé Na: Cô ơi, cô trả bố cho cháu.",
+  "n": 3487
+ },
+ {
+  "id": "14-13",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3179
+ },
+ {
+  "id": "14-14",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Bé Na · Đồng phục cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Bé Na · Đồng phục cũ"
+  ],
+  "line": "Bé Na: Mẹ cháu đi chợ từ ba giờ sáng.",
+  "n": 3478
+ },
+ {
+  "id": "14-15",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Loan · Áo hoa bó"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Loan · Áo hoa bó"
+  ],
+  "line": "",
+  "n": 3213
+ },
+ {
+  "id": "15-01",
+  "dur": 5,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "line": "",
+  "n": 3485
+ },
+ {
+  "id": "15-02",
+  "dur": 4,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Bà Thìn · Áo len xám khăn",
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Bà Thìn · Áo len xám khăn",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3467
+ },
+ {
+  "id": "15-03",
+  "dur": 5,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương"
+  ],
+  "line": "",
+  "n": 2613
+ },
+ {
+  "id": "15-04",
+  "dur": 4,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "line": "Hạnh: Mẹ có lạnh không?",
+  "n": 3946
+ },
+ {
+  "id": "15-05",
+  "dur": 3,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "line": "Bà Thìn: Có con thì không lạnh.",
+  "n": 3425
+ },
+ {
+  "id": "15-06",
+  "dur": 5,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "line": "Bà Thìn: Cái làng này… mẹ sống cả đời.",
+  "n": 3461
+ },
+ {
+  "id": "15-07",
+  "dur": 4,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Bà Thìn · Áo len xám khăn",
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Bà Thìn · Áo len xám khăn",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Bà Thìn: Hạnh này.",
+  "n": 3903
+ },
+ {
+  "id": "15-08",
+  "dur": 3,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Dạ.",
+  "n": 3546
+ },
+ {
+  "id": "15-09",
+  "dur": 4,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "line": "Bà Thìn: Nếu mẹ không qua được…",
+  "n": 3419
+ },
+ {
+  "id": "15-10",
+  "dur": 3,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Mẹ đừng nói gở.",
+  "n": 3565
+ },
+ {
+  "id": "15-11",
+  "dur": 5,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Bà Thìn · Áo len xám khăn"
+  ],
+  "line": "Bà Thìn: Con đừng ở lại cái nhà ấy.",
+  "n": 3434
+ },
+ {
+  "id": "15-12",
+  "dur": 4,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3138
+ },
+ {
+  "id": "15-13",
+  "dur": 5,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương"
+  ],
+  "line": "",
+  "n": 2589
+ },
+ {
+  "id": "16-01",
+  "dur": 5,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3272
+ },
+ {
+  "id": "16-02",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3238
+ },
+ {
+  "id": "16-03",
+  "dur": 5,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Bác sĩ bệnh viện: Người nhà bà Thìn à? Còn thiếu hai mươi triệu mới xếp lịch mổ được.",
+  "n": 3913
+ },
+ {
+  "id": "16-04",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện"
+  ],
+  "line": "Bác sĩ bệnh viện: Chị cố lên. Bà cụ không chờ được lâu nữa đâu.",
+  "n": 3463
+ },
+ {
+  "id": "16-05",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Bác sĩ cho em thêm một hôm.",
+  "n": 3671
+ },
+ {
+  "id": "16-06",
+  "dur": 3,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3186
+ },
+ {
+  "id": "16-07",
+  "dur": 3,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Na à?",
+  "n": 3637
+ },
+ {
+  "id": "16-08",
+  "dur": 5,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà",
+   "Cu Bách · Ba lỗ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Bé Na · Áo hoa ở nhà",
+   "Cu Bách · Ba lỗ"
+  ],
+  "line": "Bé Na: Mẹ ơi, em Bách sốt cao lắm, bố không về.",
+  "n": 3740
+ },
+ {
+  "id": "16-09",
+  "dur": 4,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "line": "Bé Na: Con gọi bố mãi không được.",
+  "n": 3406
+ },
+ {
+  "id": "16-10",
+  "dur": 3,
+  "set": "Bối cảnh · Phòng ngủ đèn dầu",
+  "chars": [
+   "Cu Bách · Ba lỗ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Phòng ngủ đèn dầu",
+   "Cu Bách · Ba lỗ"
+  ],
+  "line": "",
+  "n": 3003
+ },
+ {
+  "id": "16-11",
+  "dur": 5,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Con lấy khăn ướt chườm cho em. Mẹ nhờ người sang ngay.",
+  "n": 3726
+ },
+ {
+  "id": "16-12",
+  "dur": 5,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3299
+ },
+ {
+  "id": "16-13",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3272
+ },
+ {
+  "id": "16-14",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3241
+ },
+ {
+  "id": "17-01",
+  "dur": 4,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai",
+   "Cu Bách · Ba lỗ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã",
+   "Hai Rong · Ba lỗ khăn vai",
+   "Cu Bách · Ba lỗ"
+  ],
+  "line": "",
+  "n": 3283
+ },
+ {
+  "id": "17-02",
+  "dur": 3,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [
+   "Cu Bách · Ba lỗ",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã",
+   "Cu Bách · Ba lỗ",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Cu Bách: Mẹ…",
+  "n": 3648
+ },
+ {
+  "id": "17-03",
+  "dur": 4,
+  "set": "Bối cảnh · Trạm y tế xã",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Trạm y tế xã",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Ngoan, chú đây. Mẹ cháu sắp về.",
+  "n": 3463
+ },
+ {
+  "id": "17-04",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "",
+  "n": 3558
+ },
+ {
+  "id": "17-05",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Mày đến đòi nợ à?",
+  "n": 3580
+ },
+ {
+  "id": "17-06",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Hai Rong: Mày đọc đi. Nợ chồng nợ đấy.",
+  "n": 4013
+ },
+ {
+  "id": "17-07",
+  "dur": 3,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "Tùng: Mày lôi tao vào chứ ai.",
+  "n": 3589
+ },
+ {
+  "id": "17-08",
+  "dur": 5,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Ừ, tao sai. Nhưng vợ mày đang ngủ chiếu hành lang viện đấy.",
+  "n": 3590
+ },
+ {
+  "id": "17-09",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3182
+ },
+ {
+  "id": "17-10",
+  "dur": 5,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Tao bảo vợ mày như cái máy. Máy cũng có lúc hỏng đấy.",
+  "n": 3596
+ },
+ {
+  "id": "17-11",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Hai Rong · Ba lỗ khăn vai"
+  ],
+  "line": "Hai Rong: Con mày sốt cả đêm. Mày ngồi đây hát với ai?",
+  "n": 3566
+ },
+ {
+  "id": "17-12",
+  "dur": 4,
+  "set": "Bối cảnh · Quán nhậu",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Quán nhậu",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3164
+ },
+ {
+  "id": "17-13",
+  "dur": 3,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi hoa đi nhậu"
+  ],
+  "line": "",
+  "n": 3174
+ },
+ {
+  "id": "17-14",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Tùng · Áo khoác cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Tùng · Áo khoác cũ"
+  ],
+  "line": "",
+  "n": 3105
+ },
+ {
+  "id": "18-01",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Tùng · Áo khoác cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Tùng · Áo khoác cũ"
+  ],
+  "line": "",
+  "n": 3165
+ },
+ {
+  "id": "18-02",
+  "dur": 5,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Tùng · Áo khoác cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Tùng · Áo khoác cũ"
+  ],
+  "line": "Tùng: Tiền mổ của mẹ tôi. Bác sĩ mổ cho mẹ tôi với.",
+  "n": 3858
+ },
+ {
+  "id": "18-03",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "",
+  "n": 3305
+ },
+ {
+  "id": "18-04",
+  "dur": 3,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện"
+  ],
+  "line": "",
+  "n": 2650
+ },
+ {
+  "id": "18-05",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo bệnh viện"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Hạnh · Áo len cũ",
+   "Bà Thìn · Áo bệnh viện"
+  ],
+  "line": "",
+  "n": 3627
+ },
+ {
+  "id": "18-06",
+  "dur": 3,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Tùng · Áo khoác cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Tùng · Áo khoác cũ"
+  ],
+  "line": "Tùng: Mẹ… mẹ ơi…",
+  "n": 3602
+ },
+ {
+  "id": "18-07",
+  "dur": 4,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Tùng · Áo khoác cũ",
+   "Bà Thìn · Áo bệnh viện"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Tùng · Áo khoác cũ",
+   "Bà Thìn · Áo bệnh viện"
+  ],
+  "line": "Tùng: Con xin lỗi mẹ.",
+  "n": 3952
+ },
+ {
+  "id": "18-08",
+  "dur": 5,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Bà Thìn · Áo bệnh viện"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Bà Thìn · Áo bệnh viện"
+  ],
+  "line": "Bà Thìn: Mẹ không cần con xin lỗi mẹ.",
+  "n": 3566
+ },
+ {
+  "id": "18-09",
+  "dur": 5,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Bà Thìn · Áo bệnh viện"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Bà Thìn · Áo bệnh viện"
+  ],
+  "line": "Bà Thìn: Mẹ nợ vợ mày một đời.",
+  "n": 3538
+ },
+ {
+  "id": "18-10",
+  "dur": 3,
+  "set": "Bối cảnh · Hành lang bệnh viện huyện",
+  "chars": [
+   "Tùng · Áo khoác cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Hành lang bệnh viện huyện",
+   "Tùng · Áo khoác cũ"
+  ],
+  "line": "",
+  "n": 3172
+ },
+ {
+  "id": "18-11",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo len cũ",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo len cũ",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "",
+  "n": 3591
+ },
+ {
+  "id": "18-12",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "Tùng: Em… em định bỏ anh à?",
+  "n": 3503
+ },
+ {
+  "id": "18-13",
+  "dur": 5,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Hạnh · Áo len cũ"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Hạnh · Áo len cũ"
+  ],
+  "line": "Hạnh: Em không giận anh nữa. Em chỉ không gánh nữa.",
+  "n": 3677
+ },
+ {
+  "id": "18-14",
+  "dur": 4,
+  "set": "Bối cảnh · Gian nhà chính",
+  "chars": [
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Gian nhà chính",
+   "Tùng · Ba lỗ ở nhà"
+  ],
+  "line": "",
+  "n": 3100
+ },
+ {
+  "id": "19-01",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "",
+  "n": 3062
+ },
+ {
+  "id": "19-02",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "",
+  "n": 3091
+ },
+ {
+  "id": "19-03",
+  "dur": 3,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn"
+  ],
+  "line": "",
+  "n": 2555
+ },
+ {
+  "id": "19-04",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "",
+  "n": 3064
+ },
+ {
+  "id": "19-05",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Loan · Sơ mi giản dị"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Loan · Sơ mi giản dị"
+  ],
+  "line": "",
+  "n": 3036
+ },
+ {
+  "id": "19-06",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Loan · Sơ mi giản dị",
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Loan · Sơ mi giản dị",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "Loan: Trả anh. Của chị ấy.",
+  "n": 3878
+ },
+ {
+  "id": "19-07",
+  "dur": 5,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Loan · Sơ mi giản dị",
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Loan · Sơ mi giản dị",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "Loan: Sổ đỏ nhà mẹ anh. Em không giữ nữa.",
+  "n": 3922
+ },
+ {
+  "id": "19-08",
+  "dur": 3,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "Tùng: Sao em…",
+  "n": 3454
+ },
+ {
+  "id": "19-09",
+  "dur": 5,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Loan · Sơ mi giản dị"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Loan · Sơ mi giản dị"
+  ],
+  "line": "Loan: Em cũng từng bị bỏ như chị ấy. Em biết.",
+  "n": 3486
+ },
+ {
+  "id": "19-10",
+  "dur": 4,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Loan · Sơ mi giản dị"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Loan · Sơ mi giản dị"
+  ],
+  "line": "Loan: Chị ấy đi sáng mai đấy. Bến đò.",
+  "n": 3470
+ },
+ {
+  "id": "19-11",
+  "dur": 3,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "",
+  "n": 3020
+ },
+ {
+  "id": "19-12",
+  "dur": 3,
+  "set": "Bối cảnh · Bờ ruộng hoàng hôn",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bờ ruộng hoàng hôn",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "Tùng: Hạnh…",
+  "n": 3446
+ },
+ {
+  "id": "19-13",
+  "dur": 4,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "",
+  "n": 3101
+ },
+ {
+  "id": "19-14",
+  "dur": 5,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Hạnh · Sơ mi trắng",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Hạnh · Sơ mi trắng",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "line": "",
+  "n": 3480
+ },
+ {
+  "id": "19-15",
+  "dur": 3,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "line": "",
+  "n": 2988
+ },
+ {
+  "id": "20-01",
+  "dur": 4,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "",
+  "n": 3047
+ },
+ {
+  "id": "20-02",
+  "dur": 5,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Tùng · Đồ thợ xây",
+   "Hạnh · Sơ mi trắng"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Tùng · Đồ thợ xây",
+   "Hạnh · Sơ mi trắng"
+  ],
+  "line": "Tùng: Em… cầm lấy.",
+  "n": 4002
+ },
+ {
+  "id": "20-03",
+  "dur": 4,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Hạnh · Sơ mi trắng"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Hạnh · Sơ mi trắng"
+  ],
+  "line": "Hạnh: Anh giữ lấy.",
+  "n": 3579
+ },
+ {
+  "id": "20-04",
+  "dur": 5,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Hạnh · Sơ mi trắng"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Hạnh · Sơ mi trắng"
+  ],
+  "line": "Hạnh: Khi nào anh biết đường về thì đeo.",
+  "n": 3573
+ },
+ {
+  "id": "20-05",
+  "dur": 3,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Bé Na · Áo hoa ở nhà"
+  ],
+  "line": "",
+  "n": 2973
+ },
+ {
+  "id": "20-06",
+  "dur": 6,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "",
+  "n": 3087
+ },
+ {
+  "id": "20-07",
+  "dur": 3,
+  "set": "Bối cảnh · Bến đò sương",
+  "chars": [
+   "Tùng · Đồ thợ xây"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bến đò sương",
+   "Tùng · Đồ thợ xây"
+  ],
+  "line": "",
+  "n": 3035
+ },
+ {
+  "id": "20-08",
+  "dur": 4,
+  "set": "Bối cảnh · Bếp rơm",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Bếp rơm"
+  ],
+  "line": "",
+  "n": 2793
+ },
+ {
+  "id": "20-09",
+  "dur": 4,
+  "set": "Bối cảnh · Bếp rơm",
+  "chars": [
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bếp rơm",
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "line": "",
+  "n": 3205
+ },
+ {
+  "id": "20-10",
+  "dur": 5,
+  "set": "Bối cảnh · Bếp rơm",
+  "chars": [
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Bếp rơm",
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "line": "",
+  "n": 3295
+ },
+ {
+  "id": "20-11",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Bà Thìn · Áo len xám khăn",
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Bà Thìn · Áo len xám khăn",
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "line": "Bà Thìn: Nguội mất con ạ.",
+  "n": 4102
+ },
+ {
+  "id": "20-12",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "line": "Tùng: Con đợi thêm tí nữa mẹ.",
+  "n": 3649
+ },
+ {
+  "id": "20-13",
+  "dur": 4,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [],
+  "ingredients": [
+   "Bối cảnh · Sân giếng"
+  ],
+  "line": "",
+  "n": 2733
+ },
+ {
+  "id": "20-14",
+  "dur": 5,
+  "set": "Bối cảnh · Sân giếng",
+  "chars": [
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "ingredients": [
+   "Bối cảnh · Sân giếng",
+   "Tùng · Sơ mi trắng nhàu"
+  ],
+  "line": "Bé Na: Bố ơi…",
+  "n": 3719
+ }
+]

@@ -1,0 +1,48 @@
+Mode: built-in ImageGen
+
+INITIAL GENERATION PROMPT:
+Use case: ads-marketing.
+Asset: one finished cinematic YouTube thumbnail for the Vietnamese supernatural mystery film “BÍ MẬT PHÒNG 613”. Landscape 16:9, edge-to-edge, polished photographic Vietnamese cinema. Make a NEW designed key art using the supplied film stills as strict character identity references, not a screenshot collage.
+
+REFERENCE ROLES:
+Image 1 is the primary exact identity, wardrobe, natural complexion and telephone reference for the two Vietnamese women. Phương is the woman with a cream fabric headband, long straight black hair, cream cardigan and white tee. Trinh is the woman with long middle-parted black hair, angular observant face, burnt-orange loose tee. Match these specific women faithfully: same facial proportions, eyes, nose, mouth, ages, hairlines and clothing. Do not replace them with generic glamorous faces or swap their features.
+Image 2 establishes Linh, the pale young woman with long black hair and a simple off-white dress appearing in the round brass mirror, and the real film's old mint-green room and dark blue curtain. Do not copy duplicated Phương reflections.
+Image 3 is additional identity reference for Trinh on the left and Linh on the right. Linh's actual film costume has short softly puffed sleeves and a square neckline. She is a quiet sorrowful apparition, not a zombie.
+
+THE VISUAL HOOK: a disconnected old telephone is ringing, and Phương has just dared to listen. One readable impossible detail: the severed telephone cord. One unified close cinematic scene, no split panels.
+LAYOUT: at left, an aged ivory wall-mounted push-button intercom telephone on flaking pale-jade plaster, large enough to recognize at mobile size. CENTER foreground, Phương's frightened face very large, almost three-quarter close-up, tense brows, moist natural eyes and slightly parted lips, listening to an ivory handset held at her ear. Her headband and cardigan remain visible. Her fingers hold the center of the handset in an ordinary comfortable grip: exactly one normal hand, five anatomically plausible digits, natural wrist and forearm. Other hand outside the frame. Keep this hand simple, not posed toward the viewer.
+Behind her at RIGHT, Trinh's recognizable face is also large and clearly visible, about 75 percent of Phương's face scale. She leans closer, alarmed and suspicious, looking toward the telephone. No hands on shoulders and no extra foreground hands.
+The cream coiled cable between the handset and wall telephone is visibly CUT: two short separated dangling ends terminate with tiny dark copper tips, a clearly visible air gap between them against the darkened wall. Make this an intentionally clear visual clue, not a cable tangle. No sparks, no glowing wires.
+In the far-right upper background, a small round brass vanity mirror reflects ONLY a small distant Linh in her off-white dress before the dark-blue curtain. Her understated pale face and still gaze are eerie, but much smaller and dimmer than the two living women's faces. She must remain a secondary discovery. Do not add any other characters, giant ghost faces, guard, gore, hands reaching out, or memorial portraits.
+
+ART DIRECTION: tense urban Vietnamese apartment horror, 1970s concrete block room, peeling mint plaster, weathered cream telephone plastic, knitted cream cardigan, real pores, fine flyaway hair, real cinematic depth and shadows. Controlled low-key jade-grey shadows and a faint warm amber practical-light edge, subtle small red reflection from a candle outside frame. Light the living faces sufficiently for a thumbnail, healthy natural skin under motivated room lighting, not saturated green facial paint. Subtle film grain, rich blacks with detail, no glossy plastic skin, no illustration, no video-game rendering, no stock-photo smiles, no exaggerated screaming. Clean image hierarchy with two main faces and telephone; ghost small.
+
+TYPOGRAPHY: a restrained distinctive film identity, and ONE large curiosity phrase. Accurate Vietnamese accents are mandatory.
+At TOP LEFT, in a compact aged enamel room-plaque-inspired title lockup, write exactly:
+“BÍ MẬT PHÒNG”
+“613”
+Use refined bone-ivory slightly flared serif lettering, the number 613 in muted oxblood enamel, subtle aged-brass rule and minimal engraved ornament. This title occupies at most 23% of image width, not a huge billboard.
+At LOWER LEFT, over naturally darker negative space, write exactly:
+“ĐỨT DÂY…”
+“AI GỌI?”
+Custom bold slightly condensed cinematic serif, strong thick strokes, restrained distressed edges, balanced kerning. The first line smaller in muted aged gold, the second line larger in luminous bone ivory. Max 50% image width. Elegant but clearly legible at a 320px thumbnail. No ornate swashes over faces. Keep the cut cable visible ABOVE this text, and all letters at least 4% in from edges. The two faces remain unobstructed.
+NO additional words, subtitles, logos, watermarks, arrows, circles, episode badge, runtime, 4K, “true story” claim, horror blood lettering or extra floating props. Leave the lower-right corner comparatively simple for YouTube's time badge.
+Deliver a single strong cohesive thumbnail, believable photographic lighting and exactly these film identities.
+
+INITIAL REFERENCES:
+/Users/iseul-a/Documents/TikTokSeries/bi-mat-phong-613/thumbnail/references/phuong-trinh-dien-thoai-film-v1.jpg
+/Users/iseul-a/Documents/TikTokSeries/bi-mat-phong-613/thumbnail/references/phuong-linh-guong-film-v1.jpg
+/Users/iseul-a/Documents/TikTokSeries/bi-mat-phong-613/thumbnail/references/trinh-linh-hanh-lang-film-v1.jpg
+
+TARGETED EDIT PROMPT:
+Edit this exact finished YouTube thumbnail. Make ONE small physical correction to the telephone cable ONLY. Preserve every face and identity, eye direction, headband, clothing, hands and handset pose, mirror ghost, plaque, ALL exact Vietnamese lettering, composition, lighting, colors, texture and resolution unchanged.
+
+The current cable has an extra branch and a floating loose coil. Remove all of those existing dangling coils and replace them with EXACTLY TWO physically connected segments of one cut cream coiled telephone cord:
+1. One short coiled segment plugs into the BOTTOM of the wall phone base at the left. It hangs down naturally and ends in one clean frayed cut tip just above the “ĐỨT DÂY…” text.
+2. The second coiled segment MUST visibly plug into the BOTTOM of the handset that Phương is holding next to her face. From that handset bottom it hangs with realistic gravity, curves gently left across the lower cream cardigan, and ends in a second cut tip near the first tip, with a clearly visible air gap of about 8 cm. This is one continuous coherent coil, no floating piece. The two tips are separate and cannot touch.
+
+Only two cord pieces in the whole image. One connected to base, one connected to handset. No other phone wire, loop, branch, floating cable, spark or plug. Keep the cable slender, uncluttered, clearly visible against the darker backdrop and entirely off the words. Do not change the woman's already-correct hand, her grip or any other artwork.
+
+Edit target:
+/Users/iseul-a/.codex/generated_images/01a1fc87-2fba-7470-a6de-06d8b376f69e/exec-e0a5e02a-fc59-46b4-b58f-d3190634a682.png
+

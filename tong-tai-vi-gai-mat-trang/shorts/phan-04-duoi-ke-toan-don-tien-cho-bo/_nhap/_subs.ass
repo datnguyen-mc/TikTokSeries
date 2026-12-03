@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,DejaVu Sans,34,&H00FFFFFF,&H0,&H00000000,&H001E1ED2,1,0,0,0,100,100,2,0,3,10,0,8,50,50,360,1
+Style: Hook,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+Style: Sub,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: SubD,DejaVu Sans,46,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: Next,DejaVu Sans,44,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:50.75,Label,,0,0,0,,TỔNG TÀI VÌ GÁI MẤT TRẮNG  •  PHẦN 4
+Dialogue: 0,0:00:00.00,0:00:48.25,Hook,,0,0,0,,Đuổi kế toán trung thành\NDồn 20 tỷ cho bồ
+Dialogue: 0,0:00:48.25,0:00:50.75,Next,,0,0,0,,CÒN TIẾP » PHẦN 5\NMột cuộc gọi
+Dialogue: 0,0:00:00.72,0:00:05.38,Sub,,0,0,0,,Tôi theo anh từ hồi cái xưởng gỗ còn lợp tôn.\NAnh dừng lại đi anh Khang.
+Dialogue: 0,0:00:05.42,0:00:08.54,Sub,,0,0,0,,Chú nghỉ đi! Từ mai khỏi lên công ty nữa,\Nlương tháng này tôi trả đủ.
+Dialogue: 0,0:00:10.56,0:00:12.92,Sub,,0,0,0,,Lương thì anh giữ lại mà trả nợ.\NTôi đi, nhưng anh nhớ lời tôi nói.
+Dialogue: 0,0:00:14.20,0:00:17.52,Sub,,0,0,0,,Ý tưởng hay đó.\NNhưng mà vốn ban đầu cần bao nhiêu hả em?
+Dialogue: 0,0:00:18.61,0:00:22.08,Sub,,0,0,0,,Hai mươi tỷ thôi anh. Với tổng tài như anh,\Nhai mươi tỷ là chuyện nhỏ.
+Dialogue: 0,0:00:23.61,0:00:26.85,Sub,,0,0,0,,Anh tin em đi, một năm là thu hồi vốn.\NEm làm vì hai đứa mình mà.
+Dialogue: 0,0:00:28.14,0:00:31.85,Sub,,0,0,0,,Được, anh tin em.\NMai anh chuyển tiền mở thẩm mỹ viện cho em.
+Dialogue: 0,0:00:33.72,0:00:36.77,Sub,,0,0,0,,Thôi được rồi, anh tắt máy luôn.\NKý hợp đồng thì dời qua tuần sau.
+Dialogue: 0,0:00:38.10,0:00:42.33,Sub,,0,0,0,,Vậy mới là tổng tài của em chứ.\NTiền thì lúc nào cũng có mà anh.
+Dialogue: 0,0:00:43.33,0:00:49.78,Sub,,0,0,0,,Hợp đồng ba năm, công nhân cả ngàn người trông vào.\NAnh Khang ơi, anh có biết anh vừa làm mất cái gì không?

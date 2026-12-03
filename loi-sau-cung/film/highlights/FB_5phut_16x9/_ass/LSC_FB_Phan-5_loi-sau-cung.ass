@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Lora,50,&H00E8F2F6,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,3,0,1,3,1,7,70,70,48,1
+Style: Part,Roboto,34,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,3,1,7,72,70,112,1
+Style: Sub,Roboto,50,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3.5,1,2,80,80,56,1
+Style: Next,Roboto,38,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,9,70,70,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:06.50,Title,,0,0,0,,{\fad(500,600)}LỜI SAU CÙNG
+Dialogue: 0,0:00:00.30,0:00:06.50,Part,,0,0,0,,{\fad(500,600)}Phần 5/5 · Lời sau cùng
+Dialogue: 1,0:00:01.15,0:00:04.21,Sub,,0,0,0,,Tiền xôi cả năm của mẹ nằm cả\Ntrong cái hộp này đấy.
+Dialogue: 1,0:00:05.76,0:00:08.45,Sub,,0,0,0,,Mẹ ghi sổ rồi. Con nợ mẹ một cái máy tính.
+Dialogue: 1,0:00:08.87,0:00:11.64,Sub,,0,0,0,,Con trả mẹ gấp mười.
+Dialogue: 1,0:00:12.09,0:00:14.98,Sub,,0,0,0,,Con nuôi mẹ, thì ai nuôi cái sổ của mẹ?
+Dialogue: 1,0:00:15.88,0:00:18.98,Sub,,0,0,0,,Bà Hai sáng nay lấy hai gói, chưa trả.
+Dialogue: 1,0:00:19.98,0:00:22.33,Sub,,0,0,0,,Nợ ai người ấy trả. Trả rồi thì gạch đi.
+Dialogue: 1,0:00:22.50,0:00:27.12,Sub,,0,0,0,,Chưa trả thì để nguyên. Không được xóa.
+Dialogue: 1,0:00:27.62,0:00:31.09,Sub,,0,0,0,,Bố ơi. Ở trường, các bạn nói về bố nhiều lắm.
+Dialogue: 1,0:00:31.53,0:00:34.12,Sub,,0,0,0,,Con không cãi lại được, vì bố đã nói 'đúng'.
+Dialogue: 1,0:00:41.20,0:00:43.99,Sub,,0,0,0,,Nhưng lúc bố nói 'đúng', bố không nói dối con.
+Dialogue: 1,0:00:44.71,0:00:47.97,Sub,,0,0,0,,Con vẫn học bài trên gác, cạnh\Ncái bàn phím cũ của bố.
+Dialogue: 1,0:00:49.27,0:00:52.80,Sub,,0,0,0,,Bà bảo: nợ người ta thì phải trả.\NTrả xong mới được gạch sổ.
+Dialogue: 1,0:00:52.84,0:00:57.25,Sub,,0,0,0,,Con chờ bố về.
+Dialogue: 1,0:01:04.70,0:01:08.37,Sub,,0,0,0,,Chị vào nhà đi. Mưa.
+Dialogue: 1,0:01:09.69,0:01:14.55,Sub,,0,0,0,,Tôi chỉ muốn nó nói thật.\NMột lần. Trước mặt tôi.
+Dialogue: 1,0:01:15.21,0:01:20.67,Sub,,0,0,0,,Nó sẽ nói. Tôi đặt tên nó là Tín.
+Dialogue: 1,0:01:20.79,0:01:22.23,Sub,,0,0,0,,Chào bà đi cháu.
+Dialogue: 1,0:01:22.47,0:01:25.56,Sub,,0,0,0,,Cháu chào bà.
+Dialogue: 1,0:01:30.47,0:01:35.87,Sub,,0,0,0,,Chị cầm về. Còn để mà nấu xôi cho cả ngõ.
+Dialogue: 1,0:01:42.12,0:01:48.60,Sub,,0,0,0,,Bị cáo Đỗ Thành Tín. Trước khi Hội đồng xét\Nxử nghị án, bị cáo được nói lời sau cùng.
+Dialogue: 1,0:01:54.91,0:01:56.31,Sub,,0,0,0,,Tôi xin lỗi các bị hại.
+Dialogue: 1,0:01:58.06,0:01:59.88,Sub,,0,0,0,,Không phải xin lỗi chung chung.
+Dialogue: 1,0:02:01.20,0:02:04.38,Sub,,0,0,0,,Tôi xin lỗi cô Hạnh. Hôm ấy ở\Nsảnh, tôi đã nhìn thấy cô.
+Dialogue: 1,0:02:04.42,0:02:08.17,Sub,,0,0,0,,Và tôi đã quay đi.
+Dialogue: 1,0:02:12.67,0:02:17.81,Sub,,0,0,0,,Tôi xin lỗi cháu Khoa. Số\Ntiền ấy là để cháu đi học.
+Dialogue: 1,0:02:18.33,0:02:21.10,Sub,,0,0,0,,Ở đây có người nói tôi bị\Nlợi dụng. Không phải.
+Dialogue: 1,0:02:21.25,0:02:25.13,Sub,,0,0,0,,Tôi biết. Và tôi ấn nút.
+Dialogue: 1,0:02:25.95,0:02:29.47,Sub,,0,0,0,,Hai mươi tư năm trước, cũng ngón tay này,
+Dialogue: 1,0:02:29.82,0:02:33.00,Sub,,0,0,0,,tôi ấn nút trả lại hai mươi\Ntriệu không phải của mình.
+Dialogue: 1,0:02:33.86,0:02:37.50,Sub,,0,0,0,,Hôm ấy tôi nghèo. Nhưng tôi ngủ được.
+Dialogue: 1,0:02:42.81,0:02:45.50,Sub,,0,0,0,,Mẹ tôi bán xôi ở đầu ngõ.\NBà có một cuốn sổ nợ.
+Dialogue: 1,0:02:45.54,0:02:52.06,Sub,,0,0,0,,Bà dạy tôi: trả rồi mới được gạch.\NChưa trả thì không được xóa.
+Dialogue: 1,0:02:52.30,0:02:55.67,Sub,,0,0,0,,Tôi không xin giảm án vì\Nnhững việc tốt tôi từng làm.
+Dialogue: 1,0:02:56.30,0:02:60.00,Sub,,0,0,0,,Tôi chỉ xin: đồng nào thu hồi\Nđược, trả các bị hại trước.
+Dialogue: 1,0:03:01.32,0:03:05.50,Sub,,0,0,0,,Tôi không xin được về sớm.\NTôi xin được trả nợ sớm.
+Dialogue: 1,0:03:06.82,0:03:08.61,Sub,,0,0,0,,Mẹ tôi đặt tên tôi là Tín.
+Dialogue: 1,0:03:09.64,0:03:14.55,Sub,,0,0,0,,Để tôi nhớ: mất tiền còn kiếm lại\Nđược, mất chữ tín là mất hết.
+Dialogue: 1,0:03:19.45,0:03:20.67,Sub,,0,0,0,,Tôi đã làm mất nó.
+Dialogue: 1,0:03:21.77,0:03:24.61,Sub,,0,0,0,,Phần đời còn lại, tôi xin được trả dần.
+Dialogue: 1,0:03:36.51,0:03:40.39,Sub,,0,0,0,,Hội đồng xét xử vào phòng nghị án.
+Dialogue: 1,0:04:10.77,0:04:14.60,Sub,,0,0,0,,Con Tín. Nợ mẹ một cái máy tính.
+Dialogue: 1,0:04:15.58,0:04:20.88,Sub,,0,0,0,,Tín. Nợ người ta. Chưa trả.

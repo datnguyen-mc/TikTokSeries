@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Lora,46,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,1,0,1,2,1,7,60,60,46,1
+Style: Part,DejaVu Sans,30,&H00E8E8E8,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,2,1,7,62,60,108,1
+Style: Sub,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.6,1,2,80,80,52,1
+Style: Next,Lora,40,&H0090D8F0,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,1,0,1,2,1,9,60,60,50,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:07.00,Title,,0,0,0,,{\fad(400,500)}NGƯỜI ĐÀN BÀ GÁNH CẢ NHÀ CHỒNG
+Dialogue: 0,0:00:00.60,0:00:07.00,Part,,0,0,0,,{\fad(400,500)}Phần 1/4 · Ba giờ sáng
+Dialogue: 0,0:04:37.00,0:04:41.50,Next,,0,0,0,,{\fad(400,0)}Còn tiếp · Phần 2/4
+Dialogue: 0,0:00:08.20,0:00:11.40,Sub,,0,0,0,,Để phần anh ấy. Về còn có cái ăn.
+Dialogue: 0,0:00:20.70,0:00:23.70,Sub,,0,0,0,,Đêm qua chồng mày lại ngủ ở quán con Loan à?
+Dialogue: 0,0:00:25.20,0:00:27.60,Sub,,0,0,0,,Anh ấy đi làm đêm chị ạ.
+Dialogue: 0,0:00:29.20,0:00:31.20,Sub,,0,0,0,,Làm đêm… làm cái chai thì có.
+Dialogue: 0,0:00:56.70,0:00:59.90,Sub,,0,0,0,,Anh ơi, dậy vào nhà. Sương ướt hết rồi.
+Dialogue: 0,0:01:01.70,0:01:03.50,Sub,,0,0,0,,Đàn bà biết gì.
+Dialogue: 0,0:01:09.70,0:01:11.70,Sub,,0,0,0,,Bố lại say rồi.
+Dialogue: 0,0:01:17.20,0:01:19.50,Sub,,0,0,0,,Vợ mày như cái máy, tội gì không chơi!
+Dialogue: 0,0:01:22.20,0:01:24.80,Sub,,0,0,0,,Máy nhà tao chạy bằng cơm, không tốn xăng!
+Dialogue: 0,0:01:26.20,0:01:28.80,Sub,,0,0,0,,Uống thế, mai lại nằm sân à anh?
+Dialogue: 0,0:01:31.20,0:01:33.50,Sub,,0,0,0,,Nằm sân mát, con Hạnh nó lại khiêng vào!
+Dialogue: 0,0:01:35.20,0:01:38.20,Sub,,0,0,0,,Anh hứa tháng này đưa em đủ đấy nhé.
+Dialogue: 0,0:01:40.20,0:01:42.00,Sub,,0,0,0,,Vợ anh có tiền.
+Dialogue: 0,0:01:54.20,0:01:56.60,Sub,,0,0,0,,Mẹ ơi, mẹ lại tức ngực à?
+Dialogue: 0,0:01:58.20,0:02:02.50,Sub,,0,0,0,,Chết thế nào được. Cơm thì nguội, nhà thì bừa.
+Dialogue: 0,0:02:05.70,0:02:08.20,Sub,,0,0,0,,Bao giờ mày mời anh em cái mâm to đây?
+Dialogue: 0,0:02:10.70,0:02:12.90,Sub,,0,0,0,,Sắp rồi. Tao sắp có vốn.
+Dialogue: 0,0:02:14.70,0:02:16.50,Sub,,0,0,0,,Vốn của vợ mày chứ gì!
+Dialogue: 0,0:02:25.20,0:02:27.30,Sub,,0,0,0,,Đủ tám mươi triệu rồi.
+Dialogue: 0,0:02:30.20,0:02:33.10,Sub,,0,0,0,,Sang năm con đưa mẹ đi mổ tim.
+Dialogue: 0,0:02:56.20,0:02:58.90,Sub,,0,0,0,,Mẹ ơi, sao mẹ chưa ngủ?
+Dialogue: 0,0:03:00.20,0:03:03.40,Sub,,0,0,0,,Mẹ đan nốt cái rổ này. Con ngủ đi.
+Dialogue: 0,0:03:04.20,0:03:07.30,Sub,,0,0,0,,Mẹ ơi… bố có thương mẹ không?
+Dialogue: 0,0:03:12.20,0:03:14.30,Sub,,0,0,0,,Có chứ. Bố bận thôi.
+Dialogue: 0,0:03:16.20,0:03:18.60,Sub,,0,0,0,,Đêm nay anh say… vì ai…
+Dialogue: 0,0:03:24.20,0:03:27.00,Sub,,0,0,0,,Anh hát hay thế, vợ anh có biết không?
+Dialogue: 0,0:03:28.20,0:03:29.70,Sub,,0,0,0,,Biết làm gì.
+Dialogue: 0,0:03:33.70,0:03:36.80,Sub,,0,0,0,,Sao cô Loan… đeo nhẫn của mẹ…
+Dialogue: 0,0:03:45.70,0:03:48.60,Sub,,0,0,0,,Chị Loan, phần của anh Tùng để em lo.
+Dialogue: 0,0:03:49.70,0:03:52.30,Sub,,0,0,0,,Ôi, khổ thân em. Có bao nhiêu đâu.
+Dialogue: 0,0:04:00.70,0:04:03.10,Sub,,0,0,0,,Cái nhẫn… chị mua ở đâu?
+Dialogue: 0,0:04:04.70,0:04:07.50,Sub,,0,0,0,,Anh Tùng bảo mua ngoài chợ. Đẹp không em?
+Dialogue: 0,0:04:09.70,0:04:10.70,Sub,,0,0,0,,Đẹp.

@@ -1,0 +1,22 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese drama spanning twenty-seven years of one man's life: shot on ARRI Alexa 35 with Cooke anamorphic/i lenses, 24 fps, 16:9 full frame without letterbox bars; clean uncluttered framing with depth only in the background; motivated practical light; rich true-to-life Vietnamese skin tones, gentle film halation and fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a soap opera, never an advertisement. Classic film coverage: clean singles and two-shots in three-quarter angles, a locked-off frame or a very slow dolly, small natural movements; never a flat frontal news-interview framing. This is a private cinema master, not a television broadcast: a clean picture with nothing overlaid on it, all four corners of the frame completely empty of any logo, channel bug, watermark, clock or text.
+
+[PLACE] The wide stone steps in front of a corporate tower in heavy rain at noon: wet stone, puddles, motorbikes passing in the rain. No signs, no readable text, no number plates.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly.
+- @Khoa = Khoa, Cô Hạnh's grandson (a thin Vietnamese young man of about 20 with short black hair, a gentle face and a shy smile like his grandmother's); wears a plain orange delivery-rider jacket with no logo and no writing, jeans, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery. Attached image: "Khoa 21 · Áo giao hàng cam".
+- @CoHanh = Cô Hạnh, a retired literature teacher from a small town (a small 66-year-old Vietnamese woman with short softly permed white hair, a straight back like a teacher in front of a class, gentle but firm eyes and pressed lips); wears a beige knitted cardigan over a pale-violet blouse with tiny flowers, black trousers, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery. Attached image: "Cô Hạnh · Áo len be".
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm medium two-shot in the rain.
+
+[ACTION] @Khoa smiles to comfort her, takes a folded clear plastic raincoat from under the motorbike seat and puts it around her shoulders; @CoHanh holds the same dark grey plastic document folder against her chest with both hands.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera; only the speaker moves the lips:
+- 0.3s–3.4s, @Khoa (young man of 20, soft polite Northern Vietnamese voice, comforting): Cháu đi giao hàng cũng được mà bà. Bà lên xe đi, mưa.
+After the last word nobody speaks until 6.0s. Never read these directions aloud.
+
+[SOUND] heavy rain on stone steps, motorbikes splashing past. No music.
+
+[AVOID] Flat frontal TV-interview framing with the camera staring straight at a face; on-screen text, burned-in subtitles or captions, a lower-third title showing a character's name or age, @-handles written on screen, a TV channel logo or broadcaster bug in any corner of the frame, logos, watermarks, brand names, readable writing on paper, documents, notebooks, signs, labels, phones, laptops or screens; letters or symbols on keyboard keys; a national emblem, a flag, a star emblem, police or military insignia, badges, epaulettes or uniforms with rank; rings on any finger, wristwatches, glasses; any cut or second camera angle; the same person appearing twice, twins, clones or look-alike doubles (a person seen in a mirror counts as their only appearance); children or teenagers in the background; extra people in focus; slapping, hitting, pushing, grabbing, handcuffs or any violence; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator or voice-over (only an off-screen voice listed in [DIALOGUE] may be heard); background music or singing with words; gliding or sliding movement, floating feet; letterbox bars; morphing faces or hands; Southern or Central Vietnamese accents. Also avoid: @CoHanh with empty hands or without the dark grey folder; a clear, transparent, white or coloured folder; the folder falling or being put down.

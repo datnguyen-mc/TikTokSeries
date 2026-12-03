@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": 565,
+  "rev": 575,
   "width": 1920,
   "height": 1080,
   "fps": 30,
@@ -15,196 +15,196 @@
           "id": "t1",
           "startSec": 0,
           "effects": [],
-          "mediaId": "m_217f9ca899a0",
+          "mediaId": "m_4686cc2c377f",
           "sourceInSec": 0,
-          "sourceOutSec": 2.39
+          "sourceOutSec": 2.92
         },
         {
           "kind": "media",
           "id": "t2",
-          "startSec": 2.39,
+          "startSec": 2.92,
           "effects": [],
-          "mediaId": "m_cb56e8c038e4",
+          "mediaId": "m_e417d9cde780",
           "sourceInSec": 0,
-          "sourceOutSec": 2.3
+          "sourceOutSec": 2.92
         },
         {
           "kind": "media",
           "id": "t3",
-          "startSec": 4.6899999999999995,
+          "startSec": 5.84,
           "effects": [],
-          "mediaId": "m_15b6e09d1a90",
+          "mediaId": "m_d041077abfa3",
           "sourceInSec": 0,
-          "sourceOutSec": 2.39
+          "sourceOutSec": 2.92
         },
         {
           "kind": "media",
           "id": "t4",
-          "startSec": 7.08,
+          "startSec": 8.76,
           "effects": [],
-          "mediaId": "m_f36ec845a40c",
+          "mediaId": "m_495997780229",
           "sourceInSec": 0,
-          "sourceOutSec": 2.3
+          "sourceOutSec": 2.92
         },
         {
           "kind": "media",
           "id": "t5",
-          "startSec": 9.379999999999999,
+          "startSec": 11.68,
           "effects": [],
-          "mediaId": "m_cb85487edd4a",
+          "mediaId": "m_53e33b2dec28",
           "sourceInSec": 0,
-          "sourceOutSec": 2.3
+          "sourceOutSec": 2.92
         },
         {
           "kind": "media",
           "id": "t6",
-          "startSec": 11.68,
+          "startSec": 14.6,
           "effects": [],
-          "mediaId": "m_0e84da157e94",
+          "mediaId": "m_a9a92adfd934",
           "sourceInSec": 0,
-          "sourceOutSec": 2.39
+          "sourceOutSec": 2.92
         },
         {
           "kind": "media",
           "id": "hook",
-          "startSec": 14.07,
+          "startSec": 17.52,
           "effects": [],
-          "mediaId": "m_f2dd8f207f0a",
+          "mediaId": "m_9226acdd1ff2",
           "sourceInSec": 0,
           "sourceOutSec": 4
         },
         {
           "kind": "media",
           "id": "c00",
-          "startSec": 18.07,
+          "startSec": 21.52,
           "effects": [],
-          "mediaId": "m_e87b1697ecf0",
+          "mediaId": "m_8f4a3589e40a",
           "sourceInSec": 0,
-          "sourceOutSec": 33.37
+          "sourceOutSec": 30.27
         },
         {
           "kind": "media",
           "id": "c01",
-          "startSec": 51.44,
+          "startSec": 51.79,
           "effects": [],
-          "mediaId": "m_8a1c9c5ae7a2",
+          "mediaId": "m_2b6597ac7686",
           "sourceInSec": 0,
-          "sourceOutSec": 58.17
+          "sourceOutSec": 36.43
         },
         {
           "kind": "media",
           "id": "c02",
-          "startSec": 109.61,
+          "startSec": 88.22,
           "effects": [],
-          "mediaId": "m_d0d5bc058806",
+          "mediaId": "m_05f1aba37393",
           "sourceInSec": 0,
-          "sourceOutSec": 50.2
+          "sourceOutSec": 42.33
         },
         {
           "kind": "media",
           "id": "c03",
-          "startSec": 159.81,
+          "startSec": 130.55,
           "effects": [],
-          "mediaId": "m_1949ab4ecef1",
+          "mediaId": "m_44ac8545f89b",
           "sourceInSec": 0,
-          "sourceOutSec": 50
+          "sourceOutSec": 49.17
         },
         {
           "kind": "media",
           "id": "c04",
-          "startSec": 209.81,
+          "startSec": 179.72000000000003,
           "effects": [],
-          "mediaId": "m_2f7ec859195a",
+          "mediaId": "m_eef94c3a3cfb",
           "sourceInSec": 0,
-          "sourceOutSec": 52.07
+          "sourceOutSec": 46.1
         },
         {
           "kind": "media",
           "id": "c05",
-          "startSec": 261.88,
+          "startSec": 225.82000000000002,
           "effects": [],
-          "mediaId": "m_d0491beb9abc",
+          "mediaId": "m_0e579393e39e",
           "sourceInSec": 0,
-          "sourceOutSec": 49.43
+          "sourceOutSec": 56.3
         },
         {
           "kind": "media",
           "id": "c06",
-          "startSec": 311.31,
+          "startSec": 282.12,
           "effects": [],
-          "mediaId": "m_dcdc64d8dc61",
+          "mediaId": "m_a3333d255949",
           "sourceInSec": 0,
-          "sourceOutSec": 54.87
+          "sourceOutSec": 45.57
         },
         {
           "kind": "media",
           "id": "c07",
-          "startSec": 366.18,
+          "startSec": 327.69,
           "effects": [],
-          "mediaId": "m_66da4897d612",
+          "mediaId": "m_59fbe2926a1c",
           "sourceInSec": 0,
-          "sourceOutSec": 51.2
+          "sourceOutSec": 39.9
         },
         {
           "kind": "media",
           "id": "c08",
-          "startSec": 417.38,
+          "startSec": 367.59,
           "effects": [],
-          "mediaId": "m_b7da7ac62486",
+          "mediaId": "m_f02d5913e66b",
           "sourceInSec": 0,
-          "sourceOutSec": 51.4
+          "sourceOutSec": 49.53
         },
         {
           "kind": "media",
           "id": "c09",
-          "startSec": 468.78,
+          "startSec": 417.12,
           "effects": [],
-          "mediaId": "m_e1ede237aee0",
+          "mediaId": "m_43be51d6260f",
           "sourceInSec": 0,
-          "sourceOutSec": 44.6
+          "sourceOutSec": 40.43
         },
         {
           "kind": "media",
           "id": "c10",
-          "startSec": 513.38,
+          "startSec": 457.55,
           "effects": [],
-          "mediaId": "m_7b6819681d6a",
+          "mediaId": "m_7673eb317c72",
           "sourceInSec": 0,
-          "sourceOutSec": 48.8
+          "sourceOutSec": 42.57
         },
         {
           "kind": "media",
           "id": "c11",
-          "startSec": 562.18,
+          "startSec": 500.12,
           "effects": [],
-          "mediaId": "m_8033dae5bc4a",
+          "mediaId": "m_8fe1f786f35e",
           "sourceInSec": 0,
-          "sourceOutSec": 49.97
+          "sourceOutSec": 51.57
         },
         {
           "kind": "media",
           "id": "c12",
-          "startSec": 612.15,
+          "startSec": 551.69,
           "effects": [],
-          "mediaId": "m_df07c7eeaa58",
+          "mediaId": "m_a04cd0df0174",
           "sourceInSec": 0,
-          "sourceOutSec": 50.23
+          "sourceOutSec": 41.27
         },
         {
           "kind": "media",
           "id": "c13",
-          "startSec": 662.38,
+          "startSec": 592.96,
           "effects": [],
-          "mediaId": "m_61756d1d7066",
+          "mediaId": "m_310d21b09636",
           "sourceInSec": 0,
-          "sourceOutSec": 17
+          "sourceOutSec": 21.6
         },
         {
           "kind": "media",
           "id": "end",
-          "startSec": 679.38,
+          "startSec": 614.5600000000001,
           "effects": [],
-          "mediaId": "m_fa61bc18accc",
+          "mediaId": "m_5b0b82e4e71b",
           "sourceInSec": 0,
           "sourceOutSec": 10
         }

@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Brand,Lora,44,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,3,0,1,2,0,8,60,60,170,1
+Style: Hook,Roboto,64,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,8,60,60,280,1
+Style: Sub,Roboto,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,8,50,50,1300,1
+Style: End,Roboto,46,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:02:06.38,Brand,,0,0,0,,LỜI SAU CÙNG
+Dialogue: 0,0:00:00.00,0:02:06.38,Hook,,0,0,0,,{\fad(300,0)}Bạn thân nói thẳng vào mặt:\N"Hồi xưa mày giàu hơn bây giờ."
+Dialogue: 0,0:02:03.17,0:02:06.38,End,,0,0,0,,{\fad(300,0)}Xem trọn phim trên kênh
+Dialogue: 1,0:00:05.40,0:00:08.79,Sub,,0,0,0,,Mày có biết từ hôm tắt lọc,\Ncái gì chảy qua mình không?
+Dialogue: 1,0:00:09.24,0:00:12.33,Sub,,0,0,0,,Cờ bạc. Lừa đảo.
+Dialogue: 1,0:00:13.37,0:00:15.11,Sub,,0,0,0,,Mình là đường ống, Tuấn ạ.
+Dialogue: 1,0:00:15.34,0:00:19.66,Sub,,0,0,0,,Nước sạch hay bẩn là\Nchuyện của người đổ nước.
+Dialogue: 1,0:00:20.93,0:00:24.39,Sub,,0,0,0,,Giữ Hộ không phải đường ống.\NGiữ Hộ là người đứng giữa.
+Dialogue: 1,0:00:25.38,0:00:27.50,Sub,,0,0,0,,Người ta tin mình vì\Nmình đứng giữa.
+Dialogue: 1,0:00:28.53,0:00:32.30,Sub,,0,0,0,,Giữ Hộ không còn nữa.\NBây giờ là Tín Group.
+Dialogue: 1,0:00:33.61,0:00:36.55,Sub,,0,0,0,,Hồi xưa mày trả lại hai mươi\Ntriệu vì một con bug.
+Dialogue: 1,0:00:37.10,0:00:38.25,Sub,,0,0,0,,Hồi xưa tao nghèo.
+Dialogue: 1,0:00:39.56,0:00:42.20,Sub,,0,0,0,,Không. Hồi xưa mày\Ngiàu hơn bây giờ.
+Dialogue: 1,0:00:43.55,0:00:46.13,Sub,,0,0,0,,Tao không ký được những\Nthứ làm tao mất ngủ.
+Dialogue: 1,0:00:47.79,0:00:53.34,Sub,,0,0,0,,Nhật ký bộ lọc tao để nguyên.\NMuốn xóa thì tự tay mày xóa.
+Dialogue: 1,0:00:55.54,0:00:59.23,Sub,,0,0,0,,Bật lại bộ lọc à?…\NKhông. Cứ để thế.
+Dialogue: 1,0:01:06.02,0:01:09.85,Sub,,0,0,0,,Con mua cho mẹ căn hộ\Nbên hồ rồi. Mẹ dọn sang\Nđi, ở đây chật.
+Dialogue: 1,0:01:10.37,0:01:12.67,Sub,,0,0,0,,Mẹ ở đây quen rồi.
+Dialogue: 1,0:01:13.79,0:01:16.26,Sub,,0,0,0,,Mẹ dọn đi, thì ai giữ\Nchìa khóa hộ cả ngõ?
+Dialogue: 1,0:01:16.30,0:01:19.33,Sub,,0,0,0,,Mẹ thôi bán xôi đi.\NCon nuôi mẹ.
+Dialogue: 1,0:01:20.01,0:01:22.90,Sub,,0,0,0,,Con nuôi mẹ, thì ai\Nnuôi cái sổ của mẹ?
+Dialogue: 1,0:01:23.80,0:01:26.90,Sub,,0,0,0,,Bà Hai sáng nay lấy\Nhai gói, chưa trả.
+Dialogue: 1,0:01:27.89,0:01:30.25,Sub,,0,0,0,,Nợ ai người ấy trả. Trả\Nrồi thì gạch đi.
+Dialogue: 1,0:01:30.41,0:01:35.03,Sub,,0,0,0,,Chưa trả thì để\Nnguyên. Không được xóa.
+Dialogue: 1,0:01:35.36,0:01:38.06,Sub,,0,0,0,,Sao không xóa luôn\Ncho gọn hả mẹ?
+Dialogue: 1,0:01:38.57,0:01:41.41,Sub,,0,0,0,,Xóa đi, thì mình\Nquên mình nợ ai.
+Dialogue: 1,0:01:42.57,0:01:44.51,Sub,,0,0,0,,Con lên tivi, người\Nta tin nhiều.
+Dialogue: 1,0:01:44.55,0:01:49.08,Sub,,0,0,0,,Người ta tin nhiều,\Nthì mình nợ nhiều.
+Dialogue: 1,0:01:50.06,0:01:53.23,Sub,,0,0,0,,Con phải đi, có buổi\Ngặp nhà đầu tư.
+Dialogue: 1,0:01:59.12,0:02:01.83,Sub,,0,0,0,,Dạo này anh ấy chẳng ăn\Nhết bát cơm nào, mẹ ạ.
+Dialogue: 1,0:02:01.87,0:02:05.22,Sub,,0,0,0,,Ăn không hết, là vì\Nđang đói thứ khác.

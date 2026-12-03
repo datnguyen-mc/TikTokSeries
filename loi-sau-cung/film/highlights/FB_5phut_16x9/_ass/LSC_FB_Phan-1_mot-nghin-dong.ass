@@ -1,0 +1,81 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Lora,50,&H00E8F2F6,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,3,0,1,3,1,7,70,70,48,1
+Style: Part,Roboto,34,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,3,1,7,72,70,112,1
+Style: Sub,Roboto,50,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3.5,1,2,80,80,56,1
+Style: Next,Roboto,38,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,9,70,70,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:06.50,Title,,0,0,0,,{\fad(500,600)}LỜI SAU CÙNG
+Dialogue: 0,0:00:00.30,0:00:06.50,Part,,0,0,0,,{\fad(500,600)}Phần 1/5 · Một nghìn đồng
+Dialogue: 0,0:04:55.62,0:05:02.32,Next,,0,0,0,,{\fad(500,400)}Phần 2: Tôi tin em
+Dialogue: 1,0:00:00.86,0:00:01.84,Sub,,0,0,0,,Bị cáo khai họ tên.
+Dialogue: 1,0:00:01.88,0:00:04.85,Sub,,0,0,0,,Đỗ Thành Tín.
+Dialogue: 1,0:00:05.79,0:00:09.67,Sub,,0,0,0,,Nghề nghiệp trước khi bị tạm giam?
+Dialogue: 1,0:00:14.43,0:00:15.64,Sub,,0,0,0,,Chủ tịch… Tín Group.
+Dialogue: 1,0:00:16.55,0:00:19.47,Sub,,0,0,0,,Gói xôi.
+Dialogue: 1,0:00:43.79,0:00:45.90,Sub,,0,0,0,,Bà Lành, cho hai gói. Ghi sổ nhé.
+Dialogue: 1,0:00:45.94,0:00:47.44,Sub,,0,0,0,,Vâng, ông cứ cầm.
+Dialogue: 1,0:00:52.76,0:00:55.46,Sub,,0,0,0,,Trả nợ tuần trước đây. Đủ rồi nhé bà.
+Dialogue: 1,0:00:57.13,0:01:01.31,Sub,,0,0,0,,Tín. Ông Tư đưa thừa một\Nnghìn. Chạy theo trả ông.
+Dialogue: 1,0:01:02.59,0:01:05.86,Sub,,0,0,0,,Mẹ, có một nghìn thôi mà. Ông ấy có biết đâu.
+Dialogue: 1,0:01:06.85,0:01:09.36,Sub,,0,0,0,,Ông ấy không biết, nên mình mới phải trả.
+Dialogue: 1,0:01:10.07,0:01:14.48,Sub,,0,0,0,,Ông Tư ơi! Ông Tư!
+Dialogue: 1,0:01:16.06,0:01:19.52,Sub,,0,0,0,,Mẹ khó tính thế. Một nghìn, ai mà nhớ.
+Dialogue: 1,0:01:19.56,0:01:21.86,Sub,,0,0,0,,Người ta không nhớ, thì mình nhớ.
+Dialogue: 1,0:01:21.97,0:01:25.15,Sub,,0,0,0,,Người ta cho mình ghi sổ,\Nlà người ta tin mình.
+Dialogue: 1,0:01:25.57,0:01:28.73,Sub,,0,0,0,,Mất tiền còn kiếm lại được.\NMất chữ tín là mất hết.
+Dialogue: 1,0:01:29.35,0:01:32.58,Sub,,0,0,0,,Mẹ đặt tên con là Tín, là để con nhớ câu ấy.
+Dialogue: 1,0:01:32.87,0:01:37.04,Sub,,0,0,0,,Con nhớ rồi. Con muộn học rồi!
+Dialogue: 1,0:01:42.11,0:01:45.17,Sub,,0,0,0,,Tiền xôi cả năm của mẹ nằm cả\Ntrong cái hộp này đấy.
+Dialogue: 1,0:01:46.72,0:01:49.41,Sub,,0,0,0,,Mẹ ghi sổ rồi. Con nợ mẹ một cái máy tính.
+Dialogue: 1,0:01:49.83,0:01:52.60,Sub,,0,0,0,,Con trả mẹ gấp mười.
+Dialogue: 1,0:01:53.27,0:01:56.01,Sub,,0,0,0,,Mẹ ơi, sau này người ta mua bán trên mạng hết.
+Dialogue: 1,0:01:56.16,0:01:59.87,Sub,,0,0,0,,Người trong Nam mua đồ của người\Nngoài Bắc, không cần gặp nhau.
+Dialogue: 1,0:02:01.01,0:02:03.48,Sub,,0,0,0,,Không thấy mặt nhau, sao người ta dám mua?
+Dialogue: 1,0:02:03.68,0:02:05.98,Sub,,0,0,0,,Trả trước rồi, không thấy hàng thì sao?
+Dialogue: 1,0:02:07.03,0:02:10.49,Sub,,0,0,0,,Thì phải có người đứng giữa.\NNgười mà hai bên cùng tin.
+Dialogue: 1,0:02:10.85,0:02:13.24,Sub,,0,0,0,,Bên mua yên tâm, bên bán cũng yên tâm.
+Dialogue: 1,0:02:14.63,0:02:18.77,Sub,,0,0,0,,Thế thì giống mẹ. Cả ngõ này gửi\Ntiền, gửi chìa khóa ở chỗ mẹ.
+Dialogue: 1,0:02:18.91,0:02:21.34,Sub,,0,0,0,,Đúng rồi! Con gọi nó là… Giữ Hộ.
+Dialogue: 1,0:02:22.67,0:02:24.54,Sub,,0,0,0,,Tên nghe quê thế.
+Dialogue: 1,0:02:25.07,0:02:26.07,Sub,,0,0,0,,Nhưng mà thật.
+Dialogue: 1,0:02:26.67,0:02:30.33,Sub,,0,0,0,,Giữ hộ tiền người ta thì một đồng\Ncũng không được đụng vào. Nhớ chưa?
+Dialogue: 1,0:02:30.37,0:02:31.66,Sub,,0,0,0,,Con nhớ.
+Dialogue: 1,0:02:33.69,0:02:37.64,Sub,,0,0,0,,Em là Thu, sinh viên kế toán năm\Ncuối. Em đến theo tin tuyển việc.
+Dialogue: 1,0:02:43.17,0:02:44.70,Sub,,0,0,0,,Sổ sách của các anh đâu ạ?
+Dialogue: 1,0:02:45.78,0:02:46.78,Sub,,0,0,0,,…Đây.
+Dialogue: 1,0:02:47.91,0:02:49.15,Sub,,0,0,0,,Đây là cái hộp giày.
+Dialogue: 1,0:03:00.43,0:03:04.78,Sub,,0,0,0,,Tuần trước anh trả người bán chậm hai\Nngày. Hai ngày ấy, tiền nằm ở đâu?
+Dialogue: 1,0:03:05.63,0:03:08.61,Sub,,0,0,0,,Trong tài khoản công ty. Giữ hộ thôi mà.
+Dialogue: 1,0:03:09.44,0:03:13.32,Sub,,0,0,0,,Giữ hộ thì phải ghi là giữ hộ. Không\Nđược ghi thành tiền của mình.
+Dialogue: 1,0:03:13.36,0:03:15.64,Sub,,0,0,0,,Sổ sách là để nói thật.
+Dialogue: 1,0:03:16.87,0:03:20.47,Sub,,0,0,0,,Sổ nói dối một lần, là cả\Nđời phải nói dối theo.
+Dialogue: 1,0:03:21.78,0:03:23.43,Sub,,0,0,0,,Mẹ anh cũng hay nói kiểu ấy.
+Dialogue: 1,0:03:24.11,0:03:25.82,Sub,,0,0,0,,Chắc mẹ anh làm kế toán giỏi.
+Dialogue: 1,0:03:26.75,0:03:27.85,Sub,,0,0,0,,Mẹ anh bán xôi.
+Dialogue: 1,0:03:29.07,0:03:33.24,Sub,,0,0,0,,Bán xôi mà ghi sổ nợ, thì cũng là\Nkế toán. Lương em bao nhiêu ạ?
+Dialogue: 1,0:03:34.29,0:03:37.10,Sub,,0,0,0,,…Bao xôi sáng?
+Dialogue: 1,0:03:37.81,0:03:40.52,Sub,,0,0,0,,Tín. Lỗi rồi. Hệ thống trừ tiền khách hai lần.
+Dialogue: 1,0:03:40.56,0:03:42.51,Sub,,0,0,0,,Bao nhiêu người?
+Dialogue: 1,0:03:43.82,0:03:46.96,Sub,,0,0,0,,Ba trăm khách. Thừa ra hai mươi triệu.
+Dialogue: 1,0:03:48.27,0:03:52.78,Sub,,0,0,0,,Cậu Tín ơi! Ba tháng tiền nhà rồi đấy!
+Dialogue: 1,0:03:54.26,0:03:59.55,Sub,,0,0,0,,Hai mươi triệu đấy, Tín. Đủ\Ntrả tiền phòng, còn dư.
+Dialogue: 1,0:03:59.70,0:04:04.42,Sub,,0,0,0,,Mỗi khách mất vài chục nghìn. Không\Nai để ý đâu. Coi như trời cho.
+Dialogue: 1,0:04:05.78,0:04:11.46,Sub,,0,0,0,,Em biết. Không ai để ý. Nhưng\Nem biết. Anh Tín biết.
+Dialogue: 1,0:04:12.42,0:04:15.89,Sub,,0,0,0,,{\i1}Giữ hộ tiền người ta thì một\Nđồng cũng không được đụng vào.{\i0}
+Dialogue: 1,0:04:21.34,0:04:23.51,Sub,,0,0,0,,Mày ấn là cả lũ ra đường đấy.
+Dialogue: 1,0:04:23.81,0:04:24.81,Sub,,0,0,0,,Thì ra đường.
+Dialogue: 1,0:04:30.98,0:04:35.42,Sub,,0,0,0,,Thằng điên.
+Dialogue: 1,0:04:36.00,0:04:37.39,Sub,,0,0,0,,Anh không sợ à?
+Dialogue: 1,0:04:37.43,0:04:40.36,Sub,,0,0,0,,Sợ chứ. Nhưng ấn xong thì ngủ được.
+Dialogue: 1,0:04:50.64,0:04:54.38,Sub,,0,0,0,,Lên gác mà làm. Gác nhà mẹ không ai đuổi.
+Dialogue: 1,0:04:56.26,0:05:01.81,Sub,,0,0,0,,Nghe này: 'Lần đầu có công ty tự\Nnhận sai với tôi. Tôi tin Giữ Hộ.'

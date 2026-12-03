@@ -1,0 +1,22 @@
+A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese drama spanning twenty-seven years of one man's life: shot on ARRI Alexa 35 with Cooke anamorphic/i lenses, 24 fps, 16:9 full frame without letterbox bars; deliberate blocking with foreground elements and layered depth; motivated practical light; rich true-to-life Vietnamese skin tones, gentle film halation and fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a soap opera, never an advertisement. Classic film coverage: over-the-shoulder reverses, profiles and three-quarter angles, locked-off frames or a slow dolly, small natural movements; never a flat frontal news-interview framing. This is a private cinema master, not a television broadcast: a clean picture with nothing overlaid on it, all four corners of the frame completely empty of any logo, channel bug, watermark, clock or text.
+
+[PLACE] A large glass-walled chairman's office on a high floor of a modern tower: a dark wooden desk, a tall black leather chair, a desk phone, a black wooden shelf behind the desk holding a square glass display case, floor-to-ceiling windows on the RIGHT side of the room with the city skyline, a sliding glass door on the LEFT. No logos, no readable screens or writing. 2 a.m. in heavy rain: rain streaming down the glass, the city lights blurred, only the desk lamp and a screen glow.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly.
+- @Kha = Kha, a charismatic self-styled investment 'master' who runs an investment academy (a handsome 52-year-old Vietnamese man with glossy salt-and-pepper hair slicked straight back, a smooth rosy complexion, a gentle teacherly smile and calm hooded eyes); wears a wine-red velvet suit, a black shirt, a string of dark wooden prayer beads around his RIGHT wrist, no rings, no wristwatch, no glasses. Attached image: "Kha · Vest nhung đỏ rượu".
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm medium close-up of @Kha.
+
+[ACTION] @Kha speaks calmly, as if explaining a lesson.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera; only the speaker moves the lips:
+- 0.3s–2.7s, @Kha (man of 52, deep warm slow Northern Vietnamese voice, like a preacher, calm): Anh chỉ cần gật đầu. Còn lại để tôi lo.
+- 3.1s–5.8s, @Kha (man of 52, deep warm slow Northern Vietnamese voice, like a preacher, smooth): Ngày mai, anh vẫn là anh Tín, người ai cũng tin.
+After the last word nobody speaks until 8.0s. Never read these directions aloud.
+
+[SOUND] heavy rain on the glass, the low hum of the city at night, the air conditioning. No music.
+
+[AVOID] Flat frontal TV-interview framing with the camera staring straight at a face; on-screen text, burned-in subtitles or captions, a lower-third title showing a character's name or age, @-handles written on screen, a TV channel logo or broadcaster bug in any corner of the frame, logos, watermarks, brand names, readable writing on paper, documents, notebooks, signs, labels, phones, laptops or screens; letters or symbols on keyboard keys; a national emblem, a flag, a star emblem, police or military insignia, badges, epaulettes or uniforms with rank; rings on any finger, wristwatches, glasses; any cut or second camera angle; the same person appearing twice, twins, clones or look-alike doubles (a person seen in a mirror counts as their only appearance); children or teenagers in the background; extra people in focus; slapping, hitting, pushing, grabbing, handcuffs or any violence; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator or voice-over (only an off-screen voice listed in [DIALOGUE] may be heard); background music or singing with words; gliding or sliding movement, floating feet; letterbox bars; morphing faces or hands; Southern or Central Vietnamese accents.

@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Brand,Lora,38,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,2,0,1,2,0,8,50,50,190,1
+Style: Hook,DejaVu Sans,60,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,8,50,50,290,1
+Style: Sub,DejaVu Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,8,50,50,1305,1
+Style: End,DejaVu Sans,46,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:47.50,Brand,,0,0,0,,NGƯỜI ĐÀN BÀ GÁNH CẢ NHÀ CHỒNG
+Dialogue: 0,0:00:00.00,0:00:47.50,Hook,,0,0,0,,{\fad(250,0)}Vợ dậy từ 3 giờ sáng,\Nchồng ra quán khoe vợ giàu
+Dialogue: 0,0:00:44.90,0:00:47.50,End,,0,0,0,,{\fad(300,0)}Xem trọn phim trên kênh
+Dialogue: 0,0:00:00.20,0:00:03.40,Sub,,0,0,0,,Anh ơi, dậy vào nhà.\NSương ướt hết rồi.
+Dialogue: 0,0:00:05.20,0:00:07.00,Sub,,0,0,0,,Đàn bà biết gì.
+Dialogue: 0,0:00:13.20,0:00:15.20,Sub,,0,0,0,,Bố lại say rồi.
+Dialogue: 0,0:00:20.70,0:00:23.00,Sub,,0,0,0,,Vợ mày như cái máy,\Ntội gì không chơi!
+Dialogue: 0,0:00:25.70,0:00:28.30,Sub,,0,0,0,,Máy nhà tao chạy bằng\Ncơm, không tốn xăng!
+Dialogue: 0,0:00:29.70,0:00:32.30,Sub,,0,0,0,,Uống thế, mai lại\Nnằm sân à anh?
+Dialogue: 0,0:00:34.70,0:00:37.00,Sub,,0,0,0,,Nằm sân mát, con Hạnh\Nnó lại khiêng vào!
+Dialogue: 0,0:00:38.70,0:00:41.70,Sub,,0,0,0,,Anh hứa tháng này\Nđưa em đủ đấy nhé.
+Dialogue: 0,0:00:43.70,0:00:45.50,Sub,,0,0,0,,Vợ anh có tiền.

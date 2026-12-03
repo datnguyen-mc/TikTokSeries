@@ -1,0 +1,23 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] A frame from a premium Vietnamese arthouse family drama, shot on ARRI Alexa 35 with vintage spherical lenses, 24 fps, 16:9 full frame without letterbox bars: real film actors with natural sun-worn skin, pores and micro-expressions, quiet restrained performances like an award-winning Asian festival film; deliberate blocking with foreground elements and layered depth, motivated natural available light only, soft haze in the air, muted earthy palette, gentle halation, fine 35mm film grain, shallow depth of field. A poor Northern Vietnamese village, honest and unglamorous — never CGI, never a TV-soap look, never an advertisement. Colour: cold blue-grey world with one small warm practical light source.
+
+[PLACE] The brick-paved front yard of a poor Northern Vietnamese village house at misty dawn: a mossy stone well with a bucket on a rope, a clothesline with faded clothes, a tall areca palm, a low brick gate opening onto a narrow village lane, a covered porch with a low wooden table; pale cold blue-grey morning mist. The attached image "Bối cảnh · Sân giếng" shows this exact set: match its architecture, furniture and props, seen from this shot's camera angle, with the light described here; never show the reference image itself.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly; only face and clothes come from it, never its background.
+- @Hanh = Hạnh, the eldest daughter-in-law: a 30-year-old Vietnamese countrywoman with a fine gentle face, slightly sun-darkened skin, tired kind eyes with faint dark circles, long black hair hastily twisted into a low bun with loose strands, thin lips, rough calloused hands; wears a faded brown áo bà ba blouse with cloth buttons, loose black trousers, worn plastic sandals, a conical nón lá hat. Attached image: "Hạnh · Bà ba nâu đi chợ".
+- @Tung = Tùng, Hạnh's husband: a 34-year-old Vietnamese village man, handsome in a rough way, a ruddy flushed drinker's face, thick messy black hair, faint stubble, broad shoulders going soft; wears a loud short-sleeved floral shirt worn untucked and half unbuttoned, grey trousers, plastic slippers. Attached image: "Tùng · Sơ mi hoa đi nhậu".
+Each named person appears exactly once. Nobody else is in focus.
+
+[CAMERA] 35mm medium two-shot of @Hanh (the eldest daughter-in-law) and @Tung (Hạnh's husband), both faces readable; locked off on a tripod, perfectly still.
+
+[ACTION] Hạnh kneels on the wet bricks and slips an arm under Tùng's shoulders to lift him.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Hà Nội Northern Vietnamese accent; spoken exactly once, on camera:
+- 0.3s–2.8s, @Hanh (woman of 30, warm low alto, soft and slightly hoarse from exhaustion, never raises her voice; speaking slowly and softly with small natural pauses; soft, patient): Anh ơi, dậy vào nhà. Sương ướt hết rồi.
+Only @Hanh moves the lips; @Tung listens with the mouth closed. 
+After the last word nobody speaks until 5.0s. A real actor recorded close on set with natural breaths, never a voice-over; never read these directions aloud.
+
+[SOUND] a bucket rope creaking, roosters, dripping water, a broom on bricks far away. No music.
+
+[AVOID] On-screen text, burned-in subtitles or captions, a TV channel logo or broadcaster bug in any corner of the frame, logos, watermarks, readable writing on paper, money, booklets, screens or signs; any cut or second camera angle; the same person appearing twice, twins, clones or look-alike doubles; extra people in focus; extra or disembodied hands, more than two hands on one person, distorted hands or fused fingers; props that appear, vanish, duplicate or change colour within the shot; cartoon motion lines, vibration marks or graphic effects; face, hair or costume changes; plastic or waxy skin; glossy TV-drama lighting; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; film crew, cameras, light stands or microphones; robotic or text-to-speech sounding voices; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

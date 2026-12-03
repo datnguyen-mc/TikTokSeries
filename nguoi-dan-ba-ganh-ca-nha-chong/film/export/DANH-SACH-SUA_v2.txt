@@ -1,0 +1,39 @@
+NGƯỜI ĐÀN BÀ GÁNH CẢ NHÀ CHỒNG — BẢN DỰNG V2 (1080p, 16:9)
+
+Phim: Nguoi-Dan-Ba-Ganh-Ca-Nha-Chong_1080p.mp4 — 19:11, 285 shot, nhạc nền Flow Music (6 bản, 34 cue), -18 LUFS.
+Bản không nhạc: Nguoi-Dan-Ba-Ganh-Ca-Nha-Chong_1080p_khong-nhac.mp4
+Phụ đề rời: Nguoi-Dan-Ba-Ganh-Ca-Nha-Chong_phu-de-tieng-Viet.srt (không in chữ lên hình).
+Ảnh soát từng shot (mã shot + mốc thời gian): review_v2/sheet_01..10.jpg — muốn sửa chỉ cần báo mã shot (vd 07-12).
+
+MỐC PHẦN: P1 0:00 · P2 1:11 · P3 2:05 · P4 3:01 · P5 3:58 · P6 4:59 · P7 5:55 · P8 6:53 · P9 7:50 · P10 8:47 · P11 9:43 · P12 10:39 · P13 11:35 · P14 12:33 · P15 13:30 · P16 14:25 · P17 15:23 · P18 16:18 · P19 17:15 · P20 18:12
+
+NHẠC (Google Flow Music, không lời) — film/music/: A Chủ đề (đàn bầu + piano + dây) · B Bình minh (sáo trúc + guitar) · C Căng thẳng (cello trầm) · D Mẹ chồng (piano + đàn bầu) · E Cấp cứu (dây dồn) · F Hy vọng (dây + piano).
+Lịch: nhá hàng + tên phim A · chợ sớm B · giấu tiền/hộp rỗng/sổ đỏ C · bát cháo, bàn thờ D · cõng mẹ trong đêm E · bến đò A trọn bài · chạy trong mưa → phòng mổ E, tắt khi đèn phòng mổ bật · ruộng lúa, một năm sau F · tắt hẳn đúng lúc "Bố ơi…", kết bằng nốt cuối của A. Nhạc tự hạ 9 dB khi có thoại; không còn đoạn câm >0,4 s.
+
+DỰNG:
+- Nhá hàng 9 giây trước tên phim + giọng Hạnh "Em không giận anh nữa. Em chỉ không gánh nữa."
+- Hoà tan 0,5 s ở các chỗ đổi cảnh/nhảy thời gian; mờ đen giữa các phần kịch bản ghi DISSOLVE; giữ cắt mạnh ở SMASH và cảnh gọi điện đan xen.
+- Thẻ mốc: 1:29 "Đêm hôm trước" · 13:01 "Tối hôm ấy" · 16:57 "Mấy hôm sau" · 18:41 "Một năm sau".
+- Cân âm lượng từng shot; 116 clip cắt viền đen; 09-05..07 và 12-01..10 chỉnh màu thành đêm; 16-07 cắt khung bỏ chữ AI in.
+
+ĐÃ TẠO LẠI TRÊN FLOW:
+- 01-04 (trời sáng quá) · 01-10 (lệch mặt Hạnh) · 02-07 (logo VTV + sai trục) · 06-08 (chân người lớn) · 10-11, 16-13, 17-06 (lộ máy quay/chân máy)
+- 04-04 (3:12), 09-01 (7:50), 19-10 (17:51): bản cũ có tiếng nói tràn ra cuối shot → tạo lại 2 bản/shot, đo tiếng chọn bản kết thúc sạch (19-10 cắt còn 3,25 s).
+
+CÂU THOẠI ĐỔI DO FLOW CHẶN (vi phạm chính sách / không tạo được âm thanh):
+- 4:02 05-02: Chị Loan, phần của anh Tùng để em lo.
+- 4:59 06-01: Sao cái hộp lại rỗng không thế anh?
+- 6:07 07-04: Đấy là để mẹ đi chữa tim đấy anh ạ.
+- 9:09 10-07: Anh ký vào đây, rồi em lo tiếp cho anh.
+- 10:23 11-11: Cô Hạnh à… nhà này anh Tùng giao cho cô Loan rồi.
+- 10:50 12-04: Cái nhà mẹ anh đang nằm, anh cũng đem đi.
+- 12:11 13-10: Mẹ dành được chừng này. Đủ nửa ca mổ.
+- 14:34 16-03: Người nhà bà Thìn à? Chưa đủ thì khoa chưa xếp lịch mổ được đâu.
+- 14:53 16-08: Mẹ ơi, em Bách mệt lắm, bố không về.
+- 15:42 17-06: Mày đọc đi. Toàn tên mày đấy.
+- 16:22 18-02: (không thoại — Tùng nghẹn lời, dúi tiền cho bác sĩ)
+- 17:34 19-06: Anh cầm lấy. Nhẫn của chị ấy.
+
+CÒN ĐỂ NGUYÊN (nhỏ):
+- 8:10 09-06 bà Thìn đi bộ dựa vào Hạnh thay vì được cõng.
+- 15:34 P17 cảnh quán ra ban đêm (lời thoại vẫn khớp).

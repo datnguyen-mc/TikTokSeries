@@ -98,6 +98,10 @@ LANGS = {
     "vi": {"name": "Vietnamese", "unit": "âm tiết", "min_15s": MIN_SYLLABLES_15S, "single_15s": (36, 56),
            "speak": "Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.",
            "accent_avoid": "Southern or Central Vietnamese accents", "voice_note": "tuổi, chất giọng, giọng Hà Nội"},
+    # Giọng Sài Gòn (28/11/2026, tong-tai-vi-gai-mat-trang): same budgets as "vi", Southern accent.
+    "vi-nam": {"name": "Vietnamese", "unit": "âm tiết", "min_15s": MIN_SYLLABLES_15S, "single_15s": (36, 56),
+           "speak": "Speak only the Vietnamese words inside the double quotes, once, with natural Southern Sài Gòn Vietnamese tones; never read these directions, names or tags aloud.",
+           "accent_avoid": "Northern Hà Nội or Central Vietnamese accents", "voice_note": "tuổi, chất giọng, giọng Sài Gòn"},
     "en": {"name": "English", "unit": "từ", "min_15s": 32, "single_15s": (25, 38),
            "speak": "Speak only the English words inside the double quotes, once, in clear natural English; never read these directions, names or tags aloud.",
            "accent_avoid": "garbled or invented words, words in any language other than English", "voice_note": "tuổi, chất giọng"},

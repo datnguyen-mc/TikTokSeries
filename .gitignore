@@ -73,3 +73,5 @@ filmcraft/
 **/.doctor-*
 **/_parts/*.part*
 **/_qc/aud/
+**/_qc/tmp/
+**/_build/

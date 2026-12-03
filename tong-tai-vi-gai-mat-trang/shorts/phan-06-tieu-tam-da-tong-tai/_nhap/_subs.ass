@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,DejaVu Sans,34,&H00FFFFFF,&H0,&H00000000,&H001E1ED2,1,0,0,0,100,100,2,0,3,10,0,8,50,50,360,1
+Style: Hook,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+Style: Sub,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: SubD,DejaVu Sans,46,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: Next,DejaVu Sans,44,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:55.21,Label,,0,0,0,,TỔNG TÀI VÌ GÁI MẤT TRẮNG  •  PHẦN 6
+Dialogue: 0,0:00:00.00,0:00:52.71,Hook,,0,0,0,,Hết tiền, tiểu tam đổi khoá cửa\NĐuổi luôn cả mẹ chồng
+Dialogue: 0,0:00:52.71,0:00:55.21,Next,,0,0,0,,CÒN TIẾP » PHẦN 7\NVợ cũ bán cơm tấm đắt khách
+Dialogue: 0,0:00:00.38,0:00:03.36,Sub,,0,0,0,,Tuyết! Sao thẻ anh quẹt không mở?\NEm đổi khóa cửa rồi hả?
+Dialogue: 0,0:00:03.40,0:00:07.65,Sub,,0,0,0,,Anh về lấy đồ hả?\NĐồ của anh em xếp vô thùng để ngoài kia rồi đó.
+Dialogue: 0,0:00:09.40,0:00:13.17,Sub,,0,0,0,,Em nói với anh từ đầu rồi mà.\NAnh hết tiền rồi thì hết duyên.
+Dialogue: 0,0:00:14.10,0:00:17.66,Sub,,0,0,0,,Anh mất công ty, mất nhà, mất vợ con,\Ntất cả là vì em đó Tuyết!
+Dialogue: 0,0:00:19.54,0:00:23.17,Sub,,0,0,0,,Bác cũng về đi. Vali của bác đây,\Nhộp sâm bác cũng cầm theo luôn.
+Dialogue: 0,0:00:23.21,0:00:26.64,Sub,,0,0,0,,Con nói vậy mà nghe được hả?\NMá ở đây chăm nhà cho con cả tháng nay!
+Dialogue: 0,0:00:28.53,0:00:32.15,Sub,,0,0,0,,Ông đó là ai?\NEm mới đá anh chưa được một tiếng đồng hồ mà.
+Dialogue: 0,0:00:33.35,0:00:37.02,Sub,,0,0,0,,Anh Lực có ba công ty,\Nchưa có công ty nào sập. Chào anh nha.
+Dialogue: 0,0:00:38.56,0:00:41.18,Sub,,0,0,0,,Diệp ơi, má đây con.\NMở cửa cho má với.
+Dialogue: 0,0:00:41.22,0:00:44.93,SubD,,0,0,0,,Má! Sao má ướt hết vầy nè?\NMá vô đi má.
+Dialogue: 0,0:00:46.10,0:00:50.37,Sub,,0,0,0,,Con nhỏ đó đuổi má ra đường giữa đêm mưa.\NMá chỉ còn nhớ tới con.
+Dialogue: 0,0:00:50.41,0:00:53.51,SubD,,0,0,0,,Má ở đây với con. Má lau khô tóc đi,\Ncon nấu cháo cho má.

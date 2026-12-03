@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Lora,50,&H00E8F2F6,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,3,0,1,3,1,7,70,70,48,1
+Style: Part,Roboto,34,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,3,1,7,72,70,112,1
+Style: Sub,Roboto,50,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3.5,1,2,80,80,56,1
+Style: Next,Roboto,38,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,9,70,70,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:06.50,Title,,0,0,0,,{\fad(500,600)}LỜI SAU CÙNG
+Dialogue: 0,0:00:00.30,0:00:06.50,Part,,0,0,0,,{\fad(500,600)}Phần 3/5 · Ấn nút
+Dialogue: 0,0:04:39.38,0:04:46.07,Next,,0,0,0,,{\fad(500,400)}Phần 4: Đúng
+Dialogue: 1,0:00:00.39,0:00:04.60,Sub,,0,0,0,,Mời bị hại Bùi Thị Hạnh.
+Dialogue: 1,0:00:05.89,0:00:10.10,Sub,,0,0,0,,Tôi dạy văn ba mươi năm. Tôi\Nkhông biết đầu tư là gì.
+Dialogue: 1,0:00:11.40,0:00:15.05,Sub,,0,0,0,,Tôi thấy anh ấy trên tivi, nói\N'tôi tin em'. Mặt anh ấy hiền.
+Dialogue: 1,0:00:15.72,0:00:18.59,Sub,,0,0,0,,Nên tôi tin.
+Dialogue: 1,0:00:19.33,0:00:22.99,Sub,,0,0,0,,Tiền ấy là tiền bán mảnh vườn của ông nhà tôi.
+Dialogue: 1,0:00:23.55,0:00:26.07,Sub,,0,0,0,,Để cháu Khoa nhà tôi đi học.
+Dialogue: 1,0:00:35.75,0:00:37.70,Sub,,0,0,0,,Quý này lỗ ba trăm tỷ, anh Tín.
+Dialogue: 1,0:00:38.43,0:00:40.93,Sub,,0,0,0,,Không có dòng tiền mới, quỹ sẽ rút vốn.
+Dialogue: 1,0:00:47.40,0:00:49.34,Sub,,0,0,0,,Em đọc hồ sơ cái học viện ấy rồi.
+Dialogue: 1,0:00:49.59,0:00:52.55,Sub,,0,0,0,,Chỉ có lời hứa. Không có gì là thật.
+Dialogue: 1,0:00:53.87,0:00:55.70,Sub,,0,0,0,,Anh chỉ là đường ống thôi, Thu.
+Dialogue: 1,0:00:56.88,0:00:58.70,Sub,,0,0,0,,Hồi xưa anh là người đứng giữa.
+Dialogue: 1,0:00:59.78,0:01:03.16,Sub,,0,0,0,,Hồi xưa công ty mình không\Nphải nuôi ba nghìn người.
+Dialogue: 1,0:01:08.05,0:01:14.74,Sub,,0,0,0,,Từ mai, học viên của tôi sẽ đọc thấy:\Nthanh toán bảo chứng bởi Tín Group.
+Dialogue: 1,0:01:16.02,0:01:18.34,Sub,,0,0,0,,Bảo chứng thì không. Chỉ là thanh toán.
+Dialogue: 1,0:01:18.54,0:01:21.68,Sub,,0,0,0,,Anh Tín ơi. Với người ta, hai chữ ấy là một.
+Dialogue: 1,0:01:31.69,0:01:36.99,Sub,,0,0,0,,Bà ơi, cái học viện này hứa một\Ntháng được tám phần trăm.
+Dialogue: 1,0:01:37.03,0:01:40.00,Sub,,0,0,0,,Tám phần trăm một tháng? Hứa thế thì là lừa.
+Dialogue: 1,0:01:41.04,0:01:44.16,Sub,,0,0,0,,Nhưng bà xem này: thanh toán\Nbảo chứng bởi Tín Group.
+Dialogue: 1,0:01:44.38,0:01:48.79,Sub,,0,0,0,,Chú Tín trên tivi ấy. Cái chú 'tôi tin em' ấy.
+Dialogue: 1,0:01:49.91,0:01:55.47,Sub,,0,0,0,,Mẹ tôi bán xôi ba mươi năm\Nở đầu ngõ… Tôi tin em.
+Dialogue: 1,0:01:55.57,0:02:00.92,Sub,,0,0,0,,Tiền bán mảnh vườn của ông.
+Dialogue: 1,0:02:00.96,0:02:05.66,Sub,,0,0,0,,Cậu ấy mặt hiền. Mẹ cậu ấy bán xôi cả đời.
+Dialogue: 1,0:02:06.01,0:02:08.56,Sub,,0,0,0,,Người như thế, chắc không lừa ai đâu.
+Dialogue: 1,0:02:09.75,0:02:11.23,Sub,,0,0,0,,Cháu làm cho bà. Một nửa thôi.
+Dialogue: 1,0:02:11.27,0:02:14.85,Sub,,0,0,0,,Nửa kia để dành cho cháu đi học đại học.
+Dialogue: 1,0:02:16.15,0:02:21.80,Sub,,0,0,0,,Xong rồi bà ạ! Còn được tặng đồng TÍN nữa.
+Dialogue: 1,0:02:21.90,0:02:29.33,Sub,,0,0,0,,Thời bây giờ tiền đẻ ra tiền. Ông\Nnhà mà biết, chắc ông mừng.
+Dialogue: 1,0:02:29.33,0:02:29.63,Sub,,0,0,0,,Thời bây giờ tiền đẻ ra tiền. Ông\Nnhà mà biết, chắc ông mừng.
+Dialogue: 1,0:02:34.72,0:02:38.52,Sub,,0,0,0,,Em chưa ký báo cáo năm à?\NMai kiểm toán đến rồi.
+Dialogue: 1,0:02:39.94,0:02:42.59,Sub,,0,0,0,,Bản này đếm cả những thứ không phải của mình.
+Dialogue: 1,0:02:42.79,0:02:45.19,Sub,,0,0,0,,Đồng TÍN cũng được đếm như tiền thật.
+Dialogue: 1,0:02:46.47,0:02:48.24,Sub,,0,0,0,,Còn các khoản lỗ thì biến mất.
+Dialogue: 1,0:02:48.63,0:02:52.17,Sub,,0,0,0,,Một bộ thật, một bộ đẹp. Anh bảo em ký bộ nào?
+Dialogue: 1,0:02:53.45,0:02:54.92,Sub,,0,0,0,,Bộ đẹp. Chỉ năm nay thôi.
+Dialogue: 1,0:02:55.28,0:02:59.84,Sub,,0,0,0,,Sang năm TÍN lên giá, anh bù lại hết.
+Dialogue: 1,0:03:00.57,0:03:03.45,Sub,,0,0,0,,Anh còn nhớ em nói gì ở căn\Nphòng chín mét không?
+Dialogue: 1,0:03:04.17,0:03:09.24,Sub,,0,0,0,,Sổ nói dối một lần, là cả đời\Nphải nói dối theo. Anh nhớ.
+Dialogue: 1,0:03:09.87,0:03:14.16,Sub,,0,0,0,,Em không ký, ba nghìn nhân viên mất\Nviệc. Hai vạn người cầm TÍN mất tiền.
+Dialogue: 1,0:03:14.20,0:03:18.58,Sub,,0,0,0,,Mẹ lên báo. Con lên báo.
+Dialogue: 1,0:03:19.07,0:03:21.35,Sub,,0,0,0,,Em mà ký, họ còn mất nhiều hơn.
+Dialogue: 1,0:03:22.64,0:03:25.44,Sub,,0,0,0,,Lần đầu tiên, bao giờ cũng là 'chỉ một lần'.
+Dialogue: 1,0:03:27.05,0:03:34.55,Sub,,0,0,0,,Em hứa với mẹ, khi anh sai em\Nsẽ nói. Em nói rồi đấy.
+Dialogue: 1,0:03:36.96,0:03:40.83,Sub,,0,0,0,,Gọi phó phòng kế toán lên đây.
+Dialogue: 1,0:03:40.83,0:03:41.13,Sub,,0,0,0,,Hồi bé bố dạy con: nói\Nthật thì không phải nhớ.
+Dialogue: 1,0:03:41.25,0:03:44.13,Sub,,0,0,0,,Học trò của tôi bắt đầu\Nhoảng. Ba ngày nữa là vỡ.
+Dialogue: 1,0:03:44.27,0:03:48.21,Sub,,0,0,0,,Mọi thứ phải biến mất trước sáng thứ Hai.
+Dialogue: 1,0:03:49.09,0:03:50.44,Sub,,0,0,0,,Đấy là của học trò anh.
+Dialogue: 1,0:03:51.13,0:03:54.68,Sub,,0,0,0,,Trên giấy tờ, anh Tín ạ, anh là người giữ hộ.
+Dialogue: 1,0:03:55.99,0:03:58.28,Sub,,0,0,0,,Anh chỉ cần gật đầu. Còn lại để tôi lo.
+Dialogue: 1,0:03:58.32,0:04:03.04,Sub,,0,0,0,,Ngày mai, anh vẫn là anh\NTín, người ai cũng tin.
+Dialogue: 1,0:04:03.83,0:04:04.83,Sub,,0,0,0,,Không.
+Dialogue: 1,0:04:06.24,0:04:08.12,Sub,,0,0,0,,Tôi mà chìm, đồng TÍN chìm theo.
+Dialogue: 1,0:04:08.16,0:04:11.35,Sub,,0,0,0,,Sáng thứ Hai tôi buông tay.
+Dialogue: 1,0:04:12.83,0:04:18.47,Sub,,0,0,0,,Anh biết giá sẽ về đâu không?\NVề không. Như cái tên anh.
+Dialogue: 1,0:04:19.55,0:04:22.55,Sub,,0,0,0,,Mọi thứ đã sẵn. Anh chỉ cần ấn một nút.
+Dialogue: 1,0:04:30.06,0:04:33.53,Sub,,0,0,0,,{\i1}Giữ hộ tiền người ta thì một\Nđồng cũng không được đụng vào.{\i0}

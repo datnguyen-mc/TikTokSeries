@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Brand,Lora,44,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,3,0,1,2,0,8,60,60,170,1
+Style: Hook,Roboto,64,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,8,60,60,280,1
+Style: Sub,Roboto,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,8,50,50,1300,1
+Style: End,Roboto,46,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:57.42,Brand,,0,0,0,,LỜI SAU CÙNG
+Dialogue: 0,0:00:00.00,0:01:57.42,Hook,,0,0,0,,{\fad(300,0)}"Trên mạng người ta bảo bố lừa người ta.\NCó đúng không, bố?"
+Dialogue: 0,0:01:54.22,0:01:57.42,End,,0,0,0,,{\fad(300,0)}Xem trọn phim trên kênh
+Dialogue: 1,0:00:06.07,0:00:11.99,Sub,,0,0,0,,Chúng tôi thi hành lệnh bắt\Nbị can để tạm giam đối với\Nông Đỗ Thành Tín.
+Dialogue: 1,0:00:13.10,0:00:17.54,Sub,,0,0,0,,Tôi biết các anh sẽ đến.\NCho tôi hai phút.
+Dialogue: 1,0:00:18.48,0:00:21.10,Sub,,0,0,0,,Trên mạng người ta bảo\Nbố lừa người ta.
+Dialogue: 1,0:00:21.57,0:00:22.73,Sub,,0,0,0,,Có đúng không, bố?
+Dialogue: 1,0:00:24.05,0:00:26.90,Sub,,0,0,0,,Đúng.
+Dialogue: 1,0:00:31.83,0:00:33.51,Sub,,0,0,0,,Em giữ hộ anh.
+Dialogue: 1,0:00:34.89,0:00:36.19,Sub,,0,0,0,,Em nói với mẹ thế nào?
+Dialogue: 1,0:00:37.18,0:00:39.43,Sub,,0,0,0,,Nói với mẹ… đừng đọc báo.
+Dialogue: 1,0:00:39.92,0:00:45.43,Sub,,0,0,0,,Không. Nói với mẹ, con xin\Nlỗi. Báo viết gì cũng đúng.
+Dialogue: 1,0:00:56.48,0:00:57.88,Sub,,0,0,0,,Cho tôi hai gói.
+Dialogue: 1,0:00:59.15,0:01:03.16,Sub,,0,0,0,,Tôi đọc rồi. Chị cứ bán đi.\NXôi của chị không có tội.
+Dialogue: 1,0:01:03.60,0:01:05.89,Sub,,0,0,0,,Xôi không có tội.\NNgười nấu xôi có tội.
+Dialogue: 1,0:01:05.93,0:01:10.46,Sub,,0,0,0,,Tôi dạy nó chưa đến nơi.
+Dialogue: 1,0:01:21.41,0:01:24.88,Sub,,0,0,0,,Bố ơi. Ở trường, các bạn\Nnói về bố nhiều lắm.
+Dialogue: 1,0:01:25.32,0:01:27.91,Sub,,0,0,0,,Con không cãi lại được,\Nvì bố đã nói 'đúng'.
+Dialogue: 1,0:01:35.00,0:01:37.79,Sub,,0,0,0,,Nhưng lúc bố nói 'đúng',\Nbố không nói dối con.
+Dialogue: 1,0:01:38.51,0:01:41.77,Sub,,0,0,0,,Con vẫn học bài trên gác, cạnh\Ncái bàn phím cũ của bố.
+Dialogue: 1,0:01:43.07,0:01:46.60,Sub,,0,0,0,,Bà bảo: nợ người ta thì phải trả.\NTrả xong mới được gạch sổ.
+Dialogue: 1,0:01:46.63,0:01:51.05,Sub,,0,0,0,,Con chờ bố về.

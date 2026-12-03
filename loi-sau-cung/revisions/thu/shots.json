@@ -1,0 +1,62 @@
+[
+ {
+  "id": "T1-01",
+  "scene": "T1",
+  "name": "Chủ tịch… Tín Group",
+  "secs": 7,
+  "place": "PTOA",
+  "attach": [
+   "Tín 46 · Sơ mi trắng ra tòa"
+  ],
+  "prompt": "film/cT1/T1-01.txt",
+  "output": "film/clips/T1-01.mp4"
+ },
+ {
+  "id": "T1-02",
+  "scene": "T1",
+  "name": "Gói xôi",
+  "secs": 5,
+  "place": "PTOA",
+  "attach": [
+   "Mẹ 72 · Áo bông nâu cũ"
+  ],
+  "prompt": "film/cT1/T1-02.txt",
+  "output": "film/clips/T1-02.mp4"
+ },
+ {
+  "id": "T2-01",
+  "scene": "T2",
+  "name": "Mất chữ tín là mất hết",
+  "secs": 9,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/cT2/T2-01.txt",
+  "output": "film/clips/T2-01.mp4"
+ },
+ {
+  "id": "T2-02",
+  "scene": "T2",
+  "name": "Mẹ đặt tên con là Tín",
+  "secs": 7,
+  "place": "PNGO",
+  "attach": [
+   "Mẹ 46 · Áo bông nâu",
+   "Tín 19 · Áo len xám"
+  ],
+  "prompt": "film/cT2/T2-02.txt",
+  "output": "film/clips/T2-02.mp4"
+ },
+ {
+  "id": "T3-01",
+  "scene": "T3",
+  "name": "Phím Enter",
+  "secs": 6,
+  "place": "PTRO",
+  "attach": [],
+  "prompt": "film/cT3/T3-01.txt",
+  "output": "film/clips/T3-01.mp4"
+ }
+]

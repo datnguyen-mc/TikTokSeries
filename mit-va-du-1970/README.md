@@ -39,3 +39,4 @@
 - [Tập 35 — Chèo xuồng đi chợ ghe mua quà Noel & Ba ông già Noel y chang nhau](tap-35/README.md)
 - [Tập 36 — Lần đầu thấy biển Vũng Tàu & Ba Mit giữ cái nền nhà cát](tap-36/README.md)
 - [Tập 37 — Đố vui quẹt lọ nồi & câu đố làm khó ba Mit](tap-37/README.md)
+- [Tập 38 — Đố mẹo trong vườn mít & "Mít ôm mít"](tap-38/README.md)

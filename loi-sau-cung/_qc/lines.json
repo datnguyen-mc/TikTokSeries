@@ -1,0 +1,3859 @@
+{
+"01-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"01-02": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"01-03": {
+"secs": 6,
+"lines": [
+[
+2.3,
+3.1,
+"Tin46",
+"Đỗ Thành Tín."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"01-04": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"01-05": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ",
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"01-06": {
+"secs": 5,
+"lines": [
+[
+0.9,
+1.9,
+"Tin46",
+"Chủ tịch… Tín Group."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"01-07": {
+"secs": 5,
+"lines": [
+[
+1.5,
+2.3,
+"Me72",
+"Gói xôi."
+]
+],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"01-08": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Thu 44 · Len cổ lọ xám",
+"An 20 · Hoodie xám"
+]
+},
+"01-09": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"01-10": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"01-11": {
+"secs": 4,
+"lines": [],
+"attach": []
+},
+"02-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"02-02": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"02-03": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.2,
+"OngTu",
+"Bà Lành, cho hai gói. Ghi sổ nhé."
+],
+[
+2.7,
+3.6,
+"Me46",
+"Vâng, ông cứ cầm."
+]
+],
+"attach": [
+"Ông Tư · Mũ len",
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"02-04": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"02-05": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.4,
+"OngTu",
+"Trả nợ tuần trước đây. Đủ rồi nhé bà."
+]
+],
+"attach": [
+"Ông Tư · Mũ len",
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"02-06": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.9,
+"Me46",
+"Tín. Ông Tư đưa thừa một nghìn. Chạy theo trả ông."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"02-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.9,
+"Tin19",
+"Mẹ, có một nghìn thôi mà. Ông ấy có biết đâu."
+],
+[
+3.4,
+5.5,
+"Me46",
+"Ông ấy không biết, nên mình mới phải trả."
+]
+],
+"attach": [
+"Tín 19 · Áo len xám",
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"02-08": {
+"secs": 6,
+"lines": [
+[
+0.3,
+1.5,
+"Tin19",
+"Ông Tư ơi! Ông Tư!"
+]
+],
+"attach": [
+"Tín 19 · Áo len xám",
+"Ông Tư · Mũ len"
+]
+},
+"02-09": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.4,
+"Tin19",
+"Mẹ khó tính thế. Một nghìn, ai mà nhớ."
+],
+[
+2.9,
+4.6,
+"Me46",
+"Người ta không nhớ, thì mình nhớ."
+]
+],
+"attach": [
+"Tín 19 · Áo len xám",
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"02-10": {
+"secs": 9,
+"lines": [
+[
+0.3,
+2.9,
+"Me46",
+"Người ta cho mình ghi sổ, là người ta tin mình."
+],
+[
+3.4,
+6.2,
+"Me46",
+"Mất tiền còn kiếm lại được. Mất chữ tín là mất hết."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"02-11": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"Me46",
+"Mẹ đặt tên con là Tín, là để con nhớ câu ấy."
+],
+[
+3.6,
+5.3,
+"Tin19",
+"Con nhớ rồi. Con muộn học rồi!"
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"02-12": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"03-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 19 · Áo len xám"
+]
+},
+"03-02": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"03-03": {
+"secs": 6,
+"lines": [
+[
+0.3,
+3.4,
+"Me46",
+"Tiền xôi cả năm của mẹ nằm cả trong cái hộp này đấy."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"03-04": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.9,
+"Me46",
+"Mẹ ghi sổ rồi. Con nợ mẹ một cái máy tính."
+],
+[
+3.4,
+4.6,
+"Tin19",
+"Con trả mẹ gấp mười."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"03-05": {
+"secs": 9,
+"lines": [
+[
+0.3,
+2.9,
+"Tin19",
+"Mẹ ơi, sau này người ta mua bán trên mạng hết."
+],
+[
+3.4,
+6.5,
+"Tin19",
+"Người trong Nam mua đồ của người ngoài Bắc, không cần gặp nhau."
+]
+],
+"attach": [
+"Tín 19 · Áo len xám",
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"03-06": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.4,
+"Me46",
+"Không thấy mặt nhau, sao người ta dám mua?"
+],
+[
+2.9,
+4.8,
+"Me46",
+"Trả trước rồi, không thấy hàng thì sao?"
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"03-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"Tin19",
+"Thì phải có người đứng giữa. Người mà hai bên cùng tin."
+],
+[
+3.6,
+5.8,
+"Tin19",
+"Bên mua yên tâm, bên bán cũng yên tâm."
+]
+],
+"attach": [
+"Tín 19 · Áo len xám",
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"03-08": {
+"secs": 9,
+"lines": [
+[
+0.3,
+3.9,
+"Me46",
+"Thế thì giống mẹ. Cả ngõ này gửi tiền, gửi chìa khóa ở chỗ mẹ."
+],
+[
+4.3,
+6.2,
+"Tin19",
+"Đúng rồi! Con gọi nó là… Giữ Hộ."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"03-09": {
+"secs": 6,
+"lines": [
+[
+0.3,
+1.3,
+"Me46",
+"Tên nghe quê thế."
+],
+[
+2.5,
+3.3,
+"Me46",
+"Nhưng mà thật."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"03-10": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.9,
+"Me46",
+"Giữ hộ tiền người ta thì một đồng cũng không được đụng vào. Nhớ chưa?"
+],
+[
+4.3,
+5.1,
+"Tin19",
+"Con nhớ."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"03-11": {
+"secs": 6,
+"lines": [
+[
+0.3,
+1.1,
+"Me46",
+"Ăn đi đã."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu",
+"Tín 19 · Áo len xám"
+]
+},
+"03-12": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"04-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 22 · Sơ mi ca rô",
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"04-02": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.2,
+"Tuan22",
+"Ba tháng rồi. Không một ai trả tiền qua Giữ Hộ cả."
+],
+[
+3.6,
+4.4,
+"Tin19",
+"Sẽ có."
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"04-03": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.2,
+"Tuan22",
+"Tháng này lấy gì trả tiền phòng? Chủ nhà hỏi mãi rồi."
+],
+[
+3.6,
+4.4,
+"Tin19",
+"Sẽ có."
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"04-04": {
+"secs": 5,
+"lines": [
+[
+0.3,
+2.2,
+"Tuan22",
+"Mày nói 'sẽ có' ba tháng nay rồi."
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"04-05": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"04-06": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"04-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.7,
+"Tin19",
+"Có… có người trả tiền. Một trăm năm mươi nghìn."
+],
+[
+3.1,
+4.6,
+"Tuan22",
+"Tiền thật á? Tiền thật á?"
+]
+],
+"attach": [
+"Tín 22 · Sơ mi ca rô",
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"04-08": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 22 · Sơ mi ca rô",
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"04-09": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.4,
+"Tuan22",
+"A lô, bạn ơi! Giữ Hộ nhận rồi! Bạn giao hàng đi nhé!"
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"04-10": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.4,
+"Tin19",
+"Một trăm năm mươi nghìn của người ta. Không được mất một đồng."
+],
+[
+3.8,
+4.6,
+"Tuan22",
+"Ông cụ non."
+]
+],
+"attach": [
+"Tín 22 · Sơ mi ca rô",
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"05-01": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.9,
+"Thu22",
+"Em là Thu, sinh viên kế toán năm cuối. Em đến theo tin tuyển việc."
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"05-02": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"05-03": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.0,
+"Thu22",
+"Sổ sách của các anh đâu ạ?"
+],
+[
+3.2,
+4.0,
+"Tin19",
+"…Đây."
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"05-04": {
+"secs": 5,
+"lines": [
+[
+0.3,
+1.5,
+"Thu22",
+"Đây là cái hộp giày."
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan"
+]
+},
+"05-05": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan"
+]
+},
+"05-06": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"05-07": {
+"secs": 9,
+"lines": [
+[
+0.3,
+4.1,
+"Thu22",
+"Tuần trước anh trả người bán chậm hai ngày. Hai ngày ấy, tiền nằm ở đâu?"
+],
+[
+4.6,
+6.7,
+"Tin19",
+"Trong tài khoản công ty. Giữ hộ thôi mà."
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"05-08": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.9,
+"Thu22",
+"Giữ hộ thì phải ghi là giữ hộ. Không được ghi thành tiền của mình."
+],
+[
+4.3,
+5.8,
+"Thu22",
+"Sổ sách là để nói thật."
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan"
+]
+},
+"05-09": {
+"secs": 6,
+"lines": [
+[
+0.3,
+3.2,
+"Thu22",
+"Sổ nói dối một lần, là cả đời phải nói dối theo."
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"05-10": {
+"secs": 9,
+"lines": [
+[
+0.3,
+2.0,
+"Tin19",
+"Mẹ anh cũng hay nói kiểu ấy."
+],
+[
+2.4,
+4.1,
+"Thu22",
+"Chắc mẹ anh làm kế toán giỏi."
+],
+[
+4.5,
+5.5,
+"Tin19",
+"Mẹ anh bán xôi."
+]
+],
+"attach": [
+"Tín 22 · Sơ mi ca rô",
+"Thu 22 · Sơ mi trắng cardigan"
+]
+},
+"05-11": {
+"secs": 9,
+"lines": [
+[
+0.3,
+4.1,
+"Thu22",
+"Bán xôi mà ghi sổ nợ, thì cũng là kế toán. Lương em bao nhiêu ạ?"
+],
+[
+5.4,
+6.2,
+"Tin19",
+"…Bao xôi sáng?"
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"06-01": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.7,
+"Tuan22",
+"Tín. Lỗi rồi. Hệ thống trừ tiền khách hai lần."
+],
+[
+3.1,
+3.9,
+"Tin19",
+"Bao nhiêu người?"
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"06-02": {
+"secs": 5,
+"lines": [
+[
+0.3,
+2.2,
+"Tuan22",
+"Ba trăm khách. Thừa ra hai mươi triệu."
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"06-03": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 22 · Sơ mi ca rô",
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"06-04": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.9,
+"Tuan22",
+"Hai mươi triệu đấy, Tín. Đủ trả tiền phòng, còn dư."
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"06-05": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.9,
+"Tuan22",
+"Mỗi khách mất vài chục nghìn. Không ai để ý đâu. Coi như trời cho."
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"06-06": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.2,
+"Thu22",
+"Em biết. Không ai để ý. Nhưng em biết. Anh Tín biết."
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan"
+]
+},
+"06-07": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"06-08": {
+"secs": 4,
+"lines": [],
+"attach": []
+},
+"06-09": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.2,
+"Tuan22",
+"Mày ấn là cả lũ ra đường đấy."
+],
+[
+2.7,
+3.5,
+"Tin19",
+"Thì ra đường."
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"06-10": {
+"secs": 5,
+"lines": [],
+"attach": []
+},
+"06-11": {
+"secs": 5,
+"lines": [
+[
+0.3,
+1.1,
+"Tuan22",
+"Thằng điên."
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"06-12": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.3,
+"Thu22",
+"Anh không sợ à?"
+],
+[
+1.7,
+3.6,
+"Tin19",
+"Sợ chứ. Nhưng ấn xong thì ngủ được."
+]
+],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"06-13": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"06-14": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan"
+]
+},
+"06-15": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.7,
+"Me46",
+"Lên gác mà làm. Gác nhà mẹ không ai đuổi."
+]
+],
+"attach": [
+"Mẹ 46 · Áo bông nâu"
+]
+},
+"07-01": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"Tuan22",
+"Chúc hai đứa… à không, chúc công ty Giữ Hộ… à nhầm!"
+],
+[
+3.6,
+5.5,
+"Tuan22",
+"Chúc hai đứa giữ hộ nhau cả đời!"
+]
+],
+"attach": [
+"Tuấn 23 · Sơ mi trắng chật"
+]
+},
+"07-02": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"Me46",
+"Thằng Tín nó cứng đầu. Có lúc nó sai, con phải nói."
+],
+[
+3.6,
+5.5,
+"Me46",
+"Nó không nghe mẹ, thì nó nghe con."
+]
+],
+"attach": [
+"Mẹ 50 · Áo dài nhung nâu",
+"Thu 23 · Áo dài đỏ"
+]
+},
+"07-03": {
+"secs": 5,
+"lines": [
+[
+0.3,
+1.3,
+"Thu22",
+"Con hứa với mẹ."
+]
+],
+"attach": [
+"Thu 23 · Áo dài đỏ",
+"Mẹ 50 · Áo dài nhung nâu"
+]
+},
+"07-04": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.2,
+"Tin19",
+"Hai mẹ con nói xấu gì con đấy?"
+],
+[
+2.7,
+4.1,
+"Me46",
+"Nói xấu thì nói trước mặt."
+]
+],
+"attach": [
+"Tín 23 · Vest cưới",
+"Mẹ 50 · Áo dài nhung nâu"
+]
+},
+"07-05": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 23 · Vest cưới",
+"Thu 23 · Áo dài đỏ"
+]
+},
+"08-01": {
+"secs": 7,
+"lines": [
+[
+0.3,
+4.1,
+"Tuan22",
+"Nghe này: 'Lần đầu có công ty tự nhận sai với tôi. Tôi tin Giữ Hộ.'"
+]
+],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá",
+"Tín 22 · Sơ mi ca rô"
+]
+},
+"08-02": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tuấn 22 · Áo phông xanh lá"
+]
+},
+"08-03": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Thu 22 · Sơ mi trắng cardigan"
+]
+},
+"08-04": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Thu 36 · Sơ mi kem"
+]
+},
+"08-05": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt",
+"Thu 36 · Sơ mi kem"
+]
+},
+"08-06": {
+"secs": 4,
+"lines": [],
+"attach": []
+},
+"08-07": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"08-08": {
+"secs": 7,
+"lines": [
+[
+2.7,
+3.5,
+"Tin35",
+"Gấp ba."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"08-09": {
+"secs": 5,
+"lines": [
+[
+1.5,
+2.3,
+"Tin35",
+"Được."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"09-01": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 35 · Vest xanh đen"
+]
+},
+"09-02": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.7,
+"Mai",
+"Em là Mai. Em bán xôi giao tận văn phòng."
+]
+],
+"attach": [
+"Mai · Tạp dề nâu"
+]
+},
+"09-03": {
+"secs": 6,
+"lines": [
+[
+0.3,
+3.6,
+"Mai",
+"Em mong được rót năm trăm triệu, cho ba mươi phần trăm công ty."
+]
+],
+"attach": [
+"Mai · Tạp dề nâu"
+]
+},
+"09-04": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Mai · Tạp dề nâu"
+]
+},
+"09-05": {
+"secs": 7,
+"lines": [
+[
+0.3,
+4.1,
+"Mai",
+"Em… em không có lợi thế gì. Em chỉ dậy từ ba giờ sáng thôi ạ."
+]
+],
+"attach": [
+"Mai · Tạp dề nâu"
+]
+},
+"09-06": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 35 · Vest xanh đen"
+]
+},
+"09-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.0,
+"Tin35",
+"Xôi này em đồ bằng nồi gì?"
+],
+[
+2.4,
+4.6,
+"Mai",
+"Nồi nhôm của mẹ em ạ. Đồ hai lần."
+]
+],
+"attach": [
+"Tín 35 · Vest xanh đen",
+"Mai · Tạp dề nâu"
+]
+},
+"09-08": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.7,
+"Tin35",
+"Mẹ tôi cũng đồ hai lần."
+],
+[
+2.2,
+4.6,
+"Tin35",
+"Mẹ tôi bán xôi ba mươi năm ở đầu ngõ."
+]
+],
+"attach": [
+"Tín 35 · Vest xanh đen"
+]
+},
+"09-09": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.4,
+"Tin35",
+"Năm trăm triệu, ba mươi phần trăm. Tôi không cần xem số liệu."
+],
+[
+4.8,
+5.6,
+"Tin35",
+"Tôi tin em."
+]
+],
+"attach": [
+"Tín 35 · Vest xanh đen"
+]
+},
+"09-10": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mai · Tạp dề nâu"
+]
+},
+"09-11": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.2,
+"NhaSX",
+"Câu 'tôi tin em' sẽ nổ đấy anh Tín. Nói nhiều vào."
+]
+],
+"attach": [
+"Tín 35 · Vest xanh đen"
+]
+},
+"09-12": {
+"secs": 6,
+"lines": [
+[
+1.3,
+2.1,
+"Tin35",
+"Tôi tin em."
+]
+],
+"attach": [
+"Tín 35 · Vest xanh đen"
+]
+},
+"10-01": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 35 · Vest xanh đen"
+]
+},
+"10-02": {
+"secs": 6,
+"lines": [
+[
+0.3,
+1.1,
+"Thu36",
+"Tôi tin em!"
+]
+],
+"attach": [
+"Thu 36 · Sơ mi kem",
+"Tín 35 · Vest xanh đen"
+]
+},
+"10-03": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.9,
+"Thu36",
+"Con bé vẽ bố đấy. Nó bảo cả lớp ai cũng nói 'tôi tin em'."
+]
+],
+"attach": [
+"Thu 36 · Sơ mi kem",
+"Tín 35 · Vest xanh đen"
+]
+},
+"10-04": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Tín 35 · Vest xanh đen"
+]
+},
+"11-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tuấn 35 · Polo xanh rêu",
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"11-02": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.0,
+"Tuan35",
+"Mày ký bỏ bộ lọc rồi à?"
+],
+[
+2.4,
+5.5,
+"Tin35",
+"Đội kinh doanh xin. Vòng gọi vốn mới cần tăng trưởng gấp ba."
+]
+],
+"attach": [
+"Tuấn 35 · Polo xanh rêu",
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"11-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.4,
+"Tuan35",
+"Mày có biết từ hôm tắt lọc, cái gì chảy qua mình không?"
+],
+[
+3.8,
+4.8,
+"Tuan35",
+"Cờ bạc. Lừa đảo."
+]
+],
+"attach": [
+"Tuấn 35 · Polo xanh rêu"
+]
+},
+"11-04": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.7,
+"Tin35",
+"Mình là đường ống, Tuấn ạ."
+],
+[
+2.2,
+4.6,
+"Tin35",
+"Nước sạch hay bẩn là chuyện của người đổ nước."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"11-05": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"Tuan35",
+"Giữ Hộ không phải đường ống. Giữ Hộ là người đứng giữa."
+],
+[
+3.6,
+5.5,
+"Tuan35",
+"Người ta tin mình vì mình đứng giữa."
+]
+],
+"attach": [
+"Tuấn 35 · Polo xanh rêu"
+]
+},
+"11-06": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.7,
+"Tin35",
+"Giữ Hộ không còn nữa. Bây giờ là Tín Group."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"11-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"Tuan35",
+"Hồi xưa mày trả lại hai mươi triệu vì một con bug."
+],
+[
+3.6,
+4.6,
+"Tin35",
+"Hồi xưa tao nghèo."
+]
+],
+"attach": [
+"Tuấn 35 · Polo xanh rêu",
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"11-08": {
+"secs": 5,
+"lines": [
+[
+0.3,
+2.2,
+"Tuan35",
+"Không. Hồi xưa mày giàu hơn bây giờ."
+]
+],
+"attach": [
+"Tuấn 35 · Polo xanh rêu"
+]
+},
+"11-09": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.7,
+"Tuan35",
+"Tao không ký được những thứ làm tao mất ngủ."
+]
+],
+"attach": [
+"Tuấn 35 · Polo xanh rêu"
+]
+},
+"11-10": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.6,
+"Tuan35",
+"Nhật ký bộ lọc tao để nguyên. Muốn xóa thì tự tay mày xóa."
+]
+],
+"attach": [
+"Tuấn 35 · Polo xanh rêu",
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"11-11": {
+"secs": 8,
+"lines": [
+[
+1.3,
+3.4,
+"Tin35",
+"Bật lại bộ lọc à?… Không. Cứ để thế."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"12-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 63 · Áo cánh nâu",
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"12-02": {
+"secs": 8,
+"lines": [
+[
+0.3,
+4.1,
+"Tin35",
+"Con mua cho mẹ căn hộ bên hồ rồi. Mẹ dọn sang đi, ở đây chật."
+],
+[
+4.6,
+5.8,
+"Me63",
+"Mẹ ở đây quen rồi."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt",
+"Mẹ 63 · Áo cánh nâu"
+]
+},
+"12-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.9,
+"Me63",
+"Mẹ dọn đi, thì ai giữ chìa khóa hộ cả ngõ?"
+],
+[
+3.4,
+5.3,
+"Tin35",
+"Mẹ thôi bán xôi đi. Con nuôi mẹ."
+]
+],
+"attach": [
+"Mẹ 63 · Áo cánh nâu",
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"12-04": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.7,
+"Me63",
+"Con nuôi mẹ, thì ai nuôi cái sổ của mẹ?"
+],
+[
+3.1,
+5.3,
+"Me63",
+"Bà Hai sáng nay lấy hai gói, chưa trả."
+]
+],
+"attach": [
+"Mẹ 63 · Áo cánh nâu"
+]
+},
+"12-05": {
+"secs": 7,
+"lines": [
+[
+0.3,
+4.1,
+"Tin35",
+"Ai còn nợ mẹ, con trả thay. Mẹ cất cái sổ ấy đi cho nhẹ người."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt",
+"Mẹ 63 · Áo cánh nâu"
+]
+},
+"12-06": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.7,
+"Me63",
+"Nợ ai người ấy trả. Trả rồi thì gạch đi."
+],
+[
+3.1,
+5.0,
+"Me63",
+"Chưa trả thì để nguyên. Không được xóa."
+]
+],
+"attach": [
+"Mẹ 63 · Áo cánh nâu"
+]
+},
+"12-07": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.2,
+"Tin35",
+"Sao không xóa luôn cho gọn hả mẹ?"
+],
+[
+2.7,
+4.6,
+"Me63",
+"Xóa đi, thì mình quên mình nợ ai."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt",
+"Mẹ 63 · Áo cánh nâu"
+]
+},
+"12-08": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.0,
+"Me63",
+"Con lên tivi, người ta tin nhiều."
+],
+[
+2.4,
+4.3,
+"Me63",
+"Người ta tin nhiều, thì mình nợ nhiều."
+]
+],
+"attach": [
+"Mẹ 63 · Áo cánh nâu"
+]
+},
+"12-09": {
+"secs": 5,
+"lines": [
+[
+0.3,
+2.4,
+"Tin35",
+"Con phải đi, có buổi gặp nhà đầu tư."
+]
+],
+"attach": [
+"Tín 35 · Sơ mi xanh nhạt"
+]
+},
+"12-10": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 63 · Áo cánh nâu"
+]
+},
+"12-11": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"Thu36",
+"Dạo này anh ấy chẳng ăn hết bát cơm nào, mẹ ạ."
+],
+[
+3.6,
+5.8,
+"Me63",
+"Ăn không hết, là vì đang đói thứ khác."
+]
+],
+"attach": [
+"Thu 36 · Sơ mi kem",
+"Mẹ 63 · Áo cánh nâu"
+]
+},
+"13-01": {
+"secs": 9,
+"lines": [
+[
+0.3,
+3.6,
+"Tin42",
+"Gần hai mươi năm trước, tôi bắt đầu trong căn phòng chín mét vuông."
+],
+[
+4.1,
+6.0,
+"Tin42",
+"Với một cái bàn phím mòn hết chữ."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"13-02": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.7,
+"Tin42",
+"Cả đời tôi chỉ làm một việc: giữ chữ tín."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"13-03": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Thu 36 · Sơ mi kem"
+]
+},
+"13-04": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Kha · Vest nhung đỏ rượu"
+]
+},
+"13-05": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.9,
+"Kha",
+"Anh Tín. Tôi là Kha. Học viên gọi tôi là thầy."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu",
+"Tín 42 · Vest may đo"
+]
+},
+"13-06": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.4,
+"Kha",
+"Tôi có hai vạn học trò. Họ tin tôi."
+],
+[
+2.9,
+5.3,
+"Kha",
+"Nhưng chưa đủ. Họ cần tin thêm một người nữa."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu"
+]
+},
+"13-07": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.2,
+"Kha",
+"Không phải cổng ngân hàng. Cổng của anh."
+],
+[
+2.7,
+4.1,
+"Tin42",
+"Học viện của anh dạy gì?"
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu",
+"Tín 42 · Vest may đo"
+]
+},
+"13-08": {
+"secs": 4,
+"lines": [
+[
+0.3,
+1.3,
+"Kha",
+"Dạy người ta tin."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu"
+]
+},
+"13-09": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.7,
+"Kha",
+"Anh không cần làm gì cả. Tên anh là đủ."
+],
+[
+3.1,
+4.1,
+"Kha",
+"Chỉ cần đứng giữa."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu",
+"Tín 42 · Vest may đo"
+]
+},
+"13-10": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 42 · Vest may đo",
+"Thu 36 · Sơ mi kem"
+]
+},
+"14-01": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"14-02": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.4,
+"CoHanh",
+"Tôi dạy văn ba mươi năm. Tôi không biết đầu tư là gì."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"14-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.6,
+"CoHanh",
+"Tôi thấy anh ấy trên tivi, nói 'tôi tin em'. Mặt anh ấy hiền."
+],
+[
+4.7,
+5.5,
+"CoHanh",
+"Nên tôi tin."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"14-04": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.9,
+"CoHanh",
+"Tiền ấy là tiền bán mảnh vườn của ông nhà tôi."
+],
+[
+3.4,
+5.0,
+"CoHanh",
+"Để cháu Khoa nhà tôi đi học."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"14-05": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"14-06": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"15-01": {
+"secs": 8,
+"lines": [],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"15-02": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"15-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.4,
+"Thu36",
+"Em đọc hồ sơ cái học viện ấy rồi."
+],
+[
+2.9,
+5.0,
+"Thu36",
+"Chỉ có lời hứa. Không có gì là thật."
+]
+],
+"attach": [
+"Thu 36 · Sơ mi kem",
+"Tín 42 · Vest may đo"
+]
+},
+"15-04": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.0,
+"Tin42",
+"Anh chỉ là đường ống thôi, Thu."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo",
+"Thu 36 · Sơ mi kem"
+]
+},
+"15-05": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.0,
+"Thu36",
+"Hồi xưa anh là người đứng giữa."
+],
+[
+2.4,
+5.0,
+"Tin42",
+"Hồi xưa công ty mình không phải nuôi ba nghìn người."
+]
+],
+"attach": [
+"Thu 36 · Sơ mi kem",
+"Tín 42 · Vest may đo"
+]
+},
+"15-06": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Thu 36 · Sơ mi kem"
+]
+},
+"15-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+4.1,
+"Kha",
+"Từ mai, học viên của tôi sẽ đọc thấy: thanh toán bảo chứng bởi Tín Group."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu",
+"Tín 42 · Vest may đo"
+]
+},
+"15-08": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.2,
+"Tin42",
+"Bảo chứng thì không. Chỉ là thanh toán."
+],
+[
+2.7,
+5.3,
+"Kha",
+"Anh Tín ơi. Với người ta, hai chữ ấy là một."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo",
+"Kha · Vest nhung đỏ rượu"
+]
+},
+"15-09": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"16-01": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.4,
+"Lam",
+"Anh ơi, làm công ty thì phải họp, phải báo cáo, mệt lắm."
+],
+[
+3.8,
+5.8,
+"Lam",
+"Mình làm một đồng tiền riêng. Đồng TÍN."
+]
+],
+"attach": [
+"Lâm · Hoodie đen",
+"Tín 42 · Vest may đo"
+]
+},
+"16-02": {
+"secs": 9,
+"lines": [
+[
+0.3,
+3.4,
+"Lam",
+"Anh là thương hiệu. Ai tin anh, người ấy giữ một đồng TÍN."
+],
+[
+3.8,
+6.0,
+"Lam",
+"Mình không bán cổ phần. Mình bán niềm tin."
+]
+],
+"attach": [
+"Lâm · Hoodie đen"
+]
+},
+"16-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.7,
+"Tin42",
+"Niềm tin thì bán kiểu gì?"
+],
+[
+2.2,
+5.0,
+"Lam",
+"Cắt nó thành từng mẩu nhỏ. Ai cũng có được một mẩu."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo",
+"Lâm · Hoodie đen"
+]
+},
+"16-04": {
+"secs": 6,
+"lines": [
+[
+0.3,
+1.5,
+"Tin42",
+"Nếu giá xuống thì sao?"
+]
+],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"16-05": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.0,
+"Lam",
+"Giá TÍN không xuống được đâu anh."
+],
+[
+2.4,
+4.6,
+"Lam",
+"Vì chẳng ai muốn tin là anh Tín sai."
+]
+],
+"attach": [
+"Lâm · Hoodie đen"
+]
+},
+"16-06": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.2,
+"Tin42",
+"Gần hai mươi năm, tôi tin các bạn."
+],
+[
+3.5,
+5.4,
+"Tin42",
+"Hôm nay, đến lượt các bạn tin tôi."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"16-07": {
+"secs": 4,
+"lines": [],
+"attach": []
+},
+"16-08": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.0,
+"Lam",
+"Lên rồi anh ơi! Gấp ba rồi!"
+]
+],
+"attach": [
+"Lâm · Hoodie đen",
+"Tín 42 · Vest may đo"
+]
+},
+"17-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Cô Hạnh · Áo len be",
+"Khoa 18 · Áo phông trắng"
+]
+},
+"17-02": {
+"secs": 9,
+"lines": [
+[
+0.3,
+3.4,
+"Khoa",
+"Bà ơi, cái học viện này hứa một tháng được tám phần trăm."
+],
+[
+3.8,
+6.2,
+"CoHanh",
+"Tám phần trăm một tháng? Hứa thế thì là lừa."
+]
+],
+"attach": [
+"Khoa 18 · Áo phông trắng",
+"Cô Hạnh · Áo len be"
+]
+},
+"17-03": {
+"secs": 9,
+"lines": [
+[
+0.3,
+2.9,
+"Khoa",
+"Nhưng bà xem này: thanh toán bảo chứng bởi Tín Group."
+],
+[
+3.4,
+6.0,
+"Khoa",
+"Chú Tín trên tivi ấy. Cái chú 'tôi tin em' ấy."
+]
+],
+"attach": [
+"Khoa 18 · Áo phông trắng"
+]
+},
+"17-04": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"17-05": {
+"secs": 6,
+"lines": [
+[
+0.3,
+1.7,
+"CoHanh",
+"Tiền bán mảnh vườn của ông."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"17-06": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.9,
+"CoHanh",
+"Cậu ấy mặt hiền. Mẹ cậu ấy bán xôi cả đời."
+],
+[
+3.4,
+5.3,
+"CoHanh",
+"Người như thế, chắc không lừa ai đâu."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"17-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.0,
+"CoHanh",
+"Cháu làm cho bà. Một nửa thôi."
+],
+[
+2.4,
+4.8,
+"CoHanh",
+"Nửa kia để dành cho cháu đi học đại học."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be",
+"Khoa 18 · Áo phông trắng"
+]
+},
+"17-08": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.7,
+"Khoa",
+"Xong rồi bà ạ! Còn được tặng đồng TÍN nữa."
+]
+],
+"attach": [
+"Khoa 18 · Áo phông trắng"
+]
+},
+"17-09": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.6,
+"CoHanh",
+"Thời bây giờ tiền đẻ ra tiền. Ông nhà mà biết, chắc ông mừng."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be",
+"Khoa 18 · Áo phông trắng"
+]
+},
+"18-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"18-02": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.2,
+"Tin42",
+"Em chưa ký báo cáo năm à? Mai kiểm toán đến rồi."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo",
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"18-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.7,
+"Thu44",
+"Bản này đếm cả những thứ không phải của mình."
+],
+[
+3.1,
+5.0,
+"Thu44",
+"Đồng TÍN cũng được đếm như tiền thật."
+]
+],
+"attach": [
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"18-04": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.0,
+"Thu44",
+"Còn các khoản lỗ thì biến mất."
+],
+[
+2.4,
+5.3,
+"Thu44",
+"Một bộ thật, một bộ đẹp. Anh bảo em ký bộ nào?"
+]
+],
+"attach": [
+"Thu 44 · Len cổ lọ xám",
+"Tín 42 · Vest may đo"
+]
+},
+"18-05": {
+"secs": 7,
+"lines": [
+[
+0.3,
+1.7,
+"Tin42",
+"Bộ đẹp. Chỉ năm nay thôi."
+],
+[
+2.2,
+4.3,
+"Tin42",
+"Sang năm TÍN lên giá, anh bù lại hết."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"18-06": {
+"secs": 10,
+"lines": [
+[
+0.3,
+3.2,
+"Thu44",
+"Anh còn nhớ em nói gì ở căn phòng chín mét không?"
+],
+[
+3.6,
+6.9,
+"Tin42",
+"Sổ nói dối một lần, là cả đời phải nói dối theo. Anh nhớ."
+]
+],
+"attach": [
+"Thu 44 · Len cổ lọ xám",
+"Tín 42 · Vest may đo"
+]
+},
+"18-07": {
+"secs": 9,
+"lines": [
+[
+0.3,
+4.1,
+"Tin42",
+"Em không ký, ba nghìn nhân viên mất việc. Hai vạn người cầm TÍN mất tiền."
+],
+[
+4.6,
+6.0,
+"Tin42",
+"Mẹ lên báo. Con lên báo."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"18-08": {
+"secs": 5,
+"lines": [
+[
+0.3,
+2.2,
+"Thu44",
+"Em mà ký, họ còn mất nhiều hơn."
+]
+],
+"attach": [
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"18-09": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.7,
+"Thu44",
+"Lần đầu tiên, bao giờ cũng là 'chỉ một lần'."
+]
+],
+"attach": [
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"18-10": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.6,
+"Thu44",
+"Em hứa với mẹ, khi anh sai em sẽ nói. Em nói rồi đấy."
+]
+],
+"attach": [
+"Thu 44 · Len cổ lọ xám",
+"Tín 42 · Vest may đo"
+]
+},
+"18-11": {
+"secs": 7,
+"lines": [
+[
+1.8,
+3.5,
+"Tin42",
+"Gọi phó phòng kế toán lên đây."
+]
+],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"19-01": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"19-02": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"An20",
+"Mẹ mang đồ ở công ty về rồi. Mẹ bảo mẹ nghỉ."
+],
+[
+3.6,
+4.8,
+"An20",
+"Bố mẹ cãi nhau à?"
+]
+],
+"attach": [
+"An 20 · Hoodie xám",
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"19-03": {
+"secs": 7,
+"lines": [
+[
+0.3,
+1.5,
+"Tin42",
+"Không. Mẹ con mệt thôi."
+],
+[
+1.9,
+3.1,
+"An20",
+"Thế bố có mệt không?"
+]
+],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ",
+"An 20 · Hoodie xám"
+]
+},
+"19-04": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.9,
+"An20",
+"Hồi bé bố dạy con: nói thật thì không phải nhớ."
+]
+],
+"attach": [
+"An 20 · Hoodie xám"
+]
+},
+"20-01": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"Kha",
+"Học trò của tôi bắt đầu hoảng. Ba ngày nữa là vỡ."
+],
+[
+3.6,
+5.8,
+"Kha",
+"Mọi thứ phải biến mất trước sáng thứ Hai."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu",
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"20-02": {
+"secs": 9,
+"lines": [
+[
+0.3,
+1.7,
+"Tin42",
+"Đấy là của học trò anh."
+],
+[
+2.2,
+4.8,
+"Kha",
+"Trên giấy tờ, anh Tín ạ, anh là người giữ hộ."
+]
+],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ",
+"Kha · Vest nhung đỏ rượu"
+]
+},
+"20-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.7,
+"Kha",
+"Anh chỉ cần gật đầu. Còn lại để tôi lo."
+],
+[
+3.1,
+5.8,
+"Kha",
+"Ngày mai, anh vẫn là anh Tín, người ai cũng tin."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu"
+]
+},
+"20-04": {
+"secs": 4,
+"lines": [
+[
+0.3,
+1.1,
+"Tin42",
+"Không."
+]
+],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"20-05": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.0,
+"Kha",
+"Tôi mà chìm, đồng TÍN chìm theo."
+],
+[
+2.4,
+3.8,
+"Kha",
+"Sáng thứ Hai tôi buông tay."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu"
+]
+},
+"20-06": {
+"secs": 7,
+"lines": [
+[
+0.3,
+3.4,
+"Kha",
+"Anh biết giá sẽ về đâu không? Về không. Như cái tên anh."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu",
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"20-07": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.7,
+"Kha",
+"Mọi thứ đã sẵn. Anh chỉ cần ấn một nút."
+]
+],
+"attach": [
+"Kha · Vest nhung đỏ rượu"
+]
+},
+"20-08": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"20-09": {
+"secs": 5,
+"lines": [],
+"attach": []
+},
+"20-10": {
+"secs": 5,
+"lines": [],
+"attach": []
+},
+"20-11": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"21-01": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"CoHanh",
+"Tôi muốn gặp cậu Tín. Tiền dành dụm của tôi mất rồi."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"21-02": {
+"secs": 6,
+"lines": [
+[
+0.3,
+3.6,
+"BaoVe",
+"Bác về đi ạ. Công ty không liên quan. Bác hỏi bên học viện."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"21-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.0,
+"CoHanh",
+"Nhưng trên đó có tên cậu Tín."
+],
+[
+2.4,
+5.3,
+"CoHanh",
+"Cả tiền học đại học của thằng Khoa, tôi cũng đưa rồi."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"21-04": {
+"secs": 6,
+"lines": [
+[
+0.3,
+3.4,
+"CoHanh",
+"Tôi không làm ầm. Tôi chỉ muốn cậu ấy nhìn tôi một lần."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"21-05": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"21-06": {
+"secs": 5,
+"lines": [
+[
+0.3,
+1.5,
+"CoHanh",
+"Cậu Tín! Cậu Tín ơi!"
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"21-07": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"21-08": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"21-09": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 42 · Vest may đo"
+]
+},
+"21-10": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"21-11": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.3,
+"Khoa",
+"Bà ơi, mình về."
+],
+[
+1.7,
+4.3,
+"CoHanh",
+"Bà xin lỗi. Năm sau cháu không học tiếp được nữa."
+]
+],
+"attach": [
+"Khoa 21 · Áo giao hàng cam",
+"Cô Hạnh · Áo len be"
+]
+},
+"21-12": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.4,
+"Khoa",
+"Cháu đi giao hàng cũng được mà bà. Bà lên xe đi, mưa."
+]
+],
+"attach": [
+"Khoa 21 · Áo giao hàng cam",
+"Cô Hạnh · Áo len be"
+]
+},
+"22-01": {
+"secs": 8,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"22-02": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"22-03": {
+"secs": 10,
+"lines": [
+[
+0.3,
+4.1,
+"LuatSu",
+"Thân chủ tôi đã thành khẩn khai báo, tự nguyện nộp lại toàn bộ tài sản…"
+],
+[
+4.6,
+6.9,
+"LuatSu",
+"…và cũng là người bị đối tượng Kha lợi dụng…"
+]
+],
+"attach": [
+"Luật sư Quang · Vest đen"
+]
+},
+"22-04": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa",
+"Luật sư Quang · Vest đen"
+]
+},
+"22-05": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"23-01": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"23-02": {
+"secs": 7,
+"lines": [
+[
+0.3,
+4.3,
+"CanBo",
+"Chúng tôi thi hành lệnh bắt bị can để tạm giam đối với ông Đỗ Thành Tín."
+]
+],
+"attach": [
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"23-03": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.7,
+"Tin42",
+"Tôi biết các anh sẽ đến. Cho tôi hai phút."
+]
+],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ",
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"23-04": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.4,
+"An20",
+"Trên mạng người ta bảo bố lừa người ta."
+],
+[
+2.9,
+3.8,
+"An20",
+"Có đúng không, bố?"
+]
+],
+"attach": [
+"An 20 · Hoodie xám"
+]
+},
+"23-05": {
+"secs": 7,
+"lines": [
+[
+1.8,
+2.6,
+"Tin42",
+"Đúng."
+]
+],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ"
+]
+},
+"23-06": {
+"secs": 4,
+"lines": [],
+"attach": [
+"An 20 · Hoodie xám"
+]
+},
+"23-07": {
+"secs": 7,
+"lines": [
+[
+0.3,
+1.3,
+"Tin42",
+"Em giữ hộ anh."
+],
+[
+1.7,
+3.1,
+"Thu44",
+"Em nói với mẹ thế nào?"
+]
+],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ",
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"23-08": {
+"secs": 9,
+"lines": [
+[
+0.3,
+1.7,
+"Tin42",
+"Nói với mẹ… đừng đọc báo."
+],
+[
+3.4,
+6.2,
+"Tin42",
+"Không. Nói với mẹ, con xin lỗi. Báo viết gì cũng đúng."
+]
+],
+"attach": [
+"Tín 42 · Sơ mi trắng mở cổ",
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"23-09": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Thu 44 · Len cổ lọ xám"
+]
+},
+"24-01": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"24-02": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.7,
+"BaHai",
+"Cho tôi hai gói. Trả tiền luôn, không ghi sổ."
+]
+],
+"attach": [
+"Bà Hai · Áo len đỏ đô",
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"24-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.4,
+"BaHai",
+"Tôi đọc rồi. Chị cứ bán đi. Xôi của chị không có tội."
+]
+],
+"attach": [
+"Bà Hai · Áo len đỏ đô",
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"24-04": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.4,
+"Me72",
+"Xôi không có tội. Người nấu xôi có tội."
+],
+[
+2.9,
+4.3,
+"Me72",
+"Tôi dạy nó chưa đến nơi."
+]
+],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"24-05": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"24-06": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"25-01": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.7,
+"LuatSu",
+"Nhà, xe đã kê biên hết."
+],
+[
+2.2,
+5.0,
+"LuatSu",
+"Cơ quan điều tra có đủ nhật ký bộ lọc giao dịch."
+]
+],
+"attach": [
+"Luật sư Quang · Vest đen",
+"Tín 46 · Áo trại"
+]
+},
+"25-02": {
+"secs": 5,
+"lines": [
+[
+0.3,
+2.2,
+"LuatSu",
+"Người cung cấp là ông Lê Văn Tuấn."
+]
+],
+"attach": [
+"Luật sư Quang · Vest đen"
+]
+},
+"25-03": {
+"secs": 5,
+"lines": [
+[
+1.5,
+2.3,
+"Tin46",
+"Nó làm đúng."
+]
+],
+"attach": [
+"Tín 46 · Áo trại"
+]
+},
+"25-04": {
+"secs": 9,
+"lines": [
+[
+0.3,
+2.2,
+"LuatSu",
+"Kha đang bị truy nã ở nước ngoài."
+],
+[
+2.7,
+6.0,
+"LuatSu",
+"Anh khai Kha là chủ mưu, thì anh chỉ là người bị lợi dụng."
+]
+],
+"attach": [
+"Luật sư Quang · Vest đen"
+]
+},
+"25-05": {
+"secs": 5,
+"lines": [
+[
+0.3,
+2.2,
+"Tin46",
+"Tôi không bị lợi dụng. Tôi ấn nút."
+]
+],
+"attach": [
+"Tín 46 · Áo trại"
+]
+},
+"25-06": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.4,
+"Tin46",
+"Tài sản của tôi, bán được gì thì bán. Trả người ta trước."
+],
+[
+3.8,
+4.8,
+"Tin46",
+"Đừng xin cho tôi."
+]
+],
+"attach": [
+"Tín 46 · Áo trại",
+"Luật sư Quang · Vest đen"
+]
+},
+"25-07": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.9,
+"LuatSu",
+"Thư của con gái anh. Trại đã kiểm tra, cho chuyển."
+]
+],
+"attach": [
+"Luật sư Quang · Vest đen",
+"Tín 46 · Áo trại"
+]
+},
+"25-08": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.9,
+"An20",
+"Bố ơi. Ở trường, các bạn nói về bố nhiều lắm."
+],
+[
+3.4,
+5.8,
+"An20",
+"Con không cãi lại được, vì bố đã nói 'đúng'."
+]
+],
+"attach": [
+"An 20 · Hoodie xám"
+]
+},
+"25-09": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 46 · Áo trại"
+]
+},
+"25-10": {
+"secs": 9,
+"lines": [
+[
+0.3,
+2.7,
+"An20",
+"Nhưng lúc bố nói 'đúng', bố không nói dối con."
+],
+[
+3.1,
+6.2,
+"An20",
+"Con vẫn học bài trên gác, cạnh cái bàn phím cũ của bố."
+]
+],
+"attach": [
+"An 20 · Hoodie xám"
+]
+},
+"25-11": {
+"secs": 9,
+"lines": [
+[
+0.3,
+3.6,
+"An20",
+"Bà bảo: nợ người ta thì phải trả. Trả xong mới được gạch sổ."
+],
+[
+4.1,
+5.0,
+"An20",
+"Con chờ bố về."
+]
+],
+"attach": [
+"An 20 · Hoodie xám"
+]
+},
+"25-12": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 46 · Áo trại"
+]
+},
+"26-01": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-02": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.4,
+"Me72",
+"Chị là cô Hạnh? Tôi là mẹ thằng Tín."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be",
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-03": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.9,
+"Me72",
+"Tôi thấy chị trên tivi. Tôi hỏi đường mất hai ngày."
+],
+[
+3.4,
+5.8,
+"Me72",
+"Tôi không đến xin cho nó. Tôi đến trả nợ."
+]
+],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-04": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.7,
+"Me72",
+"Tôi để dành được chừng này. Không được bao nhiêu."
+]
+],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ",
+"Cô Hạnh · Áo len be"
+]
+},
+"26-05": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.7,
+"CoHanh",
+"Chị bán xôi bao nhiêu năm?"
+],
+[
+2.2,
+3.0,
+"Me72",
+"Bốn mươi năm."
+],
+[
+3.4,
+4.9,
+"CoHanh",
+"Tôi đi dạy ba mươi năm."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be",
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-06": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.2,
+"CoHanh",
+"Tiền này là tiền xôi. Tôi không cầm tiền xôi của chị."
+],
+[
+3.6,
+5.8,
+"CoHanh",
+"Người nợ tôi là con chị. Không phải chị."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"26-07": {
+"secs": 5,
+"lines": [
+[
+0.3,
+1.7,
+"Me72",
+"Con tôi là nợ của tôi."
+]
+],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-08": {
+"secs": 6,
+"lines": [
+[
+1.8,
+3.0,
+"CoHanh",
+"Chị vào nhà đi. Mưa."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"26-09": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.9,
+"CoHanh",
+"Tôi chỉ muốn nó nói thật. Một lần. Trước mặt tôi."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be",
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-10": {
+"secs": 6,
+"lines": [
+[
+0.3,
+2.4,
+"Me72",
+"Nó sẽ nói. Tôi đặt tên nó là Tín."
+]
+],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-11": {
+"secs": 7,
+"lines": [
+[
+0.3,
+1.3,
+"CoHanh",
+"Chào bà đi cháu."
+],
+[
+1.7,
+2.5,
+"Khoa",
+"Cháu chào bà."
+]
+],
+"attach": [
+"Khoa 21 · Áo giao hàng cam",
+"Cô Hạnh · Áo len be"
+]
+},
+"26-12": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-13": {
+"secs": 7,
+"lines": [
+[
+0.3,
+2.9,
+"CoHanh",
+"Chị cầm về. Còn để mà nấu xôi cho cả ngõ."
+]
+],
+"attach": [
+"Cô Hạnh · Áo len be",
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"26-14": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"27-01": {
+"secs": 8,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-02": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-03": {
+"secs": 7,
+"lines": [
+[
+0.3,
+1.7,
+"Tin46",
+"Tôi xin lỗi các bị hại."
+],
+[
+2.2,
+3.6,
+"Tin46",
+"Không phải xin lỗi chung chung."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-04": {
+"secs": 8,
+"lines": [
+[
+0.3,
+3.6,
+"Tin46",
+"Tôi xin lỗi cô Hạnh. Hôm ấy ở sảnh, tôi đã nhìn thấy cô."
+],
+[
+4.1,
+5.3,
+"Tin46",
+"Và tôi đã quay đi."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-05": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"27-06": {
+"secs": 6,
+"lines": [
+[
+0.3,
+3.4,
+"Tin46",
+"Tôi xin lỗi cháu Khoa. Số tiền ấy là để cháu đi học."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.9,
+"Tin46",
+"Ở đây có người nói tôi bị lợi dụng. Không phải."
+],
+[
+3.4,
+4.8,
+"Tin46",
+"Tôi biết. Và tôi ấn nút."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-08": {
+"secs": 9,
+"lines": [
+[
+0.3,
+2.4,
+"Tin46",
+"Hai mươi tư năm trước, cũng ngón tay này,"
+],
+[
+2.9,
+5.8,
+"Tin46",
+"tôi ấn nút trả lại hai mươi triệu không phải của mình."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-09": {
+"secs": 5,
+"lines": [
+[
+0.3,
+2.2,
+"Tin46",
+"Hôm ấy tôi nghèo. Nhưng tôi ngủ được."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-10": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Thu 44 · Len cổ lọ xám",
+"An 20 · Hoodie xám"
+]
+},
+"27-11": {
+"secs": 10,
+"lines": [
+[
+0.3,
+3.4,
+"Tin46",
+"Mẹ tôi bán xôi ở đầu ngõ. Bà có một cuốn sổ nợ."
+],
+[
+3.8,
+7.2,
+"Tin46",
+"Bà dạy tôi: trả rồi mới được gạch. Chưa trả thì không được xóa."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-12": {
+"secs": 9,
+"lines": [
+[
+0.3,
+3.2,
+"Tin46",
+"Tôi không xin giảm án vì những việc tốt tôi từng làm."
+],
+[
+3.6,
+6.7,
+"Tin46",
+"Tôi chỉ xin: đồng nào thu hồi được, trả các bị hại trước."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-13": {
+"secs": 6,
+"lines": [
+[
+0.3,
+3.2,
+"Tin46",
+"Tôi không xin được về sớm. Tôi xin được trả nợ sớm."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-14": {
+"secs": 9,
+"lines": [
+[
+0.3,
+2.0,
+"Tin46",
+"Mẹ tôi đặt tên tôi là Tín."
+],
+[
+2.4,
+6.0,
+"Tin46",
+"Để tôi nhớ: mất tiền còn kiếm lại được, mất chữ tín là mất hết."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-15": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"27-16": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.5,
+"Tin46",
+"Tôi đã làm mất nó."
+],
+[
+2.7,
+4.9,
+"Tin46",
+"Phần đời còn lại, tôi xin được trả dần."
+]
+],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"27-17": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"27-18": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Cô Hạnh · Áo len be"
+]
+},
+"27-19": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"28-01": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"28-02": {
+"secs": 4,
+"lines": [],
+"attach": []
+},
+"28-03": {
+"secs": 4,
+"lines": [],
+"attach": [
+"Tín 46 · Sơ mi trắng ra tòa"
+]
+},
+"28-04": {
+"secs": 5,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"28-05": {
+"secs": 6,
+"lines": [],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"28-06": {
+"secs": 8,
+"lines": [
+[
+0.3,
+2.2,
+"Me72",
+"Con Tín. Nợ mẹ một cái máy tính."
+]
+],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"28-07": {
+"secs": 8,
+"lines": [
+[
+0.3,
+1.7,
+"Me72",
+"Tín. Nợ người ta. Chưa trả."
+]
+],
+"attach": [
+"Mẹ 72 · Áo bông nâu cũ"
+]
+},
+"28-08": {
+"secs": 7,
+"lines": [],
+"attach": [
+"Tín 46 · Áo trại"
+]
+}
+}

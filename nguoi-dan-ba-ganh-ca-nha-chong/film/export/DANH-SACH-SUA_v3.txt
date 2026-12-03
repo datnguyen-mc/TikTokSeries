@@ -1,0 +1,45 @@
+DANH SÁCH SỬA v3 — RÀ SOÁT ĐỒNG NHẤT CẢNH TRƯỚC/SAU (28/11)
+Bản phim: Nguoi-Dan-Ba-Ganh-Ca-Nha-Chong_1080p.mp4 (có nhạc), _khong-nhac.mp4, phụ đề .srt (143 câu). Thời lượng 19:09, -18.1 LUFS.
+
+A. QUAY LẠI TRÊN FLOW (6 shot)
+  01-06 (0:34)  Lỗi: Hạnh đội nón ở chợ trong khi shot trước/sau đầu trần.  Sửa: Hạnh đầu trần, giữ đúng vị trí trái/phải; lần 2 vì lần 1 dính chữ "Cô Thắm" trên hình.
+  09-06 (8:10)  Lỗi: Mẹ chồng đang được cõng (09-05) lại tự đi bộ.  Sửa: Hạnh cõng mẹ trên lưng, khớp 09-05 và 09-07.
+  11-12 (10:28)  Lỗi: Đòn gánh tự hiện ra trên vai rồi biến mất trong shot.  Sửa: Hạnh ôm cái nia, không có đòn gánh.
+  14-05 (12:47)  Lỗi: Tùng chạy xe một mình, trong khi 14-03 có Loan ngồi sau.  Sửa: Có Loan ngồi sau ôm eo, xe đi đúng hướng phải→trái.
+  16-04 (14:38)  Lỗi: Bác sĩ đổi mặt, tóc ngắn, khác 16-03 và 18-02; khung có viền đen.  Sửa: Cùng bác sĩ tóc búi, khẩu trang dưới cằm; lần 2 vì lần 1 thoại bị cụt.
+  18-08 (16:44)  Lỗi: Bà Thìn đang ngồi (18-07, 18-09) lại nằm.  Sửa: Bà ngồi tựa đầu giường, Tùng quỳ bên.
+
+B. SỬA BẰNG DỰNG
+  05-09 → 05-12 (4:30): quán nhậu đã tối mà bờ ruộng lại hoàng hôn, sân nhà lại ban ngày → chỉnh màu thành đêm trăng, cả phần 5 liền một đêm.
+  17-13 (16:10): bán xe giữa ban ngày kẹp giữa hai cảnh đêm → chỉnh màu thành đêm.
+  15-01..15-07 (13:30): bà Thìn đang ngồi lại đứng → cắt 15-01 trước lúc bà ngồi, đảo thứ tự: 15-01, 15-04, 15-05, 15-02, 15-03, 15-06…
+  19-13 (17:59): Tùng tới bến hai lần (19-13 và 20-01) → cắt 19-13 còn đoạn đang chạy xuống dốc.
+  Viền đen trên/dưới: 01-02, 04-05, 04-07, 09-14, 10-12, 17-02 → cắt viền, lấp đầy khung 16:9.
+  Phụ đề của các shot quay lại được khớp lại theo tiếng thoại thật.
+
+C. ĐÃ RÀ, GIỮ NGUYÊN
+  Mặt Hạnh, Tùng, Loan, Hai Rong, bà Thìn, cô Thắm, bác sĩ trạm xá giữ ổn định qua 20 phần.
+  Đổi áo giữa các phần là có chủ ý: sang ngày mới hoặc có chữ "Mấy hôm sau", "Một năm sau".
+  Quán nhậu ở P14 và P17 là cảnh đêm, khớp với các shot liền kề; P14 có chữ "Tối hôm ấy".
+
+D. MỞ PHIM (28/11, sau góp ý)
+  Bỏ đoạn nhá hàng 10 giây và màn tên phim 4.8 giây ở đầu. Phim vào thẳng shot 01-01 (bếp rơm 3 giờ sáng), hiện dần từ đen 0.4 giây.
+  Nhạc mở đầu hạ nhỏ cho hợp cảnh bếp. Thời lượng mới 18:55.
+
+E. LỖI ĐỨNG HÌNH VÀ LỆCH TIẾNG (28/11, sau góp ý)
+  Nguyên nhân 1 (đứng hình 5:46-6:40): các phần dựng ra không cùng định dạng hình (phần 7 và 9 khác các phần còn lại). Ghép chung một file nên nhiều trình phát không giải mã được, hình đứng trong khi tiếng vẫn chạy.
+  Nguyên nhân 2 (lệch tiếng): mỗi shot ghép lại bị dư khoảng 21 ms tiếng, cộng dồn nên cuối mỗi phần tiếng trễ hơn hình tới khoảng 0.4 giây.
+  Đã sửa: dựng lại cả 20 phần cùng một định dạng hình. Tiếng của từng shot được cắt đúng bằng độ dài hình, không còn dư.
+  Đã kiểm tra trên bản cuối: 284/284 shot có tiếng lệch so với hình tối đa 5 ms (không nhận ra được). Không còn chỗ nào đứng hình. Hình và tiếng dài bằng nhau.
+  Thời lượng mới 18:40, -18.1 LUFS.
+
+F. SỬA THÊM (29/11, sau góp ý cảnh nằm lên giường lúc 8:00)
+  09-08 (7:56): cảnh đặt bà Thìn nằm xuống giường bị méo người. Đã tạo lại: bà đã nằm yên trên giường, bác sĩ nghe tim, Hạnh đứng nắm tay. Không còn động tác nằm xuống.
+  Quét cả 285 shot tìm cú cắt nhảy hình bên trong shot (AI tự cắt góc máy giữa chừng). Tìm ra 4 shot:
+    02-09 (1:31) Hai Rong cười: nền và khăn vai đổi giữa shot. Đã tạo lại.
+    04-06 (3:04) Na ngả vào vai mẹ: khung hình nhảy từ toàn sang trung. Đã tạo lại.
+    07-12 (6:21) bà Thìn ôm ngực: nhảy góc máy. Đã cắt bỏ đoạn đầu, giữ đoạn sau.
+    10-06 (8:42) Hai Rong: nền đổi giữa câu thoại. Đã cắt đoạn đầu và cho tiếng câu thoại vào sớm trên hình Loan (kiểu cắt J), câu thoại vẫn đủ.
+  Kiểm tra lại toàn phim: không còn cú cắt nào trong shot; 284/284 shot có tiếng lệch tối đa 5 ms; không đứng hình; cùng một định dạng hình.
+  Thời lượng mới 18:37.
+  Lưu ý: tài khoản Flow gần hết tín dụng sau lần này.

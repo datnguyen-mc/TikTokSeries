@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,30,&H00FFFFFF,&H0,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2.5,1,2,80,80,64,1
+Style: Tag,DejaVu Sans,22,&H0087C9E8,&H0,&H00000000,&H80000000,1,0,0,0,100,100,1,0,1,2,0,7,56,56,70,1
+Style: Next,DejaVu Sans,30,&H0087C9E8,&H0,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2.5,1,9,56,56,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:06.50,Tag,,0,0,0,,{\fad(400,400)}TỔNG TÀI VÌ GÁI MẤT TRẮNG  ·  PHẦN 2/3\N{\fs20\c&HFFFFFF&}Tổng tài dốc hết tiền cho bồ và cái giá phải trả
+Dialogue: 0,0:05:14.00,0:05:19.00,Next,,0,0,0,,{\fad(300,0)}Xem tiếp PHẦN 3 ▶
+Dialogue: 0,0:00:04.37,0:00:07.61,Sub,,0,0,0,,Ý tưởng hay đó.\NNhưng mà vốn ban đầu cần bao nhiêu hả em?
+Dialogue: 0,0:00:08.78,0:00:12.17,Sub,,0,0,0,,Hai mươi tỷ thôi anh. Với tổng tài như anh,\Nhai mươi tỷ là chuyện nhỏ.
+Dialogue: 0,0:00:14.61,0:00:17.77,Sub,,0,0,0,,Anh tin em đi, một năm là thu hồi vốn.\NEm làm vì hai đứa mình mà.
+Dialogue: 0,0:00:19.14,0:00:22.77,Sub,,0,0,0,,Được, anh tin em.\NMai anh chuyển tiền mở thẩm mỹ viện cho em.
+Dialogue: 0,0:00:24.37,0:00:28.52,Sub,,0,0,0,,Dạ bác cứ ở. Phòng bên kia con dọn sẵn rồi,\Ncó máy massage luôn.
+Dialogue: 0,0:00:28.55,0:00:31.71,Sub,,0,0,0,,Đó, thấy chưa!\NCon nhỏ này biết điều hơn con dâu nhà tui nhiều!
+Dialogue: 0,0:00:39.84,0:00:43.46,Sub,,0,0,0,,Hôm nay anh tắt máy đi.\NỞ đây chỉ có biển với em thôi nha anh.
+Dialogue: 0,0:00:44.81,0:00:47.62,Sub,,0,0,0,,Chiều nay anh có hẹn ký hợp đồng với bên Nhật,\Nba năm đó em!
+Dialogue: 0,0:00:49.97,0:00:52.94,Sub,,0,0,0,,Thôi được rồi, anh tắt máy luôn.\NKý hợp đồng thì dời qua tuần sau.
+Dialogue: 0,0:00:54.35,0:00:58.50,Sub,,0,0,0,,Vậy mới là tổng tài của em chứ.\NTiền thì lúc nào cũng có mà anh.
+Dialogue: 0,0:01:03.58,0:01:09.95,Sub,,0,0,0,,Hợp đồng ba năm, công nhân cả ngàn người trông vào.\NAnh Khang ơi, anh có biết anh vừa làm mất cái gì không?
+Dialogue: 0,0:01:15.89,0:01:18.95,Sub,,0,0,0,,Chú Tư! Sao điện thoại tôi có cả trăm cuộc gọi nhỡ?\NChuyện gì vậy chú?
+Dialogue: 0,0:01:19.77,0:01:24.13,Sub,,0,0,0,,Bên Nhật hủy hợp đồng rồi. Hàng làm xong rồi,\Ngiờ không ai nhận hết anh.
+Dialogue: 0,0:01:25.94,0:01:30.46,Sub,,0,0,0,,Chú Tư nói sao? Ngân hàng đòi nợ trước hạn hả?\NHợp đồng còn hai năm mà.
+Dialogue: 0,0:01:30.49,0:01:33.78,Sub,,0,0,0,,Bốn mươi tỷ trong ba mươi ngày?\NLấy đâu ra bây giờ, chú nói tôi nghe đi!
+Dialogue: 0,0:01:35.69,0:01:39.42,Sub,,0,0,0,,Còn biệt thự, biệt thự cũng thế chấp rồi.\NDiệp với hai đứa nhỏ ở đâu?
+Dialogue: 0,0:01:40.65,0:01:43.12,Sub,,0,0,0,,Còn tiền ở chỗ Tuyết! Thẩm mỹ viện,\Ncăn hộ, xe, tôi lấy lại là đủ trả!
+Dialogue: 0,0:01:49.72,0:01:53.45,Sub,,0,0,0,,Xe đứng tên em, chi nhánh cũng đứng tên em.\NAnh nhớ không anh?
+Dialogue: 0,0:01:53.48,0:01:56.72,Sub,,0,0,0,,Đứng tên em nhưng là tiền của anh!\NCông ty anh sắp sập rồi đó em!
+Dialogue: 0,0:01:59.32,0:02:03.54,Sub,,0,0,0,,Con Tuyết, con nói gì kỳ vậy?\NThằng Khang nó lo cho con từng chút mà!
+Dialogue: 0,0:02:03.57,0:02:07.84,Sub,,0,0,0,,Bác ơi, chuyện người lớn, bác đi ngủ sớm đi.\NBác già rồi, thức khuya không tốt.
+Dialogue: 0,0:02:09.31,0:02:13.46,Sub,,0,0,0,,Tuyết, nhìn thẳng anh nè. Em thương anh thiệt,\Nhay thương tiền của anh?
+Dialogue: 0,0:02:14.34,0:02:18.01,Sub,,0,0,0,,Em nói còn tiền thì còn duyên.\NAnh tưởng em giỡn, trời ơi anh tưởng em giỡn!
+Dialogue: 0,0:02:23.85,0:02:27.71,Sub,,0,0,0,,Biệt thự thế chấp, công ty mang nợ.\NEm chỉ xin nuôi hai đứa nhỏ.
+Dialogue: 0,0:02:28.89,0:02:30.75,Sub,,0,0,0,,Anh sẽ gửi tiền nuôi con mỗi tháng, anh hứa.
+Dialogue: 0,0:02:34.02,0:02:36.17,Sub,,0,0,0,,Diệp ơi, sau này anh\Ncòn được gặp con không em?
+Dialogue: 0,0:02:37.77,0:02:41.80,Sub,,0,0,0,,Con là con anh. Mười lăm năm,\Nem đi trước. Anh ở lại mà tính.
+Dialogue: 0,0:02:47.37,0:02:50.87,Sub,,0,0,0,,Mẹ ơi, ba kìa! Ba đứng dưới gốc cau kìa mẹ,\Nba ướt hết rồi!
+Dialogue: 0,0:02:50.90,0:02:55.01,Sub,,0,0,0,,Ừ, mẹ thấy rồi. Con đứng yên đây với mẹ,\Nđừng chạy ra mưa.
+Dialogue: 0,0:02:57.42,0:03:02.59,Sub,,0,0,0,,Ba ơi, vậy tối nay ba có về ăn\Ncơm với mẹ con với chị Linh không ba?
+Dialogue: 0,0:03:02.62,0:03:06.22,Sub,,0,0,0,,Ba, tối nay ba không về được.\NCon đi với mẹ, ngoan nghe con.
+Dialogue: 0,0:03:08.28,0:03:09.44,Sub,,0,0,0,,Mình đi đâu bây giờ hả mẹ?
+Dialogue: 0,0:03:10.58,0:03:13.81,Sub,,0,0,0,,Mẹ thuê được một phòng nhỏ trong hẻm.\NCó nồi cơm là có nhà.
+Dialogue: 0,0:03:20.96,0:03:24.55,Sub,,0,0,0,,Cắm nồi cơm vô là mình có nhà rồi nè.\NChút nữa là có cơm ăn.
+Dialogue: 0,0:03:25.63,0:03:29.70,Sub,,0,0,0,,Nhà mình nhỏ một chút, mà có mẹ,\Ncó chị Linh. Ấm lắm, con thấy không?
+Dialogue: 0,0:03:30.65,0:03:33.72,Sub,,0,0,0,,Con phải chuyển trường!\NTụi bạn con sẽ biết nhà mình phá sản, con xấu hổ lắm!
+Dialogue: 0,0:03:34.50,0:03:38.22,Sub,,0,0,0,,Nhà mình không phá sản con.\NCông ty của ba con phá sản.
+Dialogue: 0,0:03:41.13,0:03:43.57,Sub,,0,0,0,,Mẹ tính làm gì?\NMẹ nghỉ việc mười mấy năm rồi mà.
+Dialogue: 0,0:03:43.60,0:03:47.51,Sub,,0,0,0,,Mẹ nấu cơm ngon nhất xóm.\NMai mẹ ra đầu hẻm bán cơm tấm.
+Dialogue: 0,0:03:54.79,0:04:01.28,Sub,,0,0,0,,Đồng hồ này hai tỷ, giờ bao nhiêu cũng được. Anh cần trả lương cho công nhân.\NTụi nó không thể trắng tay giống anh được.
+Dialogue: 0,0:04:07.38,0:04:10.37,Sub,,0,0,0,,Tuyết! Sao thẻ anh quẹt không mở?\NEm đổi khóa cửa rồi hả?
+Dialogue: 0,0:04:10.40,0:04:14.57,Sub,,0,0,0,,Anh về lấy đồ hả?\NĐồ của anh em xếp vô thùng để ngoài kia rồi đó.
+Dialogue: 0,0:04:17.86,0:04:21.55,Sub,,0,0,0,,Em nói với anh từ đầu rồi mà.\NAnh hết tiền rồi thì hết duyên.
+Dialogue: 0,0:04:22.56,0:04:26.04,Sub,,0,0,0,,Anh mất công ty, mất nhà, mất vợ con,\Ntất cả là vì em đó Tuyết!
+Dialogue: 0,0:04:28.00,0:04:31.64,Sub,,0,0,0,,Bác cũng về đi. Vali của bác đây,\Nhộp sâm bác cũng cầm theo luôn.
+Dialogue: 0,0:04:31.67,0:04:35.02,Sub,,0,0,0,,Con nói vậy mà nghe được hả?\NMá ở đây chăm nhà cho con cả tháng nay!
+Dialogue: 0,0:04:37.99,0:04:41.53,Sub,,0,0,0,,Ông đó là ai?\NEm mới đá anh chưa được một tiếng đồng hồ mà.
+Dialogue: 0,0:04:42.81,0:04:46.40,Sub,,0,0,0,,Anh Lực có ba công ty,\Nchưa có công ty nào sập. Chào anh nha.
+Dialogue: 0,0:04:52.02,0:04:54.65,Sub,,0,0,0,,Diệp ơi, má đây con. Mở cửa cho má với.
+Dialogue: 0,0:04:54.68,0:04:58.31,Sub,,0,0,0,,Má! Sao má ướt hết vầy nè? Má vô đi má.
+Dialogue: 0,0:04:59.56,0:05:03.84,Sub,,0,0,0,,Con nhỏ đó đuổi má ra đường giữa đêm mưa.\NMá chỉ còn nhớ tới con.
+Dialogue: 0,0:05:03.87,0:05:06.89,Sub,,0,0,0,,Má ở đây với con. Má lau khô tóc đi,\Ncon nấu cháo cho má.
+Dialogue: 0,0:05:09.58,0:05:14.62,Sub,,0,0,0,,Má nói con giữ chồng không nổi.\NMá mới là người giữ con trai không nổi.
+Dialogue: 0,0:05:14.65,0:05:17.70,Sub,,0,0,0,,Thôi má, chuyện qua rồi.\NMá ăn cháo đi, nguội bây giờ.

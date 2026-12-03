@@ -1,0 +1,30 @@
+[
+ {
+  "code": "T1a",
+  "flow": "Tín 19 · Áo len xám",
+  "attach": null,
+  "p1": "Head-and-shoulders close-up portrait photo of a Vietnamese man with a long angular face, high cheekbones, thick straight black eyebrows, bright quick single-lidded dark eyes, a straight nose and thin lips that he presses together when he thinks, thick black hair; 19 years old, slim, tanned skin, short black hair parted on the side, a boyish open grin, wearing a plain ash-grey knitted turtleneck sweater, dark cotton trousers, a moss-green canvas satchel with no logo worn across the body, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery; facing the camera with a calm natural expression, the face filling most of the frame, eyes sharp and in focus; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, photorealistic. Fictional adult, not resembling any real person. No text, no logo.",
+  "p2": "Full-body photo of exactly the same person as the attached portrait (same face, same hair), standing straight and facing the camera, arms relaxed at the sides, head to feet fully in frame, wearing a plain ash-grey knitted turtleneck sweater, dark cotton trousers, a moss-green canvas satchel with no logo worn across the body, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery. Plain light-grey studio background, soft even daylight, natural skin texture, realistic proportions. No text, no logo."
+ },
+ {
+  "code": "M1a",
+  "flow": "Mẹ 46 · Áo bông nâu",
+  "attach": null,
+  "p1": "Head-and-shoulders close-up portrait photo of a small, straight-backed Vietnamese woman with a round gentle face, single-lidded eyes with deep laugh lines at the corners, a calm closed mouth and thin work-worn hands with large knuckles; 46 years old, sun-browned skin, black hair pulled back in a low bun, wearing a brown quilted cotton-padded winter jacket, a dark-red knitted scarf, loose black trousers, black cloth shoes, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery; facing the camera with a calm natural expression, the face filling most of the frame, eyes sharp and in focus; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, photorealistic. Fictional adult, not resembling any real person. No text, no logo.",
+  "p2": "Full-body photo of exactly the same person as the attached portrait (same face, same hair), standing straight and facing the camera, arms relaxed at the sides, head to feet fully in frame, wearing a brown quilted cotton-padded winter jacket, a dark-red knitted scarf, loose black trousers, black cloth shoes, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery. Plain light-grey studio background, soft even daylight, natural skin texture, realistic proportions. No text, no logo."
+ },
+ {
+  "code": "T4a",
+  "flow": "Tín 46 · Sơ mi trắng ra tòa",
+  "attach": "Tín 19 · Áo len xám",
+  "p1": "The same person as the attached character, 27 years later: keep exactly the same bone structure, face shape, eyebrows, eyes, nose and mouth, but now 46 years old, gaunt with prominent cheekbones and hollow cheeks, hair cropped very short and flecked with grey, several days of grey-black stubble, deep calm tired eyes, faint lines across the forehead. Head-and-shoulders close-up portrait photo, wearing an old white long-sleeved cotton shirt buttoned all the way up to the collar, plain black trousers, black shoes, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery; facing the camera with a calm natural expression, the face filling most of the frame, eyes sharp and in focus; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, photorealistic. Fictional adult, not resembling any real person. No text, no logo.",
+  "p2": "Full-body photo of exactly the same person as the attached portrait (same face, same hair), standing straight and facing the camera, arms relaxed at the sides, head to feet fully in frame, wearing an old white long-sleeved cotton shirt buttoned all the way up to the collar, plain black trousers, black shoes, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery. Plain light-grey studio background, soft even daylight, natural skin texture, realistic proportions. No text, no logo."
+ },
+ {
+  "code": "M3a",
+  "flow": "Mẹ 72 · Áo bông nâu cũ",
+  "attach": "Mẹ 46 · Áo bông nâu",
+  "p1": "The same person as the attached character, 26 years later: keep exactly the same bone structure, face shape, eyes, nose and mouth, but now 72 years old, snow-white hair pulled back in a low bun, deep wrinkles, slightly stooped shoulders, soft tired eyes. Head-and-shoulders close-up portrait photo, wearing an old faded brown quilted cotton-padded jacket, a grey knitted scarf, loose black trousers, black cloth shoes, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery; facing the camera with a calm natural expression, the face filling most of the frame, eyes sharp and in focus; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, photorealistic. Fictional adult, not resembling any real person. No text, no logo.",
+  "p2": "Full-body photo of exactly the same person as the attached portrait (same face, same hair), standing straight and facing the camera, arms relaxed at the sides, head to feet fully in frame, wearing an old faded brown quilted cotton-padded jacket, a grey knitted scarf, loose black trousers, black cloth shoes, no rings on any finger, no wristwatch, no glasses, no earrings or other jewellery. Plain light-grey studio background, soft even daylight, natural skin texture, realistic proportions. No text, no logo."
+ }
+]

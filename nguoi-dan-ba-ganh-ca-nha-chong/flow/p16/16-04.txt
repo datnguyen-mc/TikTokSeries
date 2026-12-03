@@ -1,0 +1,22 @@
+A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] A frame from a premium Vietnamese arthouse family drama, shot on ARRI Alexa 35 with vintage spherical lenses, 24 fps, 16:9 full frame without letterbox bars: real film actors with natural sun-worn skin, pores and micro-expressions, quiet restrained performances like an award-winning Asian festival film; deliberate blocking with foreground elements and layered depth, motivated natural available light only, soft haze in the air, muted earthy palette, gentle halation, fine 35mm film grain, shallow depth of field. A poor Northern Vietnamese village, honest and unglamorous — never CGI, never a TV-soap look, never an advertisement. Colour: cold blue-grey world with one small warm practical light source.
+
+[PLACE] A crowded district hospital corridor at night: patients' relatives sleeping on straw mats along both walls, a few metal beds in the corridor, a closed operating-room door with a small red light above it, a worn tiled floor, plastic basins and thermoses; flat greenish fluorescent light. The attached image "Bối cảnh · Hành lang bệnh viện huyện" shows this exact set: match its architecture, furniture and props, seen from this shot's camera angle, with the light described here; never show the reference image itself.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly; only face and clothes come from it, never its background.
+- @BacSiVien = Bác sĩ bệnh viện, a district hospital doctor: a 35-year-old Vietnamese woman doctor with short hair and a brisk manner; wears a white coat, a surgical mask pulled down to her chin. No attached image.
+Each named person appears exactly once. Nobody else is in focus.
+
+[CAMERA] 85mm close-up on @BacSiVien (a district hospital doctor), eyes in sharp focus, background soft; locked off on a tripod, perfectly still.
+
+[ACTION] The doctor hesitates, then speaks more softly.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Hà Nội Northern Vietnamese accent; spoken exactly once, on camera:
+- 0.3s–3.0s, @BacSiVien (woman of 35, brisk professional voice; speaking at a natural conversational pace; softer): Chị cố lên. Bà cụ không chờ được lâu nữa đâu.
+Only @BacSiVien moves the lips. 
+After the last word nobody speaks until 4.0s. A real actor recorded close on set with natural breaths, never a voice-over; never read these directions aloud.
+
+[SOUND] coughing far down the corridor, slippers shuffling, a distant monitor beep. No music.
+
+[AVOID] On-screen text, burned-in subtitles or captions, a TV channel logo or broadcaster bug in any corner of the frame, logos, watermarks, readable writing on paper, money, booklets, screens or signs; any cut or second camera angle; the same person appearing twice, twins, clones or look-alike doubles; extra people in focus; extra or disembodied hands, more than two hands on one person, distorted hands or fused fingers; props that appear, vanish, duplicate or change colour within the shot; cartoon motion lines, vibration marks or graphic effects; face, hair or costume changes; plastic or waxy skin; glossy TV-drama lighting; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; film crew, cameras, light stands or microphones; robotic or text-to-speech sounding voices; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

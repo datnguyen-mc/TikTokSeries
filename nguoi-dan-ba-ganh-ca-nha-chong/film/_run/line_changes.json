@@ -1,0 +1,107 @@
+{
+ "06-01": {
+  "line": "Sao cái hộp lại rỗng không thế anh?",
+  "why": "policy fail x3; single shot, Tùng off-screen"
+ },
+ "05-02": {
+  "line": "Chị Loan, phần của anh Tùng để em lo.",
+  "why": "policy fail x4; single shot, Loan off-screen"
+ },
+ "07-04": {
+  "line": "Đấy là để mẹ đi chữa tim đấy anh ạ.",
+  "why": "policy fail"
+ },
+ "12-13": {
+  "note": "Bách described in text only (3-ingredient limit)"
+ },
+ "19-14": {
+  "note": "Bách described in text only (3-ingredient limit)"
+ },
+ "10-07": {
+  "line": "Anh ký vào đây, rồi em lo tiếp cho anh.",
+  "why": "policy fail"
+ },
+ "11-11": {
+  "line": "Cô Hạnh à… nhà này anh Tùng giao cho cô Loan rồi.",
+  "why": "preemptive (money wording)"
+ },
+ "13-10": {
+  "line": "Mẹ dành được chừng này. Đủ nửa ca mổ.",
+  "why": "preemptive"
+ },
+ "16-03": {
+  "line": "Người nhà bà Thìn à? Chưa đủ thì khoa chưa xếp lịch mổ được đâu.",
+  "why": "policy fail x2"
+ },
+ "17-06": {
+  "line": "Mày đọc đi. Toàn tên mày đấy.",
+  "why": "preemptive"
+ },
+ "18-02": {
+  "line": "(không thoại — Tùng nghẹn lời, dúi tiền cho bác sĩ)",
+  "why": "audio generation failed x3"
+ },
+ "12-04": {
+  "line": "Cái nhà mẹ anh đang nằm, anh cũng đem đi.",
+  "why": "policy fail"
+ },
+ "16-08": {
+  "line": "Mẹ ơi, em Bách mệt lắm, bố không về.",
+  "why": "minor-safety policy fail x2; Bách removed from frame"
+ },
+ "16-10": {
+  "note": "Bách sleeping calmly (fever visuals removed, minor-safety policy)"
+ },
+ "17-01": {
+  "note": "feverish->sleepy (preemptive)"
+ },
+ "19-06": {
+  "line": "Anh cầm lấy. Nhẫn của chị ấy.",
+  "why": "audio generation failed"
+ },
+ "01-04": {
+  "note": "redo: pitch dark pre-dawn"
+ },
+ "01-10": {
+  "note": "redo: face drift"
+ },
+ "02-07": {
+  "note": "redo: VTV logo + axis (Hai Rong left, Tung right)"
+ },
+ "09-06": {
+  "win": [
+   1.9,
+   3.9
+  ]
+ },
+ "11-12": {
+  "win": [
+   1.15,
+   2.2
+  ]
+ },
+ "18-08": {
+  "win": [
+   1.2,
+   3.2
+  ]
+ },
+ "01-06": {
+  "win": [
+   0.8,
+   3.1
+  ]
+ },
+ "16-04": {
+  "win": [
+   0.35,
+   3.1
+  ]
+ },
+ "10-06": {
+  "win": [
+   0.0,
+   1.3
+  ]
+ }
+}

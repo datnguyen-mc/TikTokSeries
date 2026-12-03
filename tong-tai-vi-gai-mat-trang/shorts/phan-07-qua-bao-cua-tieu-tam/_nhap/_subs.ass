@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,DejaVu Sans,34,&H00FFFFFF,&H0,&H00000000,&H001E1ED2,1,0,0,0,100,100,2,0,3,10,0,8,50,50,360,1
+Style: Hook,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+Style: Sub,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: SubD,DejaVu Sans,46,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: Next,DejaVu Sans,44,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:56.08,Label,,0,0,0,,TỔNG TÀI VÌ GÁI MẤT TRẮNG  •  PHẦN 7
+Dialogue: 0,0:00:00.00,0:00:53.58,Hook,,0,0,0,,Vợ cũ bán cơm tấm đắt khách\NTiểu tam gặp đúng chính thất
+Dialogue: 0,0:00:53.58,0:00:56.08,Next,,0,0,0,,CÒN TIẾP » PHẦN 8\NTổng tài đi giao cơm
+Dialogue: 0,0:00:00.40,0:00:03.77,SubD,,0,0,0,,Cơm tấm sườn bì chả đây cô chú ơi!\NSườn nướng than mới ra lò nè!
+Dialogue: 0,0:00:04.84,0:00:08.99,Sub,,0,0,0,,Ngày đầu tiên mà, từ từ con.\NMá rửa chén cho, con lo nướng đi.
+Dialogue: 0,0:00:10.71,0:00:14.04,Sub,,0,0,0,,Chị Diệp ơi, hết sườn rồi!\NMới mười giờ sáng mà khách xếp hàng tới cuối hẻm!
+Dialogue: 0,0:00:14.07,0:00:18.56,Sub,,0,0,0,,Chị cười rồi kìa. Nửa năm nay,\Nlần đầu tôi thấy chị cười đó.
+Dialogue: 0,0:00:20.09,0:00:25.01,Sub,,0,0,0,,Chiếc xe dưới hầm, cái túi trên bàn, cái nhẫn trên tay cô,\Nchồng tôi mua bằng tiền công ty tôi.
+Dialogue: 0,0:00:26.08,0:00:28.52,Sub,,0,0,0,,Nhưng căn hộ này đứng tên em!\NChị không lấy được đâu chị!
+Dialogue: 0,0:00:30.03,0:00:32.03,Sub,,0,0,0,,Đứng tên cô,\Nnhưng tiền là của người khác.
+Dialogue: 0,0:00:33.58,0:00:36.87,Sub,,0,0,0,,Ông Khang đang kiện đòi lại.\NThẩm mỹ viện của cô cũng đang bị tố cáo.
+Dialogue: 0,0:00:38.34,0:00:41.31,Sub,,0,0,0,,Anh Lực ơi!\NVợ anh tới lấy hết đồ của em rồi!
+Dialogue: 0,0:00:41.35,0:00:45.49,Sub,,0,0,0,,Anh nói sao?\NAnh hết tiền rồi thì hết duyên hả anh?
+Dialogue: 0,0:00:47.14,0:00:51.87,Sub,,0,0,0,,Mẹ mình từng nói,\Ncái gì giật được của người ta thì cũng có người giật lại.
+Dialogue: 0,0:00:51.91,0:00:54.39,Sub,,0,0,0,,Bây giờ mình mới\Nbiết mẹ nói đúng.

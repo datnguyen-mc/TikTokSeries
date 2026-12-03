@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Brand,Lora,44,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,3,0,1,2,0,8,60,60,170,1
+Style: Hook,Roboto,64,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,8,60,60,280,1
+Style: Sub,Roboto,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,8,50,50,1300,1
+Style: End,Roboto,46,&H0090D8F0,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:02:10.08,Brand,,0,0,0,,LỜI SAU CÙNG
+Dialogue: 0,0:00:00.00,0:02:10.08,Hook,,0,0,0,,{\fad(300,0)}"Anh chỉ cần ấn một nút."\NVà anh đã ấn.
+Dialogue: 0,0:02:06.88,0:02:10.08,End,,0,0,0,,{\fad(300,0)}Xem trọn phim trên kênh
+Dialogue: 1,0:00:00.00,0:00:00.30,Sub,,0,0,0,,Hồi bé bố dạy con: nói\Nthật thì không phải nhớ.
+Dialogue: 1,0:00:00.41,0:00:03.30,Sub,,0,0,0,,Học trò của tôi bắt đầu\Nhoảng. Ba ngày nữa là vỡ.
+Dialogue: 1,0:00:03.43,0:00:07.37,Sub,,0,0,0,,Mọi thứ phải biến mất\Ntrước sáng thứ Hai.
+Dialogue: 1,0:00:08.25,0:00:09.61,Sub,,0,0,0,,Đấy là của học trò anh.
+Dialogue: 1,0:00:10.29,0:00:13.84,Sub,,0,0,0,,Trên giấy tờ, anh Tín ạ,\Nanh là người giữ hộ.
+Dialogue: 1,0:00:15.15,0:00:17.45,Sub,,0,0,0,,Anh chỉ cần gật đầu.\NCòn lại để tôi lo.
+Dialogue: 1,0:00:17.49,0:00:22.20,Sub,,0,0,0,,Ngày mai, anh vẫn là anh\NTín, người ai cũng tin.
+Dialogue: 1,0:00:23.00,0:00:24.00,Sub,,0,0,0,,Không.
+Dialogue: 1,0:00:25.41,0:00:27.29,Sub,,0,0,0,,Tôi mà chìm, đồng\NTÍN chìm theo.
+Dialogue: 1,0:00:27.33,0:00:30.52,Sub,,0,0,0,,Sáng thứ Hai tôi buông tay.
+Dialogue: 1,0:00:32.00,0:00:37.64,Sub,,0,0,0,,Anh biết giá sẽ về đâu không?\NVề không. Như cái tên anh.
+Dialogue: 1,0:00:38.71,0:00:41.71,Sub,,0,0,0,,Mọi thứ đã sẵn. Anh\Nchỉ cần ấn một nút.
+Dialogue: 1,0:00:49.23,0:00:52.70,Sub,,0,0,0,,{\i1}Giữ hộ tiền người ta thì một\Nđồng cũng không được đụng vào.{\i0}
+Dialogue: 1,0:01:05.92,0:01:10.59,Sub,,0,0,0,,Tôi muốn gặp cậu Tín. Tiền\Ndành dụm của tôi mất rồi.
+Dialogue: 1,0:01:10.69,0:01:15.59,Sub,,0,0,0,,Bác về đi ạ. Công ty không liên\Nquan. Bác hỏi bên học viện.
+Dialogue: 1,0:01:15.69,0:01:18.79,Sub,,0,0,0,,Nhưng trên đó có tên cậu Tín.
+Dialogue: 1,0:01:19.19,0:01:23.47,Sub,,0,0,0,,Cả tiền học đại học của thằng\NKhoa, tôi cũng đưa rồi.
+Dialogue: 1,0:01:23.56,0:01:27.72,Sub,,0,0,0,,Tôi không làm ầm. Tôi chỉ muốn\Ncậu ấy nhìn tôi một lần.
+Dialogue: 1,0:01:34.03,0:01:38.12,Sub,,0,0,0,,Cậu Tín! Cậu Tín ơi!
+Dialogue: 1,0:01:58.85,0:02:00.24,Sub,,0,0,0,,Bà ơi, mình về.
+Dialogue: 1,0:02:00.64,0:02:04.48,Sub,,0,0,0,,Bà xin lỗi. Năm sau cháu\Nkhông học tiếp được nữa.
+Dialogue: 1,0:02:05.82,0:02:08.94,Sub,,0,0,0,,Cháu đi giao hàng cũng được\Nmà bà. Bà lên xe đi, mưa.

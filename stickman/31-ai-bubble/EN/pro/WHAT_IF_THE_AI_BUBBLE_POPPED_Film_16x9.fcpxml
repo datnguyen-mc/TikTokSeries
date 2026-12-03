@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/30s" width="1920" height="1080"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="AIBUBBLE_EN_teaser1" start="0s" duration="33/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser1.mp4"/></asset>
+<asset id="r4" name="AIBUBBLE_EN_teaser2" start="0s" duration="33/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser2.mp4"/></asset>
+<asset id="r5" name="AIBUBBLE_EN_teaser3" start="0s" duration="33/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser3.mp4"/></asset>
+<asset id="r6" name="AIBUBBLE_EN_teaser4" start="0s" duration="33/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser4.mp4"/></asset>
+<asset id="r7" name="AIBUBBLE_EN_teaser5" start="0s" duration="33/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser5.mp4"/></asset>
+<asset id="r8" name="AIBUBBLE_EN_teaser6" start="0s" duration="33/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser6.mp4"/></asset>
+<asset id="r9" name="AIBUBBLE_EN_hook" start="0s" duration="4s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_hook.mp4"/></asset>
+<asset id="r10" name="AIBUBBLE_EN_ch00" start="0s" duration="1087/30s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch00.mp4"/></asset>
+<asset id="r11" name="AIBUBBLE_EN_ch01" start="0s" duration="166/3s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch01.mp4"/></asset>
+<asset id="r12" name="AIBUBBLE_EN_ch02" start="0s" duration="803/15s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch02.mp4"/></asset>
+<asset id="r13" name="AIBUBBLE_EN_ch03" start="0s" duration="591/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch03.mp4"/></asset>
+<asset id="r14" name="AIBUBBLE_EN_ch04" start="0s" duration="1783/30s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch04.mp4"/></asset>
+<asset id="r15" name="AIBUBBLE_EN_ch05" start="0s" duration="54s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch05.mp4"/></asset>
+<asset id="r16" name="AIBUBBLE_EN_ch06" start="0s" duration="553/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch06.mp4"/></asset>
+<asset id="r17" name="AIBUBBLE_EN_ch07" start="0s" duration="268/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch07.mp4"/></asset>
+<asset id="r18" name="AIBUBBLE_EN_ch08" start="0s" duration="278/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch08.mp4"/></asset>
+<asset id="r19" name="AIBUBBLE_EN_ch09" start="0s" duration="296/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch09.mp4"/></asset>
+<asset id="r20" name="AIBUBBLE_EN_ch10" start="0s" duration="974/15s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch10.mp4"/></asset>
+<asset id="r21" name="AIBUBBLE_EN_ch11" start="0s" duration="297/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch11.mp4"/></asset>
+<asset id="r22" name="AIBUBBLE_EN_ch12" start="0s" duration="643/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch12.mp4"/></asset>
+<asset id="r23" name="AIBUBBLE_EN_ch13" start="0s" duration="114/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch13.mp4"/></asset>
+<asset id="r24" name="AIBUBBLE_EN_endcard" start="0s" duration="10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_endcard.mp4"/></asset>
+<effect id="r25" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r26" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="WHAT_IF_THE_AI_BUBBLE_POPPED_Film_16x9"><sequence format="r1" duration="1557/2s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<asset-clip ref="r3" offset="0s" name="AIBUBBLE_EN_teaser1" start="0s" duration="16/5s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="31/10s" duration="1/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r4" offset="16/5s" name="AIBUBBLE_EN_teaser2" start="1/10s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="31/5s" duration="1/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="63/10s" name="AIBUBBLE_EN_teaser3" start="1/10s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="93/10s" duration="1/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r6" offset="47/5s" name="AIBUBBLE_EN_teaser4" start="1/10s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="62/5s" duration="1/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r7" offset="25/2s" name="AIBUBBLE_EN_teaser5" start="1/10s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="31/2s" duration="1/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r8" offset="78/5s" name="AIBUBBLE_EN_teaser6" start="1/10s" duration="16/5s" format="r2"></asset-clip>
+<asset-clip ref="r9" offset="94/5s" name="AIBUBBLE_EN_hook" start="0s" duration="19/5s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="112/5s" duration="2/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r10" offset="113/5s" name="AIBUBBLE_EN_ch00" start="1/5s" duration="215/6s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="1747/30s" duration="2/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r11" offset="1753/30s" name="AIBUBBLE_EN_ch01" start="1/5s" duration="824/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="679/6s" duration="2/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r12" offset="3401/30s" name="AIBUBBLE_EN_ch02" start="1/5s" duration="797/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="1663/10s" duration="2/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r13" offset="333/2s" name="AIBUBBLE_EN_ch03" start="1/5s" duration="587/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="225s" duration="2/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r14" offset="1126/5s" name="AIBUBBLE_EN_ch04" start="1/5s" duration="1771/30s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="8521/30s" duration="2/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r15" offset="8527/30s" name="AIBUBBLE_EN_ch05" start="1/5s" duration="802/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="1687/5s" duration="3/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r16" offset="3377/10s" name="AIBUBBLE_EN_ch06" start="3/10s" duration="1643/30s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="1961/5s" duration="1/2s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r17" offset="5887/15s" name="AIBUBBLE_EN_ch07" start="4/15s" duration="531/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="13361/30s" duration="2/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r18" offset="13367/30s" name="AIBUBBLE_EN_ch08" start="1/5s" duration="331/6s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="7507/15s" duration="1/2s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r19" offset="7511/15s" name="AIBUBBLE_EN_ch09" start="4/15s" duration="881/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="8389/15s" duration="2/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r20" offset="8392/15s" name="AIBUBBLE_EN_ch10" start="1/5s" duration="967/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="1871/3s" duration="1/2s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r21" offset="9359/15s" name="AIBUBBLE_EN_ch11" start="4/15s" duration="883/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="10238/15s" duration="1/2s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r22" offset="3414/5s" name="AIBUBBLE_EN_ch12" start="4/15s" duration="956/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="22387/30s" duration="3/5s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r23" offset="11198/15s" name="AIBUBBLE_EN_ch13" start="3/10s" duration="667/30s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="1537/2s" duration="1/2s"><filter-video ref="r25" name="Cross Dissolve"/><filter-audio ref="r26" name="Audio Crossfade"/></transition>
+<asset-clip ref="r24" offset="23063/30s" name="AIBUBBLE_EN_endcard" start="4/15s" duration="146/15s" format="r2"></asset-clip>
+</spine></sequence></project></event></library>
+</fcpxml>

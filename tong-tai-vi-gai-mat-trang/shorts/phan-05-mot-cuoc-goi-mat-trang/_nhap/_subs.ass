@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,DejaVu Sans,34,&H00FFFFFF,&H0,&H00000000,&H001E1ED2,1,0,0,0,100,100,2,0,3,10,0,8,50,50,360,1
+Style: Hook,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+Style: Sub,DejaVu Sans,46,&H00FFFFFF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: SubD,DejaVu Sans,46,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,1275,1
+Style: Next,DejaVu Sans,44,&H0000E1FF,&H0,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,8,50,50,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:57.54,Label,,0,0,0,,TỔNG TÀI VÌ GÁI MẤT TRẮNG  •  PHẦN 5
+Dialogue: 0,0:00:00.00,0:00:55.04,Hook,,0,0,0,,Một cuộc gọi\NTổng tài mất trắng
+Dialogue: 0,0:00:55.04,0:00:57.54,Next,,0,0,0,,CÒN TIẾP » PHẦN 6\NHết tiền, tiểu tam đổi khoá cửa
+Dialogue: 0,0:00:00.89,0:00:04.03,Sub,,0,0,0,,Chú Tư! Sao điện thoại tôi có cả trăm cuộc gọi nhỡ?\NChuyện gì vậy chú?
+Dialogue: 0,0:00:04.77,0:00:09.21,Sub,,0,0,0,,Bên Nhật hủy hợp đồng rồi. Hàng làm xong rồi,\Ngiờ không ai nhận hết anh.
+Dialogue: 0,0:00:10.94,0:00:15.45,Sub,,0,0,0,,Chú Tư nói sao? Ngân hàng đòi nợ trước hạn hả?\NHợp đồng còn hai năm mà.
+Dialogue: 0,0:00:15.49,0:00:18.86,Sub,,0,0,0,,Bốn mươi tỷ trong ba mươi ngày?\NLấy đâu ra bây giờ, chú nói tôi nghe đi!
+Dialogue: 0,0:00:20.44,0:00:24.25,Sub,,0,0,0,,Còn biệt thự, biệt thự cũng thế chấp rồi.\NDiệp với hai đứa nhỏ ở đâu?
+Dialogue: 0,0:00:25.40,0:00:27.95,Sub,,0,0,0,,Còn tiền ở chỗ Tuyết! Thẩm mỹ viện,\Ncăn hộ, xe, tôi lấy lại là đủ trả!
+Dialogue: 0,0:00:29.55,0:00:33.27,Sub,,0,0,0,,Xe đứng tên em, chi nhánh cũng đứng tên em.\NAnh nhớ không anh?
+Dialogue: 0,0:00:33.31,0:00:36.63,Sub,,0,0,0,,Đứng tên em nhưng là tiền của anh!\NCông ty anh sắp sập rồi đó em!
+Dialogue: 0,0:00:37.85,0:00:42.08,Sub,,0,0,0,,Tuyết, nhìn thẳng anh nè. Em thương anh thiệt,\Nhay thương tiền của anh?
+Dialogue: 0,0:00:42.88,0:00:46.63,Sub,,0,0,0,,Em nói còn tiền thì còn duyên.\NAnh tưởng em giỡn, trời ơi anh tưởng em giỡn!
+Dialogue: 0,0:00:48.56,0:00:50.79,Sub,,0,0,0,,Diệp ơi, sau này anh\Ncòn được gặp con không em?
+Dialogue: 0,0:00:52.31,0:00:56.42,SubD,,0,0,0,,Con là con anh. Mười lăm năm,\Nem đi trước. Anh ở lại mà tính.

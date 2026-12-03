@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": 598,
+  "rev": 708,
   "entries": [
     {
       "id": "op_3a04de6a",
@@ -15507,7 +15507,6 @@
     },
     {
       "id": "op_4604c39f",
-      "timestamp": "2026-11-24T11:16:01.304Z",
       "tool": "ingest",
       "args": {
         "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/28-thai-cave-rescue/EN/edit/CAVE_EN_endcard.mp4"
@@ -15516,6 +15515,2867 @@
         "mediaId": "m_fa61bc18accc",
         "ref": {
           "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/28-thai-cave-rescue/EN/edit/CAVE_EN_endcard.mp4",
+          "durationSec": 10,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-24T11:16:01.304Z"
+    },
+    {
+      "id": "op_1370844c",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser1.mp4"
+      },
+      "result": {
+        "mediaId": "m_a48dffd46f1f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser1.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:54.678Z"
+    },
+    {
+      "id": "op_779279f2",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser2.mp4"
+      },
+      "result": {
+        "mediaId": "m_98e622047c96",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser2.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:54.818Z"
+    },
+    {
+      "id": "op_bb4b5f6e",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser3.mp4"
+      },
+      "result": {
+        "mediaId": "m_a715f0503f73",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser3.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:54.952Z"
+    },
+    {
+      "id": "op_a3b87e85",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser4.mp4"
+      },
+      "result": {
+        "mediaId": "m_f2e76e678d93",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser4.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:55.066Z"
+    },
+    {
+      "id": "op_500d2145",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser5.mp4"
+      },
+      "result": {
+        "mediaId": "m_4d70f8d80b88",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser5.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:55.196Z"
+    },
+    {
+      "id": "op_e97f3ac5",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser6.mp4"
+      },
+      "result": {
+        "mediaId": "m_e44079dbb550",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_teaser6.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:55.315Z"
+    },
+    {
+      "id": "op_f92e0e48",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_hook.mp4"
+      },
+      "result": {
+        "mediaId": "m_ccb5e06bae69",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_hook.mp4",
+          "durationSec": 4,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:55.444Z"
+    },
+    {
+      "id": "op_d3585663",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch00.mp4"
+      },
+      "result": {
+        "mediaId": "m_a33d8fa31174",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch00.mp4",
+          "durationSec": 36.23,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:55.872Z"
+    },
+    {
+      "id": "op_d8a3aef8",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch01.mp4"
+      },
+      "result": {
+        "mediaId": "m_ff41ade7590e",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch01.mp4",
+          "durationSec": 55.33,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:56.423Z"
+    },
+    {
+      "id": "op_32952d0e",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch02.mp4"
+      },
+      "result": {
+        "mediaId": "m_6c9dd4ad72d0",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch02.mp4",
+          "durationSec": 53.53,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:57.036Z"
+    },
+    {
+      "id": "op_193de449",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch03.mp4"
+      },
+      "result": {
+        "mediaId": "m_893f61f4916d",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch03.mp4",
+          "durationSec": 59.1,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:57.608Z"
+    },
+    {
+      "id": "op_97b4b322",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch04.mp4"
+      },
+      "result": {
+        "mediaId": "m_d86ffbaf9702",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch04.mp4",
+          "durationSec": 59.43,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:58.163Z"
+    },
+    {
+      "id": "op_8342cdf7",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch05.mp4"
+      },
+      "result": {
+        "mediaId": "m_b98afaf74962",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch05.mp4",
+          "durationSec": 53.97,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:58.698Z"
+    },
+    {
+      "id": "op_5ad5c282",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch06.mp4"
+      },
+      "result": {
+        "mediaId": "m_529d87891ebd",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch06.mp4",
+          "durationSec": 55.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:59.223Z"
+    },
+    {
+      "id": "op_a1254677",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch07.mp4"
+      },
+      "result": {
+        "mediaId": "m_f27a3c7fab7a",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch07.mp4",
+          "durationSec": 53.57,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:03:59.714Z"
+    },
+    {
+      "id": "op_f5a3498b",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch08.mp4"
+      },
+      "result": {
+        "mediaId": "m_febe8093c465",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch08.mp4",
+          "durationSec": 55.6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:00.234Z"
+    },
+    {
+      "id": "op_edddbc0f",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch09.mp4"
+      },
+      "result": {
+        "mediaId": "m_c42a42ecf2a4",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch09.mp4",
+          "durationSec": 59.2,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:00.756Z"
+    },
+    {
+      "id": "op_d5685456",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch10.mp4"
+      },
+      "result": {
+        "mediaId": "m_ec795f7c2384",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch10.mp4",
+          "durationSec": 64.9,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:01.331Z"
+    },
+    {
+      "id": "op_1b32ca57",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch11.mp4"
+      },
+      "result": {
+        "mediaId": "m_e2a23766db20",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch11.mp4",
+          "durationSec": 59.37,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:01.886Z"
+    },
+    {
+      "id": "op_aaff3c7a",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch12.mp4"
+      },
+      "result": {
+        "mediaId": "m_977d50821b33",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch12.mp4",
+          "durationSec": 64.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:02.463Z"
+    },
+    {
+      "id": "op_adb952d6",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch13.mp4"
+      },
+      "result": {
+        "mediaId": "m_12cc7049b210",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_ch13.mp4",
+          "durationSec": 22.77,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:02.748Z"
+    },
+    {
+      "id": "op_0fd62001",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_endcard.mp4"
+      },
+      "result": {
+        "mediaId": "m_4d57011e9b16",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/31-ai-bubble/EN/edit/AIBUBBLE_EN_endcard.mp4",
+          "durationSec": 10,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:02.951Z"
+    },
+    {
+      "id": "op_8471818e",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser1.mp4"
+      },
+      "result": {
+        "mediaId": "m_162c3c0ad228",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser1.mp4",
+          "durationSec": 3.41,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:38.990Z"
+    },
+    {
+      "id": "op_5e3a7652",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser2.mp4"
+      },
+      "result": {
+        "mediaId": "m_e632dea9139f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser2.mp4",
+          "durationSec": 3.41,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:39.112Z"
+    },
+    {
+      "id": "op_a0193875",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser3.mp4"
+      },
+      "result": {
+        "mediaId": "m_8ca15c5e410c",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser3.mp4",
+          "durationSec": 3.41,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:39.229Z"
+    },
+    {
+      "id": "op_1709bcd1",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser4.mp4"
+      },
+      "result": {
+        "mediaId": "m_1bec6b7a6e2e",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser4.mp4",
+          "durationSec": 3.41,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:39.390Z"
+    },
+    {
+      "id": "op_126dbef5",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser5.mp4"
+      },
+      "result": {
+        "mediaId": "m_f8652595085b",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser5.mp4",
+          "durationSec": 3.37,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:39.523Z"
+    },
+    {
+      "id": "op_b49e1cd9",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser6.mp4"
+      },
+      "result": {
+        "mediaId": "m_533c3ccd7741",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_teaser6.mp4",
+          "durationSec": 2.9,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:39.665Z"
+    },
+    {
+      "id": "op_6d99c536",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_hook.mp4"
+      },
+      "result": {
+        "mediaId": "m_bdc5b2616a89",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_hook.mp4",
+          "durationSec": 4,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:39.809Z"
+    },
+    {
+      "id": "op_e3ce3f51",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch00.mp4"
+      },
+      "result": {
+        "mediaId": "m_e9b008ef0096",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch00.mp4",
+          "durationSec": 35.4,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:40.257Z"
+    },
+    {
+      "id": "op_ab400230",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch01.mp4"
+      },
+      "result": {
+        "mediaId": "m_353b94415293",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch01.mp4",
+          "durationSec": 47.8,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:41.002Z"
+    },
+    {
+      "id": "op_e87776e3",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch02.mp4"
+      },
+      "result": {
+        "mediaId": "m_96ad4dc93135",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch02.mp4",
+          "durationSec": 47.07,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:41.566Z"
+    },
+    {
+      "id": "op_49fed85d",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch03.mp4"
+      },
+      "result": {
+        "mediaId": "m_68338247405c",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch03.mp4",
+          "durationSec": 45.5,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:42.170Z"
+    },
+    {
+      "id": "op_396c63ac",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch04.mp4"
+      },
+      "result": {
+        "mediaId": "m_1d45c881726a",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch04.mp4",
+          "durationSec": 54.97,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:42.806Z"
+    },
+    {
+      "id": "op_9f33fef0",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch05.mp4"
+      },
+      "result": {
+        "mediaId": "m_a8f036fcb536",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch05.mp4",
+          "durationSec": 40.2,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:43.260Z"
+    },
+    {
+      "id": "op_6779d36a",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch06.mp4"
+      },
+      "result": {
+        "mediaId": "m_f5d693f1ac5d",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch06.mp4",
+          "durationSec": 39.03,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:43.668Z"
+    },
+    {
+      "id": "op_8c1c1869",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch07.mp4"
+      },
+      "result": {
+        "mediaId": "m_23aad8a44110",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch07.mp4",
+          "durationSec": 50.27,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:44.221Z"
+    },
+    {
+      "id": "op_59aea93d",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch08.mp4"
+      },
+      "result": {
+        "mediaId": "m_363df73e1045",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch08.mp4",
+          "durationSec": 48.57,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:44.782Z"
+    },
+    {
+      "id": "op_688b883b",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch09.mp4"
+      },
+      "result": {
+        "mediaId": "m_a840de16c8ec",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch09.mp4",
+          "durationSec": 44.97,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:45.228Z"
+    },
+    {
+      "id": "op_e982587c",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch10.mp4"
+      },
+      "result": {
+        "mediaId": "m_cdb07587f5dc",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch10.mp4",
+          "durationSec": 51.43,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:45.788Z"
+    },
+    {
+      "id": "op_fc10d2a7",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch11.mp4"
+      },
+      "result": {
+        "mediaId": "m_374726a34a5f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch11.mp4",
+          "durationSec": 66.6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:46.664Z"
+    },
+    {
+      "id": "op_7595c7f1",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch12.mp4"
+      },
+      "result": {
+        "mediaId": "m_3d3eb0555a16",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch12.mp4",
+          "durationSec": 62.27,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:47.447Z"
+    },
+    {
+      "id": "op_b596bb13",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch13.mp4"
+      },
+      "result": {
+        "mediaId": "m_1f4ac36d1409",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_ch13.mp4",
+          "durationSec": 21.4,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:47.756Z"
+    },
+    {
+      "id": "op_843cd0d5",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_endcard.mp4"
+      },
+      "result": {
+        "mediaId": "m_360cca75794c",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/32-dot-com-crash/EN/edit/DOTCOM_EN_endcard.mp4",
+          "durationSec": 10,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:04:47.977Z"
+    },
+    {
+      "id": "op_19a7720d",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser1.mp4"
+      },
+      "result": {
+        "mediaId": "m_702db007e16d",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser1.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:20.783Z"
+    },
+    {
+      "id": "op_23a4889f",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser2.mp4"
+      },
+      "result": {
+        "mediaId": "m_bebf2ffc95c0",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser2.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:20.920Z"
+    },
+    {
+      "id": "op_7ae35e2f",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser3.mp4"
+      },
+      "result": {
+        "mediaId": "m_7098437c6bb3",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser3.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:21.059Z"
+    },
+    {
+      "id": "op_3ed03348",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser4.mp4"
+      },
+      "result": {
+        "mediaId": "m_2b3f5d9cecf8",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser4.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:21.218Z"
+    },
+    {
+      "id": "op_1a98088d",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser5.mp4"
+      },
+      "result": {
+        "mediaId": "m_edc8ce199b29",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser5.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:21.371Z"
+    },
+    {
+      "id": "op_f8c9a3dc",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser6.mp4"
+      },
+      "result": {
+        "mediaId": "m_406597a33d60",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_teaser6.mp4",
+          "durationSec": 3.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:21.599Z"
+    },
+    {
+      "id": "op_ad3ad591",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_hook.mp4"
+      },
+      "result": {
+        "mediaId": "m_d71ae01df6d6",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_hook.mp4",
+          "durationSec": 4,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:21.750Z"
+    },
+    {
+      "id": "op_96d8ddbd",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch00.mp4"
+      },
+      "result": {
+        "mediaId": "m_c973e07f822e",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch00.mp4",
+          "durationSec": 35.47,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:22.212Z"
+    },
+    {
+      "id": "op_cdd37b20",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch01.mp4"
+      },
+      "result": {
+        "mediaId": "m_515469224be0",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch01.mp4",
+          "durationSec": 46.03,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:22.805Z"
+    },
+    {
+      "id": "op_8dbc9359",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch02.mp4"
+      },
+      "result": {
+        "mediaId": "m_a90d59b811bd",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch02.mp4",
+          "durationSec": 48.37,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:23.403Z"
+    },
+    {
+      "id": "op_850ab329",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch03.mp4"
+      },
+      "result": {
+        "mediaId": "m_d988fff768ac",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch03.mp4",
+          "durationSec": 54.13,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:24.006Z"
+    },
+    {
+      "id": "op_aa62a632",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch04.mp4"
+      },
+      "result": {
+        "mediaId": "m_c3cbbfeff06f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch04.mp4",
+          "durationSec": 49.8,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:24.606Z"
+    },
+    {
+      "id": "op_062204a0",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch05.mp4"
+      },
+      "result": {
+        "mediaId": "m_0e70ebb000d1",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch05.mp4",
+          "durationSec": 43.67,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:25.121Z"
+    },
+    {
+      "id": "op_5bde7db9",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch06.mp4"
+      },
+      "result": {
+        "mediaId": "m_01762513379f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch06.mp4",
+          "durationSec": 60.2,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:25.907Z"
+    },
+    {
+      "id": "op_b600b03b",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch07.mp4"
+      },
+      "result": {
+        "mediaId": "m_e8362d5fcb58",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch07.mp4",
+          "durationSec": 46.7,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:26.469Z"
+    },
+    {
+      "id": "op_444d7414",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch08.mp4"
+      },
+      "result": {
+        "mediaId": "m_ad19009ac5e0",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch08.mp4",
+          "durationSec": 45.07,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:26.986Z"
+    },
+    {
+      "id": "op_d2998657",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch09.mp4"
+      },
+      "result": {
+        "mediaId": "m_62aa1951320f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch09.mp4",
+          "durationSec": 44.73,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:27.495Z"
+    },
+    {
+      "id": "op_d9ef9f30",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch10.mp4"
+      },
+      "result": {
+        "mediaId": "m_fc0cf00947dc",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch10.mp4",
+          "durationSec": 46.93,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:28.134Z"
+    },
+    {
+      "id": "op_4d2cc8a3",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch11.mp4"
+      },
+      "result": {
+        "mediaId": "m_bc785d606a1f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch11.mp4",
+          "durationSec": 47.67,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:28.701Z"
+    },
+    {
+      "id": "op_60d146eb",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch12.mp4"
+      },
+      "result": {
+        "mediaId": "m_f9d19745af44",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch12.mp4",
+          "durationSec": 46.17,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:29.302Z"
+    },
+    {
+      "id": "op_be172c91",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch13.mp4"
+      },
+      "result": {
+        "mediaId": "m_9de2062898bd",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_ch13.mp4",
+          "durationSec": 22.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:29.645Z"
+    },
+    {
+      "id": "op_74174e9b",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_endcard.mp4"
+      },
+      "result": {
+        "mediaId": "m_560d2b7e25ad",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/33-first-job/EN/edit/FIRSTJOB_EN_endcard.mp4",
+          "durationSec": 10,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:05:30.037Z"
+    },
+    {
+      "id": "op_7185d64e",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser1.mp4"
+      },
+      "result": {
+        "mediaId": "m_9e952d78cf7a",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser1.mp4",
+          "durationSec": 3.67,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:07.355Z"
+    },
+    {
+      "id": "op_47816fdf",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser2.mp4"
+      },
+      "result": {
+        "mediaId": "m_a10e8bfdbe01",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser2.mp4",
+          "durationSec": 3.65,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:07.487Z"
+    },
+    {
+      "id": "op_d1f08356",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser3.mp4"
+      },
+      "result": {
+        "mediaId": "m_a8f02cac7cd2",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser3.mp4",
+          "durationSec": 3.65,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:07.635Z"
+    },
+    {
+      "id": "op_ab55096a",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser4.mp4"
+      },
+      "result": {
+        "mediaId": "m_6adcda82d778",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser4.mp4",
+          "durationSec": 3.63,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:07.774Z"
+    },
+    {
+      "id": "op_44d321c2",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser5.mp4"
+      },
+      "result": {
+        "mediaId": "m_d76415897bc2",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser5.mp4",
+          "durationSec": 3.6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:07.932Z"
+    },
+    {
+      "id": "op_3776f138",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser6.mp4"
+      },
+      "result": {
+        "mediaId": "m_e2b72f046eee",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_teaser6.mp4",
+          "durationSec": 3.57,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:08.058Z"
+    },
+    {
+      "id": "op_2e7cdbe9",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_hook.mp4"
+      },
+      "result": {
+        "mediaId": "m_f10309eee953",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_hook.mp4",
+          "durationSec": 4,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:08.202Z"
+    },
+    {
+      "id": "op_48162a63",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch00.mp4"
+      },
+      "result": {
+        "mediaId": "m_e769545f263b",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch00.mp4",
+          "durationSec": 32.73,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:08.733Z"
+    },
+    {
+      "id": "op_b0813bc9",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch01.mp4"
+      },
+      "result": {
+        "mediaId": "m_09a133fd1c62",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch01.mp4",
+          "durationSec": 42.5,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:09.171Z"
+    },
+    {
+      "id": "op_2ff9fd48",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch02.mp4"
+      },
+      "result": {
+        "mediaId": "m_df402461790e",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch02.mp4",
+          "durationSec": 56.43,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:09.737Z"
+    },
+    {
+      "id": "op_217fbed4",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch03.mp4"
+      },
+      "result": {
+        "mediaId": "m_43435b178b4c",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch03.mp4",
+          "durationSec": 38,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:10.147Z"
+    },
+    {
+      "id": "op_93bd9882",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch04.mp4"
+      },
+      "result": {
+        "mediaId": "m_94f26a966065",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch04.mp4",
+          "durationSec": 57.53,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:10.768Z"
+    },
+    {
+      "id": "op_92daba33",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch05.mp4"
+      },
+      "result": {
+        "mediaId": "m_8a6f20a138f0",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch05.mp4",
+          "durationSec": 50.43,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:11.305Z"
+    },
+    {
+      "id": "op_90666c12",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch06.mp4"
+      },
+      "result": {
+        "mediaId": "m_03394f27f351",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch06.mp4",
+          "durationSec": 53.57,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:11.823Z"
+    },
+    {
+      "id": "op_3f6d1e11",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch07.mp4"
+      },
+      "result": {
+        "mediaId": "m_f5cca578e2f9",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch07.mp4",
+          "durationSec": 61.77,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:12.425Z"
+    },
+    {
+      "id": "op_2f135314",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch08.mp4"
+      },
+      "result": {
+        "mediaId": "m_e0858f3f0867",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch08.mp4",
+          "durationSec": 48.57,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:12.941Z"
+    },
+    {
+      "id": "op_13b7425d",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch09.mp4"
+      },
+      "result": {
+        "mediaId": "m_76d6f8bb5e96",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch09.mp4",
+          "durationSec": 58,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:13.497Z"
+    },
+    {
+      "id": "op_c50006f7",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch10.mp4"
+      },
+      "result": {
+        "mediaId": "m_32f8335a7000",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch10.mp4",
+          "durationSec": 53.27,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:14.132Z"
+    },
+    {
+      "id": "op_d9b77501",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch11.mp4"
+      },
+      "result": {
+        "mediaId": "m_e10d46d9e585",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch11.mp4",
+          "durationSec": 43.67,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:14.630Z"
+    },
+    {
+      "id": "op_f457eb87",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch12.mp4"
+      },
+      "result": {
+        "mediaId": "m_aaffef52c50b",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch12.mp4",
+          "durationSec": 50.43,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:15.237Z"
+    },
+    {
+      "id": "op_ac5740cb",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch13.mp4"
+      },
+      "result": {
+        "mediaId": "m_189d72f4106e",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_ch13.mp4",
+          "durationSec": 19.93,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:15.513Z"
+    },
+    {
+      "id": "op_ec4662cb",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_endcard.mp4"
+      },
+      "result": {
+        "mediaId": "m_d2522383660c",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/34-electricity-bill/EN/edit/ELECBILL_EN_endcard.mp4",
+          "durationSec": 10,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:22:15.741Z"
+    },
+    {
+      "id": "op_307811cc",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser1.mp4"
+      },
+      "result": {
+        "mediaId": "m_4686cc2c377f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser1.mp4",
+          "durationSec": 2.92,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:46.363Z"
+    },
+    {
+      "id": "op_54be2570",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser2.mp4"
+      },
+      "result": {
+        "mediaId": "m_e417d9cde780",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser2.mp4",
+          "durationSec": 2.92,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:46.508Z"
+    },
+    {
+      "id": "op_ad99e0f7",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser3.mp4"
+      },
+      "result": {
+        "mediaId": "m_d041077abfa3",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser3.mp4",
+          "durationSec": 2.92,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:46.664Z"
+    },
+    {
+      "id": "op_6b82157f",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser4.mp4"
+      },
+      "result": {
+        "mediaId": "m_495997780229",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser4.mp4",
+          "durationSec": 2.92,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:46.799Z"
+    },
+    {
+      "id": "op_f7144e33",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser5.mp4"
+      },
+      "result": {
+        "mediaId": "m_53e33b2dec28",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser5.mp4",
+          "durationSec": 2.92,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:46.921Z"
+    },
+    {
+      "id": "op_ae8ac183",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser6.mp4"
+      },
+      "result": {
+        "mediaId": "m_a9a92adfd934",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_teaser6.mp4",
+          "durationSec": 2.92,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:47.046Z"
+    },
+    {
+      "id": "op_619478e7",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_hook.mp4"
+      },
+      "result": {
+        "mediaId": "m_9226acdd1ff2",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_hook.mp4",
+          "durationSec": 4,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:47.182Z"
+    },
+    {
+      "id": "op_112a683d",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch00.mp4"
+      },
+      "result": {
+        "mediaId": "m_8f4a3589e40a",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch00.mp4",
+          "durationSec": 30.27,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:47.582Z"
+    },
+    {
+      "id": "op_29835ea9",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch01.mp4"
+      },
+      "result": {
+        "mediaId": "m_2b6597ac7686",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch01.mp4",
+          "durationSec": 36.43,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:48.043Z"
+    },
+    {
+      "id": "op_5475501d",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch02.mp4"
+      },
+      "result": {
+        "mediaId": "m_05f1aba37393",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch02.mp4",
+          "durationSec": 42.33,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:48.537Z"
+    },
+    {
+      "id": "op_c6f2d43d",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch03.mp4"
+      },
+      "result": {
+        "mediaId": "m_44ac8545f89b",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch03.mp4",
+          "durationSec": 49.17,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:49.060Z"
+    },
+    {
+      "id": "op_601d2c20",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch04.mp4"
+      },
+      "result": {
+        "mediaId": "m_eef94c3a3cfb",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch04.mp4",
+          "durationSec": 46.1,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:49.554Z"
+    },
+    {
+      "id": "op_6cb4a743",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch05.mp4"
+      },
+      "result": {
+        "mediaId": "m_0e579393e39e",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch05.mp4",
+          "durationSec": 56.3,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:50.147Z"
+    },
+    {
+      "id": "op_59149446",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch06.mp4"
+      },
+      "result": {
+        "mediaId": "m_a3333d255949",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch06.mp4",
+          "durationSec": 45.57,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:50.686Z"
+    },
+    {
+      "id": "op_3396ae6e",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch07.mp4"
+      },
+      "result": {
+        "mediaId": "m_59fbe2926a1c",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch07.mp4",
+          "durationSec": 39.9,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:51.141Z"
+    },
+    {
+      "id": "op_8ef6b4d2",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch08.mp4"
+      },
+      "result": {
+        "mediaId": "m_f02d5913e66b",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch08.mp4",
+          "durationSec": 49.53,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:51.710Z"
+    },
+    {
+      "id": "op_04d12193",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch09.mp4"
+      },
+      "result": {
+        "mediaId": "m_43be51d6260f",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch09.mp4",
+          "durationSec": 40.43,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:52.165Z"
+    },
+    {
+      "id": "op_c8a41254",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch10.mp4"
+      },
+      "result": {
+        "mediaId": "m_7673eb317c72",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch10.mp4",
+          "durationSec": 42.57,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:52.657Z"
+    },
+    {
+      "id": "op_c2b09a83",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch11.mp4"
+      },
+      "result": {
+        "mediaId": "m_8fe1f786f35e",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch11.mp4",
+          "durationSec": 51.57,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:53.251Z"
+    },
+    {
+      "id": "op_c52783c7",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch12.mp4"
+      },
+      "result": {
+        "mediaId": "m_a04cd0df0174",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch12.mp4",
+          "durationSec": 41.27,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:53.718Z"
+    },
+    {
+      "id": "op_3996e7fa",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch13.mp4"
+      },
+      "result": {
+        "mediaId": "m_310d21b09636",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_ch13.mp4",
+          "durationSec": 21.6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-28T06:49:54.033Z"
+    },
+    {
+      "id": "op_1253e096",
+      "timestamp": "2026-11-28T06:49:54.268Z",
+      "tool": "ingest",
+      "args": {
+        "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_endcard.mp4"
+      },
+      "result": {
+        "mediaId": "m_5b0b82e4e71b",
+        "ref": {
+          "path": "/Users/iseul-a/Documents/TikTokSeries/stickman/35-everything-expensive/EN/edit/EXPENSIVE_EN_endcard.mp4",
           "durationSec": 10,
           "video": {
             "codec": "h264",

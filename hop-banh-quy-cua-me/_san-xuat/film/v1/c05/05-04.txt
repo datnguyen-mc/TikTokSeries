@@ -1,0 +1,23 @@
+A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+
+[PLACE] The mother's corner at night: the wooden bed and mosquito net, one small warm lamp on the bedside table, the barred window black. Match the attached location image (Bối cảnh · Giường bà Hậu): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BaHau = Bà Hậu, the mother, the owner of the house and the land (a small 72-year-old Vietnamese grandmother in a black velvet headband); wears a faded brown traditional blouse with cloth buttons, loose black satin trousers, small gold stud earrings in both ears, plastic sandals. Attached character: Bà Hậu · Áo cánh nâu, có khuyên.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+Continuity: since her stroke BaHau's RIGHT hand stays weak, curled and resting still; she reaches, grips and points ONLY with her LEFT hand.
+BaHau cannot form words yet: she can only make a faint broken sound like 'ư', her lips trembling.
+
+[CAMERA] 85mm close-up, locked off.
+
+[ACTION] BaHau strains to speak; only a faint broken sound comes; frustration and shame cross her eyes.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–1.3s, @BaHau (woman of 72, soft low warm voice, slow and plain): Ư…
+After the last word nobody speaks until 4.0s. Never read these directions aloud.
+
+[SOUND] a clock ticking, crickets, an electric fan whirring. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

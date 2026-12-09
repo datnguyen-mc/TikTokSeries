@@ -1,0 +1,8 @@
+{
+  "name": "videox-identity-source",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VideoX Cut / Create vector identity and production exports",
+  "scripts": {"build": "node build-assets.cjs"},
+  "dependencies": {"sharp": "0.34.5", "opentype.js": "0.7.3"}
+}

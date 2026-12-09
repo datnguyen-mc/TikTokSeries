@@ -1,0 +1,11 @@
+MQ S02-C06 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1A: open living room and kitchen of a modern luxury villa in Ho Chi Minh City. Floor-to-ceiling glass wall with a soft-focus view of the Saigon River and the city skyline. Cream L-shaped sofa, white stone kitchen island with exactly 3 high stools, rattan pendant lamps, light wood floor, one glass door to a garden terrace with tropical plants. Morning, soft early sunlight through the glass wall.
+IN FRAME: Vy (VY1: ivory silk shirt and matching wide-leg trousers, hair loose). References: Vy-VY1, LOC-1A-day.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 85 mm close-up of Vy, static.
+ACTION: Vy glances up from the phone for one second, answers, and looks back down at the phone.
+PROPS: 1 PHONE in Vy's hand. PHONE = black smartphone, screen never readable.
+DIALOGUE: Vy: "Mẹ có họp ở phòng tranh. Ba đi với con."
+EMOTION: Flat, dismissive.
+END: Her eyes are back on the phone.

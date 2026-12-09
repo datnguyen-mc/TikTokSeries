@@ -1,0 +1,12 @@
+MQ S02-C04 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1A: open living room and kitchen of a modern luxury villa in Ho Chi Minh City. Floor-to-ceiling glass wall with a soft-focus view of the Saigon River and the city skyline. Cream L-shaped sofa, white stone kitchen island with exactly 3 high stools, rattan pendant lamps, light wood floor, one glass door to a garden terrace with tropical plants. Morning, soft early sunlight through the glass wall. Screen-left: Minh. Screen-right: Vy.
+IN FRAME: Minh (MI1: navy fine-knit crew-neck sweater, beige chinos); Vy (VY1: ivory silk shirt and matching wide-leg trousers, hair loose). References: Minh-MI1, Vy-VY1, LOC-1A-day.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 50 mm two-shot across the island, eye level, static.
+ACTION: Minh pushes one plate of pancakes toward Vy. She keeps looking at her phone and does not touch the plate.
+PROPS: 1 PHONE in Vy's hand, 3 plates of pancakes. PHONE = black smartphone, screen never readable.
+DIALOGUE: Minh: "Anh làm bánh rồi. Em ăn chút đi." / Vy: "Em không ăn tinh bột."
+EMOTION: Minh hopeful. Vy indifferent.
+END: The plate stays untouched in front of her.

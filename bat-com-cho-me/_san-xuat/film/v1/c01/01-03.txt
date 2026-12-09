@@ -1,0 +1,23 @@
+A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm but muted autumn tones.
+
+[PLACE] The small brick kitchen-dining room of a poor but tidy village house in the Red River Delta: a two-burner gas stove beside an old clay wood stove, soot-dark pots on hooks, a low wooden table on a worn tiled floor, plastic stools, a buzzing fluorescent tube; evening, warm tungsten from a bare bulb over the stove mixed with cold fluorescent light. Match the attached location image (Bối cảnh · Bếp nhà Thật): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BeNa = Na, their 12-year-old daughter (a 12-year-old Vietnamese girl with one uneven braid); wears an oversized faded yellow T-shirt (an adult's hand-me-down) over a thin grey long-sleeve top, black three-quarter trousers, plastic sandals. Attached character: Na · Đồ ở nhà.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: a round green plastic dome food cover (lồng bàn) over a single white porcelain rice bowl on a low wooden table; it is the only food cover in the kitchen, never a woven or beige cover (attached image: Đạo cụ · Lồng bàn).
+
+[CAMERA] 65mm close-up on her hands and face, locked off.
+
+[ACTION] BeNa scoops rice into the fourth bowl, adds the best piece of fried fish, and covers it with the green plastic dome food cover.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–1.3s, @BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age): Phần mẹ.
+After the last word nobody speaks until 4.0s. Never read these directions aloud.
+
+[SOUND] rice pot bubbling, a gecko clicking, distant village dogs. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

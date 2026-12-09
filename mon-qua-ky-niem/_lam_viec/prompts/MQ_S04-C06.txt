@@ -1,0 +1,12 @@
+MQ S04-C06 | 12 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of an old French-colonial villa in Saigon. Long dark-wood table with 8 chairs, brass chandelier, tall wooden shutter doors, a wooden cabinet inlaid with mother-of-pearl, patterned cement-tile floor, moss-green silk curtains. Night, warm chandelier and candle light. Screen-left: Minh. Screen-right: Vy.
+IN FRAME: Minh (MI3: charcoal suit, white shirt with open collar, no tie); Vy (VY2: white square-neck midi dress, hair loose). References: Minh-MI3, Vy-VY2, LOC-2A.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 50 mm two-shot across the table, eye level, static.
+ACTION: Vy, now seated on the screen-right side, leans forward toward Minh and speaks lightly, as if it were a small favour.
+PROPS: 2 wine glasses, 2 dinner plates.
+DIALOGUE: Vy: "Huy đang gọi vốn cho công ty mới. Em nghĩ anh nên đầu tư. Hai triệu đô thôi."
+EMOTION: Vy casual and sure. Minh surprised.
+END: Minh looks at her without answering.

@@ -1,0 +1,23 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cool damp early-morning tones after a night of rain, muted greens and greys, the oven's small red light the only warm accent.
+
+[PLACE] A small upstairs bedroom in the same alley house: a double bed with a thin flowered blanket, an open wooden shelf with piles of folded clothes, a standing fan, a window with a faded curtain; late-morning daylight.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @Minh = Minh, her husband, the son of the house (a 33-year-old Vietnamese man with short slightly messy hair); wears a pale-blue short-sleeved button-up shirt worn untucked, dark-grey trousers, brown sandals. Attached character: Minh · Sơ mi xanh nhạt.
+Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
+
+[CAMERA] 65mm medium close-up, locked off.
+
+[ACTION] Minh sits on the edge of the bed in dim evening light and records a voice message, holding his phone flat just below his chin and speaking toward it in a low easy voice.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.7s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Dạ, anh cứ chuyển cọc cho mẹ em.
+- 3.2s–4.6s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Vợ em đồng ý rồi.
+- 5.1s–8.2s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Sáng anh tới em nói cô ấy dọn khay ra trước.
+After the last word nobody speaks until 10.0s. Never read these directions aloud.
+
+[SOUND] a standing fan turning, muffled alley sounds. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.

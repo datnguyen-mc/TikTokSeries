@@ -1,0 +1,11 @@
+MQ S06-C01 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-5: open-plan architecture studio. One large drafting table, white wooden house models, shelves of rolled drawings, steel-framed windows. Morning, slanting sunlight with soft dust in the air.
+IN FRAME: Minh (MI2: white shirt with rolled sleeves, grey trousers). References: Minh-MI2, LOC-5-day.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+SHOT: 28 mm wide shot of the empty studio, static.
+ACTION: Minh sits alone at the large drafting table. Morning light falls across the white house models.
+PROPS: 1 white wooden model of a glass house on the drafting table.
+DIALOGUE: none
+EMOTION: Drained.
+END: He sits without moving.

@@ -1,0 +1,21 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: clean, slightly warmer mid-morning tones, stainless steel and natural skin.
+
+[PLACE] Mid-morning in the roomy ground-floor kitchen of a neighbour who sells breakfast from home, in the same Saigon alley: a long stainless-steel counter along the wall with a large black oven with a dark glass door standing beside a louvered window, big aluminium stockpots and stacked plastic baskets, a stainless-steel work table in the middle with a cupboard compartment under it, two metal stools; a side door open to a small back yard with a water tap. Clean bright daylight from the window. Match the attached location image (Bối cảnh · Bếp nhà Hương): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @Minh = Minh, her husband, the son of the house (a 33-year-old Vietnamese man with short slightly messy hair); wears a pale-blue short-sleeved button-up shirt worn untucked, dark-grey trousers, brown sandals. Attached character: Minh · Sơ mi xanh nhạt.
+Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
+
+[CAMERA] 65mm medium close-up, locked off.
+
+[ACTION] Minh, hopeful.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.7s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Anh đã trả. Cái lò còn ở nhà.
+After the last word nobody speaks until 5.0s. Never read these directions aloud.
+
+[SOUND] a ceiling fan, sparrows outside the window, a tap dripping in the yard. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.

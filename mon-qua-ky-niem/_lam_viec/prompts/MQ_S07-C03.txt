@@ -1,0 +1,11 @@
+MQ S07-C03 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-6: rooftop cafe in Saigon. Rattan chairs, round stone table, large potted tropical plants, white fabric parasol, soft-focus city skyline behind. Midday, bright soft daylight under the parasol.
+IN FRAME: Khang (KH1: light-grey suit, white shirt, no tie). References: Khang-KH1, LOC-6.
+CHARACTER KHANG: Vietnamese man, 40, short cropped black hair, clean-shaven, thin metal-frame glasses. VOICE: low, calm, measured.
+SHOT: 85 mm close-up of Khang, static.
+ACTION: Khang looks at a page in the folder and then up at Minh off-screen as he speaks.
+PROPS: none.
+DIALOGUE: Khang: "Sáu tháng qua Vy chuyển bốn trăm nghìn đô sang một công ty tên Gia Huy Capital."
+EMOTION: Grave, factual.
+END: He holds Minh's gaze.

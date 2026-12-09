@@ -1,0 +1,13 @@
+MQ S04-C03 | 12 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of a classic mansion. Long wooden table with 8 chairs, crystal chandelier, stone fireplace, moss-green velvet curtains. Night, warm chandelier and candle light. Screen-left: Margaret. Centre: Ryan. Screen-right: Vanessa.
+IN FRAME: Margaret (M1: navy long-sleeve silk dress); Ryan (R1: beige blazer over a black T-shirt, dark trousers); Vanessa (VA2: white square-neck midi dress, hair loose). References: Margaret-M1, Ryan-R1, Vanessa-VA2, LOC-2A.
+CHARACTER MARGARET: American woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+CHARACTER RYAN: American man, 36, medium height, wavy black hair to the ears, short trimmed beard, tanned skin, easy smile. VOICE: light, smooth, quick.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 50 mm three-shot from the screen-left side of the table, static.
+ACTION: Vanessa and Ryan stand beside the two empty chairs. Vanessa gestures toward Ryan as she speaks to her mother. Margaret stays seated.
+PROPS: none.
+DIALOGUE: Vanessa: "Mẹ còn nhớ Ryan không? Bạn học cấp ba của con. Tụi con gặp lại ở buổi họp lớp." / Margaret: "Mẹ nhớ."
+EMOTION: Vanessa bright. Margaret cold.
+END: Margaret's eyes stay on Ryan.

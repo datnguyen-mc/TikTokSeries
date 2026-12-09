@@ -10,10 +10,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [CAMERA] 50mm medium shot, he sits cross-legged between shelves.
 
-[ACTION] @KhangTre looks up, embarrassed, clutching the blue book.
+[ACTION] @KhangTre, a grown 19-year-old university student, looks up from the blue book in his hands, a little sheepish.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera; only the speaker moves the lips:
-- 0.3s–1.5s, @KhangTre (young man of 19, light clear tenor, shy and polite, embarrassed, small voice): Cháu… thiếu ba nghìn ạ.
+- 0.3s–1.5s, @KhangTre (young man of 19, light clear tenor, shy and polite, sheepish, quiet adult voice): Cháu… thiếu ba nghìn ạ.
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] cicadas, a slow ceiling fan ticking, a bicycle bell outside, pages turning. No music.

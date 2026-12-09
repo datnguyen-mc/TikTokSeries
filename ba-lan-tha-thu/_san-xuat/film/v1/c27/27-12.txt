@@ -1,0 +1,22 @@
+A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match the attached location image (Bối cảnh · Bếp quán): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under her right eye); wears a fitted bright-red knee-length dress, red lipstick, hair in glossy waves, pearl stud earrings, red high-heeled shoes. Attached character: Trà · Váy đỏ.
+- @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a crisp plain white long-sleeved shirt tucked into black trousers, flat black shoes, the same low bun with the wooden hairpin, no apron and no jewellery. Attached character: Thảo · Sơ mi trắng.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot, Tra on the left, Thao on the right, locked off.
+
+[ACTION] Tra presses a hand to her chest, a tear already on its way.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.4s, @Tra (woman of 26, high sweet breathy voice, slow and syrupy, stretching the polite word endings): Chị ơi, em xin lỗi chị ạ…
+After the last word nobody speaks until 4.0s. Never read these directions aloud.
+
+[SOUND] broth simmering, a knife on a chopping block, the extractor fan. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

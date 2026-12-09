@@ -1,0 +1,12 @@
+MQ S14-C05 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4A: ballroom of a five-star hotel in Saigon. High ceiling, 3 crystal chandeliers, round tables with white cloths, white orchids, a low stage with one lectern, plain navy velvet backdrop with no text. Night, warm chandelier light. Screen-left: Vy. Screen-right: Minh.
+IN FRAME: Vy (VY4: emerald-green floor-length evening gown, hair in a high bun); Minh (MI4: black tuxedo, black bow tie). References: Vy-VY4, Minh-MI4, LOC-4A.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+SHOT: 50 mm two-shot on the stage, static.
+ACTION: Vy takes a WATCH BOX from the lectern and opens it toward Minh. A WATCH lies inside.
+PROPS: 1 WATCH BOX, 1 WATCH inside the box. WATCH = men's dress watch, steel case, plain navy-blue dial with no text, brown leather strap. WATCH BOX = square black leather box.
+DIALOGUE: Vy: "Tặng anh. Kỷ niệm mười năm."
+EMOTION: Vy proud. Minh motionless.
+END: The open box is held between them.

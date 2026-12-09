@@ -1,0 +1,46 @@
+MASTER RULES for the film "MÓN QUÀ KỶ NIỆM". Apply to EVERY clip of this project.
+
+FORMAT
+- Omni 1.2 Flash, 16:9, 720p, 24 fps, 1 output per prompt. Length exactly as stated: 8, 10 or 12 seconds.
+- ONE continuous shot per clip. No cuts, no montage, no split screen, no time jump, no speed change.
+- Full-frame picture. No black bars, borders or frames.
+
+LOOK
+- Realistic live-action family drama with a premium cinema look. Soft warm key light, natural skin tones, gentle contrast, shallow depth of field, light film grain.
+- Camera on tripod, slider or slow dolly. No handheld shake, whip pan or fast zoom. Eye level unless stated.
+
+PEOPLE
+- Only the characters listed in the clip. Each matches the reference image and CHARACTER LOCK exactly: same face, age, hair, build, and the wardrobe code of this scene. No costume or hairstyle change inside a scene.
+- No extra people unless the clip lists "background guests". Those stay soft-focus, silent, and never look at the camera.
+- Nobody looks into the lens. Restrained, natural acting. No tears unless the clip says so.
+- Natural hands with five fingers. Objects keep one solid shape. Nothing appears, disappears, duplicates or morphs.
+- Each character stays on the screen side given in the scene header for the whole scene.
+
+PLACE AND TIME
+- Use the LOCATION LOCK and its reference image: same room, furniture, colours and layout in every clip of the scene.
+- Time of day and light exactly as in the scene header, identical in all clips of that scene.
+- Setting: an unnamed modern Western coastal city. Any skyline is soft-focus with no recognisable landmark.
+- Only the listed props, in exactly the stated number.
+- No mirrors or glass reflections showing faces. No scenes inside vehicles.
+
+TEXT AND MARKS (STRICT)
+- No readable text anywhere: no subtitles, captions, character names, "@" labels, signs, logos, brand marks, TV-channel logos, watermarks, timecodes or interface overlays.
+- Phone, tablet and laptop screens face away from the camera or stay dark and out of focus.
+- Papers, invoices and envelopes show a blank side or stay out of focus. Watch dials carry no text.
+
+SOUND
+- All dialogue is spoken in Vietnamese with one consistent Southern Vietnamese accent and accurate lip-sync, even though the characters are Western.
+- Each character keeps the voice described in the VOICE line, in every clip.
+- Speak ONLY the lines under DIALOGUE: word for word, each line once, by the named speaker. While one character speaks, the others keep their mouths closed. No added words, repeats, whispers, humming or laughter unless written.
+- If DIALOGUE is "none", nobody speaks.
+- Keep quiet natural room tone in every clip. No music, no voice-over, no sound-effect stings.
+
+TIMING
+- First half second: characters already in place. Last half second: hold the final pose, no new action starts.
+- One main action per clip. Dialogue pace: at most 2.5 Vietnamese words per second.
+
+TONE
+- Family-friendly drama. No kissing, no intimacy, no violence, no shouting at the child, no smoking. Wine appears only as glasses at the dinner and the gala.
+
+NAMING
+- Title each clip "MQ Sxx-Cyy" with the scene and clip number given in the prompt.

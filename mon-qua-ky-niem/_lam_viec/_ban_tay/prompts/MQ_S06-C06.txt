@@ -1,0 +1,11 @@
+MQ S06-C06 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-5: open-plan architecture studio. One large drafting table, white wooden house models, shelves of rolled drawings, steel-framed windows. Morning, slanting sunlight with soft dust in the air.
+IN FRAME: Daniel (DA2: white shirt with rolled sleeves, grey trousers). References: Daniel-DA2, LOC-5-day.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Daniel with the phone at his ear, static.
+ACTION: Daniel waits a moment and then speaks into the phone.
+PROPS: 1 PHONE. PHONE = black smartphone, screen never readable.
+DIALOGUE: Daniel: "Marcus, tôi cần một luật sư. Không phải cho công ty."
+EMOTION: Quiet, firm.
+END: He listens with the phone at his ear.

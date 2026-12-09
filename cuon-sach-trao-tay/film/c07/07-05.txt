@@ -11,7 +11,7 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [CAMERA] 40mm two-shot across the counter.
 
-[ACTION] @Khang steps up to the counter.
+[ACTION] @Khang steps up to the glass counter, facing the 62-year-old bookseller as one adult to another.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera; only the speaker moves the lips:
 - 0.3s–1.3s, @Khang (man of 44, low calm baritone, few words, long pauses, half joking): Cháu về trả nợ.

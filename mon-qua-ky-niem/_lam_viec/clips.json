@@ -1,0 +1,3414 @@
+[
+ {
+  "id": "S01-C01",
+  "scene": 1,
+  "clip": 1,
+  "dur": 8,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S01-C02",
+  "scene": 1,
+  "clip": 2,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S01-C03",
+  "scene": 1,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Lan"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Lan": "LA3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S01-C04",
+  "scene": 1,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Huy"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Huy": "HU3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S01-C05",
+  "scene": 1,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Mười năm trước, cô ấy tặng tôi một lời hứa. Hôm nay, tôi có một món quà cho vợ tôi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C01",
+  "scene": 2,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Ly": "LY1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C02",
+  "scene": 2,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Ly": "LY1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Hộp cơm của con nè. Hôm nay có dâu."
+   },
+   {
+    "speaker": "Ly",
+    "text": "Con cảm ơn ba."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C03",
+  "scene": 2,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Vy": "VY1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C04",
+  "scene": 2,
+  "clip": 4,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Vy": "VY1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Anh làm bánh rồi. Em ăn chút đi."
+   },
+   {
+    "speaker": "Vy",
+    "text": "Em không ăn tinh bột."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C05",
+  "scene": 2,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Ly": "LY1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Ly",
+    "text": "Mẹ ơi, chiều nay con đàn ở trường."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C06",
+  "scene": 2,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Vy": "VY1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Mẹ có họp ở phòng tranh. Ba đi với con."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C07",
+  "scene": 2,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Ly",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Ly": "LY1",
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C08",
+  "scene": 2,
+  "clip": 8,
+  "dur": 12,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Vy": "VY1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Tiệc thứ Bảy anh đừng mặc bộ vest cũ. Hai trăm khách, có cả báo chí."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Anh biết rồi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C09",
+  "scene": 2,
+  "clip": 9,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Vy": "VY1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S02-C10",
+  "scene": 2,
+  "clip": 10,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Ly": "LY1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Ly",
+    "text": "Ba ơi, chiều nay ba tới sớm nha."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Ba ngồi hàng đầu luôn."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C01",
+  "scene": 3,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C02",
+  "scene": 3,
+  "clip": 2,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C03",
+  "scene": 3,
+  "clip": 3,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C04",
+  "scene": 3,
+  "clip": 4,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C05",
+  "scene": 3,
+  "clip": 5,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Hai chiếc?"
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C06",
+  "scene": 3,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C07",
+  "scene": 3,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C08",
+  "scene": 3,
+  "clip": 8,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S03-C09",
+  "scene": 3,
+  "clip": 9,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C01",
+  "scene": 4,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Ly",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Minh": "MI3",
+   "Ly": "LY2",
+   "Lan": "LA1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Vy lại trễ."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Cô ấy bận ở phòng tranh, mẹ."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C02",
+  "scene": 4,
+  "clip": 2,
+  "dur": 8,
+  "who": [
+   "Vy",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Vy": "VY2",
+   "Huy": "HU1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Con xin lỗi mẹ. Con có dẫn theo một người."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C03",
+  "scene": 4,
+  "clip": 3,
+  "dur": 12,
+  "who": [
+   "Lan",
+   "Huy",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Lan": "LA1",
+   "Huy": "HU1",
+   "Vy": "VY2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Mẹ còn nhớ Huy không? Bạn học cấp ba của con. Tụi con gặp lại ở buổi họp lớp."
+   },
+   {
+    "speaker": "Lan",
+    "text": "Mẹ nhớ."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C04",
+  "scene": 4,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Lan": "LA1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C05",
+  "scene": 4,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Minh": "MI3",
+   "Huy": "HU1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Huy",
+    "text": "Rất vui được gặp anh Minh. Vy kể về anh nhiều lắm."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Chào anh."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C06",
+  "scene": 4,
+  "clip": 6,
+  "dur": 12,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Minh": "MI3",
+   "Vy": "VY2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Huy đang gọi vốn cho công ty mới. Em nghĩ anh nên đầu tư. Hai triệu đô thôi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C07",
+  "scene": 4,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Ly": "LY2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C08",
+  "scene": 4,
+  "clip": 8,
+  "dur": 8,
+  "who": [
+   "Minh",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Minh": "MI3",
+   "Huy": "HU1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C09",
+  "scene": 4,
+  "clip": 9,
+  "dur": 8,
+  "who": [
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Lan": "LA1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C10",
+  "scene": 4,
+  "clip": 10,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Minh": "MI3",
+   "Huy": "HU1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Đồng hồ đẹp quá. Quà hả?"
+   },
+   {
+    "speaker": "Huy",
+    "text": "Một người bạn cũ tặng."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C11",
+  "scene": 4,
+  "clip": 11,
+  "dur": 8,
+  "who": [
+   "Huy",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Huy": "HU1",
+   "Vy": "VY2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Người đó có mắt thẩm mỹ đó."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C12",
+  "scene": 4,
+  "clip": 12,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Minh": "MI3"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Người đó chắc quý anh lắm."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C13",
+  "scene": 4,
+  "clip": 13,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Minh": "MI3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C14",
+  "scene": 4,
+  "clip": 14,
+  "dur": 8,
+  "who": [
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Ly": "LY2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S04-C15",
+  "scene": 4,
+  "clip": 15,
+  "dur": 10,
+  "who": [
+   "Huy",
+   "Vy"
+  ],
+  "back": [
+   "Minh"
+  ],
+  "guests": false,
+  "locref": "LOC-2A",
+  "wardrobe": {
+   "Huy": "HU1",
+   "Vy": "VY2",
+   "Minh": "MI3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S05-C01",
+  "scene": 5,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S05-C02",
+  "scene": 5,
+  "clip": 2,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S05-C03",
+  "scene": 5,
+  "clip": 3,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S05-C04",
+  "scene": 5,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S05-C05",
+  "scene": 5,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI3",
+   "Vy": "VY2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Anh sao vậy?"
+   },
+   {
+    "speaker": "Minh",
+    "text": "Anh hơi mệt."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S05-C06",
+  "scene": 5,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI3",
+   "Vy": "VY2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Vậy nghĩ kỹ chuyện đầu tư cho Huy đi. Anh có bao giờ từ chối em đâu."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S05-C07",
+  "scene": 5,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Vy": "VY2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S05-C08",
+  "scene": 5,
+  "clip": 8,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S06-C01",
+  "scene": 6,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-day",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S06-C02",
+  "scene": 6,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-day",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S06-C03",
+  "scene": 6,
+  "clip": 3,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-day",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S06-C04",
+  "scene": 6,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-day",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S06-C05",
+  "scene": 6,
+  "clip": 5,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-day",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S06-C06",
+  "scene": 6,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-day",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Khang, tôi cần một luật sư. Không phải cho công ty."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S06-C07",
+  "scene": 6,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-day",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C01",
+  "scene": 7,
+  "clip": 1,
+  "dur": 8,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C02",
+  "scene": 7,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Tôi đã xem tài khoản chung của hai người. Cậu ngồi cho vững."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C03",
+  "scene": 7,
+  "clip": 3,
+  "dur": 10,
+  "who": [
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Sáu tháng qua Vy chuyển bốn trăm nghìn đô sang một công ty tên Gia Huy Capital."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C04",
+  "scene": 7,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Gia Huy. Lâm Gia Huy. Bạn học cũ của cô ấy."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C05",
+  "scene": 7,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Còn nữa. Cô ấy đã thuê luật sư ly hôn. Đơn sẽ nộp thứ Hai, ngay sau bữa tiệc."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C06",
+  "scene": 7,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Cô ấy đòi nửa công ty và căn nhà."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Căn nhà đó tôi vẽ từng nét."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C07",
+  "scene": 7,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C08",
+  "scene": 7,
+  "clip": 8,
+  "dur": 10,
+  "who": [
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Tôi có đủ để cô ta trắng tay và mất mặt ngay tối thứ Bảy. Cậu muốn không?"
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C09",
+  "scene": 7,
+  "clip": 9,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Ly mang họ của cả hai đứa tôi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C10",
+  "scene": 7,
+  "clip": 10,
+  "dur": 8,
+  "who": [
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Khang": "KH1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C11",
+  "scene": 7,
+  "clip": 11,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Vậy ai gửi cho cậu tờ hoá đơn?"
+   },
+   {
+    "speaker": "Minh",
+    "text": "Tôi không biết."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S07-C12",
+  "scene": 7,
+  "clip": 12,
+  "dur": 8,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-6",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C01",
+  "scene": 8,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Lan": "LA2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C02",
+  "scene": 8,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Tháng nào cũng là con đưa mẹ đi khám."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Vy bận, mẹ."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C03",
+  "scene": 8,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Nó không bận. Con biết mà."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C04",
+  "scene": 8,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C05",
+  "scene": 8,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Lan": "LA2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C06",
+  "scene": 8,
+  "clip": 6,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C07",
+  "scene": 8,
+  "clip": 7,
+  "dur": 10,
+  "who": [
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Phong bì hôm trước là mẹ gửi. Mẹ thấy tờ hoá đơn trên bàn nó ở phòng tranh."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C08",
+  "scene": 8,
+  "clip": 8,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Sao mẹ không nói thẳng với con?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Vì mẹ muốn con tự thấy trước."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C09",
+  "scene": 8,
+  "clip": 9,
+  "dur": 12,
+  "who": [
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Ba mươi năm trước mẹ đã làm đúng chuyện này với ba của Vy. Ông ấy biết, và ông ấy im lặng tới ngày mất."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C10",
+  "scene": 8,
+  "clip": 10,
+  "dur": 8,
+  "who": [
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Mẹ không để con im lặng như ông ấy."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C11",
+  "scene": 8,
+  "clip": 11,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Mẹ đứng về phía con mà chống lại con gái mẹ sao?"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Mẹ đứng về phía cháu ngoại mẹ."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C12",
+  "scene": 8,
+  "clip": 12,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Nhưng đừng làm nhục nó trước hai trăm người. Không phải vì nó. Vì Ly."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C13",
+  "scene": 8,
+  "clip": 13,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Con hiểu."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S08-C14",
+  "scene": 8,
+  "clip": 14,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-2B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Lan": "LA2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S09-C01",
+  "scene": 9,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Ly": "LY3"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Hôm nay con đàn hay lắm."
+   },
+   {
+    "speaker": "Ly",
+    "text": "Ba ngồi hàng đầu thiệt."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S09-C02",
+  "scene": 9,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1B",
+  "wardrobe": {
+   "Ly": "LY3"
+  },
+  "dialogue": [
+   {
+    "speaker": "Ly",
+    "text": "Hôm nay mẹ không tới. Nhưng con thấy mẹ ngồi trong xe với chú Huy ở cổng trường."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S09-C03",
+  "scene": 9,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1B",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S09-C04",
+  "scene": 9,
+  "clip": 4,
+  "dur": 10,
+  "who": [
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1B",
+  "wardrobe": {
+   "Ly": "LY3"
+  },
+  "dialogue": [
+   {
+    "speaker": "Ly",
+    "text": "Mẹ dặn con đừng kể với ba. Con có phải giữ bí mật cho mẹ không ba?"
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S09-C05",
+  "scene": 9,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1B",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Không. Giữ bí mật của người lớn không phải việc của con. Con không có lỗi gì hết."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S09-C06",
+  "scene": 9,
+  "clip": 6,
+  "dur": 8,
+  "who": [
+   "Minh",
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Ly": "LY3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S09-C07",
+  "scene": 9,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Minh",
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1B",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Ly": "LY3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S09-C08",
+  "scene": 9,
+  "clip": 8,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1B",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C01",
+  "scene": 10,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Vy": "VY3",
+   "Huy": "HU2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C02",
+  "scene": 10,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Vy": "VY3"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Mười năm rồi mà anh ta vẫn tin là em yêu anh ta."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C03",
+  "scene": 10,
+  "clip": 3,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Vy": "VY3",
+   "Huy": "HU2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Anh ta ký séc không hỏi một câu."
+   },
+   {
+    "speaker": "Huy",
+    "text": "Một người chồng lý tưởng."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C04",
+  "scene": 10,
+  "clip": 4,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Vy": "VY3",
+   "Huy": "HU2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Huy",
+    "text": "Sau tiệc là em tự do."
+   },
+   {
+    "speaker": "Vy",
+    "text": "Sau tiệc là em có nửa công ty. Rồi mình đi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C05",
+  "scene": 10,
+  "clip": 5,
+  "dur": 8,
+  "who": [
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Huy": "HU2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Huy",
+    "text": "Còn con bé?"
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C06",
+  "scene": 10,
+  "clip": 6,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Vy": "VY3"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Ly quen ở với ba nó rồi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C07",
+  "scene": 10,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Huy": "HU2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C08",
+  "scene": 10,
+  "clip": 8,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Vy": "VY3",
+   "Huy": "HU2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Sáng mai em chuyển nốt hai trăm nghìn đô cho anh."
+   },
+   {
+    "speaker": "Huy",
+    "text": "Em là người duy nhất tin anh."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C09",
+  "scene": 10,
+  "clip": 9,
+  "dur": 8,
+  "who": [
+   "Vy",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Vy": "VY3",
+   "Huy": "HU2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C10",
+  "scene": 10,
+  "clip": 10,
+  "dur": 8,
+  "who": [
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Huy": "HU2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S10-C11",
+  "scene": 10,
+  "clip": 11,
+  "dur": 10,
+  "who": [
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-3",
+  "wardrobe": {
+   "Huy": "HU2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Huy",
+    "text": "Thứ Hai là xong. Đặt vé đi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C01",
+  "scene": 11,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C02",
+  "scene": 11,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Tôi cho người kiểm tra Lâm Gia Huy rồi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C03",
+  "scene": 11,
+  "clip": 3,
+  "dur": 12,
+  "who": [
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Gia Huy Capital không tồn tại. Ba người phụ nữ trước cô ấy đều mất sạch. Vy là người thứ tư."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C04",
+  "scene": 11,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C05",
+  "scene": 11,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Cứ để hắn lấy hết. Cô ta đáng bị vậy."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Đó là mẹ của Ly."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C06",
+  "scene": 11,
+  "clip": 6,
+  "dur": 8,
+  "who": [
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Khang": "KH1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C07",
+  "scene": 11,
+  "clip": 7,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C08",
+  "scene": 11,
+  "clip": 8,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C09",
+  "scene": 11,
+  "clip": 9,
+  "dur": 8,
+  "who": [
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Cậu chắc chưa?"
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C10",
+  "scene": 11,
+  "clip": 10,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Trước bữa tiệc tôi sẽ nói với cô ấy về Huy. Cô ấy còn một cơ hội."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C11",
+  "scene": 11,
+  "clip": 11,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Khang",
+    "text": "Còn nếu cô ấy không nghe?"
+   },
+   {
+    "speaker": "Minh",
+    "text": "Thì phong bì này là của cô ấy."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C12",
+  "scene": 11,
+  "clip": 12,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S11-C13",
+  "scene": 11,
+  "clip": 13,
+  "dur": 8,
+  "who": [
+   "Minh",
+   "Khang"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-5-night",
+  "wardrobe": {
+   "Minh": "MI2",
+   "Khang": "KH1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C01",
+  "scene": 12,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Vy": "VY1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C02",
+  "scene": 12,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Em có chắc về công ty của Huy không? Anh nghe vài chuyện không hay."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C03",
+  "scene": 12,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Vy": "VY1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C04",
+  "scene": 12,
+  "clip": 4,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Vy": "VY1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Anh ghen với một người bạn học hả? Anh biết gì về kinh doanh ngoài mấy bản vẽ."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C05",
+  "scene": 12,
+  "clip": 5,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Anh chỉ không muốn em mất tiền."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C06",
+  "scene": 12,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Vy": "VY1"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Tiền của em, em tự lo. Mai em mặc đầm xanh. Anh nhớ cười cho đẹp."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C07",
+  "scene": 12,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Vy": "VY1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C08",
+  "scene": 12,
+  "clip": 8,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S12-C09",
+  "scene": 12,
+  "clip": 9,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-night",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S13-C01",
+  "scene": 13,
+  "clip": 1,
+  "dur": 10,
+  "who": [],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {},
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S13-C02",
+  "scene": 13,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S13-C03",
+  "scene": 13,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Cười lên. Tối nay là của em."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S13-C04",
+  "scene": 13,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Huy"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Huy": "HU3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S13-C05",
+  "scene": 13,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Lan",
+   "Ly"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Lan": "LA3",
+   "Ly": "LY2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Mẹ."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S13-C06",
+  "scene": 13,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Lan",
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4",
+   "Lan": "LA3",
+   "Ly": "LY2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Tối nay mẹ ngồi với con."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Dạ, mẹ."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S13-C07",
+  "scene": 13,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C01",
+  "scene": 14,
+  "clip": 1,
+  "dur": 8,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C02",
+  "scene": 14,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Mười năm, và anh ấy vẫn là người đàn ông duy nhất của đời tôi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C03",
+  "scene": 14,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Lan",
+   "Ly"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Lan": "LA3",
+   "Ly": "LY2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C04",
+  "scene": 14,
+  "clip": 4,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C05",
+  "scene": 14,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Tặng anh. Kỷ niệm mười năm."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C06",
+  "scene": 14,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C07",
+  "scene": 14,
+  "clip": 7,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C08",
+  "scene": 14,
+  "clip": 8,
+  "dur": 8,
+  "who": [
+   "Huy"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Huy": "HU3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S14-C09",
+  "scene": 14,
+  "clip": 9,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Anh nói vài lời đi."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C01",
+  "scene": 15,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C02",
+  "scene": 15,
+  "clip": 2,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Em mở sau, khi chỉ còn một mình."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C03",
+  "scene": 15,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Cái gì vậy anh?"
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C04",
+  "scene": 15,
+  "clip": 4,
+  "dur": 12,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Cảm ơn mọi người đã tới. Đây là lần cuối tôi đứng ở đây với tư cách chồng của Vy."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C05",
+  "scene": 15,
+  "clip": 5,
+  "dur": 8,
+  "who": [
+   "Huy"
+  ],
+  "back": [],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Huy": "HU3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C06",
+  "scene": 15,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C07",
+  "scene": 15,
+  "clip": 7,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Ly"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4",
+   "Ly": "LY2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Mình về thôi con."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C08",
+  "scene": 15,
+  "clip": 8,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Lan": "LA3"
+  },
+  "dialogue": [
+   {
+    "speaker": "Lan",
+    "text": "Mẹ đã từng đứng đúng chỗ con đang đứng."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C09",
+  "scene": 15,
+  "clip": 9,
+  "dur": 10,
+  "who": [],
+  "back": [
+   "Minh",
+   "Lan",
+   "Ly"
+  ],
+  "guests": true,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Minh": "MI4",
+   "Lan": "LA3",
+   "Ly": "LY2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S15-C10",
+  "scene": 15,
+  "clip": 10,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4A",
+  "wardrobe": {
+   "Vy": "VY4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C01",
+  "scene": 16,
+  "clip": 1,
+  "dur": 8,
+  "who": [
+   "Minh",
+   "Ly",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Minh": "MI4",
+   "Ly": "LY2",
+   "Lan": "LA3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C02",
+  "scene": 16,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Vy": "VY4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Anh điên rồi hả? Trước mặt hai trăm người!"
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C03",
+  "scene": 16,
+  "clip": 3,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Anh không nói một lời nào về em. Món quà là ở chỗ đó."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C04",
+  "scene": 16,
+  "clip": 4,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Vy": "VY4"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C05",
+  "scene": 16,
+  "clip": 5,
+  "dur": 12,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Căn nhà và công ty nằm trong quỹ đứng tên Ly từ năm năm trước. Chính em bảo anh lập."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C06",
+  "scene": 16,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Tôi còn Huy."
+   },
+   {
+    "speaker": "Minh",
+    "text": "Công ty của Huy không tồn tại. Tối qua anh đã cố nói với em."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C07",
+  "scene": 16,
+  "clip": 7,
+  "dur": 10,
+  "who": [
+   "Vy",
+   "Huy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Huy": "HU3"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Huy!"
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C08",
+  "scene": 16,
+  "clip": 8,
+  "dur": 12,
+  "who": [
+   "Vy",
+   "Ly",
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Ly": "LY2",
+   "Minh": "MI4"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Ly, lại đây với mẹ."
+   },
+   {
+    "speaker": "Ly",
+    "text": "Con muốn về với ba."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S16-C09",
+  "scene": 16,
+  "clip": 9,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [
+   "Minh",
+   "Ly",
+   "Lan"
+  ],
+  "guests": false,
+  "locref": "LOC-4B",
+  "wardrobe": {
+   "Vy": "VY4",
+   "Minh": "MI4",
+   "Ly": "LY2",
+   "Lan": "LA3"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S17-C01",
+  "scene": 17,
+  "clip": 1,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Ly",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Ly": "LY3",
+   "Lan": "LA2"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S17-C02",
+  "scene": 17,
+  "clip": 2,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Ly",
+   "Lan"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Ly": "LY3",
+   "Lan": "LA2"
+  },
+  "dialogue": [
+   {
+    "speaker": "Ly",
+    "text": "Bà ngoại ăn hết rồi kìa ba!"
+   },
+   {
+    "speaker": "Lan",
+    "text": "Tại ba con làm ngon."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S17-C03",
+  "scene": 17,
+  "clip": 3,
+  "dur": 8,
+  "who": [
+   "Minh"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S17-C04",
+  "scene": 17,
+  "clip": 4,
+  "dur": 10,
+  "who": [
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Vy": "VY5"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S17-C05",
+  "scene": 17,
+  "clip": 5,
+  "dur": 10,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Vy": "VY5"
+  },
+  "dialogue": [
+   {
+    "speaker": "Minh",
+    "text": "Ly, mẹ con tới."
+   }
+  ],
+  "status": "todo"
+ },
+ {
+  "id": "S17-C06",
+  "scene": 17,
+  "clip": 6,
+  "dur": 10,
+  "who": [
+   "Ly",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Ly": "LY3",
+   "Vy": "VY5"
+  },
+  "dialogue": [],
+  "status": "todo"
+ },
+ {
+  "id": "S17-C07",
+  "scene": 17,
+  "clip": 7,
+  "dur": 12,
+  "who": [
+   "Minh",
+   "Vy"
+  ],
+  "back": [],
+  "guests": false,
+  "locref": "LOC-1A-day",
+  "wardrobe": {
+   "Minh": "MI1",
+   "Vy": "VY5"
+  },
+  "dialogue": [
+   {
+    "speaker": "Vy",
+    "text": "Em xin lỗi."
+   }
+  ],
+  "status": "todo"
+ }
+]

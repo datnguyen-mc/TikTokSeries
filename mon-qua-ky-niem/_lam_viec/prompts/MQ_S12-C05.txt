@@ -1,0 +1,11 @@
+MQ S12-C05 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1A: open living room and kitchen of a modern luxury villa in Ho Chi Minh City. Floor-to-ceiling glass wall with a soft-focus view of the Saigon River and the city skyline. Cream L-shaped sofa, white stone kitchen island with exactly 3 high stools, rattan pendant lamps, light wood floor, one glass door to a garden terrace with tropical plants. Night, warm lamp light inside, city lights sparkling outside.
+IN FRAME: Minh (MI1: navy fine-knit crew-neck sweater, beige chinos). References: Minh-MI1, LOC-1A-night.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Minh, static.
+ACTION: Minh answers quietly.
+PROPS: none.
+DIALOGUE: Minh: "Anh chỉ không muốn em mất tiền."
+EMOTION: Patient, hurt.
+END: He holds her gaze off-screen.

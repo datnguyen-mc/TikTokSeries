@@ -1,0 +1,11 @@
+MQ S06-C06 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-5: open-plan architecture studio. One large drafting table, white wooden house models, shelves of rolled drawings, steel-framed windows. Morning, slanting sunlight with soft dust in the air.
+IN FRAME: Minh (MI2: white shirt with rolled sleeves, grey trousers). References: Minh-MI2, LOC-5-day.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Minh with the phone at his ear, static.
+ACTION: Minh waits a moment and then speaks into the phone.
+PROPS: 1 PHONE. PHONE = black smartphone, screen never readable.
+DIALOGUE: Minh: "Khang, tôi cần một luật sư. Không phải cho công ty."
+EMOTION: Quiet, firm.
+END: He listens with the phone at his ear.

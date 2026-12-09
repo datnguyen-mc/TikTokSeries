@@ -1,0 +1,13 @@
+MQ S04-C03 | 12 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of an old French-colonial villa in Saigon. Long dark-wood table with 8 chairs, brass chandelier, tall wooden shutter doors, a wooden cabinet inlaid with mother-of-pearl, patterned cement-tile floor, moss-green silk curtains. Night, warm chandelier and candle light. Screen-left: Lan. Centre: Huy. Screen-right: Vy.
+IN FRAME: Lan (LA1: navy long-sleeve silk dress); Huy (HU1: beige blazer over a black T-shirt, dark trousers); Vy (VY2: white square-neck midi dress, hair loose). References: Lan-LA1, Huy-HU1, Vy-VY2, LOC-2A.
+CHARACTER LAN: Vietnamese woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+CHARACTER HUY: Vietnamese man, 36, medium height, wavy black hair to the ears, light stubble, tanned skin, easy smile. VOICE: light, smooth, quick.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 50 mm three-shot from the screen-left side of the table, static.
+ACTION: Vy and Huy stand beside the two empty chairs. Vy gestures toward Huy as she speaks to her mother. Lan stays seated.
+PROPS: none.
+DIALOGUE: Vy: "Mẹ còn nhớ Huy không? Bạn học cấp ba của con. Tụi con gặp lại ở buổi họp lớp." / Lan: "Mẹ nhớ."
+EMOTION: Vy bright. Lan cold.
+END: Lan's eyes stay on Huy.

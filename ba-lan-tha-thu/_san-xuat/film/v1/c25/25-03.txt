@@ -1,0 +1,23 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. Match the attached location image (Bối cảnh · Phòng khách): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BeCom = Cốm, their 10-year-old daughter (a 10-year-old Vietnamese girl with two braids and round glasses); wears a yellow T-shirt with a small daisy print and grey leggings, plastic sandals, round glasses, two braids. Attached character: Cốm · Đồ ở nhà.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: two small soft cloth dolls: a boy doll in a white shirt and grey trousers, and a girl doll in a brown dress with black yarn hair in a bun (attached image: Đạo cụ · Hai búp bê).
+
+[CAMERA] 65mm medium close-up at floor level, locked off.
+
+[ACTION] She wiggles the girl doll as it speaks, copying her mother's tired voice exactly.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–1.6s, @BeCom (girl of 10, clear small voice, matter-of-fact, asks direct questions): Lần này thôi nhé.
+After the last word nobody speaks until 6.0s. Never read these directions aloud.
+
+[SOUND] a wall clock ticking, a television murmuring next door. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

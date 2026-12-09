@@ -1,0 +1,23 @@
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cool damp early-morning tones after a night of rain, muted greens and greys, the oven's small red light the only warm accent.
+
+[PLACE] Late morning: the same ground-floor room of the alley house seen from the kitchen looking toward the front: the wooden front door stands open and, outside it, a dark metal screen door with fine mesh; beyond it a small tiled porch with potted plants and the concrete alley; a shoe rack and a narrow ledge beside the door, now dry, with a bar of bright sunlight falling in across the floor. Match the attached location image (Bối cảnh · Cửa nhà bà Thu): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BaThu = Bà Thu, Minh's widowed mother, the owner of the house (a thin 58-year-old Vietnamese woman with greying hair in a tight low bun); wears a dark-purple short-sleeved blouse with a small pale floral print and cloth buttons, loose black trousers, rubber house sandals. Attached character: Bà Thu · Áo hoa tím sẫm.
+- @Minh = Minh, her husband, the son of the house (a 33-year-old Vietnamese man with short slightly messy hair); wears a pale-blue short-sleeved button-up shirt worn untucked, dark-grey trousers, brown sandals. Attached character: Minh · Sơ mi xanh nhạt.
+Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot beside the door, locked off.
+
+[ACTION] BaThu props the cloth up on two upturned cups so that it tents above the cakes; Minh has come down and stands watching her hands.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.2s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Con đem qua cho nó đi.
+- 2.7s–6.0s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Cái khăn phủ phải kê cao lên, đụng mặt bánh lại dính.
+After the last word nobody speaks until 7.0s. Never read these directions aloud.
+
+[SOUND] alley ambience, sparrows, a distant radio with no melody. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.

@@ -1,0 +1,12 @@
+MQ S04-C02 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of an old French-colonial villa in Saigon. Long dark-wood table with 8 chairs, brass chandelier, tall wooden shutter doors, a wooden cabinet inlaid with mother-of-pearl, patterned cement-tile floor, moss-green silk curtains. Night, warm chandelier and candle light. Screen-left: Huy. Screen-right: Vy.
+IN FRAME: Vy (VY2: white square-neck midi dress, hair loose); Huy (HU1: beige blazer over a black T-shirt, dark trousers). References: Vy-VY2, Huy-HU1, LOC-2A.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER HUY: Vietnamese man, 36, medium height, wavy black hair to the ears, light stubble, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 50 mm medium shot of the dining-room doorway, static.
+ACTION: Vy walks in through the doorway with Huy one step behind her.
+PROPS: none.
+DIALOGUE: Vy: "Con xin lỗi mẹ. Con có dẫn theo một người."
+EMOTION: Vy breezy. Huy confident.
+END: They stop just inside the doorway.

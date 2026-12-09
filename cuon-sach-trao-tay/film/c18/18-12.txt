@@ -10,7 +10,7 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [CAMERA] 50mm medium shot.
 
-[ACTION] @Mai takes the book and a pen, grinning.
+[ACTION] @Mai, a 19-year-old university freshman, takes the book and a pen, grinning.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera; only the speaker moves the lips:
 - 0.3s–2.4s, @Mai (young woman of 19, clear fast mezzo, blunt, laughs through her nose, cheeky): Cháu viết giấy nợ đây. Ghi lãi cao vào.

@@ -1,0 +1,11 @@
+MQ S04-C12 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of an old French-colonial villa in Saigon. Long dark-wood table with 8 chairs, brass chandelier, tall wooden shutter doors, a wooden cabinet inlaid with mother-of-pearl, patterned cement-tile floor, moss-green silk curtains. Night, warm chandelier and candle light.
+IN FRAME: Minh (MI3: charcoal suit, white shirt with open collar, no tie). References: Minh-MI3, LOC-2A.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Minh sitting back down, static.
+ACTION: Minh sits back down, keeps a polite smile and speaks toward Huy off-screen.
+PROPS: none.
+DIALOGUE: Minh: "Người đó chắc quý anh lắm."
+EMOTION: Polite on the surface, hurt underneath.
+END: His smile holds, his eyes do not.

@@ -1,0 +1,322 @@
+{
+  "brand": "VideoX",
+  "identity": "Cut / Create",
+  "date": "2026-12-04",
+  "palette": {
+    "ink": "#11151B",
+    "lime": "#C9FF5C",
+    "chalk": "#F4F5EF"
+  },
+  "files": [
+    {
+      "path": "BRAND-GUIDE.vi.md",
+      "bytes": 4428,
+      "sha256": "5e9a2fe3939f091ececa125bd98f7b2687bfcdc86ac84a5800f6790c23253a77"
+    },
+    {
+      "path": "README.vi.md",
+      "bytes": 4059,
+      "sha256": "238c14b3c36b118af267763ffc4748ded3546ed00ca5a6adeb36db570ece8bbd"
+    },
+    {
+      "path": "exploration/new-identity-concept.png",
+      "bytes": 1437208,
+      "sha256": "70b06c7fd1e3261ddcd59fe9db696ea4db6f16870a2557ee8a79c48adc879de5"
+    },
+    {
+      "path": "exploration/prompts.txt",
+      "bytes": 2710,
+      "sha256": "1bb01fa0a5b29253e2dd8c77242fad6e355b081815d9a6f8c3e97394963f52ec"
+    },
+    {
+      "path": "favicons/android-chrome-192.png",
+      "bytes": 4663,
+      "sha256": "5a95fcff618bd50982047c8644c0a0c9892f767fc7bd2f58647d683670fed03b"
+    },
+    {
+      "path": "favicons/android-chrome-512.png",
+      "bytes": 17346,
+      "sha256": "2fe6f7fd9e81a9fcade393002e7c352600c937df143b65a48c45c656c8035c15"
+    },
+    {
+      "path": "favicons/apple-touch-icon.png",
+      "bytes": 3146,
+      "sha256": "a70c9519d2553dc69ae292e85bcdb6cf6c806c443bb7e47628050ac8281123cc"
+    },
+    {
+      "path": "favicons/favicon-16.png",
+      "bytes": 479,
+      "sha256": "e778e161ece0673b735a246e34e24f18e3b799aa7710a1d9782f9663871a7f75"
+    },
+    {
+      "path": "favicons/favicon-32.png",
+      "bytes": 853,
+      "sha256": "c460c6821e906b9d7d70eafcbacc597692da4038bbdadc02261a519ab7e9e7cc"
+    },
+    {
+      "path": "favicons/favicon-48.png",
+      "bytes": 1258,
+      "sha256": "b564dc6457d8c42435db216ca6058fbaa02e86eaa35a97a826f9c6101988e539"
+    },
+    {
+      "path": "favicons/favicon.ico",
+      "bytes": 4266,
+      "sha256": "940bce473d31f4eedc630f4d89c3661e0c860fc38ea5807531224d49e24ac88d"
+    },
+    {
+      "path": "favicons/favicon.svg",
+      "bytes": 383,
+      "sha256": "7b74a070e4ecb7af930c83462e88ff425153429bbbbd734fc4afb34cb7b042d8"
+    },
+    {
+      "path": "favicons/maskable-512.png",
+      "bytes": 10769,
+      "sha256": "1ba4f703efa1803f04ca2a85dc20aefd66df55d708420354fc930f5ba1de0105"
+    },
+    {
+      "path": "favicons/site.webmanifest",
+      "bytes": 556,
+      "sha256": "8113492e954d1cf72a82269e5acfad4389e156cd2ea28151b1232671541c73b5"
+    },
+    {
+      "path": "png/app-store-1024.png",
+      "bytes": 32662,
+      "sha256": "3310c16be516b1854997aa6336c10bb62b15ed9472c1905d1eed571ad152455d"
+    },
+    {
+      "path": "png/icon/videox-icon-1024.png",
+      "bytes": 47596,
+      "sha256": "1128a83911777d435b917ec9082f11c7da9d6c7d9f1346ea45d60db033bd1e3b"
+    },
+    {
+      "path": "png/icon/videox-icon-128.png",
+      "bytes": 3013,
+      "sha256": "bd05a3857c24b0785beacd1dda70be66150b5271ad78404d1c7a6f9c0b10243c"
+    },
+    {
+      "path": "png/icon/videox-icon-16.png",
+      "bytes": 479,
+      "sha256": "e778e161ece0673b735a246e34e24f18e3b799aa7710a1d9782f9663871a7f75"
+    },
+    {
+      "path": "png/icon/videox-icon-24.png",
+      "bytes": 704,
+      "sha256": "dc4b75702ff8c84794d2d0010a67f8a5940601b31af42bd162eb986b25ec162c"
+    },
+    {
+      "path": "png/icon/videox-icon-256.png",
+      "bytes": 6307,
+      "sha256": "6b200ad834413b3912c48b5d181abfd376bedbf8b1491dfe1fa5fd46243c2b49"
+    },
+    {
+      "path": "png/icon/videox-icon-32.png",
+      "bytes": 853,
+      "sha256": "c460c6821e906b9d7d70eafcbacc597692da4038bbdadc02261a519ab7e9e7cc"
+    },
+    {
+      "path": "png/icon/videox-icon-48.png",
+      "bytes": 1215,
+      "sha256": "27eec521133bd25cf864623d47103fcfd85985f008dd1f3385bff4f6252ae6a5"
+    },
+    {
+      "path": "png/icon/videox-icon-512.png",
+      "bytes": 17346,
+      "sha256": "2fe6f7fd9e81a9fcade393002e7c352600c937df143b65a48c45c656c8035c15"
+    },
+    {
+      "path": "png/icon/videox-icon-64.png",
+      "bytes": 1530,
+      "sha256": "26ac86095f39e8825e6be74c3eb474930ac544f719f122cafe463cd4d06ca7d5"
+    },
+    {
+      "path": "png/logo/videox-logo-dark@1x.png",
+      "bytes": 10380,
+      "sha256": "a083898a90208149534be0aa7a7ccde78e8edd9247348c7c1b0d923a3344cc9f"
+    },
+    {
+      "path": "png/logo/videox-logo-dark@2x.png",
+      "bytes": 24167,
+      "sha256": "0a34d03bf3de9ba76d598cb3231e86bd6c20f7e7a0106ae9ce965a11da5ed965"
+    },
+    {
+      "path": "png/logo/videox-logo-light@1x.png",
+      "bytes": 9817,
+      "sha256": "25f6e3c127b150915aa6776d0c6d54dfbaab6876b2cb0ee934b87e44b39a0189"
+    },
+    {
+      "path": "png/logo/videox-logo-light@2x.png",
+      "bytes": 23172,
+      "sha256": "e761d3c612ac9195fde40fa99cfb4905166a88b96584f25c0c557501cdfa5928"
+    },
+    {
+      "path": "png/logo/videox-logo-mono-black@1x.png",
+      "bytes": 8010,
+      "sha256": "7ca55a78e56ed6c47b32dfac92c862df44640c9be066c9d00f27ad7dbe6414ee"
+    },
+    {
+      "path": "png/logo/videox-logo-mono-black@2x.png",
+      "bytes": 19011,
+      "sha256": "63d29db88d3ca12c09d2053fedb33cb16798c1976b13585d667f46a2b6abc1fd"
+    },
+    {
+      "path": "png/logo/videox-logo-mono-white@1x.png",
+      "bytes": 8139,
+      "sha256": "e0c037b145b94e407743a6244262921c6e44cb4de8de3ceff21aaed2fb22967f"
+    },
+    {
+      "path": "png/logo/videox-logo-mono-white@2x.png",
+      "bytes": 18444,
+      "sha256": "f8190024049e9ec76e4617f5c7283dbd38c725c85f0d1ba7969cb09919ce0271"
+    },
+    {
+      "path": "preview/videox-brand-board.png",
+      "bytes": 199449,
+      "sha256": "69c2a5aef694c45aebdf8cc5951e8874843696eb0b26ccfbccce018346c4a357"
+    },
+    {
+      "path": "preview/videox-brand-board.svg",
+      "bytes": 286237,
+      "sha256": "62f57e0d0996fdb293268820cdf39e26d4fcf67f8498b118869e2a89c123cdb0"
+    },
+    {
+      "path": "social/avatar-1080.png",
+      "bytes": 33043,
+      "sha256": "325ddf876bd052993e9e29acd3d0f41e7d9f782068fc948b28019cacd2c6902f"
+    },
+    {
+      "path": "social/cover-1640x624.png",
+      "bytes": 56162,
+      "sha256": "2209ed636d705b7bbb5dd9110fe0e59ed33a29b10c5d83e2106178201f88d786"
+    },
+    {
+      "path": "social/cover-1640x624.svg",
+      "bytes": 22534,
+      "sha256": "1ee9814e7d2f8966393b8d3b3ce19dff668d3b2bbb1a5760520094c2fca003a5"
+    },
+    {
+      "path": "social/post-1080.png",
+      "bytes": 68106,
+      "sha256": "dec1aaa619ee7fc921556bd892dc908992d35343e399d1d31f3ed95de901876d"
+    },
+    {
+      "path": "social/post-1080.svg",
+      "bytes": 32446,
+      "sha256": "d46ca644d5ffcafbd6f4de5417bd846d7bd57fddb998ed1260e8247011412b67"
+    },
+    {
+      "path": "social/story-1080x1920.png",
+      "bytes": 83110,
+      "sha256": "d8cc9df2b61127dd49071799a187ebc92acd68edc190b2acdee272f067384127"
+    },
+    {
+      "path": "social/story-1080x1920.svg",
+      "bytes": 29805,
+      "sha256": "eb1ec6b5213f55184b12ba9c4c1704fdbc2ef61f2f719e509d90b40c70b240c2"
+    },
+    {
+      "path": "source/brand-tokens.css",
+      "bytes": 158,
+      "sha256": "e82f555194be80ddc7d1c5c78bc0235b189849e0e3a0eb54cbc1b0c9a756652f"
+    },
+    {
+      "path": "source/build-assets.cjs",
+      "bytes": 11905,
+      "sha256": "92569ab7f2a5d1c54053eac7af38315de2a547b492c0edd6a08055c3258db4ad"
+    },
+    {
+      "path": "source/fonts/Montserrat-Bold.ttf",
+      "bytes": 198120,
+      "sha256": "98b1486810c2eccfaa17d4610a83c12794c0798ef5e9eb41aea038794292a187"
+    },
+    {
+      "path": "source/fonts/Montserrat-Regular.ttf",
+      "bytes": 197624,
+      "sha256": "c3fb0280e4339f6c70cea42b8b432c6fb17fde130fbb12e9209c7cdfa79d976f"
+    },
+    {
+      "path": "source/fonts/OFL.txt",
+      "bytes": 4486,
+      "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+    },
+    {
+      "path": "source/master.svg",
+      "bytes": 5752,
+      "sha256": "c805e2aa94c99e4eccf649e41cc8b89ba3be76f5a619b0b533766a58c0fb0f7e"
+    },
+    {
+      "path": "source/monogram-master.svg",
+      "bytes": 353,
+      "sha256": "96a9b779af96fd4c14e11fc029e6bb2bac78240573828b2bb24d94a9814ac485"
+    },
+    {
+      "path": "source/package.json",
+      "bytes": 271,
+      "sha256": "ae8d4411aa49bfedd657d8e5c99fe1fd192a9e5b2235d3896aae619d6ba53f20"
+    },
+    {
+      "path": "svg/videox-icon-mono-black.svg",
+      "bytes": 325,
+      "sha256": "65081975abe1508a5587f406da223c49ab4a14b923d262070e3a1b7f3bf15f5a"
+    },
+    {
+      "path": "svg/videox-icon-mono-white.svg",
+      "bytes": 325,
+      "sha256": "7bda53be66680d05a76bfda71ae1b3a7df4fe1b937a4fb5ca7e2adbeaec275d5"
+    },
+    {
+      "path": "svg/videox-icon.svg",
+      "bytes": 383,
+      "sha256": "974387cf54cb3dbdd66188d1dd82993ecb1bf9d730aa9e585ae3992af15b8d19"
+    },
+    {
+      "path": "svg/videox-logo-dark.svg",
+      "bytes": 5730,
+      "sha256": "f033ebf9568ada4e4aa6e4ab7efd1b9976d32bc6abb39bac8212adc9ca9b62ac"
+    },
+    {
+      "path": "svg/videox-logo-light.svg",
+      "bytes": 5732,
+      "sha256": "f9b0247eea185941f30583756c277b76894142dc986ddce28e59c182b3382af2"
+    },
+    {
+      "path": "svg/videox-logo-mono-black.svg",
+      "bytes": 5742,
+      "sha256": "5dfe4e5c1d8152b1678cb6ee7fef250fce1036f0a05ee5aac8f69c21ea424631"
+    },
+    {
+      "path": "svg/videox-logo-mono-white.svg",
+      "bytes": 5742,
+      "sha256": "07d1625851f8e9b0638ae550fadd9060b65b992f35e0760c89a94e2e8cb38b69"
+    },
+    {
+      "path": "svg/videox-mark-ink.svg",
+      "bytes": 321,
+      "sha256": "880f124b5dcd8983293e388bb331d59ef711e24e305848c180f58fd1d1f40bfa"
+    },
+    {
+      "path": "svg/videox-mark.svg",
+      "bytes": 325,
+      "sha256": "7a391cf709f89cb05b3411d9a5617fc5d7fc88143baa6af8ce75ec64980eca1a"
+    },
+    {
+      "path": "svg/videox-pattern.svg",
+      "bytes": 5478,
+      "sha256": "281aef7d9cc5164120db9d39f6c92a0078051dbc7b8e99639cff01baaeb580ae"
+    },
+    {
+      "path": "svg/videox-wordmark-dark.svg",
+      "bytes": 5551,
+      "sha256": "6ca318fa0445e17b96ed41b275547e2707949c637cfbf5bbbf3b462aedc95fb1"
+    },
+    {
+      "path": "svg/videox-wordmark-light.svg",
+      "bytes": 5553,
+      "sha256": "67ec877372a47236c7d9e67128a98103e5b959051763ba9e84fe43b5bde1a9b6"
+    },
+    {
+      "path": "web-integration.html",
+      "bytes": 1447,
+      "sha256": "2b3587b8d11d07aa25533e6225c4aafd02c406a2e6bc77ebca09167295518886"
+    }
+  ]
+}

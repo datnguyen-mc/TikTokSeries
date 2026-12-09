@@ -1,0 +1,3475 @@
+{
+ "S01-C01": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -28.5,
+  "tp": -7.1,
+  "silence": [],
+  "key": "MQ_S01-C01_df2a6d94.mp4:3546020",
+  "file": "MQ_S01-C01_df2a6d94.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S01-C02": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -29.1,
+  "tp": -3.6,
+  "silence": [
+   [
+    4.74056,
+    5.72623
+   ]
+  ],
+  "key": "MQ_S01-C02_b07a2397.mp4:3345549",
+  "file": "MQ_S01-C02_b07a2397.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S01-C03": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -27.5,
+  "tp": -9.1,
+  "silence": [],
+  "key": "MQ_S01-C03_c985c03f.mp4:2962245",
+  "file": "MQ_S01-C03_c985c03f.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S01-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -48.0,
+  "tp": -35.7,
+  "silence": [],
+  "key": "MQ_S01-C04_0487ec1f.mp4:2970531",
+  "file": "MQ_S01-C04_0487ec1f.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S01-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.4,
+  "tp": -2.1,
+  "silence": [
+   [
+    0.0,
+    2.12598
+   ],
+   [
+    5.34879,
+    6.35812
+   ],
+   [
+    8.90467,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S01-C05_553b52d2.mp4:3779281",
+  "file": "MQ_S01-C05_553b52d2.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S02-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -18.3,
+  "tp": -0.0,
+  "silence": [],
+  "key": "MQ_S02-C01_8a12c460.mp4:3374886",
+  "file": "MQ_S02-C01_8a12c460.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S02-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.2,
+  "tp": -3.3,
+  "silence": [
+   [
+    9.05544,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S02-C02_2029b06c.mp4:3923288",
+  "file": "MQ_S02-C02_2029b06c.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S02-C03": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -39.6,
+  "tp": -10.1,
+  "silence": [
+   [
+    4.62319,
+    5.73727
+   ],
+   [
+    6.52133,
+    7.3645
+   ]
+  ],
+  "key": "MQ_S02-C03_c02c6fad.mp4:4252499",
+  "file": "MQ_S02-C03_c02c6fad.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S02-C04": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.6,
+  "tp": -0.1,
+  "silence": [
+   [
+    0.0,
+    1.22277
+   ],
+   [
+    5.67221,
+    9.60483
+   ]
+  ],
+  "key": "MQ_S02-C04_4952330f.mp4:3322192",
+  "file": "MQ_S02-C04_4952330f.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S02-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.2,
+  "tp": -5.6,
+  "silence": [
+   [
+    0.0,
+    0.888208
+   ]
+  ],
+  "key": "MQ_S02-C05_86003f44.mp4:2716969",
+  "file": "MQ_S02-C05_86003f44.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S02-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.6,
+  "tp": -3.3,
+  "silence": [
+   [
+    0.0,
+    1.00919
+   ]
+  ],
+  "key": "MQ_S02-C06_23417518.mp4:2822584",
+  "file": "MQ_S02-C06_23417518.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S02-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -46.2,
+  "tp": -14.8,
+  "silence": [],
+  "key": "MQ_S02-C07_83e78eb4.mp4:3133697",
+  "file": "MQ_S02-C07_83e78eb4.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S02-C08": {
+  "missing": true
+ },
+ "S02-C09": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -24.5,
+  "tp": -7.6,
+  "silence": [
+   [
+    0.0,
+    1.35333
+   ],
+   [
+    3.42129,
+    4.91083
+   ]
+  ],
+  "key": "MQ_S02-C09_0d77f150.mp4:3480600",
+  "file": "MQ_S02-C09_0d77f150.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S02-C10": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -14.7,
+  "tp": -0.7,
+  "silence": [],
+  "key": "MQ_S02-C10_5ae855fe.mp4:3300182",
+  "file": "MQ_S02-C10_5ae855fe.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S03-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -40.3,
+  "tp": -13.5,
+  "silence": [
+   [
+    6.95162,
+    9.15648
+   ]
+  ],
+  "key": "MQ_S03-C01_3c0af1f6.mp4:3963906",
+  "file": "MQ_S03-C01_3c0af1f6.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S03-C02": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -47.1,
+  "tp": -19.0,
+  "silence": [
+   [
+    0.0,
+    0.888562
+   ]
+  ],
+  "key": "MQ_S03-C02_bca334b0.mp4:2820391",
+  "file": "MQ_S03-C02_bca334b0.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S03-C03": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [
+   3.29
+  ],
+  "lufs": -43.4,
+  "tp": -19.2,
+  "silence": [],
+  "key": "MQ_S03-C03_a1584201.mp4:3724264",
+  "file": "MQ_S03-C03_a1584201.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S03-C04": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -24.2,
+  "tp": -8.0,
+  "silence": [],
+  "key": "MQ_S03-C04_e1f8737f.mp4:2912867",
+  "file": "MQ_S03-C04_e1f8737f.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S03-C05": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.2,
+  "tp": -5.1,
+  "silence": [],
+  "key": "MQ_S03-C05_8e11a0a9.mp4:2688099",
+  "file": "MQ_S03-C05_8e11a0a9.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S03-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -41.5,
+  "tp": -8.2,
+  "silence": [
+   [
+    0.0,
+    4.22196
+   ],
+   [
+    8.42129,
+    9.30458
+   ]
+  ],
+  "key": "MQ_S03-C06_75fecd11.mp4:3245752",
+  "file": "MQ_S03-C06_75fecd11.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S03-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -40.9,
+  "tp": -13.6,
+  "silence": [],
+  "key": "MQ_S03-C07_c8accc33.mp4:2570126",
+  "file": "MQ_S03-C07_c8accc33.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S03-C08": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -37.6,
+  "tp": -16.6,
+  "silence": [],
+  "key": "MQ_S03-C08_5d9e5e30.mp4:2776546",
+  "file": "MQ_S03-C08_5d9e5e30.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S03-C09": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -30.4,
+  "tp": -3.4,
+  "silence": [
+   [
+    4.32133,
+    5.27194
+   ]
+  ],
+  "key": "MQ_S03-C09_460c40ea.mp4:3872611",
+  "file": "MQ_S03-C09_460c40ea.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S04-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.1,
+  "tp": -1.8,
+  "silence": [
+   [
+    0.0,
+    2.50619
+   ],
+   [
+    3.65208,
+    5.20642
+   ]
+  ],
+  "key": "MQ_S04-C01_cc97e37f.mp4:4846097",
+  "file": "MQ_S04-C01_cc97e37f.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S04-C02": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.8,
+  "tp": -4.9,
+  "silence": [],
+  "key": "MQ_S04-C02_8e91a805.mp4:3676558",
+  "file": "MQ_S04-C02_8e91a805.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S04-C03": {
+  "dur": 12.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -14.0,
+  "tp": -1.2,
+  "silence": [],
+  "key": "MQ_S04-C03_936669c4.mp4:4819713",
+  "file": "MQ_S04-C03_936669c4.mp4",
+  "copies": 1,
+  "plan": 12
+ },
+ "S04-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -46.0,
+  "tp": -33.1,
+  "silence": [],
+  "key": "MQ_S04-C04_a6750dc2.mp4:2842647",
+  "file": "MQ_S04-C04_a6750dc2.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S04-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.0,
+  "tp": -1.9,
+  "silence": [
+   [
+    7.8836,
+    8.69394
+   ],
+   [
+    8.72367,
+    9.57044
+   ]
+  ],
+  "key": "MQ_S04-C05_035d3652.mp4:4382744",
+  "file": "MQ_S04-C05_035d3652.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S04-C06": {
+  "dur": 12.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -14.6,
+  "tp": -1.7,
+  "silence": [],
+  "key": "MQ_S04-C06_f0a70dc3.mp4:4326735",
+  "file": "MQ_S04-C06_f0a70dc3.mp4",
+  "copies": 1,
+  "plan": 12
+ },
+ "S04-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -44.4,
+  "tp": -17.6,
+  "silence": [],
+  "key": "MQ_S04-C07_a07ab69c.mp4:2525229",
+  "file": "MQ_S04-C07_a07ab69c.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S04-C08": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -49.3,
+  "tp": -32.1,
+  "silence": [
+   [
+    0.0,
+    1.8644
+   ],
+   [
+    1.8646,
+    2.71717
+   ],
+   [
+    4.64187,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S04-C08_4c608e62.mp4:3885778",
+  "file": "MQ_S04-C08_4c608e62.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S04-C09": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -48.3,
+  "tp": -33.1,
+  "silence": [],
+  "key": "MQ_S04-C09_40b4a272.mp4:2778502",
+  "file": "MQ_S04-C09_40b4a272.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S04-C10": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.9,
+  "tp": -0.5,
+  "silence": [],
+  "key": "MQ_S04-C10_81485d9c.mp4:4067351",
+  "file": "MQ_S04-C10_81485d9c.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S04-C11": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.5,
+  "tp": -5.0,
+  "silence": [],
+  "key": "MQ_S04-C11_b5f67952.mp4:2941396",
+  "file": "MQ_S04-C11_b5f67952.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S04-C12": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.2,
+  "tp": -5.0,
+  "silence": [],
+  "key": "MQ_S04-C12_56e4a6e5.mp4:3274873",
+  "file": "MQ_S04-C12_56e4a6e5.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S04-C13": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -43.2,
+  "tp": -8.3,
+  "silence": [],
+  "key": "MQ_S04-C13_1e96901a.mp4:2612701",
+  "file": "MQ_S04-C13_1e96901a.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S04-C14": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -51.7,
+  "tp": -40.5,
+  "silence": [
+   [
+    0.0,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S04-C14_c35df1af.mp4:2475827",
+  "file": "MQ_S04-C14_c35df1af.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S04-C15": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -20.7,
+  "tp": -5.4,
+  "silence": [],
+  "key": "MQ_S04-C15_4ed434e3.mp4:4702047",
+  "file": "MQ_S04-C15_4ed434e3.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S05-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -49.9,
+  "tp": -24.6,
+  "silence": [
+   [
+    0.0,
+    0.907312
+   ],
+   [
+    0.945125,
+    2.13238
+   ],
+   [
+    2.48777,
+    3.77208
+   ],
+   [
+    4.40258,
+    7.6706
+   ],
+   [
+    7.67067,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S05-C01_c615e738.mp4:3381517",
+  "file": "MQ_S05-C01_c615e738.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S05-C02": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -25.8,
+  "tp": -11.6,
+  "silence": [
+   [
+    3.60531,
+    4.69069
+   ]
+  ],
+  "key": "MQ_S05-C02_f8addbdc.mp4:2712703",
+  "file": "MQ_S05-C02_f8addbdc.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S05-C03": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -48.5,
+  "tp": -26.0,
+  "silence": [
+   [
+    0.545229,
+    1.49254
+   ],
+   [
+    3.13592,
+    4.02727
+   ],
+   [
+    4.67704,
+    5.53625
+   ],
+   [
+    8.78979,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S05-C03_3d9f97a4.mp4:2572715",
+  "file": "MQ_S05-C03_3d9f97a4.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S05-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -51.0,
+  "tp": -22.0,
+  "silence": [
+   [
+    0.618958,
+    1.61456
+   ],
+   [
+    2.56298,
+    5.56048
+   ],
+   [
+    6.60623,
+    7.71583
+   ]
+  ],
+  "key": "MQ_S05-C04_7365c43c.mp4:3527465",
+  "file": "MQ_S05-C04_7365c43c.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S05-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.0,
+  "tp": -1.9,
+  "silence": [],
+  "key": "MQ_S05-C05_77be53ae.mp4:3694745",
+  "file": "MQ_S05-C05_77be53ae.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S05-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -13.6,
+  "tp": -2.0,
+  "silence": [
+   [
+    3.66525,
+    4.98535
+   ],
+   [
+    7.10438,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S05-C06_8f1a488b.mp4:3522312",
+  "file": "MQ_S05-C06_8f1a488b.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S05-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -41.4,
+  "tp": -11.7,
+  "silence": [],
+  "key": "MQ_S05-C07_913059a2.mp4:2630156",
+  "file": "MQ_S05-C07_913059a2.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S05-C08": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -47.2,
+  "tp": -35.8,
+  "silence": [],
+  "key": "MQ_S05-C08_f1202046.mp4:3099393",
+  "file": "MQ_S05-C08_f1202046.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S06-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -45.1,
+  "tp": -32.1,
+  "silence": [],
+  "key": "MQ_S06-C01_1b5fb74e.mp4:3020279",
+  "file": "MQ_S06-C01_1b5fb74e.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S06-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -51.5,
+  "tp": -34.1,
+  "silence": [
+   [
+    0.5405,
+    2.47463
+   ],
+   [
+    3.1021,
+    6.20904
+   ],
+   [
+    6.2091,
+    7.2945
+   ],
+   [
+    7.29496,
+    9.09302
+   ]
+  ],
+  "key": "MQ_S06-C02_78339255.mp4:3569445",
+  "file": "MQ_S06-C02_78339255.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S06-C03": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -44.6,
+  "tp": -10.1,
+  "silence": [
+   [
+    0.717104,
+    1.58329
+   ],
+   [
+    1.82029,
+    2.67315
+   ],
+   [
+    4.19565,
+    5.76506
+   ],
+   [
+    6.80387,
+    7.69694
+   ],
+   [
+    7.77221,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S06-C03_3d24ac44.mp4:2764208",
+  "file": "MQ_S06-C03_3d24ac44.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S06-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -35.2,
+  "tp": -9.8,
+  "silence": [],
+  "key": "MQ_S06-C04_58c2a80b.mp4:2856755",
+  "file": "MQ_S06-C04_58c2a80b.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S06-C05": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -50.2,
+  "tp": -17.0,
+  "silence": [
+   [
+    0.0,
+    4.851
+   ],
+   [
+    4.96279,
+    6.0255
+   ],
+   [
+    6.77017,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S06-C05_8ff5c7ca.mp4:2650667",
+  "file": "MQ_S06-C05_8ff5c7ca.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S06-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.7,
+  "tp": -2.4,
+  "silence": [
+   [
+    0.0,
+    1.75325
+   ],
+   [
+    3.51194,
+    4.65292
+   ],
+   [
+    5.59633,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S06-C06_410ea05a.mp4:3017020",
+  "file": "MQ_S06-C06_410ea05a.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S06-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -23.7,
+  "tp": -8.2,
+  "silence": [
+   [
+    0.0,
+    1.77148
+   ],
+   [
+    2.02717,
+    3.45887
+   ],
+   [
+    4.8729,
+    6.65421
+   ],
+   [
+    7.19056,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S06-C07_da75e2ec.mp4:2716236",
+  "file": "MQ_S06-C07_da75e2ec.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S07-C01": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -36.5,
+  "tp": -5.1,
+  "silence": [],
+  "key": "MQ_S07-C01_516d8e6a.mp4:5038384",
+  "file": "MQ_S07-C01_516d8e6a.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S07-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.0,
+  "tp": -1.0,
+  "silence": [],
+  "key": "MQ_S07-C02_61073e4b.mp4:4449172",
+  "file": "MQ_S07-C02_61073e4b.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S07-C03": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.3,
+  "tp": -1.0,
+  "silence": [],
+  "key": "MQ_S07-C03_4c1286de.mp4:3579362",
+  "file": "MQ_S07-C03_4c1286de.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S07-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.1,
+  "tp": -1.7,
+  "silence": [],
+  "key": "MQ_S07-C04_c8a6aa9f.mp4:3309654",
+  "file": "MQ_S07-C04_c8a6aa9f.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S07-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -14.7,
+  "tp": -1.7,
+  "silence": [],
+  "key": "MQ_S07-C05_1d2994a0.mp4:3703065",
+  "file": "MQ_S07-C05_1d2994a0.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S07-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.0,
+  "tp": -2.7,
+  "silence": [],
+  "key": "MQ_S07-C06_7807b3f9.mp4:4601364",
+  "file": "MQ_S07-C06_7807b3f9.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S07-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -39.6,
+  "tp": -28.8,
+  "silence": [],
+  "key": "MQ_S07-C07_4973482c.mp4:2756133",
+  "file": "MQ_S07-C07_4973482c.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S07-C08": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.7,
+  "tp": -1.2,
+  "silence": [],
+  "key": "MQ_S07-C08_6ebd13ca.mp4:3397311",
+  "file": "MQ_S07-C08_6ebd13ca.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S07-C09": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.5,
+  "tp": -4.0,
+  "silence": [],
+  "key": "MQ_S07-C09_9b7b8122.mp4:4134479",
+  "file": "MQ_S07-C09_9b7b8122.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S07-C10": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -40.3,
+  "tp": -3.9,
+  "silence": [],
+  "key": "MQ_S07-C10_0a6e899b.mp4:2887531",
+  "file": "MQ_S07-C10_0a6e899b.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S07-C11": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.9,
+  "tp": -1.9,
+  "silence": [],
+  "key": "MQ_S07-C11_ab36add1.mp4:4879302",
+  "file": "MQ_S07-C11_ab36add1.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S07-C12": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -38.3,
+  "tp": -21.3,
+  "silence": [
+   [
+    0.0,
+    0.950313
+   ]
+  ],
+  "key": "MQ_S07-C12_f18626c2.mp4:4265489",
+  "file": "MQ_S07-C12_f18626c2.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S08-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -42.6,
+  "tp": -13.1,
+  "silence": [],
+  "key": "MQ_S08-C01_1bed82b0.mp4:7958587",
+  "file": "MQ_S08-C01_1bed82b0.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S08-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.2,
+  "tp": -2.8,
+  "silence": [],
+  "key": "MQ_S08-C02_a6e68db8.mp4:9382887",
+  "file": "MQ_S08-C02_a6e68db8.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S08-C03": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.5,
+  "tp": -6.0,
+  "silence": [],
+  "key": "MQ_S08-C03_85609954.mp4:3474684",
+  "file": "MQ_S08-C03_85609954.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S08-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -40.6,
+  "tp": -25.6,
+  "silence": [],
+  "key": "MQ_S08-C04_9e57aa71.mp4:3285662",
+  "file": "MQ_S08-C04_9e57aa71.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S08-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -45.2,
+  "tp": -10.5,
+  "silence": [],
+  "key": "MQ_S08-C05_555203e7.mp4:5957284",
+  "file": "MQ_S08-C05_555203e7.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S08-C06": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -44.9,
+  "tp": -18.8,
+  "silence": [],
+  "key": "MQ_S08-C06_d5487eaa.mp4:3826871",
+  "file": "MQ_S08-C06_d5487eaa.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S08-C07": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.0,
+  "tp": -1.3,
+  "silence": [],
+  "key": "MQ_S08-C07_1d0df462.mp4:3473791",
+  "file": "MQ_S08-C07_1d0df462.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S08-C08": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.0,
+  "tp": -3.5,
+  "silence": [],
+  "key": "MQ_S08-C08_2383ea1a.mp4:7322411",
+  "file": "MQ_S08-C08_2383ea1a.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S08-C09": {
+  "dur": 12.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.2,
+  "tp": -0.3,
+  "silence": [
+   [
+    5.75373,
+    6.81937
+   ],
+   [
+    10.2934,
+    11.9716
+   ]
+  ],
+  "key": "MQ_S08-C09_bd6e5090.mp4:5335199",
+  "file": "MQ_S08-C09_bd6e5090.mp4",
+  "copies": 1,
+  "plan": 12
+ },
+ "S08-C10": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.7,
+  "tp": -3.8,
+  "silence": [],
+  "key": "MQ_S08-C10_96b9a481.mp4:3603307",
+  "file": "MQ_S08-C10_96b9a481.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S08-C11": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.6,
+  "tp": -1.9,
+  "silence": [
+   [
+    0.0,
+    1.41681
+   ]
+  ],
+  "key": "MQ_S08-C11_f044a966.mp4:6146725",
+  "file": "MQ_S08-C11_f044a966.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S08-C12": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.0,
+  "tp": -1.4,
+  "silence": [],
+  "key": "MQ_S08-C12_e914d86d.mp4:6527982",
+  "file": "MQ_S08-C12_e914d86d.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S08-C13": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -20.4,
+  "tp": -2.1,
+  "silence": [
+   [
+    0.0,
+    1.02329
+   ],
+   [
+    5.3929,
+    7.16194
+   ]
+  ],
+  "key": "MQ_S08-C13_ca9c081b.mp4:2517032",
+  "file": "MQ_S08-C13_ca9c081b.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S08-C14": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -42.8,
+  "tp": -18.1,
+  "silence": [],
+  "key": "MQ_S08-C14_a836ee79.mp4:6969399",
+  "file": "MQ_S08-C14_a836ee79.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S09-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.2,
+  "tp": -3.4,
+  "silence": [
+   [
+    0.0,
+    1.17369
+   ],
+   [
+    5.52598,
+    7.21296
+   ],
+   [
+    7.40144,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S09-C01_e0d7dd67.mp4:3129546",
+  "file": "MQ_S09-C01_e0d7dd67.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S09-C02": {
+  "missing": true
+ },
+ "S09-C03": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -51.4,
+  "tp": -29.3,
+  "silence": [
+   [
+    0.0,
+    3.66004
+   ],
+   [
+    3.6606,
+    5.2125
+   ],
+   [
+    5.7031,
+    7.17098
+   ]
+  ],
+  "key": "MQ_S09-C03_3568e0bc.mp4:2048997",
+  "file": "MQ_S09-C03_3568e0bc.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S09-C04": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.8,
+  "tp": -5.8,
+  "silence": [
+   [
+    3.73137,
+    4.69987
+   ],
+   [
+    6.7295,
+    8.66467
+   ],
+   [
+    8.66506,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S09-C04_b4bead9a.mp4:2637066",
+  "file": "MQ_S09-C04_b4bead9a.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S09-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.0,
+  "tp": -1.1,
+  "silence": [],
+  "key": "MQ_S09-C05_8f2b0b56.mp4:2493692",
+  "file": "MQ_S09-C05_8f2b0b56.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S09-C06": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -50.9,
+  "tp": -27.9,
+  "silence": [
+   [
+    0.0,
+    1.65704
+   ],
+   [
+    2.86537,
+    3.82385
+   ],
+   [
+    3.92588,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S09-C06_d954699d.mp4:3040959",
+  "file": "MQ_S09-C06_d954699d.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S09-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -49.1,
+  "tp": -22.8,
+  "silence": [
+   [
+    0.0,
+    1.13054
+   ],
+   [
+    1.90902,
+    6.32833
+   ],
+   [
+    6.3545,
+    7.80006
+   ]
+  ],
+  "key": "MQ_S09-C07_30a1d7b8.mp4:3029702",
+  "file": "MQ_S09-C07_30a1d7b8.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S09-C08": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -42.1,
+  "tp": -15.6,
+  "silence": [],
+  "key": "MQ_S09-C08_02b57c02.mp4:2791060",
+  "file": "MQ_S09-C08_02b57c02.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S10-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -37.9,
+  "tp": -9.8,
+  "silence": [],
+  "key": "MQ_S10-C01_91c627df.mp4:3030007",
+  "file": "MQ_S10-C01_91c627df.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S10-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -14.3,
+  "tp": -1.6,
+  "silence": [
+   [
+    0.0,
+    0.954854
+   ],
+   [
+    8.66875,
+    9.59983
+   ]
+  ],
+  "key": "MQ_S10-C02_8f57a2f2.mp4:2915173",
+  "file": "MQ_S10-C02_8f57a2f2.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S10-C03": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.0,
+  "tp": -1.1,
+  "silence": [],
+  "key": "MQ_S10-C03_6cef0a3d.mp4:3072695",
+  "file": "MQ_S10-C03_6cef0a3d.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S10-C04": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -13.9,
+  "tp": -1.8,
+  "silence": [
+   [
+    5.87038,
+    6.68648
+   ]
+  ],
+  "key": "MQ_S10-C04_0a573c11.mp4:3269226",
+  "file": "MQ_S10-C04_0a573c11.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S10-C05": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.9,
+  "tp": -2.6,
+  "silence": [
+   [
+    2.64842,
+    6.98125
+   ]
+  ],
+  "key": "MQ_S10-C05_1d9c5606.mp4:2650670",
+  "file": "MQ_S10-C05_1d9c5606.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S10-C06": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -13.5,
+  "tp": -2.6,
+  "silence": [],
+  "key": "MQ_S10-C06_e49d3a01.mp4:2958738",
+  "file": "MQ_S10-C06_e49d3a01.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S10-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -47.9,
+  "tp": -32.6,
+  "silence": [
+   [
+    0.0,
+    1.46754
+   ],
+   [
+    2.55731,
+    5.00596
+   ],
+   [
+    5.00638,
+    5.89583
+   ],
+   [
+    5.96496,
+    7.16387
+   ]
+  ],
+  "key": "MQ_S10-C07_2c1f6881.mp4:2211674",
+  "file": "MQ_S10-C07_2c1f6881.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S10-C08": {
+  "missing": true
+ },
+ "S10-C09": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -39.4,
+  "tp": -12.8,
+  "silence": [
+   [
+    0.0,
+    1.91427
+   ]
+  ],
+  "key": "MQ_S10-C09_cd029206.mp4:2917230",
+  "file": "MQ_S10-C09_cd029206.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S10-C10": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -47.1,
+  "tp": -32.2,
+  "silence": [
+   [
+    3.82379,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S10-C10_24284d68.mp4:2511042",
+  "file": "MQ_S10-C10_24284d68.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S10-C11": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -19.2,
+  "tp": -2.3,
+  "silence": [
+   [
+    2.38283,
+    3.28477
+   ],
+   [
+    4.03517,
+    5.20492
+   ],
+   [
+    5.77367,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S10-C11_bd7d7323.mp4:3106968",
+  "file": "MQ_S10-C11_bd7d7323.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S11-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -43.9,
+  "tp": -14.8,
+  "silence": [
+   [
+    0.0,
+    0.886896
+   ],
+   [
+    0.886937,
+    1.70477
+   ]
+  ],
+  "key": "MQ_S11-C01_ae2f4d6f.mp4:3028481",
+  "file": "MQ_S11-C01_ae2f4d6f.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S11-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.4,
+  "tp": -3.0,
+  "silence": [
+   [
+    4.45673,
+    6.48229
+   ],
+   [
+    6.48233,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S11-C02_f3c65d1f.mp4:3075067",
+  "file": "MQ_S11-C02_f3c65d1f.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S11-C03": {
+  "dur": 12.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -18.0,
+  "tp": -0.9,
+  "silence": [
+   [
+    0.0,
+    1.53083
+   ],
+   [
+    5.67915,
+    6.72917
+   ],
+   [
+    7.0464,
+    8.48042
+   ],
+   [
+    9.53385,
+    11.0032
+   ],
+   [
+    11.0032,
+    12.032
+   ]
+  ],
+  "key": "MQ_S11-C03_0abae87b.mp4:3134614",
+  "file": "MQ_S11-C03_0abae87b.mp4",
+  "copies": 1,
+  "plan": 12
+ },
+ "S11-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -48.7,
+  "tp": -28.7,
+  "silence": [
+   [
+    4.23892,
+    5.2439
+   ],
+   [
+    5.2494,
+    6.2511
+   ],
+   [
+    6.2616,
+    7.28892
+   ]
+  ],
+  "key": "MQ_S11-C04_e719f118.mp4:2370221",
+  "file": "MQ_S11-C04_e719f118.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S11-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.1,
+  "tp": -1.8,
+  "silence": [
+   [
+    5.58237,
+    7.33871
+   ],
+   [
+    8.90419,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S11-C05_42097d95.mp4:3581900",
+  "file": "MQ_S11-C05_42097d95.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S11-C06": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -48.5,
+  "tp": -30.6,
+  "silence": [
+   [
+    0.0,
+    1.3054
+   ],
+   [
+    6.97967,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S11-C06_0e7da991.mp4:2538759",
+  "file": "MQ_S11-C06_0e7da991.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S11-C07": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -34.7,
+  "tp": -3.6,
+  "silence": [],
+  "key": "MQ_S11-C07_31caacdc.mp4:3248496",
+  "file": "MQ_S11-C07_31caacdc.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S11-C08": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -46.9,
+  "tp": -20.1,
+  "silence": [
+   [
+    0.0,
+    0.879875
+   ],
+   [
+    8.87917,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S11-C08_11eeb8ec.mp4:3143402",
+  "file": "MQ_S11-C08_11eeb8ec.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S11-C09": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -19.2,
+  "tp": -4.6,
+  "silence": [
+   [
+    0.0,
+    3.58919
+   ],
+   [
+    4.23152,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S11-C09_58126417.mp4:2825871",
+  "file": "MQ_S11-C09_58126417.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S11-C10": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.9,
+  "tp": -2.7,
+  "silence": [
+   [
+    6.40258,
+    7.25352
+   ]
+  ],
+  "key": "MQ_S11-C10_0b0bce0e.mp4:2623015",
+  "file": "MQ_S11-C10_0b0bce0e.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S11-C11": {
+  "missing": true
+ },
+ "S11-C12": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -46.1,
+  "tp": -27.8,
+  "silence": [
+   [
+    4.83515,
+    6.65942
+   ]
+  ],
+  "key": "MQ_S11-C12_a1a2f6cc.mp4:2253999",
+  "file": "MQ_S11-C12_a1a2f6cc.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S11-C13": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -46.5,
+  "tp": -18.5,
+  "silence": [
+   [
+    0.0,
+    1.86462
+   ],
+   [
+    2.93006,
+    3.90469
+   ]
+  ],
+  "key": "MQ_S11-C13_b5ba0eea.mp4:2491332",
+  "file": "MQ_S11-C13_b5ba0eea.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S12-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -34.5,
+  "tp": -12.7,
+  "silence": [],
+  "key": "MQ_S12-C01_60fece09.mp4:3313714",
+  "file": "MQ_S12-C01_60fece09.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S12-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.5,
+  "tp": -0.4,
+  "silence": [],
+  "key": "MQ_S12-C02_15e3e6c2.mp4:2541344",
+  "file": "MQ_S12-C02_15e3e6c2.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S12-C03": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -32.5,
+  "tp": -13.3,
+  "silence": [],
+  "key": "MQ_S12-C03_67eca866.mp4:2723824",
+  "file": "MQ_S12-C03_67eca866.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S12-C04": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.1,
+  "tp": -3.8,
+  "silence": [],
+  "key": "MQ_S12-C04_79a218f2.mp4:2998467",
+  "file": "MQ_S12-C04_79a218f2.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S12-C05": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -20.0,
+  "tp": -1.7,
+  "silence": [
+   [
+    0.0,
+    2.4031
+   ],
+   [
+    4.79029,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S12-C05_f0654c61.mp4:2479549",
+  "file": "MQ_S12-C05_f0654c61.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S12-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.5,
+  "tp": -3.7,
+  "silence": [
+   [
+    0.0,
+    1.40858
+   ],
+   [
+    1.81335,
+    2.78617
+   ],
+   [
+    8.43158,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S12-C06_d082de56.mp4:3873298",
+  "file": "MQ_S12-C06_d082de56.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S12-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -44.1,
+  "tp": -15.3,
+  "silence": [],
+  "key": "MQ_S12-C07_155d43f4.mp4:2976650",
+  "file": "MQ_S12-C07_155d43f4.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S12-C08": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [
+   9.0
+  ],
+  "lufs": -45.6,
+  "tp": -21.1,
+  "silence": [
+   [
+    0.0,
+    1.61127
+   ],
+   [
+    2.41688,
+    4.68273
+   ],
+   [
+    7.63642,
+    8.61798
+   ],
+   [
+    9.06565,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S12-C08_5068ebc4.mp4:3501040",
+  "file": "MQ_S12-C08_5068ebc4.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S12-C09": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -42.5,
+  "tp": -19.4,
+  "silence": [],
+  "key": "MQ_S12-C09_1c28467f.mp4:2492064",
+  "file": "MQ_S12-C09_1c28467f.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S13-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -34.4,
+  "tp": -23.4,
+  "silence": [],
+  "key": "MQ_S13-C01_ce2df2bf.mp4:7530801",
+  "file": "MQ_S13-C01_ce2df2bf.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S13-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -29.8,
+  "tp": -9.6,
+  "silence": [],
+  "key": "MQ_S13-C02_f3127108.mp4:3873689",
+  "file": "MQ_S13-C02_f3127108.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S13-C03": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -13.1,
+  "tp": -3.3,
+  "silence": [
+   [
+    0.0,
+    1.83765
+   ],
+   [
+    2.47494,
+    3.27696
+   ]
+  ],
+  "key": "MQ_S13-C03_7046056d.mp4:3004776",
+  "file": "MQ_S13-C03_7046056d.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S13-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -18.1,
+  "tp": -4.8,
+  "silence": [
+   [
+    0.0846458,
+    1.04712
+   ]
+  ],
+  "key": "MQ_S13-C04_5b5c1fd0.mp4:2915629",
+  "file": "MQ_S13-C04_5b5c1fd0.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S13-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -18.2,
+  "tp": -4.2,
+  "silence": [
+   [
+    0.0,
+    1.23598
+   ]
+  ],
+  "key": "MQ_S13-C05_2cf71574.mp4:4026384",
+  "file": "MQ_S13-C05_2cf71574.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S13-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.3,
+  "tp": -0.2,
+  "silence": [
+   [
+    8.41006,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S13-C06_330f4e4e.mp4:4722480",
+  "file": "MQ_S13-C06_330f4e4e.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S13-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -41.8,
+  "tp": -18.1,
+  "silence": [],
+  "key": "MQ_S13-C07_18b7dda6.mp4:2415109",
+  "file": "MQ_S13-C07_18b7dda6.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S14-C01": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -28.1,
+  "tp": -8.9,
+  "silence": [],
+  "key": "MQ_S14-C01_6ccd731d.mp4:3164554",
+  "file": "MQ_S14-C01_6ccd731d.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S14-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.7,
+  "tp": -3.0,
+  "silence": [
+   [
+    0.66425,
+    1.56869
+   ],
+   [
+    1.56873,
+    2.53533
+   ],
+   [
+    6.7651,
+    7.62223
+   ]
+  ],
+  "key": "MQ_S14-C02_d2608ad6.mp4:3536405",
+  "file": "MQ_S14-C02_d2608ad6.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S14-C03": {
+  "missing": true
+ },
+ "S14-C04": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -46.4,
+  "tp": -35.6,
+  "silence": [],
+  "key": "MQ_S14-C04_ad287470.mp4:2330716",
+  "file": "MQ_S14-C04_ad287470.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S14-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -13.9,
+  "tp": -1.4,
+  "silence": [
+   [
+    4.28333,
+    5.36558
+   ],
+   [
+    7.98398,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S14-C05_094cd2de.mp4:4040198",
+  "file": "MQ_S14-C05_094cd2de.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S14-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -35.3,
+  "tp": -0.0,
+  "silence": [
+   [
+    1.31383,
+    3.5374
+   ],
+   [
+    5.07529,
+    6.0995
+   ],
+   [
+    6.90806,
+    7.84983
+   ]
+  ],
+  "key": "MQ_S14-C06_0d202f6a.mp4:4119514",
+  "file": "MQ_S14-C06_0d202f6a.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S14-C07": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -48.6,
+  "tp": -36.1,
+  "silence": [
+   [
+    3.67956,
+    4.55152
+   ],
+   [
+    6.63825,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S14-C07_dc741ece.mp4:2517841",
+  "file": "MQ_S14-C07_dc741ece.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S14-C08": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -52.2,
+  "tp": -30.0,
+  "silence": [
+   [
+    0.0,
+    2.8305
+   ],
+   [
+    2.88992,
+    4.1979
+   ],
+   [
+    4.20219,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S14-C08_74db8554.mp4:3031913",
+  "file": "MQ_S14-C08_74db8554.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S14-C09": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.2,
+  "tp": -0.2,
+  "silence": [
+   [
+    8.89719,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S14-C09_0a1c6834.mp4:4112633",
+  "file": "MQ_S14-C09_0a1c6834.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S15-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -48.3,
+  "tp": -32.9,
+  "silence": [
+   [
+    4.5526,
+    5.55577
+   ],
+   [
+    7.8611,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S15-C01_02ccd689.mp4:3190305",
+  "file": "MQ_S15-C01_02ccd689.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S15-C02": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -17.3,
+  "tp": -1.0,
+  "silence": [
+   [
+    3.5015,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S15-C02_59b73eff.mp4:2294496",
+  "file": "MQ_S15-C02_59b73eff.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S15-C03": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -14.9,
+  "tp": -5.3,
+  "silence": [
+   [
+    0.0,
+    3.6986
+   ],
+   [
+    4.29483,
+    8.04267
+   ]
+  ],
+  "key": "MQ_S15-C03_97a8f85c.mp4:2477426",
+  "file": "MQ_S15-C03_97a8f85c.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S15-C04": {
+  "dur": 12.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.0,
+  "tp": -1.4,
+  "silence": [
+   [
+    0.421333,
+    1.82246
+   ],
+   [
+    2.89992,
+    4.51952
+   ],
+   [
+    7.52179,
+    10.2885
+   ],
+   [
+    10.2918,
+    12.032
+   ]
+  ],
+  "key": "MQ_S15-C04_0b1e9a4c.mp4:3414269",
+  "file": "MQ_S15-C04_0b1e9a4c.mp4",
+  "copies": 1,
+  "plan": 12
+ },
+ "S15-C05": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -29.1,
+  "tp": -12.9,
+  "silence": [],
+  "key": "MQ_S15-C05_13f9bbf3.mp4:2509340",
+  "file": "MQ_S15-C05_13f9bbf3.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S15-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -39.3,
+  "tp": -5.0,
+  "silence": [
+   [
+    1.12502,
+    3.78656
+   ],
+   [
+    5.9525,
+    7.73758
+   ],
+   [
+    7.88406,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S15-C06_eb47a9ff.mp4:3587072",
+  "file": "MQ_S15-C06_eb47a9ff.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S15-C07": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.2,
+  "tp": -2.0,
+  "silence": [],
+  "key": "MQ_S15-C07_efb3eb80.mp4:4306696",
+  "file": "MQ_S15-C07_efb3eb80.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S15-C08": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [
+   4.5
+  ],
+  "lufs": -15.9,
+  "tp": -3.7,
+  "silence": [],
+  "key": "MQ_S15-C08_6e397c7e.mp4:4408873",
+  "file": "MQ_S15-C08_6e397c7e.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S15-C09": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -30.4,
+  "tp": -4.9,
+  "silence": [],
+  "key": "MQ_S15-C09_a65a0d44.mp4:6491589",
+  "file": "MQ_S15-C09_a65a0d44.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S15-C10": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -46.5,
+  "tp": -30.0,
+  "silence": [],
+  "key": "MQ_S15-C10_2c275295.mp4:3244131",
+  "file": "MQ_S15-C10_2c275295.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S16-C01": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -45.5,
+  "tp": -20.1,
+  "silence": [
+   [
+    0.0,
+    1.42479
+   ],
+   [
+    1.51733,
+    2.3756
+   ],
+   [
+    3.34373,
+    4.18225
+   ],
+   [
+    5.60817,
+    6.43637
+   ]
+  ],
+  "key": "MQ_S16-C01_bee460d8.mp4:3669415",
+  "file": "MQ_S16-C01_bee460d8.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S16-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -13.5,
+  "tp": -2.0,
+  "silence": [],
+  "key": "MQ_S16-C02_f8bab972.mp4:3114485",
+  "file": "MQ_S16-C02_f8bab972.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S16-C03": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.7,
+  "tp": -1.0,
+  "silence": [],
+  "key": "MQ_S16-C03_82a78f51.mp4:3670273",
+  "file": "MQ_S16-C03_82a78f51.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S16-C04": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -41.0,
+  "tp": -21.0,
+  "silence": [],
+  "key": "MQ_S16-C04_503e92c3.mp4:3295394",
+  "file": "MQ_S16-C04_503e92c3.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S16-C05": {
+  "dur": 12.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.7,
+  "tp": -0.4,
+  "silence": [],
+  "key": "MQ_S16-C05_e69f216d.mp4:2974546",
+  "file": "MQ_S16-C05_e69f216d.mp4",
+  "copies": 1,
+  "plan": 12
+ },
+ "S16-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.2,
+  "tp": -2.1,
+  "silence": [
+   [
+    0.0,
+    1.3414
+   ],
+   [
+    4.25554,
+    5.13208
+   ],
+   [
+    7.61525,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S16-C06_92a32874.mp4:3029656",
+  "file": "MQ_S16-C06_92a32874.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S16-C07": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -11.5,
+  "tp": -1.0,
+  "silence": [
+   [
+    6.22956,
+    7.29917
+   ],
+   [
+    8.22542,
+    9.10221
+   ]
+  ],
+  "key": "MQ_S16-C07_cb20a7e9.mp4:2941583",
+  "file": "MQ_S16-C07_cb20a7e9.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S16-C08": {
+  "dur": 12.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.2,
+  "tp": -2.9,
+  "silence": [],
+  "key": "MQ_S16-C08_eaf2ae49.mp4:4072216",
+  "file": "MQ_S16-C08_eaf2ae49.mp4",
+  "copies": 1,
+  "plan": 12
+ },
+ "S16-C09": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -43.4,
+  "tp": -22.5,
+  "silence": [
+   [
+    7.15965,
+    10.0267
+   ]
+  ],
+  "key": "MQ_S16-C09_df5a1d8c.mp4:3938633",
+  "file": "MQ_S16-C09_df5a1d8c.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S17-C01": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -35.1,
+  "tp": -4.6,
+  "silence": [
+   [
+    0.0,
+    0.921146
+   ],
+   [
+    7.67563,
+    8.61298
+   ]
+  ],
+  "key": "MQ_S17-C01_5f802a22.mp4:3951812",
+  "file": "MQ_S17-C01_5f802a22.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S17-C02": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -13.9,
+  "tp": -1.2,
+  "silence": [
+   [
+    3.92758,
+    5.1231
+   ]
+  ],
+  "key": "MQ_S17-C02_4f380cc6.mp4:3988750",
+  "file": "MQ_S17-C02_4f380cc6.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S17-C03": {
+  "dur": 8.04,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -48.1,
+  "tp": -35.5,
+  "silence": [],
+  "key": "MQ_S17-C03_fe306b3a.mp4:2253423",
+  "file": "MQ_S17-C03_fe306b3a.mp4",
+  "copies": 1,
+  "plan": 8
+ },
+ "S17-C04": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -47.1,
+  "tp": -34.2,
+  "silence": [],
+  "key": "MQ_S17-C04_9715e59e.mp4:2907139",
+  "file": "MQ_S17-C04_9715e59e.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S17-C05": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -16.9,
+  "tp": -1.5,
+  "silence": [
+   [
+    0.0,
+    2.12658
+   ]
+  ],
+  "key": "MQ_S17-C05_f74e67d3.mp4:4060107",
+  "file": "MQ_S17-C05_f74e67d3.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S17-C06": {
+  "dur": 10.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -37.5,
+  "tp": -12.3,
+  "silence": [],
+  "key": "MQ_S17-C06_feb2d036.mp4:3974083",
+  "file": "MQ_S17-C06_feb2d036.mp4",
+  "copies": 1,
+  "plan": 10
+ },
+ "S17-C07": {
+  "dur": 12.03,
+  "w": 1280,
+  "h": 720,
+  "fps": "24/1",
+  "audio": true,
+  "black": [],
+  "freeze": [],
+  "cuts": [],
+  "lufs": -15.1,
+  "tp": -5.3,
+  "silence": [],
+  "key": "MQ_S17-C07_46afb14f.mp4:3531152",
+  "file": "MQ_S17-C07_46afb14f.mp4",
+  "copies": 1,
+  "plan": 12
+ }
+}

@@ -1,0 +1,21 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: flat warm afternoon tones, soft contrast, dust in the air.
+
+[PLACE] The next afternoon in the ground-floor kitchen of a narrow two-storey tube house in a Saigon alley, seen from the front-door side looking toward the back: along the left wall a tiled counter with a two-burner gas stove, a sink and, at its far end beside a wall socket, a large silver countertop oven; in the middle a sturdy wooden work table with red plastic stools; on the right a glass-fronted cupboard and a low rice cabinet; at the back right a narrow tiled staircase with an iron handrail; in the back-left corner the wall is stained dark with damp under a water-marked ceiling panel. The counter around the silver oven has been cleared, a white chalk mark is drawn on the damp-stained wall below the water-marked ceiling panel, and the basin is gone. Flat warm afternoon light from the open front door; the fluorescent tube is off. Match the attached location image (Bối cảnh · Bếp nhà bà Thu): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BaThu = Bà Thu, Minh's widowed mother, the owner of the house (a thin 58-year-old Vietnamese woman with greying hair in a tight low bun); wears a dark-teal short-sleeved blouse with tiny white dots, loose black trousers, rubber house sandals. Attached character: Bà Thu · Áo xanh cổ vịt.
+Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
+
+[CAMERA] 85mm close-up, locked off.
+
+[ACTION] BaThu, her hand still on the oven.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.4s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Đường ngoài hẻm xóc. Đi chậm thôi.
+After the last word nobody speaks until 5.0s. Never read these directions aloud.
+
+[SOUND] a quiet house, a wall fan, children playing far down the alley. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.

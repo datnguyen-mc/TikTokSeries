@@ -1,0 +1,11 @@
+MQ S09-C04 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1B: a child's bedroom. Single bed with white bedding, moon-shaped night lamp, sheer curtains, low bookshelf. Night, only the moon-shaped lamp is on.
+IN FRAME: Ly (LY3: pale-blue pyjamas). References: Ly-LY3, LOC-1B.
+CHARACTER LY: Vietnamese girl, 8, black hair in one long braid. VOICE: soft, clear child's voice.
+SHOT: 85 mm close-up of Ly, static.
+ACTION: Ly pulls the blanket up to her chin and asks.
+PROPS: none.
+DIALOGUE: Ly: "Mẹ dặn con đừng kể với ba. Con có phải giữ bí mật cho mẹ không ba?"
+EMOTION: Anxious, guilty.
+END: She waits for his answer.

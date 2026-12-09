@@ -1,0 +1,12 @@
+MQ S04-C06 | 12 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of a classic mansion. Long wooden table with 8 chairs, crystal chandelier, stone fireplace, moss-green velvet curtains. Night, warm chandelier and candle light. Screen-left: Daniel. Screen-right: Vanessa.
+IN FRAME: Daniel (DA3: charcoal suit, white shirt with open collar, no tie); Vanessa (VA2: white square-neck midi dress, hair loose). References: Daniel-DA3, Vanessa-VA2, LOC-2A.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 50 mm two-shot across the table, eye level, static.
+ACTION: Vanessa, now seated on the screen-right side, leans forward toward Daniel and speaks lightly, as if it were a small favour.
+PROPS: 2 wine glasses, 2 dinner plates.
+DIALOGUE: Vanessa: "Ryan đang gọi vốn cho công ty mới. Em nghĩ anh nên đầu tư, Daniel. Hai triệu thôi."
+EMOTION: Vanessa casual and sure. Daniel surprised.
+END: Daniel looks at her without answering.

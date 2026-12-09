@@ -1,0 +1,12 @@
+MQ S16-C07 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4B: empty hotel corridor behind the ballroom. Wood-panelled walls, navy carpet, warm wall lamps. Night, warm wall lamps. Screen-left: Vy. Screen-right: Huy.
+IN FRAME: Vy (VY4: emerald-green floor-length evening gown, hair in a high bun); Huy (HU3: navy tuxedo, black bow tie). References: Vy-VY4, Huy-HU3, LOC-4B.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER HUY: Vietnamese man, 36, medium height, wavy black hair to the ears, light stubble, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 28 mm wide shot down the corridor, static.
+ACTION: Huy walks quickly across the far end of the corridor toward the exit with a PHONE at his ear. Vy turns and calls after him. He does not turn around.
+PROPS: 1 PHONE at Huy's ear. PHONE = black smartphone, screen never readable.
+DIALOGUE: Vy: "Huy!"
+EMOTION: Vy desperate. Huy gone already.
+END: Huy has left the frame.

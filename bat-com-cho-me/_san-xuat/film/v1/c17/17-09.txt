@@ -1,0 +1,22 @@
+A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue-grey winter night tones, deep shadows.
+
+[PLACE] A roadside bus stop at the village entrance at dawn: a concrete shelter, a banyan tree, mist over the fields, the highway empty.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BeBin = Bin, their 6-year-old son (a chubby 6-year-old Vietnamese boy with a missing front tooth); wears a green dinosaur-print long-sleeve T-shirt and matching trousers, plastic sandals. Attached character: Bin · Áo khủng long.
+- @ChiHue = Chị Huệ, the wife (a 34-year-old Vietnamese woman with a small mole above her lip); wears a plain dark-brown padded jacket over a cream sweater, faded jeans, flat shoes, hair tied back, no makeup at all. Attached character: Chị Huệ · Áo khoác giản dị.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot, locked off.
+
+[ACTION] BeBin runs up barefoot, out of breath, and grabs the hem of her jacket.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–1.9s, @BeBin (boy of 6, high small voice, slightly lisping, full of questions): Mẹ lại đi họp à?
+After the last word nobody speaks until 4.0s. Never read these directions aloud.
+
+[SOUND] a coach engine approaching, birds; small running feet. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

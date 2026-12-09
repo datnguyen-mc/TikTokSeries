@@ -1,0 +1,21 @@
+A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cooler, desaturated early-winter tones.
+
+[PLACE] The dim front room of a grandmother's old tile-roofed house: a dark lacquered ancestral altar with candles, an incense bowl and a fruit tray (no portrait photo), below it a carved wooden chest; dusty beams of sunlight through wooden shutters. Match the attached location image (Bối cảnh · Nhà bà Sáu): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @ChiHue = Chị Huệ, the wife (a 34-year-old Vietnamese woman with a small mole above her lip); wears a pastel floral cotton two-piece house set, hair pinned up with a cheap plastic claw clip, rubber slippers, faint traces of old red lipstick. Attached character: Chị Huệ · Đồ bộ ở nhà.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: a closed pinkish-red land-use certificate booklet with worn corners and no readable text or emblem, wrapped in a faded blue cotton cloth (attached image: Đạo cụ · Sổ đỏ).
+
+[CAMERA] Macro insert, shallow focus.
+
+[ACTION] Her hands unfold the faded blue cloth: inside lies the pinkish-red land booklet.
+
+[DIALOGUE] None. Every mouth stays closed; no voices at all.
+
+[SOUND] a clock ticking, a hen outside. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

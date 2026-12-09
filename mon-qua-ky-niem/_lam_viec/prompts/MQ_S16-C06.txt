@@ -1,0 +1,12 @@
+MQ S16-C06 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4B: empty hotel corridor behind the ballroom. Wood-panelled walls, navy carpet, warm wall lamps. Night, warm wall lamps. Screen-left: Vy. Screen-right: Minh.
+IN FRAME: Vy (VY4: emerald-green floor-length evening gown, hair in a high bun); Minh (MI4: black tuxedo, black bow tie). References: Vy-VY4, Minh-MI4, LOC-4B.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+SHOT: 50 mm two-shot in the corridor, static.
+ACTION: Vy lifts her chin. Minh answers.
+PROPS: folded pages in Vy's hand.
+DIALOGUE: Vy: "Tôi còn Huy." / Minh: "Công ty của Huy không tồn tại. Tối qua anh đã cố nói với em."
+EMOTION: Vy defiant, then shaken. Minh sad.
+END: Vy's mouth opens without a word.

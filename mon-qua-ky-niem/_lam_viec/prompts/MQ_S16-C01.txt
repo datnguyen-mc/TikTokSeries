@@ -1,0 +1,13 @@
+MQ S16-C01 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4B: empty hotel corridor behind the ballroom. Wood-panelled walls, navy carpet, warm wall lamps. Night, warm wall lamps. Screen-left: Minh. Centre: Ly. Screen-right: Lan.
+IN FRAME: Minh (MI4: black tuxedo, black bow tie); Ly (LY2: white dress with a bow at the waist); Lan (LA3: silver-grey velvet ao dai with white silk trousers). References: Minh-MI4, Ly-LY2, Lan-LA3, LOC-4B.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+CHARACTER LY: Vietnamese girl, 8, black hair in one long braid. VOICE: soft, clear child's voice.
+CHARACTER LAN: Vietnamese woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+SHOT: 28 mm wide shot of the corridor, static.
+ACTION: Minh walks down the empty corridor holding Ly's hand, with Lan beside them.
+PROPS: none.
+DIALOGUE: none
+EMOTION: Quiet, steady.
+END: They are halfway down the corridor.

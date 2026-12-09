@@ -1,0 +1,22 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+
+[PLACE] Behind the glass counter of a small goldsmith's shop in a district town: rows of gold chains under bright white light, a red lacquered shelf, a small safe; harsh warm-white light.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @ChiKim = Kim, the eldest daughter, a goldsmith-shop owner (a heavy-set 48-year-old Vietnamese woman with gold bangles); wears a loose purple silk blouse and matching wide trousers, a black leather handbag, a small black notebook always in one hand. Attached character: Kim · Bộ lụa tím.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm medium shot behind the gold counter, locked off.
+
+[ACTION] Kim, polishing a gold chain, answers with the phone wedged on her shoulder, without stopping work.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.4s, @ChiKim (woman of 48, firm brisk alto, precise, counts every word): Chị là con gái đi lấy chồng.
+- 2.9s–4.3s, @ChiKim (woman of 48, firm brisk alto, precise, counts every word): Việc này của trưởng nam.
+After the last word nobody speaks until 6.0s. Never read these directions aloud.
+
+[SOUND] the hum of a display fridge, street noise outside. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

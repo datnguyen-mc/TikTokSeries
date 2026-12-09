@@ -1,0 +1,11 @@
+MQ S05-C01 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1A: open living room and kitchen of a modern glass house on a hill. Floor-to-ceiling glass wall with a soft-focus view of a coastal city. Cream L-shaped sofa, white stone kitchen island with exactly 3 high stools, copper pendant lamps, light oak floor, one glass door to a terrace. Night, warm lamp light inside, city lights sparkling outside.
+IN FRAME: Daniel (DA3: charcoal suit, white shirt with open collar, no tie). References: Daniel-DA3, LOC-1A-night.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 28 mm wide shot of the living room, static.
+ACTION: Daniel stands alone at the glass wall with his back to the room and looks at the city lights.
+PROPS: none.
+DIALOGUE: none
+EMOTION: Lonely, thinking.
+END: He stands motionless at the glass.

@@ -1,0 +1,5 @@
+file '/sessions/rcw-01tjpomueyv1uagntr2lbrkw/mnt/TikTokSeries/mon-qua-ky-niem/_lam_viec/build/norm/S09-C02_1796797430_2554477_v3.mp4'
+file '/sessions/rcw-01tjpomueyv1uagntr2lbrkw/mnt/TikTokSeries/mon-qua-ky-niem/_lam_viec/build/norm/S09-C03_1796778940_2048997_v3.mp4'
+file '/sessions/rcw-01tjpomueyv1uagntr2lbrkw/mnt/TikTokSeries/mon-qua-ky-niem/_lam_viec/build/norm/S09-C04_1796778940_2637066_v3.mp4'
+file '/sessions/rcw-01tjpomueyv1uagntr2lbrkw/mnt/TikTokSeries/mon-qua-ky-niem/_lam_viec/build/norm/S09-C05_1796778939_2493692_v3.mp4'
+file '/sessions/rcw-01tjpomueyv1uagntr2lbrkw/mnt/TikTokSeries/mon-qua-ky-niem/_lam_viec/build/norm/S09-C06_1796778939_3040959_v3.mp4'

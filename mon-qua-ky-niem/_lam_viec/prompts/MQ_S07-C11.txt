@@ -1,0 +1,12 @@
+MQ S07-C11 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-6: rooftop cafe in Saigon. Rattan chairs, round stone table, large potted tropical plants, white fabric parasol, soft-focus city skyline behind. Midday, bright soft daylight under the parasol. Screen-left: Minh. Screen-right: Khang.
+IN FRAME: Minh (MI2: white shirt with rolled sleeves, grey trousers); Khang (KH1: light-grey suit, white shirt, no tie). References: Minh-MI2, Khang-KH1, LOC-6.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+CHARACTER KHANG: Vietnamese man, 40, short cropped black hair, clean-shaven, thin metal-frame glasses. VOICE: low, calm, measured.
+SHOT: 50 mm two-shot across the table, static.
+ACTION: Khang asks one more question. Minh shakes his head.
+PROPS: 1 FOLDER, 2 coffee cups. FOLDER = black leather document folder.
+DIALOGUE: Khang: "Vậy ai gửi cho cậu tờ hoá đơn?" / Minh: "Tôi không biết."
+EMOTION: Both puzzled.
+END: They look at each other.

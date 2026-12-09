@@ -1,0 +1,12 @@
+MQ S04-C02 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of a classic mansion. Long wooden table with 8 chairs, crystal chandelier, stone fireplace, moss-green velvet curtains. Night, warm chandelier and candle light. Screen-left: Ryan. Screen-right: Vanessa.
+IN FRAME: Vanessa (VA2: white square-neck midi dress, hair loose); Ryan (R1: beige blazer over a black T-shirt, dark trousers). References: Vanessa-VA2, Ryan-R1, LOC-2A.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER RYAN: American man, 36, medium height, wavy black hair to the ears, short trimmed beard, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 50 mm medium shot of the dining-room doorway, static.
+ACTION: Vanessa walks in through the doorway with Ryan one step behind her.
+PROPS: none.
+DIALOGUE: Vanessa: "Con xin lỗi mẹ. Con có dẫn theo một người."
+EMOTION: Vanessa breezy. Ryan confident.
+END: They stop just inside the doorway.

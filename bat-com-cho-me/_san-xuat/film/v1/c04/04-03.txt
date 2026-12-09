@@ -1,0 +1,21 @@
+A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm but muted autumn tones.
+
+[PLACE] A low bamboo fence between two village houses, a small vegetable patch and a banana tree on one side; midday hazy sun.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @AnhThat = Anh Thật, the husband, a construction worker (a 38-year-old Vietnamese construction worker); wears a clean faded blue-and-white checked cotton shirt with sleeves rolled up, dark trousers, rubber sandals. Attached character: Anh Thật · Sơ mi kẻ ở nhà.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 65mm close-up, locked off.
+
+[ACTION] AnhThat answers quietly, eyes down.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.4s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Cô ấy đi làm thêm, mẹ ạ.
+After the last word nobody speaks until 4.0s. Never read these directions aloud.
+
+[SOUND] hens clucking, a radio playing faintly. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

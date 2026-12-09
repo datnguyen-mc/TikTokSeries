@@ -1,0 +1,11 @@
+MQ S14-C02 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4A: hotel ballroom. High ceiling, 3 crystal chandeliers, round tables with white cloths, white flowers, a low stage with one lectern, plain navy velvet backdrop with no text. Night, warm chandelier light.
+IN FRAME: Vanessa (VA4: emerald-green floor-length evening gown, hair in a high bun). References: Vanessa-VA4, LOC-4A.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 85 mm medium close-up of Vanessa at the lectern, slow push-in.
+ACTION: Vanessa lays one hand on her chest and speaks into the lectern microphone with a loving smile.
+PROPS: 1 lectern with a small fixed microphone.
+DIALOGUE: Vanessa: "Mười năm, và anh ấy vẫn là người đàn ông duy nhất của đời tôi."
+EMOTION: A perfect performance of devotion.
+END: She smiles at the room.

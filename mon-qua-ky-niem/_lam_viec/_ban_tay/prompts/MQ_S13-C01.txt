@@ -1,0 +1,10 @@
+MQ S13-C01 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4A: hotel ballroom. High ceiling, 3 crystal chandeliers, round tables with white cloths, white flowers, a low stage with one lectern, plain navy velvet backdrop with no text. Night, warm chandelier light.
+IN FRAME: background guests in evening wear, soft-focus and silent. References: LOC-4A.
+SHOT: 28 mm wide shot of the ballroom from the entrance, slow dolly forward.
+ACTION: The ballroom is full of background guests in evening wear standing in small groups between the round tables. Nobody is in sharp focus.
+PROPS: round tables with white cloths and white flowers.
+DIALOGUE: none
+EMOTION: Elegant, festive.
+END: The stage with its lectern is visible at the far end.

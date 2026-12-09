@@ -1,0 +1,22 @@
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: golden late-afternoon tones, warm and gentle.
+
+[PLACE] Three weeks later, the side doorway of that same rented kitchen seen from inside: the door stands open onto the alley in golden late-afternoon light; a raised tiled door sill. Match the attached location image (Bối cảnh · Bếp thuê của Liên): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BaThu = Bà Thu, Minh's widowed mother, the owner of the house (a thin 58-year-old Vietnamese woman with greying hair in a tight low bun); wears a soft lilac short-sleeved blouse with a faint white pattern, loose black trousers, flat brown sandals. Attached character: Bà Thu · Áo tím nhạt đi chợ.
+Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
+
+[CAMERA] 65mm medium close-up in the doorway, golden backlight, locked off.
+
+[ACTION] BaThu lifts the bag of oranges a little as she speaks, then waits for the answer without stepping in.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.2s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Mẹ qua chợ, thấy cam ngọt.
+- 2.7s–3.8s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Mẹ vô được không?
+After the last word nobody speaks until 7.0s. Never read these directions aloud.
+
+[SOUND] late-afternoon alley sounds, a distant vendor's bell. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.

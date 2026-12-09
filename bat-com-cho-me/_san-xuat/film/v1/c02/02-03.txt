@@ -1,0 +1,24 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm but muted autumn tones.
+
+[PLACE] A small pawnshop in a district town: a glass counter with gold jewellery under hard white light, a green metal safe, a cheap wall clock, a tinted glass door to the street; harsh cold light with a pink neon glow from outside. Match the attached location image (Bối cảnh · Tiệm cầm đồ): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @Long = Long, the pawnshop owner (a 42-year-old Vietnamese man with slicked-back hair and a thin moustache); wears an open-collared black silk shirt with a gold paisley print, a heavy gold chain, a big gold wristwatch, tight beige trousers, shiny pointed leather shoes. Attached character: Long · Sơ mi hoa.
+- @ChiHue = Chị Huệ, the wife (a 34-year-old Vietnamese woman with a small mole above her lip); wears a fitted bright-red wool coat over a short black knit dress, sheer black tights, black heeled ankle boots, a shiny black imitation-leather handbag, bold red lipstick, large gold-coloured hoop earrings, loose wavy hair. Attached character: Chị Huệ · Áo dạ đỏ đi chơi.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: a plain, slightly scratched yellow-gold wedding band (attached image: Đạo cụ · Nhẫn cưới).
+
+[CAMERA] 50mm two-shot across the counter, locked off.
+
+[ACTION] Long picks up the ring, weighs it in his palm and looks at her with amused pity.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.7s, @Long (man of 42, smooth husky voice, slow, smug and honeyed): Nhẫn cưới mà cũng mang cầm à chị?
+After the last word nobody speaks until 6.0s. Never read these directions aloud.
+
+[SOUND] the hum of a fridge, motorbikes passing outside. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

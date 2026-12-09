@@ -1,0 +1,12 @@
+MQ S05-C05 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1A: open living room and kitchen of a modern glass house on a hill. Floor-to-ceiling glass wall with a soft-focus view of a coastal city. Cream L-shaped sofa, white stone kitchen island with exactly 3 high stools, copper pendant lamps, light oak floor, one glass door to a terrace. Night, warm lamp light inside, city lights sparkling outside. Screen-left: Daniel. Screen-right: Vanessa.
+IN FRAME: Daniel (DA3: charcoal suit, white shirt with open collar, no tie); Vanessa (VA2: white square-neck midi dress, hair loose). References: Daniel-DA3, Vanessa-VA2, LOC-1A-night.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 50 mm two-shot, static.
+ACTION: Vanessa walks in and picks up the PHONE from the island without looking at Daniel. Daniel turns from the glass.
+PROPS: 1 PHONE in Vanessa's hand. PHONE = black smartphone, screen never readable.
+DIALOGUE: Vanessa: "Anh sao vậy?" / Daniel: "Anh hơi mệt."
+EMOTION: Vanessa careless. Daniel guarded.
+END: Vanessa holds the phone against her chest.

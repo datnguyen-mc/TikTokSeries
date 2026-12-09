@@ -1,0 +1,7490 @@
+[
+ {
+  "shot": "01-01",
+  "scene": "01",
+  "name": "Hẻm sau mưa",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "HEM",
+  "refs": [
+   "Bối cảnh · Hẻm"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": "6 giờ 40 sáng",
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-02",
+  "scene": "01",
+  "name": "Núm hẹn giờ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-03",
+  "scene": "01",
+  "name": "Băng keo xanh",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-04",
+  "scene": "01",
+  "name": "Bánh trong lò",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Đạo cụ · Khay bánh chuối",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-05",
+  "scene": "01",
+  "name": "Hai khay bột",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-06",
+  "scene": "01",
+  "name": "Thau hứng nước",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-07",
+  "scene": "01",
+  "name": "Sáu mươi cái",
+  "duration_s": 9,
+  "cut_s": 8.6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Dạ, sáu mươi cái. Chị dặn mười một rưỡi em có mặt.",
+    "start": 0.5,
+    "end": 3.8
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mấy hộp buộc dây vàng em để riêng để chị khỏi tìm.",
+    "start": 4.3,
+    "end": 7.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-08",
+  "scene": "01",
+  "name": "Dây vàng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Đạo cụ · Hộp bánh",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-09",
+  "scene": "01",
+  "name": "Tiếng gõ cửa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-10",
+  "scene": "01",
+  "name": "Người lạ",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "CUA",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Chị cho em hỏi lò nướng cô Thu bán.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Em qua đo cửa trước, chín giờ xe vô lấy.",
+    "start": 3.5,
+    "end": 6.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-11",
+  "scene": "01",
+  "name": "Lò nướng nào",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CUA",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Lò nướng nào anh?",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-12",
+  "scene": "01",
+  "name": "Tấm ảnh",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CUA",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-13",
+  "scene": "01",
+  "name": "Chừa lại hai cái khay",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Cái này. Cô dặn chừa lại hai cái khay cho chị.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-14",
+  "scene": "01",
+  "name": "Đèn đỏ",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-15",
+  "scene": "01",
+  "name": "Bà Thu xuống",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Ủa, cô hẹn chín giờ mà.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-16",
+  "scene": "01",
+  "name": "Ghé đo",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Dạ, lát em có chuyến khác. Em ghé đo rồi qua đón xe.",
+    "start": 0.5,
+    "end": 4.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-17",
+  "scene": "01",
+  "name": "Đo cửa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CUA",
+  "refs": [
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-18",
+  "scene": "01",
+  "name": "Mẹ bán cái lò",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ bán cái lò của con hả?",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-19",
+  "scene": "01",
+  "name": "Nhấc cái thau",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Liên · Áo kem tạp dề nâu",
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-20",
+  "scene": "01",
+  "name": "Để người ta đo",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Để người ta đo xong đã. Nước tới chân rồi kìa.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-21",
+  "scene": "01",
+  "name": "Liên nhìn xuống",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-22",
+  "scene": "01",
+  "name": "Giọt nước",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": true,
+  "card_before": null,
+  "prompt_file": "film/v1/c01/01-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-01",
+  "scene": "02",
+  "name": "Kéo cửa lưới",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "CUA",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-02",
+  "scene": "02",
+  "name": "Cái ly đong",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-03",
+  "scene": "02",
+  "name": "Bán bao nhiêu",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Con hỏi mẹ bán bao nhiêu.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-04",
+  "scene": "02",
+  "name": "Bốn triệu hai",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Bốn triệu hai. Người ta cọc một triệu.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-05",
+  "scene": "02",
+  "name": "Trả cọc lại",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ trả cọc lại giùm con.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Con còn hai mẻ. Tuần sau con có đơn tiếp.",
+    "start": 2.7,
+    "end": 5.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-06",
+  "scene": "02",
+  "name": "Dời đơn đi",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Con dời đơn đi. Cái mái dột tới dây điện rồi.",
+    "start": 0.5,
+    "end": 3.6
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ hẹn thợ thứ hai, tiền đâu mà ứng?",
+    "start": 4.1,
+    "end": 6.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-07",
+  "scene": "02",
+  "name": "Trần nhà",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-08",
+  "scene": "02",
+  "name": "Hai triệu tiền nhà",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Tháng trước con đưa hai triệu tiền nhà.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Hôm qua con mới hỏi mẹ có cần góp thêm tiền mái không.",
+    "start": 3.2,
+    "end": 6.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-09",
+  "scene": "02",
+  "name": "Để nguyên trong tủ",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Thì tháng trước nhà này cũng có ăn, có xài điện nước.",
+    "start": 0.5,
+    "end": 3.8
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Hai triệu để nguyên trong tủ cho con coi chắc?",
+    "start": 4.3,
+    "end": 7.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-10",
+  "scene": "02",
+  "name": "Tắt bếp",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-11",
+  "scene": "02",
+  "name": "Mỗi tháng tám trăm",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Cái lò đó con mua trước đám cưới.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mỗi tháng con trả tám trăm.",
+    "start": 3.2,
+    "end": 4.9
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-12",
+  "scene": "02",
+  "name": "Đợi đúng ngày lương",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Hồi còn nợ ba kỳ, mẹ còn hỏi sao con cứ đợi đúng ngày lương mới dám đi chợ.",
+    "start": 0.5,
+    "end": 5.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-13",
+  "scene": "02",
+  "name": "Mẹ nhớ",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ nhớ.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ cũng nhớ hồi con mang nó vô đây, con nói làm thử ít bánh.",
+    "start": 1.8,
+    "end": 6.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-14",
+  "scene": "02",
+  "name": "Chặt con gà",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Giờ mẹ muốn chặt con gà cũng phải hỏi có đụng vô cái gì của con không.",
+    "start": 0.5,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-15",
+  "scene": "02",
+  "name": "Dọn bàn được mà",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ nói con dọn bàn được mà.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-16",
+  "scene": "02",
+  "name": "Cái ổ cắm nóng",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ nói bao nhiêu lần cái ổ cắm nóng. Con có nghe đâu.",
+    "start": 0.5,
+    "end": 4.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-17",
+  "scene": "02",
+  "name": "Phích cắm ấm",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-18",
+  "scene": "02",
+  "name": "Mẹ nói với ai",
+  "duration_s": 9,
+  "cut_s": 8.0,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ lo cái ổ thì hôm nay con ngưng dùng ổ đó.",
+    "start": 0.5,
+    "end": 3.8
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Còn cái lò, mẹ nói với ai trước khi bán?",
+    "start": 4.3,
+    "end": 7.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-19",
+  "scene": "02",
+  "name": "Uống hết nước",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-20",
+  "scene": "02",
+  "name": "Chồng con rồi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ nói với chồng con rồi.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-21",
+  "scene": "02",
+  "name": "Liên đứng im",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-22",
+  "scene": "02",
+  "name": "Dựng lại đôi dép",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "HIEN",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c02/02-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-01",
+  "scene": "03",
+  "name": "Ba hộp xôi",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-02",
+  "scene": "03",
+  "name": "Ăn miếng rồi uống thuốc",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Mẹ ăn miếng rồi uống thuốc.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Em cũng ăn đi, anh lấy thêm chả cho em.",
+    "start": 2.7,
+    "end": 5.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-03",
+  "scene": "03",
+  "name": "Anh biết chưa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh biết mẹ bán lò chưa?",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-04",
+  "scene": "03",
+  "name": "Đèn đỏ vẫn sáng",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-05",
+  "scene": "03",
+  "name": "Tính đăng thử",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Mẹ có nói tính đăng thử. Anh tưởng còn hỏi em.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-06",
+  "scene": "03",
+  "name": "Con bảo cứ nhận cọc",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ hỏi con trước mặt người ta. Con bảo mẹ cứ nhận cọc.",
+    "start": 0.5,
+    "end": 4.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-07",
+  "scene": "03",
+  "name": "Con tưởng",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Thì con tưởng mẹ nói chuyện với Liên rồi.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-08",
+  "scene": "03",
+  "name": "Mẹ nhắn rõ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ nhắn rõ vợ con mà biết thì nó lại không chịu.",
+    "start": 0.5,
+    "end": 3.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-09",
+  "scene": "03",
+  "name": "Liên nghe",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-10",
+  "scene": "03",
+  "name": "Dây thun đứt",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-11",
+  "scene": "03",
+  "name": "Nói từ từ",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Giờ mình nói từ từ. Đứng ngoài cửa nghe hết.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-12",
+  "scene": "03",
+  "name": "Vậy vô đây",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Vậy vô đây. Anh đứng đây nói với em.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-13",
+  "scene": "03",
+  "name": "Tối qua",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Tối qua em nói gì với anh trước khi ngủ?",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-14",
+  "scene": "03",
+  "name": "Sáng em làm bánh",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Em nói… sáng em làm bánh.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-15",
+  "scene": "03",
+  "name": "Trông mẻ thứ hai",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Em hỏi anh trông mẻ thứ hai để em gấp hộp.",
+    "start": 0.5,
+    "end": 3.6
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh còn nói cứ ngủ đi, sáng anh phụ.",
+    "start": 4.1,
+    "end": 6.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-16",
+  "scene": "03",
+  "name": "Lúc đó anh biết chưa",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Lúc đó anh biết mấy giờ họ tới lấy chưa?",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-17",
+  "scene": "03",
+  "name": "Cái muỗng cong",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-18",
+  "scene": "03",
+  "name": "Anh tính sáng nói",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh tính sáng nói. Nói tối qua em thức cả đêm.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-19",
+  "scene": "03",
+  "name": "Chuông lò",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-20",
+  "scene": "03",
+  "name": "Bê khay nóng",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Đạo cụ · Lò nướng bạc",
+   "Đạo cụ · Khay bánh chuối",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-21",
+  "scene": "03",
+  "name": "Giờ em thức rồi",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Giờ em thức rồi.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh qua nói với người mua cái lò vẫn đang dùng đi.",
+    "start": 2.1,
+    "end": 5.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-22",
+  "scene": "03",
+  "name": "Dừng một nhịp",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "CUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-23",
+  "scene": "03",
+  "name": "Liên nhìn",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c03/03-23.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-01",
+  "scene": "04",
+  "name": "Tấn quay lại",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-02",
+  "scene": "04",
+  "name": "Găng lò trên bậu cửa",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "CUA",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-03",
+  "scene": "04",
+  "name": "Xin hủy",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "HIEN",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh cho em xin hủy. Lò em đang dùng.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Tiền cọc em hỏi nhà em trả lại anh ngay.",
+    "start": 3.5,
+    "end": 6.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-04",
+  "scene": "04",
+  "name": "Gọi anh Minh ra",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Chị gọi anh Minh ra giúp em.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-05",
+  "scene": "04",
+  "name": "Em từng tới nhà",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Hôm qua em hỏi kỹ vì em từng tới nhà mua đồ rồi hai vợ chồng cãi nhau ngay trước mặt.",
+    "start": 0.5,
+    "end": 6.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-06",
+  "scene": "04",
+  "name": "Em tìm cái khác",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Em có nói nếu chị chưa biết thì thôi, em tìm cái khác.",
+    "start": 0.5,
+    "end": 4.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-07",
+  "scene": "04",
+  "name": "Sau cửa lưới",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "HIEN",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-08",
+  "scene": "04",
+  "name": "Cứ qua coi mà",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "HIEN",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Bữa qua em nói cứ qua coi mà anh.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-09",
+  "scene": "04",
+  "name": "Bấm phát",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": "04-A1",
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-10",
+  "scene": "04",
+  "name": "Liên nghe",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "HIEN",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": "04-A1",
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-11",
+  "scene": "04",
+  "name": "Bàn tay trên cửa lưới",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "HIEN",
+  "refs": [
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": "04-A1",
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-A1",
+  "scene": "04",
+  "name": "TIẾNG · Minh ghi âm",
+  "duration_s": 10,
+  "cut_s": null,
+  "place": "PHONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Dạ, anh cứ chuyển cọc cho mẹ em.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Vợ em đồng ý rồi.",
+    "start": 3.2,
+    "end": 4.6
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Sáng anh tới em nói cô ấy dọn khay ra trước.",
+    "start": 5.1,
+    "end": 8.2
+   }
+  ],
+  "audio_only": true,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-A1.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-12",
+  "scene": "04",
+  "name": "Tắt loa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-13",
+  "scene": "04",
+  "name": "Đồng ý hồi nào",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "HIEN",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Vợ anh đồng ý hồi nào?",
+    "start": 3.2,
+    "end": 4.9
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-14",
+  "scene": "04",
+  "name": "Em sẽ đồng ý",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "HIEN",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh nghĩ nếu nói rõ tiền sửa mái, em sẽ đồng ý.",
+    "start": 0.5,
+    "end": 3.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-15",
+  "scene": "04",
+  "name": "Lúc nào để nghe",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "HIEN",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Rồi anh có dành cho em lúc nào để nghe cái chuyện đó không?",
+    "start": 0.5,
+    "end": 4.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-16",
+  "scene": "04",
+  "name": "Thả tay",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "HIEN",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-17",
+  "scene": "04",
+  "name": "Cho cô tới chín giờ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "HIEN",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Tấn, con cho cô tới chín giờ. Cô nói chuyện trong nhà.",
+    "start": 0.5,
+    "end": 3.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-18",
+  "scene": "04",
+  "name": "Xe em đã gọi rồi",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Dạ. Xe em đã gọi rồi.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Tới chín giờ anh chị nhắn em một tiếng.",
+    "start": 2.7,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-19",
+  "scene": "04",
+  "name": "Hai trăm tiền xe",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Nếu hủy em xin lại cọc với hai trăm tiền xe.",
+    "start": 0.5,
+    "end": 3.6
+   },
+   {
+    "speaker": "Anh Tấn",
+    "look": "TA1",
+    "text": "Em gửi chị cái tin báo giá của tài xế.",
+    "start": 4.1,
+    "end": 6.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-20",
+  "scene": "04",
+  "name": "Em nhắn anh",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "HIEN",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Dạ. Em nhắn anh.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-21",
+  "scene": "04",
+  "name": "Tấn đi",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "HIEN",
+  "refs": [
+   "Anh Tấn · Thun xanh rêu đậm",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-22",
+  "scene": "04",
+  "name": "Để cửa mở",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ để cửa mở giùm con. Trong bếp nóng.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-23",
+  "scene": "04",
+  "name": "Chiếc lò đã tắt",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c04/04-23.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-01",
+  "scene": "05",
+  "name": "Chia lại bột",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-02",
+  "scene": "05",
+  "name": "Hộp gấp kiểu nào",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Hộp gấp kiểu nào? Anh phụ.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-03",
+  "scene": "05",
+  "name": "Chuyển lại tiền cọc",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh chuyển lại tiền cọc cho người ta trước đi.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-04",
+  "scene": "05",
+  "name": "Tới thứ sáu",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Mẹ chuyển tiền đó cho thợ rồi.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Tài khoản anh tới thứ sáu mới có lương.",
+    "start": 2.9,
+    "end": 5.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-05",
+  "scene": "05",
+  "name": "Khoản sửa xe",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh có khoản để dành sửa xe.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-06",
+  "scene": "05",
+  "name": "Minh không nói",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-07",
+  "scene": "05",
+  "name": "Sao anh biết",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Sao anh biết mẹ đã chuyển cho thợ?",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-08",
+  "scene": "05",
+  "name": "Mẹ bấm mã hay sai",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh chuyển giùm tối qua. Mẹ bấm mã hay sai.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-09",
+  "scene": "05",
+  "name": "Liên nhìn anh",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-10",
+  "scene": "05",
+  "name": "Điện thoại reo",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-11",
+  "scene": "05",
+  "name": "Nói kẹt xe đi",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Nói kẹt xe đi.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-12",
+  "scene": "05",
+  "name": "Bếp nhà em trục trặc",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Chị Ngọc, bếp nhà em có trục trặc.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẻ đầu ra rồi, em đang kiếm chỗ nướng hai mẻ sau.",
+    "start": 3.2,
+    "end": 6.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-13",
+  "scene": "05",
+  "name": "Mười giờ em gọi lại",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mười giờ em gọi lại cho chị.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Nếu chậm hơn mười hai giờ, em báo ngay để chị còn kịp mua chỗ khác.",
+    "start": 2.9,
+    "end": 7.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-14",
+  "scene": "05",
+  "name": "Nghe chị Ngọc",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": "05-A1",
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-A1",
+  "scene": "05",
+  "name": "TIẾNG · Chị Ngọc qua điện thoại",
+  "duration_s": 9,
+  "cut_s": null,
+  "place": "PHONG",
+  "refs": [],
+  "lines": [
+   {
+    "speaker": "Chị Ngọc (điện thoại)",
+    "look": "X",
+    "text": "Mười hai giờ chị còn xoay được.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Chị Ngọc (điện thoại)",
+    "look": "X",
+    "text": "Em gọi đúng mười giờ giùm chị.",
+    "start": 2.9,
+    "end": 4.9
+   },
+   {
+    "speaker": "Chị Ngọc (điện thoại)",
+    "look": "X",
+    "text": "Chị đang bận thay đồ cho con bé.",
+    "start": 5.4,
+    "end": 7.6
+   }
+  ],
+  "audio_only": true,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-A1.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-15",
+  "scene": "05",
+  "name": "Dạ em nhớ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Dạ. Em nhớ.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-16",
+  "scene": "05",
+  "name": "Cúp máy",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-17",
+  "scene": "05",
+  "name": "Tin nhắn cũ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": "Tin nhắn cũ — Liên: «Để em»",
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-18",
+  "scene": "05",
+  "name": "Gọi chị Hương",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Chị Hương, bếp chị sáng nay mấy giờ trống?",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Em hỏi thuê hai mẻ. Chị tính tiền giúp em luôn.",
+    "start": 3.5,
+    "end": 6.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-19",
+  "scene": "05",
+  "name": "Gập nhầm mép",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Đạo cụ · Hộp bánh",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-20",
+  "scene": "05",
+  "name": "Đường gấp trắng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Đạo cụ · Hộp bánh",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c05/05-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-01",
+  "scene": "06",
+  "name": "Hương sang",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-02",
+  "scene": "06",
+  "name": "Chuyện trong nhà",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Liên, chuyện trong nhà, con để nhà mình nói xong đã.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-03",
+  "scene": "06",
+  "name": "Mở lò sẵn",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Con qua mở lò sẵn bên kia.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Em bê từ từ cũng được.",
+    "start": 2.9,
+    "end": 4.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-04",
+  "scene": "06",
+  "name": "Đặt nắp xuống",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-05",
+  "scene": "06",
+  "name": "Giữ mép nắp",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-06",
+  "scene": "06",
+  "name": "Hủy cả hai bên",
+  "duration_s": 7,
+  "cut_s": 6.1,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ đã hẹn thợ rồi.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Con tính để mẹ gọi hủy cả hai bên hả?",
+    "start": 2.4,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-07",
+  "scene": "06",
+  "name": "Thợ cứ tới coi mái",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Thợ cứ tới coi mái.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Con muốn xem báo giá rồi vợ chồng con góp.",
+    "start": 2.4,
+    "end": 5.2
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh Minh trả tiền cho người mua.",
+    "start": 5.7,
+    "end": 7.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-08",
+  "scene": "06",
+  "name": "Chia nửa cái nhà",
+  "duration_s": 10,
+  "cut_s": 9.1,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Tiền nó với tiền con, chia ra nghe hay quá.",
+    "start": 0.5,
+    "end": 3.3
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Lúc dọn vô ở, mẹ có chia nửa cái nhà ra cho hai đứa trả không?",
+    "start": 3.8,
+    "end": 8.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-09",
+  "scene": "06",
+  "name": "Buông tay",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-10",
+  "scene": "06",
+  "name": "Con nghe thiệt",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Hồi dọn vô, mẹ nói con cứ coi đây là nhà. Con nghe thiệt.",
+    "start": 0.5,
+    "end": 4.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-11",
+  "scene": "06",
+  "name": "Cái bàn sát cửa sổ",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Ba mất, con còn đem cái bàn làm bánh ra sát cửa sổ để mẹ có chỗ ngồi ăn dưới bếp.",
+    "start": 0.5,
+    "end": 6.3
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ nhớ không?",
+    "start": 6.8,
+    "end": 7.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-12",
+  "scene": "06",
+  "name": "Mẹ nhớ bữa đó",
+  "duration_s": 8,
+  "cut_s": 7.2,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ nhớ bữa đó.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ cũng nhớ sau đám tang, cái gì trong nhà hư là mẹ gọi thợ.",
+    "start": 2.1,
+    "end": 6.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-13",
+  "scene": "06",
+  "name": "Công chuyện có tự hết đâu",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Tiền thiếu mẹ đi mượn.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Ba nó mất rồi, công chuyện có tự hết đâu.",
+    "start": 2.4,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-14",
+  "scene": "06",
+  "name": "Chuyện của mẹ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Vậy lúc con hỏi có cần góp thêm, sao mẹ nói chuyện của mẹ?",
+    "start": 0.5,
+    "end": 4.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-15",
+  "scene": "06",
+  "name": "Khóa chốt",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-16",
+  "scene": "06",
+  "name": "Ngửa tay xin",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Cái gì cũng ngửa tay xin tụi con,",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "tới lúc muốn làm cái gì trong nhà mình cũng phải chờ tụi con gật đầu hả?",
+    "start": 3.2,
+    "end": 7.9
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-17",
+  "scene": "06",
+  "name": "Đồ con kiếm tiền",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Cái lò là đồ con kiếm tiền.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ gọi cho người lạ trước khi gọi cho con.",
+    "start": 2.9,
+    "end": 5.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-18",
+  "scene": "06",
+  "name": "Ai phải đứng trước cửa xin",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ thử nghĩ coi, sáng nay ai là người phải đứng trước cửa xin?",
+    "start": 0.5,
+    "end": 4.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-19",
+  "scene": "06",
+  "name": "Hai túi nguyên liệu",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-20",
+  "scene": "06",
+  "name": "Lát vợ chồng con tính",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Mẹ để vợ con đem bánh đi đã.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Cái lò, lát vợ chồng con tính.",
+    "start": 3.2,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-21",
+  "scene": "06",
+  "name": "Anh nói với mẹ đi",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh nói với mẹ anh sẽ trả tiền cọc đi.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-22",
+  "scene": "06",
+  "name": "Bà đợi",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-23",
+  "scene": "06",
+  "name": "Để lát anh coi",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Để lát anh coi.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-23.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-24",
+  "scene": "06",
+  "name": "Liên đứng im",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-24.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-25",
+  "scene": "06",
+  "name": "Chìa khóa",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-25.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-26",
+  "scene": "06",
+  "name": "Tối nay em ngủ bên chị Hương",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Tối nay em ngủ bên chị Hương.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mai em về lấy đồ làm bánh. Anh nhắn em giờ nào tiện.",
+    "start": 2.9,
+    "end": 6.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-26.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-27",
+  "scene": "06",
+  "name": "Vì cái lò hả",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Em đi vì cái lò hả?",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-27.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-28",
+  "scene": "06",
+  "name": "Ba lần từ sáng",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Em hỏi anh ba lần từ sáng.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Lần nào anh cũng đợi coi mẹ nói gì trước.",
+    "start": 2.9,
+    "end": 5.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-28.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-29",
+  "scene": "06",
+  "name": "Nhấc hai khay",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-29.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-30",
+  "scene": "06",
+  "name": "Cửa lưới tự đóng",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "HIEN",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-30.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-31",
+  "scene": "06",
+  "name": "Bà Thu và hộp xôi",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c06/06-31.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-01",
+  "scene": "07",
+  "name": "Lò cửa kính tối",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-02",
+  "scene": "07",
+  "name": "Chép mức nhiệt",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-03",
+  "scene": "07",
+  "name": "Lửa dưới mạnh",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Cái này lửa dưới mạnh. Em coi đáy trước.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Mẻ đầu đem qua rồi hả?",
+    "start": 3.5,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-04",
+  "scene": "07",
+  "name": "Còn để bên kia",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Dạ, còn để bên kia. Em đi qua lấy luôn.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-05",
+  "scene": "07",
+  "name": "Tay em đang run",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Chờ lò lên nhiệt rồi đi. Tay em đang run kìa.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-06",
+  "scene": "07",
+  "name": "Chống tay lên bàn",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-07",
+  "scene": "07",
+  "name": "Ly nước",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-08",
+  "scene": "07",
+  "name": "Đỡ tốn",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Hồi chị nhắn cho thuê bếp, em hỏi ảnh.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Ảnh nói làm ở nhà cho đỡ tốn.",
+    "start": 3.5,
+    "end": 5.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-09",
+  "scene": "07",
+  "name": "Đỡ tốn thiệt",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Em tính tiền bánh cả tháng, có khi đúng là đỡ tốn thiệt.",
+    "start": 0.5,
+    "end": 4.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-10",
+  "scene": "07",
+  "name": "Tính theo buổi",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Em bán đều thì mình tính theo buổi.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Tiền lò, điện với chỗ để đồ.",
+    "start": 3.2,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-11",
+  "scene": "07",
+  "name": "Báo nhau",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Bữa nào chị có giỗ hay em có đơn lớn thì báo nhau.",
+    "start": 0.5,
+    "end": 4.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-12",
+  "scene": "07",
+  "name": "Thuê thử hai tuần",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Chị cho em thuê thử hai tuần được không?",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Em cần một chỗ để nguyên đồ qua đêm.",
+    "start": 3.5,
+    "end": 6.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-13",
+  "scene": "07",
+  "name": "Ngăn dưới bàn",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-14",
+  "scene": "07",
+  "name": "Bảy lạng",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Ngăn này chị dẹp được. Em đem theo cái cân.",
+    "start": 0.5,
+    "end": 3.3
+   },
+   {
+    "speaker": "Hương",
+    "look": "HU1",
+    "text": "Cân nhà chị có bữa trái trứng cũng ra bảy lạng.",
+    "start": 3.8,
+    "end": 6.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-15",
+  "scene": "07",
+  "name": "Bật cười",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-16",
+  "scene": "07",
+  "name": "Vài giây",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-17",
+  "scene": "07",
+  "name": "Nhắn Minh",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-18",
+  "scene": "07",
+  "name": "Đẩy khay vào",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-19",
+  "scene": "07",
+  "name": "Cài báo thức",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c07/07-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-01",
+  "scene": "08",
+  "name": "Phong bì dưới chồng áo",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "PHONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-02",
+  "scene": "08",
+  "name": "Một triệu hai",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "PHONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-03",
+  "scene": "08",
+  "name": "Tránh nắng",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "CUA_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Đạo cụ · Khay bánh chuối",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-04",
+  "scene": "08",
+  "name": "Kê cao lên",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "CUA_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Con đem qua cho nó đi.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Cái khăn phủ phải kê cao lên, đụng mặt bánh lại dính.",
+    "start": 2.7,
+    "end": 6.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-05",
+  "scene": "08",
+  "name": "Gọi Tấn",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh Tấn, em hủy mua bán.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Hôm qua em nói vợ em đồng ý, thật ra cô ấy chưa biết.",
+    "start": 2.7,
+    "end": 6.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-06",
+  "scene": "08",
+  "name": "Năm phút",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Em ra đầu hẻm trả anh một triệu hai.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh cho em năm phút.",
+    "start": 3.5,
+    "end": 4.9
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-07",
+  "scene": "08",
+  "name": "Kéo ghế ngồi",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-08",
+  "scene": "08",
+  "name": "Hẹn rồi lật",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ mang tiếng hẹn rồi lật.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Con nói chuyện nghe nhẹ quá.",
+    "start": 2.7,
+    "end": 4.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-09",
+  "scene": "08",
+  "name": "Ảnh hỏi con hai lần",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Con là người nói với ảnh Liên đồng ý.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Ảnh có hỏi con hai lần.",
+    "start": 3.5,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-10",
+  "scene": "08",
+  "name": "Mai cái mái ai lo",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Vậy mai cái mái ai lo?",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-11",
+  "scene": "08",
+  "name": "Số thợ",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Chiều mẹ đưa con số thợ.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Con hỏi sửa chỗ dột trước tốn bao nhiêu.",
+    "start": 2.7,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-12",
+  "scene": "08",
+  "name": "Bấy nhiêu",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Con với mẹ có bao nhiêu thì nói rõ với họ bấy nhiêu.",
+    "start": 0.5,
+    "end": 4.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-13",
+  "scene": "08",
+  "name": "Mẹ tưởng con lo được",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ bảo con bán cái lò. Con nói để con lo.",
+    "start": 0.5,
+    "end": 3.6
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Mẹ tưởng con lo được.",
+    "start": 4.1,
+    "end": 5.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-14",
+  "scene": "08",
+  "name": "Cho mẹ yên",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Con nói vậy cho mẹ yên.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Xong vô phòng con cũng nói để anh lo cho vợ con yên.",
+    "start": 2.7,
+    "end": 6.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-15",
+  "scene": "08",
+  "name": "Hộp xôi nguội",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-16",
+  "scene": "08",
+  "name": "Để nó đi luôn hả",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Nó bảo đi, con để nó đi luôn hả?",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-17",
+  "scene": "08",
+  "name": "Cô ấy hỏi con trước",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Cô ấy hỏi con trước khi đi rồi mẹ.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-18",
+  "scene": "08",
+  "name": "Cầm khay bánh",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CUA_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Đạo cụ · Khay bánh chuối",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-19",
+  "scene": "08",
+  "name": "Con ăn gì chưa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT1",
+    "text": "Con ăn gì chưa?",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-20",
+  "scene": "08",
+  "name": "Anh nhìn mẹ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CUA_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-21",
+  "scene": "08",
+  "name": "Về ăn với mẹ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Chưa. Con đem bánh qua rồi về ăn với mẹ.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-22",
+  "scene": "08",
+  "name": "Đổi tay xách khay",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "HIEN_TRUA",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Đạo cụ · Khay bánh chuối",
+   "Bối cảnh · Hiên nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-23",
+  "scene": "08",
+  "name": "Tin nhắn hôm qua",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": "Liên (hôm qua): Mẹ ơi, mai con dùng bếp tới trưa nha mẹ.",
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-23.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-24",
+  "scene": "08",
+  "name": "Đặt điện thoại xuống",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_TRUA",
+  "refs": [
+   "Bà Thu · Áo hoa tím sẫm",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c08/08-24.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-01",
+  "scene": "09",
+  "name": "Gấp lại sáu hộp",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Hương · Áo vàng mù tạt",
+   "Đạo cụ · Hộp bánh",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-02",
+  "scene": "09",
+  "name": "Minh tới",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Đạo cụ · Khay bánh chuối",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-03",
+  "scene": "09",
+  "name": "Tin nhắn của Tấn",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-04",
+  "scene": "09",
+  "name": "Anh đã trả",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh đã trả. Cái lò còn ở nhà.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-05",
+  "scene": "09",
+  "name": "Dạ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Dạ.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-06",
+  "scene": "09",
+  "name": "Kéo ghế ra",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-07",
+  "scene": "09",
+  "name": "Anh nói dối",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Lúc em hỏi anh có biết không, anh nói dối.",
+    "start": 0.5,
+    "end": 3.3
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Tối qua anh biết giờ xe tới rồi.",
+    "start": 3.8,
+    "end": 6.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-08",
+  "scene": "09",
+  "name": "Tới sát cửa",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh tính để lúc người ta tới sát cửa, em có bực cũng cho họ lấy.",
+    "start": 0.5,
+    "end": 4.9
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-09",
+  "scene": "09",
+  "name": "Hương ra sân",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-10",
+  "scene": "09",
+  "name": "Em để lò chạy nhiều",
+  "duration_s": 7,
+  "cut_s": 6.1,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Suýt nữa em còn nghĩ tại em để lò chạy nhiều, tại em bày đồ ra bàn.",
+    "start": 0.5,
+    "end": 5.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-11",
+  "scene": "09",
+  "name": "Sơ suất chỗ nào",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Từ sáng tới giờ em ngồi tính coi mình sơ suất chỗ nào.",
+    "start": 0.5,
+    "end": 4.1
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-12",
+  "scene": "09",
+  "name": "Anh biết",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh biết.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-13",
+  "scene": "09",
+  "name": "Giờ em nói anh mới biết",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Giờ em nói anh mới biết.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-14",
+  "scene": "09",
+  "name": "Gật đầu",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-15",
+  "scene": "09",
+  "name": "Mười giờ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-16",
+  "scene": "09",
+  "name": "Em có lò rồi",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Chị Ngọc, em có lò rồi.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Em giao mười một giờ năm mươi.",
+    "start": 2.7,
+    "end": 4.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-17",
+  "scene": "09",
+  "name": "Sáu mươi cái đủ",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Em nhờ chị cho em gửi người nhận ở cổng trước.",
+    "start": 0.5,
+    "end": 3.6
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Dạ, sáu mươi cái đủ chị.",
+    "start": 4.1,
+    "end": 5.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-18",
+  "scene": "09",
+  "name": "Anh gấp được không",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Anh gấp được không? Em chỉ anh một cái.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-19",
+  "scene": "09",
+  "name": "Gài hai tai giấy",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Đạo cụ · Hộp bánh",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-20",
+  "scene": "09",
+  "name": "Nắp khép đúng",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Đạo cụ · Hộp bánh",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-21",
+  "scene": "09",
+  "name": "Em cần gì nhắn anh",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Tối anh đem đồ qua cho em. Em cần gì nhắn anh.",
+    "start": 0.5,
+    "end": 3.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-22",
+  "scene": "09",
+  "name": "Quyển sổ màu nâu",
+  "duration_s": 10,
+  "cut_s": 10,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Sạc điện thoại. Áo ngủ.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Quyển sổ màu nâu trong ngăn bàn.",
+    "start": 2.4,
+    "end": 4.3
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Để trước cửa cho em, lúc nào xong việc em lấy.",
+    "start": 4.8,
+    "end": 7.9
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-23",
+  "scene": "09",
+  "name": "Ừ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI1",
+    "text": "Ừ.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-23.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-24",
+  "scene": "09",
+  "name": "Chuông lò",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-24.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-25",
+  "scene": "09",
+  "name": "Anh giữ chỗ này",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Minh · Sơ mi xanh nhạt",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh giữ chỗ này cho em.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-25.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-26",
+  "scene": "09",
+  "name": "Hơi nóng",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-26.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-27",
+  "scene": "09",
+  "name": "Minh ôm chồng hộp",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_HUONG",
+  "refs": [
+   "Minh · Sơ mi xanh nhạt",
+   "Đạo cụ · Hộp bánh",
+   "Bối cảnh · Bếp nhà Hương"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c09/09-27.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-01",
+  "scene": "10",
+  "name": "Vệt phấn",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": "Chiều hôm sau",
+  "prompt_file": "film/v1/c10/10-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-02",
+  "scene": "10",
+  "name": "Chiếc lò đã nguội",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-03",
+  "scene": "10",
+  "name": "Xe đẩy nhỏ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA_CHIEU",
+  "refs": [
+   "Liên · Áo xanh rêu",
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-04",
+  "scene": "10",
+  "name": "Khiêng từ dưới đáy",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Hai người khiêng từ dưới đáy.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Cái tay nắm lỏng một con ốc.",
+    "start": 2.7,
+    "end": 4.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-05",
+  "scene": "10",
+  "name": "Túi nhỏ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-06",
+  "scene": "10",
+  "name": "Cái chân cao su",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-07",
+  "scene": "10",
+  "name": "Con tìm mấy tháng",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI2",
+    "text": "Con tìm cái chân này mấy tháng.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-08",
+  "scene": "10",
+  "name": "Dưới tủ gạo",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Nó văng dưới tủ gạo. Bữa mẹ quét thấy.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-09",
+  "scene": "10",
+  "name": "Miếng bìa",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Minh · Thun xám",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-10",
+  "scene": "10",
+  "name": "Hương ra ngoài chờ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CUA_CHIEU",
+  "refs": [
+   "Hương · Áo vàng mù tạt",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-11",
+  "scene": "10",
+  "name": "Lịch nướng",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-12",
+  "scene": "10",
+  "name": "Mẹ mới đi hỏi thằng Minh",
+  "duration_s": 10,
+  "cut_s": 10,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Hôm qua mẹ có thể gọi con xuống nói.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Mẹ biết gọi con thì con sẽ giữ lò.",
+    "start": 3.5,
+    "end": 6.0
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Mẹ mới đi hỏi thằng Minh.",
+    "start": 6.5,
+    "end": 8.2
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-13",
+  "scene": "10",
+  "name": "Liên nhìn bà",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-14",
+  "scene": "10",
+  "name": "Mẹ xin lỗi con",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Mẹ xin lỗi con.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-15",
+  "scene": "10",
+  "name": "Dời mấy cái tô",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Mẹ còn chụp cái hình lúc con đi chợ,",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "dời mấy cái tô ra cho người ta khỏi thấy con đang làm bánh.",
+    "start": 3.5,
+    "end": 7.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-16",
+  "scene": "10",
+  "name": "Kéo ghế ngồi",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-17",
+  "scene": "10",
+  "name": "Đi liền",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI2",
+    "text": "Hồi sáng con tính qua lấy lò rồi đi liền.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-18",
+  "scene": "10",
+  "name": "Cho xong chuyện",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Liên · Áo xanh rêu",
+   "Bà Thu · Áo xanh cổ vịt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI2",
+    "text": "Con sợ mẹ nói tới tiền nhà, rồi con lại bỏ cái lò ở đây cho xong chuyện.",
+    "start": 0.5,
+    "end": 5.5
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-19",
+  "scene": "10",
+  "name": "Nhìn vệt phấn",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-20",
+  "scene": "10",
+  "name": "Thợ coi rồi",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Thợ coi rồi.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Thay một đoạn máng với dời ổ cắm trước, đỡ hơn thay cả mái.",
+    "start": 1.8,
+    "end": 5.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-21",
+  "scene": "10",
+  "name": "Tờ báo giá",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Chiều Minh gửi con cái tờ báo giá. Con coi lúc rảnh.",
+    "start": 0.5,
+    "end": 3.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-22",
+  "scene": "10",
+  "name": "Lò con mang đi hôm nay",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI2",
+    "text": "Dạ. Chuyện góp bao nhiêu con sẽ nói với anh Minh.",
+    "start": 0.5,
+    "end": 3.6
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI2",
+    "text": "Còn lò con mang qua chị Hương hôm nay.",
+    "start": 4.1,
+    "end": 6.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-23",
+  "scene": "10",
+  "name": "Chèn khe cửa kính",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-23.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-24",
+  "scene": "10",
+  "name": "Đi chậm thôi",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Bối cảnh · Bếp nhà bà Thu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT2",
+    "text": "Đường ngoài hẻm xóc. Đi chậm thôi.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-24.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-25",
+  "scene": "10",
+  "name": "Bánh xe mắc lại",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "CUA_CHIEU",
+  "refs": [
+   "Minh · Thun xám",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-25.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-26",
+  "scene": "10",
+  "name": "Cùng nhấc",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "CUA_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Liên · Áo xanh rêu",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-26.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-27",
+  "scene": "10",
+  "name": "Buông tay",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "CUA_CHIEU",
+  "refs": [
+   "Bà Thu · Áo xanh cổ vịt",
+   "Liên · Áo xanh rêu",
+   "Bối cảnh · Cửa nhà bà Thu"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c10/10-27.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-01",
+  "scene": "11",
+  "name": "Hai chiếc lò",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_THUE",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": "Ba tuần sau",
+  "prompt_file": "film/v1/c11/11-01.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-02",
+  "scene": "11",
+  "name": "Băng keo còn nguyên",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_THUE",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-02.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-03",
+  "scene": "11",
+  "name": "Ngăn có khóa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_THUE",
+  "refs": [
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-03.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-04",
+  "scene": "11",
+  "name": "Cân bột",
+  "duration_s": 10,
+  "cut_s": 10,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": "11-A1",
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-04.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-05",
+  "scene": "11",
+  "name": "Liên nghe",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": "11-A1",
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-05.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-A1",
+  "scene": "11",
+  "name": "TIẾNG · Minh nhắn thoại",
+  "duration_s": 11,
+  "cut_s": null,
+  "place": "PHONG",
+  "refs": [
+   "Minh · Thun xám"
+  ],
+  "lines": [
+   {
+    "speaker": "Minh",
+    "look": "MI2",
+    "text": "Anh đặt bàn nhỏ ở quán đầu hẻm, sáu giờ Chủ nhật.",
+    "start": 0.5,
+    "end": 3.8
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI2",
+    "text": "Em có muốn qua ăn với anh không?",
+    "start": 4.3,
+    "end": 6.6
+   },
+   {
+    "speaker": "Minh",
+    "look": "MI2",
+    "text": "Nếu hôm đó có đơn thì để bữa khác.",
+    "start": 7.1,
+    "end": 9.6
+   }
+  ],
+  "audio_only": true,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-A1.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-06",
+  "scene": "11",
+  "name": "Nhắn lại",
+  "duration_s": 9,
+  "cut_s": 9,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Sáu rưỡi được. Sáu giờ em còn giao bánh.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Anh với em ăn trước, rồi mình đi bộ một vòng nha.",
+    "start": 3.5,
+    "end": 6.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-07",
+  "scene": "11",
+  "name": "Tiếp tục cân",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-07.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-08",
+  "scene": "11",
+  "name": "Túi cam",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-08.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-09",
+  "scene": "11",
+  "name": "Mẹ vô được không",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "CUA_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT3",
+    "text": "Mẹ qua chợ, thấy cam ngọt.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT3",
+    "text": "Mẹ vô được không?",
+    "start": 2.7,
+    "end": 3.8
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-10",
+  "scene": "11",
+  "name": "Cái ghế chất hộp",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Đạo cụ · Hộp bánh",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-11",
+  "scene": "11",
+  "name": "Mẹ ngồi đây",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Dạ, mẹ vô đi. Mẹ ngồi đây.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẻ này còn bốn phút.",
+    "start": 2.9,
+    "end": 4.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-12",
+  "scene": "11",
+  "name": "Trái có cuống khô",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-13",
+  "scene": "11",
+  "name": "Hai cái trong tủ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT3",
+    "text": "Cái bánh bữa đó con để lại hai cái trong tủ.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-14",
+  "scene": "11",
+  "name": "Thằng Minh ăn mất",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT3",
+    "text": "Mẹ ăn một cái tối,",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Bà Thu",
+    "look": "BT3",
+    "text": "sáng ra tính ăn cái còn lại thì thằng Minh ăn mất.",
+    "start": 2.4,
+    "end": 5.7
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-15",
+  "scene": "11",
+  "name": "Để riêng cho mẹ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Mẹ nói con. Con để riêng cho mẹ một cái.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-16",
+  "scene": "11",
+  "name": "Có dư hả",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thu",
+    "look": "BT3",
+    "text": "Bữa nay có dư hả?",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-16.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-17",
+  "scene": "11",
+  "name": "Lật sổ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-17.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-18",
+  "scene": "11",
+  "name": "Một cái cho mẹ",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Có hai cái. Một cái con để chị Hương.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Liên",
+    "look": "LI1",
+    "text": "Một cái cho mẹ.",
+    "start": 3.5,
+    "end": 4.6
+   }
+  ],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-18.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-19",
+  "scene": "11",
+  "name": "Cười nhẹ",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-19.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-20",
+  "scene": "11",
+  "name": "Vỏ mỏng",
+  "duration_s": 8,
+  "cut_s": 8,
+  "place": "BEP_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-20.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-21",
+  "scene": "11",
+  "name": "Cái đĩa",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP_THUE",
+  "refs": [
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Liên · Áo kem tạp dề nâu",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-21.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-22",
+  "scene": "11",
+  "name": "Chuông lò",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_THUE",
+  "refs": [
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-22.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-23",
+  "scene": "11",
+  "name": "Mở lò",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Đạo cụ · Lò nướng bạc",
+   "Đạo cụ · Khay bánh chuối",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-23.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-24",
+  "scene": "11",
+  "name": "Nửa trái cam",
+  "duration_s": 15,
+  "cut_s": 15,
+  "place": "BEP_THUE",
+  "refs": [
+   "Liên · Áo kem tạp dề nâu",
+   "Bà Thu · Áo tím nhạt đi chợ",
+   "Đạo cụ · Khay bánh chuối",
+   "Đạo cụ · Lò nướng bạc",
+   "Bối cảnh · Bếp thuê của Liên"
+  ],
+  "lines": [],
+  "audio_only": false,
+  "vo": null,
+  "overlay": null,
+  "title_after": false,
+  "card_before": null,
+  "prompt_file": "film/v1/c11/11-24.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ }
+]

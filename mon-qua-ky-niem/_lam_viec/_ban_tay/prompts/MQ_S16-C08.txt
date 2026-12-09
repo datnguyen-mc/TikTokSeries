@@ -1,0 +1,13 @@
+MQ S16-C08 | 12 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4B: empty hotel corridor behind the ballroom. Wood-panelled walls, navy carpet, warm wall lamps. Night, warm wall lamps. Screen-left: Vanessa. Centre: Daniel. Screen-right: Lily.
+IN FRAME: Vanessa (VA4: emerald-green floor-length evening gown, hair in a high bun); Lily (L2: white dress with a bow at the waist); Daniel (DA4: black tuxedo, black bow tie). References: Vanessa-VA4, Lily-L2, Daniel-DA4, LOC-4B.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER LILY: American girl, 8, light-brown hair in one long braid. VOICE: soft, clear child's voice.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 50 mm three-shot in the corridor, static.
+ACTION: Vanessa bends slightly toward Lily and holds out her hand. Lily grips her father's hand tighter and stays beside him.
+PROPS: none.
+DIALOGUE: Vanessa: "Lily, lại đây với mẹ." / Lily: "Con muốn về với ba."
+EMOTION: Vanessa pleading. Lily quiet and sure. Daniel still.
+END: Vanessa's hand stays in the air.

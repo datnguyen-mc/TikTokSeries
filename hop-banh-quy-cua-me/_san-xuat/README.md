@@ -1,0 +1,21 @@
+# Hộp Bánh Quy Của Mẹ
+
+Phim tâm lý gia đình, làng ven sông ngoại thành Hà Nội, 16:9 YouTube. 30 cảnh, khoảng 30 phút. Gemini Omni 1.2 Flash. Làm theo bốn đợt đúng bốn phần.
+
+Đọc theo thứ tự sau:
+1. [CAU_CHUYEN.md](CAU_CHUYEN.md): câu chuyện, nhân vật, gài – trả, trục thời gian, dàn ý 30 cảnh.
+2. [NHAN_VAT_FLOW.md](NHAN_VAT_FLOW.md): tạo 17 bộ đồ, 16 đạo cụ và 11 ảnh bối cảnh trên Flow trước khi quay.
+3. [kich-ban/README.md](kich-ban/README.md): bảng shot từng cảnh.
+4. `film/v1/cNN/NN-SS.txt`: prompt từng shot, copy dán thẳng vào Flow. Đặt tên kết quả trên Flow `H1-<shot> · <tên>`.
+5. `film/v1/KIEM_TRA.md`: kết quả cổng kiểm tra tự động.
+
+Sửa kịch bản trong `_tools/build_phim.py`, rồi chạy `python3 hop-banh-quy-cua-me/_san-xuat/_tools/build_phim.py` từ thư mục `TikTokSeries` (thêm số cảnh nếu chỉ sinh lại vài cảnh). Thiết lập Flow, cách soát và dựng giống hệt [Bát Cơm Chờ Mẹ](../../bat-com-cho-me/_san-xuat/QUY_TAC_SAN_XUAT.md); mọi bài học ở đó áp dụng nguyên cho phim này.
+
+**Khóa riêng của phim này (cổng kiểm tra tự báo lỗi):**
+- Bà Hậu: tay phải yếu từ cảnh 02, chỉ dùng tay trái. Cảnh 02–13 chỉ phát ra tiếng "ư…". Từ cảnh 14 nói chậm, ngắt quãng (tốc độ thoại riêng 2,2 âm tiết/giây, prompt ghi rõ là chủ ý).
+- Đôi khuyên vàng: có ở 01–14 và 30, mất ở 15–29 (bộ đồ BH4, BH3).
+- Xe máy của Nghĩa bán ở cảnh 02, từ đó chỉ có xe đạp.
+
+**Tiến độ:** đã viết Phần 1 (cảnh 01–06, 69 shot). Phần 2–4 viết tiếp theo đợt.
+
+Khi đăng YouTube nhớ bật "Nội dung bị thay đổi hoặc tổng hợp: Có".

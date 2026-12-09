@@ -1,0 +1,12 @@
+MQ S16-C07 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4B: empty hotel corridor behind the ballroom. Wood-panelled walls, navy carpet, warm wall lamps. Night, warm wall lamps. Screen-left: Vanessa. Screen-right: Ryan.
+IN FRAME: Vanessa (VA4: emerald-green floor-length evening gown, hair in a high bun); Ryan (R3: navy tuxedo, black bow tie). References: Vanessa-VA4, Ryan-R3, LOC-4B.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER RYAN: American man, 36, medium height, wavy black hair to the ears, short trimmed beard, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 28 mm wide shot down the corridor, static.
+ACTION: Ryan walks quickly across the far end of the corridor toward the exit with a PHONE at his ear. Vanessa turns and calls after him. He does not turn around.
+PROPS: 1 PHONE at Ryan's ear. PHONE = black smartphone, screen never readable.
+DIALOGUE: Vanessa: "Ryan!"
+EMOTION: Vanessa desperate. Ryan gone already.
+END: Ryan has left the frame.

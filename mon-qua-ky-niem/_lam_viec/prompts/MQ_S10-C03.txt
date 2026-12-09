@@ -1,0 +1,12 @@
+MQ S10-C03 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-3: art gallery after closing. White walls, exactly 4 large abstract lacquer paintings, polished concrete floor, one black leather bench, spotlights on the paintings. Evening, only the spotlights on the paintings are on. Screen-left: Vy. Screen-right: Huy.
+IN FRAME: Vy (VY3: blush-pink blazer, white trousers, hair loose); Huy (HU2: black shirt with open collar, black trousers). References: Vy-VY3, Huy-HU2, LOC-3.
+CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER HUY: Vietnamese man, 36, medium height, wavy black hair to the ears, light stubble, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 50 mm two-shot, static.
+ACTION: Vy looks at her nails as she speaks. Huy answers from the bench with a grin.
+PROPS: 1 WATCH on Huy's left wrist. WATCH = men's dress watch, steel case, plain navy-blue dial with no text, brown leather strap.
+DIALOGUE: Vy: "Anh ta ký séc không hỏi một câu." / Huy: "Một người chồng lý tưởng."
+EMOTION: Mocking together.
+END: They smile at each other.

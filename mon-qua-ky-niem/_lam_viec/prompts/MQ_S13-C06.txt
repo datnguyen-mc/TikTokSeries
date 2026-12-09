@@ -1,0 +1,13 @@
+MQ S13-C06 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4A: ballroom of a five-star hotel in Saigon. High ceiling, 3 crystal chandeliers, round tables with white cloths, white orchids, a low stage with one lectern, plain navy velvet backdrop with no text. Night, warm chandelier light. Screen-left: Minh. Centre: Lan. Screen-right: Ly.
+IN FRAME: Minh (MI4: black tuxedo, black bow tie); Lan (LA3: silver-grey velvet ao dai with white silk trousers); Ly (LY2: white dress with a bow at the waist). References: Minh-MI4, Lan-LA3, Ly-LY2, LOC-4A.
+CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
+CHARACTER LAN: Vietnamese woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+CHARACTER LY: Vietnamese girl, 8, black hair in one long braid. VOICE: soft, clear child's voice.
+SHOT: 50 mm three-shot, static.
+ACTION: Lan reaches Minh and takes his arm. Ly takes his other hand.
+PROPS: none.
+DIALOGUE: Lan: "Tối nay mẹ ngồi với con." / Minh: "Dạ, mẹ."
+EMOTION: Lan protective. Minh grateful.
+END: The three stand together.

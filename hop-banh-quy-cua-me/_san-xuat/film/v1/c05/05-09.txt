@@ -1,0 +1,21 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+
+[PLACE] The red-brick courtyard of an old three-bay tile-roofed village house in the Red River Delta, ochre-washed walls, a red-brick courtyard, a tall pomelo tree, a vegetable garden behind: a clothesline, a hand-pump well, potted plants, the pomelo tree at the corner, the iron gate open to the lane; flat mid-morning light. Match the attached location image (Bối cảnh · Sân gạch nhà bà Hậu): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BaXoan = Bà Xoan, the neighbour who runs the tea stall at the lane mouth (a lively 60-year-old Vietnamese tea-stall woman); wears a faded floral cotton blouse in the bà ba style, black trousers, a bamboo hand fan tucked in her waistband. Attached character: Bà Xoan · Áo bà ba hoa.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 65mm close-up, she looks out toward the empty lane, locked off.
+
+[ACTION] BaXoan fans herself and clicks her tongue.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–3.3s, @BaXoan (woman of 60, raspy loud folksy voice, quick and teasing): Bà ấy đẻ được Tài, được Lộc, được cả Kim.
+After the last word nobody speaks until 6.0s. Never read these directions aloud.
+
+[SOUND] hens clucking, a neighbour's radio far off. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

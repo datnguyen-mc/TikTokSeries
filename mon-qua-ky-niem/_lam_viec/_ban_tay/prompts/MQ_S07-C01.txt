@@ -1,0 +1,12 @@
+MQ S07-C01 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-6: rooftop cafe. Rattan chairs, round stone table, large potted plants, white fabric parasol, soft-focus city behind. Midday, bright soft daylight under the parasol. Screen-left: Daniel. Screen-right: Marcus.
+IN FRAME: Daniel (DA2: white shirt with rolled sleeves, grey trousers); Marcus (MR1: light-grey suit, white shirt, no tie). References: Daniel-DA2, Marcus-MR1, LOC-6.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER MARCUS: African American man, 40, shaved head, short neat beard, thin metal-frame glasses. VOICE: low, calm, measured.
+SHOT: 28 mm wide shot of the table under the parasol, static.
+ACTION: Daniel is seated at the round stone table. Marcus arrives with a FOLDER under his arm and sits down opposite him.
+PROPS: 1 FOLDER, 2 coffee cups. FOLDER = black leather document folder.
+DIALOGUE: none
+EMOTION: Serious on both sides.
+END: Both men are seated facing each other.

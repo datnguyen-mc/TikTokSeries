@@ -1,0 +1,11 @@
+MQ S10-C05 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-3: art gallery after closing. White walls, exactly 4 large abstract lacquer paintings, polished concrete floor, one black leather bench, spotlights on the paintings. Evening, only the spotlights on the paintings are on.
+IN FRAME: Huy (HU2: black shirt with open collar, black trousers). References: Huy-HU2, LOC-3.
+CHARACTER HUY: Vietnamese man, 36, medium height, wavy black hair to the ears, light stubble, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 85 mm close-up of Huy, static.
+ACTION: Huy asks casually.
+PROPS: none.
+DIALOGUE: Huy: "Còn con bé?"
+EMOTION: Testing her.
+END: He watches her face off-screen.

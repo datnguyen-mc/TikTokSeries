@@ -1,0 +1,11 @@
+MQ S10-C11 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-3: art gallery after closing. White walls, exactly 4 large abstract lacquer paintings, polished concrete floor, one black leather bench, spotlights on the paintings. Evening, only the spotlights on the paintings are on.
+IN FRAME: Huy (HU2: black shirt with open collar, black trousers). References: Huy-HU2, LOC-3.
+CHARACTER HUY: Vietnamese man, 36, medium height, wavy black hair to the ears, light stubble, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 50 mm medium shot of Huy alone, static.
+ACTION: Huy lifts a PHONE to his ear and speaks in a low voice. The screen faces away from the camera.
+PROPS: 1 PHONE, 1 WATCH on Huy's left wrist. WATCH = men's dress watch, steel case, plain navy-blue dial with no text, brown leather strap. PHONE = black smartphone, screen never readable.
+DIALOGUE: Huy: "Thứ Hai là xong. Đặt vé đi."
+EMOTION: Businesslike, pitiless.
+END: He lowers the phone.

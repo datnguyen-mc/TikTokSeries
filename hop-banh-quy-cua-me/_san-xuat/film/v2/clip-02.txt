@@ -1,0 +1,59 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 8s, 12s; one place and one moment inside the district hospital ward, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta district hospital today; ARRI Alexa 35 look, unpolished lived-in clinical realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cold flat white overhead fluorescent tube lighting inside a modest rural Vietnamese district hospital ward, mixed with soft grey daylight through a barred window on the back wall.
+
+[LOCATION]
+A lived-in Vietnamese district hospital ward: pale peeling green walls, three worn metal hospital beds with slightly creased white cotton sheets and white pillows, a steel IV stand with clear dripping fluid beside the LEFT bed, a worn wooden bedside cabinet clearly visible right beside the head of the left bed holding a red-cased thermos and ceramic mug, plastic sandals neatly tucked under the bed, a barred window on the back wall; the ward's wooden corridor doorway is OFF-SCREEN TO THE RIGHT FOREGROUND. Match the attached location image (Bối cảnh · Phòng bệnh viện huyện).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @BaHau = Bà Hậu, 72, small dignified Vietnamese grandmother lying propped naturally on a slightly creased white hospital pillow in the LEFT metal bed; soft deeply wrinkled face, silver-white hair wrapped in a slightly loosened black velvet headband (khăn vấn), small gold stud earrings in both ears; loose pale-blue-and-white striped hospital gown with no logo, white cotton blanket up to her chest; clear IV cannula and tubing taped neatly to her limp, motionless RIGHT forearm resting flat and heavy along her right side, while her functional LEFT arm rests naturally relaxed with softly curved fingers tucked lightly under the edge of the cotton blanket.
+- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic standing beside the foot/right rail of his mother's bed; thin, dark tanned skin, short untidy black hair, shy honest worried face, all ten fingertips visibly stained black with engine grease; faded blue denim work jacket with a small mended patch on the left shoulder over a grey T-shirt, dark grease-stained work trousers.
+- Extra: a calm 48-year-old Vietnamese female nurse in a plain white short-sleeved medical coat with hair tied neatly in a low bun, holding a wooden clipboard with unreadable notes, standing between the wooden bedside cabinet and @Nghia.
+No other people appear in focus; distant beds remain softly blurred.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 45mm medium group shot beside the hospital bed — @BaHau lies relaxed on the left white pillow (IV taped on right arm), wooden bedside cabinet visible beside her bed, the 48yo female nurse stands center holding her clipboard speaking calmly to @Nghia gripping the metal bed rail on the right; locked off.
+- Shot 2, 5–8s: 85mm close-up of @BaHau lying on the white hospital pillow, IV tubing visible on her right side; slow subtle push-in, 100% SILENT shot.
+- Shot 3, 8–12s: 65mm medium close-up of @Nghia gripping the metal bed rail with his grease-blackened fingers, looking from his mother to the nurse; locked off.
+- Shot 4, 12–15s: 45mm medium shot returning to the exact bedside composition of Shot 1 — the nurse speaks briefly then turns and exits OFF-SCREEN RIGHT toward the corridor doorway while @Nghia looks quietly down at @BaHau; locked off.
+- Continuity: new camera setup locking exact ward layout (left bed, IV stand left, wooden bedside cabinet beside bed, barred window back wall, corridor doorway off-screen right); all characters are already in place in frame 1 and the nurse starts speaking at 0.4s.
+- Every cut keeps exact lighting, pale green walls, white pillow, black velvet headband, gold earrings, IV on right arm and screen direction; every spoken line finishes completely at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+- Eyelines: strict 180-degree rule — @BaHau on left bed, nurse center facing right, @Nghia on right facing left.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): Beside the left hospital bed where @BaHau lies still with her arms resting naturally on the blanket and IV taped to her weak right arm, the 48yo nurse looks up from her clipboard at @Nghia and starts speaking in a calm everyday clinical voice.
+- 1–2s (Shot 1): The nurse continues calmly while @Nghia's grease-stained fingers tighten quietly around the metal rail, his face still and mouth closed.
+- 2–3s (Shot 1): The nurse lowers her clipboard slightly as she advises @Nghia to complete the admission paperwork.
+- 3–4s (Shot 1): The nurse finishes her last word cleanly by 4.0s and closes her mouth completely, nodding gently.
+- 4–5s (Shot 1): A quiet silent beat beside the bed; the nurse holds her clipboard still while @Nghia looks silently toward his mother before the cut.
+- 5–6s (CUT to Shot 2): Total silence — close-up on @BaHau on the white pillow, black velvet headband neat, gold stud earrings visible; her dark eyes shift quietly toward @Nghia off-right, mouth closed.
+- 6–7s (Shot 2): Still in total silence, @BaHau's dry lips part slightly by a few millimetres and tremble faintly trying to speak, producing ZERO sound.
+- 7–8s (Shot 2): @BaHau blinks slowly in quiet helplessness and lets her lips close gently again, completely silent.
+- 8–9s (CUT to Shot 3): @Nghia looks down at his mother for a fraction of a second, swallows quietly, then looks at the nurse and begins speaking in a quiet humble 34-year-old baritone.
+- 9–10s (Shot 3): @Nghia keeps speaking softly and steadily, grease-stained knuckles gripping the metal rail.
+- 10–11s (Shot 3): @Nghia finishes saying he will call his older brother and sisters, closing his mouth cleanly by 11.1s.
+- 11–12s (Shot 3): @Nghia gives one small restrained nod in silence, eyes tired and earnest.
+- 12–13s (CUT to Shot 4): Returning to the bedside medium shot, the nurse nods gently and offers one brief closing reminder while @BaHau rests quietly on the left bed.
+- 13–14s (Shot 4): The nurse finishes speaking cleanly by 13.7s, closes her mouth, and turns to step OFF-SCREEN RIGHT toward the wooden corridor doorway.
+- 14–15s (Shot 4): The nurse has exited off-screen right; @Nghia stands quietly by the rail reaching into his denim jacket pocket for his cheap phone while @BaHau watches from the white pillow. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by the 48-year-old female nurse (middle-aged Vietnamese woman of 48, calm clear steady clinical alto, matter-of-fact yet gentle, speaking at a natural, even conversational pace, calm and sympathetic): "Bà tai biến nhẹ, chưa nói được. Nhà mình làm thủ tục nhé."
+- Turn 2, 8.3–11.1s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, speaking slowly and softly, unhurried, with a short natural pause between phrases, worried and earnest): "Vâng, em cảm ơn. Để em gọi anh chị."
+- Turn 3, 12.2–13.7s, spoken on camera by the 48-year-old female nurse (middle-aged Vietnamese woman of 48, calm clear steady clinical alto, speaking at a natural, even conversational pace, gentle): "Ừ, gọi về sớm nhé."
+- Pacing: Turn 1 finishes cleanly by 4.1s (leaving 4.1–8.3s — including ALL of Shot 2 on @BaHau's close-up — 100% SILENT with ZERO voices!), then @Nghia replies quietly (8.3–11.1s, silent 11.1–12.2s), then the nurse closes briefly (12.2–13.7s).
+- Throughout, only the active speaker moves the lips while others keep mouths closed; in Shot 2 (5–8s) there is ZERO speech so @BaHau's silent trembling lips never overlap anyone's voice. No narrator and no other voices.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), speaks each word once clearly, with clear age and gender distinction (48yo female nurse vs 34yo male @Nghia).
+- All speech is over by 13.7s. From 13.7s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: quiet district hospital ward room tone, faint fluorescent tube hum, distant muffled corridor footsteps, soft paper rustle on clipboard. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable writing on clipboard or walls, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, stiff upturned palm-up hand pose, nurse walking toward the back window, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face, headband or costume changes, IV on the left arm, @BaHau speaking aloud, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

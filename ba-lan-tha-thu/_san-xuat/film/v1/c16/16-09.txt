@@ -6,14 +6,20 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [CHARACTERS] No named characters; any people in frame are distant, blurred, seen only from behind or below the waist.
 
-[PROPS] Use the attached object image exactly, same shape and colour: a plain clear straight-sided drinking glass three-quarters full of warm water with a faint wisp of steam, standing on a small plain white saucer (attached image: Đạo cụ · Cốc nước ấm).
+[PROPS] Use the attached object image exactly, same shape and colour: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (attached image: Đạo cụ · Cốc nước ấm).
 
 [CAMERA] 65mm close-up on the bedside table, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (16-08, adjacent space/beat): the husband off camera lies with his back to the bedside table, wide awake, staring at his dark phone on the pillow. This shot picks up the narrative beat immediately in the new location with matching emotional momentum from 0.0s.
+
 [ACTION] Grey dawn: the glass stands exactly where she left it, full to the same line, the water cold and still; behind it the bed is empty.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–5.0s: core silent action at feature-film pace | 5.0s–6.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via 0.40s dissolve to the next 5s (16-10: the husband off camera stands by the half-raised shutter at dawn, speaking low into his phone and rubbing his forehead).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] sparrows outside, a broom sweeping the street below. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

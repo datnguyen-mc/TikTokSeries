@@ -1,0 +1,23 @@
+A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese urban family comedy-drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Grounded, truthful acting with precise comic timing and micro-expressions; never CGI, never a sitcom set, never an advertisement. Grade: warm, sunny, lively comedy tones.
+
+[PLACE] The rooftop terrace headquarters of the Sisters' Club on top of a narrow city house: potted bougainvillea and chilli plants, a clothesline, a folding table with plastic stools, a thermos and tea glasses, a tin-roofed corner, other rooftops and tangled cables behind; bright daylight. Match the attached location image (Bối cảnh · Sân thượng hội): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @Bo = Bơ, Cô Loan's nephew, the only young man in the club (a lanky 21-year-old Vietnamese young man in a bucket hat); wears an olive bucket hat, an oversized pale-orange T-shirt, baggy cargo trousers, sneakers, black headphones around his neck. Attached character: Bơ · Mũ tai bèo.
+- @Anh = Ánh, the leader of the 'Sisters' Club', a hired jealousy-confrontation service (a petite 36-year-old Vietnamese woman with a chin-length bob); wears a faded blue denim jacket over a plain white T-shirt, black straight trousers, white sneakers, a small red plastic whistle on a red cord around her neck, a plain gold wedding band on her left ring finger. Attached character: Ánh · Áo khoác bò.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot, locked off.
+
+[ACTION] Later, Han gone; Bo whispers; Anh stares at the stairs.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.4s, @Bo (young man of 21, light quick voice, excitable): Đơn này mình xử ai hả chị?
+- 2.9s–3.7s, @Anh (woman of 36, firm clear alto, quick and dry, a little humour under it): Xử tao.
+After the last word nobody speaks until 8.0s. Never read these directions aloud.
+
+[SOUND] pigeons, city hum, wind. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, phones or megaphones, readable writing on paper, folders, envelopes, phone screens, number plates or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; any slapping, pushing, grabbing, hair-pulling or physical contact in a confrontation; bodies merging; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

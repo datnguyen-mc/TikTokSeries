@@ -19,4 +19,4 @@
 | 09-04 | Ký | 4s | 4s | Macro insert on the paper, shallow focus | Chị Huệ · Áo dạ đỏ đi chơi, Bối cảnh · Tiệm cầm đồ |  |
 | 09-05 | Trăm hai mươi triệu | 6s | 3.3s | 65mm medium close-up, locked off | Long · Sơ mi hoa, Bối cảnh · Tiệm cầm đồ | Long: Đủ cả đây. Chị đếm lại đi. |
 | 09-06 | Ôm tiền đi | 4s | 4s | 35mm wide, locked off | Chị Huệ · Áo dạ đỏ đi chơi, Bối cảnh · Tiệm cầm đồ |  |
-| 09-07 | Đất mặt đê | 6s | 3.9s | 50mm medium shot, slow push-in | Long · Sơ mi hoa, Đạo cụ · Sổ đỏ, Bối cảnh · Tiệm cầm đồ | Long: Xong rồi. Đất mặt đê, sang năm làm đường. |
+| 09-07 | Đất mặt đê | 5s | 3.9s | 50mm medium shot, slow push-in | Long · Sơ mi hoa, Đạo cụ · Sổ đỏ, Bối cảnh · Tiệm cầm đồ | Long: Xong rồi. Đất mặt đê, sang năm làm đường. |

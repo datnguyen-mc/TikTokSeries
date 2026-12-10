@@ -1,0 +1,31 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Phòng khách', NEVER its daytime brightness.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] Single unbroken 10-second continuous shot (50mm two-shot, Phong on the left, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] 5 seconds earlier (25-S02, same space & light): She wiggles the girl doll as it speaks, copying her mother's tired voice exactly; then Thao, ladling soup at the low table, goes completely still. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Phong comes up the stairs late, in the navy blazer again, loosening his collar and avoiding the table; then Phong waves the dinner away; Thao, close enough to catch the scent on him, says it without anger; then He goes past her toward the bedroom without stopping.
+
+[TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–8.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.2s–10.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 25-S04 (the child off camera looks up from the dolls in her lap, simply wanting to know; then A soup ladle slips from Thao's finge...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 1.6s–2.5s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Anh ăn rồi.
+- 2.9s–4.0s, @Phong (same Hanoi voice): Anh đi bàn việc.
+- 4.5s–6.3s, @Thao (Hanoi accent; woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Áo anh thơm mùi trà nhài.
+- 6.8s–8.2s, @Phong (same Hanoi voice): Em lại nghĩ nhiều rồi.
+Silent (lips closed) before 1.6s and after 8.2s until 10.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] a wall clock ticking, a television murmuring next door; slow footsteps on the stairs. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.

@@ -8,12 +8,12 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 - @BaThu = Bà Thu, Minh's widowed mother, the owner of the house (a thin 58-year-old Vietnamese woman with greying hair in a tight low bun); wears a soft lilac short-sleeved blouse with a faint white pattern, loose black trousers, flat brown sandals. Attached character: Bà Thu · Áo tím nhạt đi chợ.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 85mm close-up, locked off.
+[CAMERA] 85mm close-up, locked off. Eyeline: BaThu looks toward screen-left, at the person just off camera, never into the lens.
 
 [ACTION] BaThu looks up, careful not to sound as if she is asking.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.9s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Bữa nay có dư hả?
+- 1.0s–2.4s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Bữa nay có dư hả?
 After the last word nobody speaks until 5.0s. Never read these directions aloud.
 
 [SOUND] a ceiling fan, an oven fan humming softly, sparrows, late-afternoon alley sounds. No music.

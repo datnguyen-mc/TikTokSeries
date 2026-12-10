@@ -8,10 +8,16 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [CAMERA] Wide 28mm, slow pull-back.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (30-16, same location & lighting): She wraps both hands around the glass, lifts it and drinks it herself, slowly, eyes closed; when she opens them she is looking at the morning, and.... This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
+
 [ACTION] The little stall in the mist: steam rising, the line of customers, an old woman ladling, a child at a table, a woman holding a glass in both hands; across the street the shutter is closed and the pavement in front of it is empty.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–5.0s: core silent action at feature-film pace | 5.0s–6.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold the final pose, eyeline and prop placement completely steady for the final 1.0s (mouth closed, zero stray movement) to hand off cleanly into a 0.60s dip-to-black closing Scene 30.
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] broth simmering, spoons on bowls, soft morning traffic. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

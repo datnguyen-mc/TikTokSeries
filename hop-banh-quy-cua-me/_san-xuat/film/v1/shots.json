@@ -186,7 +186,7 @@
   "scene": "01",
   "name": "Con bận lắm",
   "duration_s": 6,
-  "cut_s": 4.2,
+  "cut_s": 4.5,
   "place": "OTO",
   "refs": [
    "Tài · Vest xám"
@@ -194,9 +194,9 @@
   "lines": [
    {
     "speaker": "Tài",
-    "text": "Con bận lắm. Mẹ cứ làm cơm, con gửi tiền.",
+    "text": "Con bận lắm. Mẹ cứ làm cơm, con gửi về sau.",
     "start": 0.5,
-    "end": 3.3
+    "end": 3.6
    }
   ],
   "prompt_file": "film/v1/c01/01-10.txt",
@@ -269,6 +269,48 @@
   "resolution": "720p"
  },
  {
+  "shot": "01-14",
+  "scene": "01",
+  "name": "Dưới gốc bưởi",
+  "duration_s": 6,
+  "cut_s": 3.1,
+  "place": "SAN",
+  "refs": [
+   "Nết · Sơ mi hoa nhí",
+   "Bà Hậu · Áo cánh nâu, có khuyên",
+   "Bối cảnh · Sân gạch nhà bà Hậu"
+  ],
+  "lines": [
+   {
+    "speaker": "Nết",
+    "text": "Anh Nghĩa ơi! Mẹ ngã rồi!",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-14.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-15",
+  "scene": "01",
+  "name": "Nghĩa chạy về",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG",
+  "refs": [
+   "Nghĩa · Áo bảo hộ xanh",
+   "Bối cảnh · Cổng và ngõ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c01/01-15.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
   "shot": "02-01",
   "scene": "02",
   "name": "Hành lang viện",
@@ -306,7 +348,7 @@
   "scene": "02",
   "name": "Bà chưa nói được",
   "duration_s": 8,
-  "cut_s": 5.8,
+  "cut_s": 6.1,
   "place": "BV_PHONG",
   "refs": [
    "Nghĩa · Áo bảo hộ xanh",
@@ -321,9 +363,9 @@
    },
    {
     "speaker": "middle-aged female nurse in a white coat",
-    "text": "Nhà mình đóng viện phí trước nhé.",
+    "text": "Nhà mình làm thủ tục cho bà nhé.",
     "start": 2.9,
-    "end": 4.9
+    "end": 5.2
    }
   ],
   "prompt_file": "film/v1/c02/02-03.txt",
@@ -336,7 +378,7 @@
   "scene": "02",
   "name": "Gọi chị cả",
   "duration_s": 4,
-  "cut_s": 3.3,
+  "cut_s": 3.6,
   "place": "BV_HANHLANG",
   "refs": [
    "Nghĩa · Áo bảo hộ xanh",
@@ -345,9 +387,9 @@
   "lines": [
    {
     "speaker": "Nghĩa",
-    "text": "Chị ơi, mẹ ngã, đang nằm viện.",
+    "text": "Chị ơi, chị về với mẹ được không?",
     "start": 0.5,
-    "end": 2.4
+    "end": 2.7
    }
   ],
   "prompt_file": "film/v1/c02/02-04.txt",
@@ -389,7 +431,7 @@
   "scene": "02",
   "name": "Gọi anh cả",
   "duration_s": 4,
-  "cut_s": 3.3,
+  "cut_s": 3.6,
   "place": "BV_HANHLANG",
   "refs": [
    "Nghĩa · Áo bảo hộ xanh",
@@ -398,9 +440,9 @@
   "lines": [
    {
     "speaker": "Nghĩa",
-    "text": "Anh ơi, mẹ cần đóng viện phí.",
+    "text": "Anh ơi, anh về thăm mẹ được không?",
     "start": 0.5,
-    "end": 2.4
+    "end": 2.7
    }
   ],
   "prompt_file": "film/v1/c02/02-06.txt",
@@ -412,8 +454,8 @@
   "shot": "02-07",
   "scene": "02",
   "name": "Kẹt vốn",
-  "duration_s": 6,
-  "cut_s": 4.2,
+  "duration_s": 4,
+  "cut_s": 3.9,
   "place": "OTO",
   "refs": [
    "Tài · Vest xám"
@@ -421,9 +463,9 @@
   "lines": [
    {
     "speaker": "Tài",
-    "text": "Anh đang kẹt vốn. Chú cứ ứng, anh tính sau.",
+    "text": "Anh đang bận việc. Chú cứ lo trước đi.",
     "start": 0.5,
-    "end": 3.3
+    "end": 3.0
    }
   ],
   "prompt_file": "film/v1/c02/02-07.txt",
@@ -576,7 +618,7 @@
  {
   "shot": "03-01",
   "scene": "03",
-  "name": "Ba đôi giày",
+  "name": "Năm đôi giày",
   "duration_s": 4,
   "cut_s": 4,
   "place": "BV_HANHLANG",
@@ -646,7 +688,7 @@
   "lines": [
    {
     "speaker": "Kim",
-    "text": "Con biếu mẹ hai triệu.",
+    "text": "Con biếu mẹ ít quà.",
     "start": 0.5,
     "end": 1.9
    }
@@ -704,7 +746,7 @@
   "scene": "03",
   "name": "Chìa tay",
   "duration_s": 4,
-  "cut_s": 2.5,
+  "cut_s": 2.2,
   "place": "BV_PHONG",
   "refs": [
    "Nghĩa · Áo bảo hộ xanh",
@@ -714,9 +756,9 @@
   "lines": [
    {
     "speaker": "Nghĩa",
-    "text": "Anh Tài về ạ.",
+    "text": "Anh về ạ.",
     "start": 0.5,
-    "end": 1.6
+    "end": 1.3
    }
   ],
   "prompt_file": "film/v1/c03/03-07.txt",
@@ -836,6 +878,31 @@
   ],
   "lines": [],
   "prompt_file": "film/v1/c03/03-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-14",
+  "scene": "03",
+  "name": "Mẹ đừng khóc",
+  "duration_s": 6,
+  "cut_s": 3.9,
+  "place": "BV_PHONG",
+  "refs": [
+   "Nết · Sơ mi hoa nhí",
+   "Bà Hậu · Áo bệnh nhân",
+   "Bối cảnh · Phòng bệnh viện huyện"
+  ],
+  "lines": [
+   {
+    "speaker": "Nết",
+    "text": "Mẹ đừng khóc. Các anh chị bận thôi mẹ.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-14.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -971,9 +1038,9 @@
  {
   "shot": "04-06",
   "scene": "04",
-  "name": "Mỗi nhà một triệu",
-  "duration_s": 6,
-  "cut_s": 4.2,
+  "name": "Mỗi nhà góp một phần",
+  "duration_s": 4,
+  "cut_s": 3.9,
   "place": "BV_HANHLANG",
   "refs": [
    "Kim · Bộ lụa tím",
@@ -983,9 +1050,9 @@
   "lines": [
    {
     "speaker": "Kim",
-    "text": "Mỗi nhà góp một triệu một tháng. Chị ghi sổ.",
+    "text": "Mỗi nhà góp một phần. Chị ghi vào sổ.",
     "start": 0.5,
-    "end": 3.3
+    "end": 3.0
    }
   ],
   "prompt_file": "film/v1/c04/04-06.txt",
@@ -1046,13 +1113,61 @@
   "place": "BV_HANHLANG",
   "refs": [
    "Nghĩa · Áo bảo hộ xanh",
-   "Nết · Sơ mi hoa nhí",
    "Bà Hậu · Áo cánh nâu, có khuyên",
    "Đạo cụ · Xe lăn",
    "Bối cảnh · Hành lang bệnh viện huyện"
   ],
   "lines": [],
   "prompt_file": "film/v1/c04/04-09.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-10",
+  "scene": "04",
+  "name": "Xong việc",
+  "duration_s": 6,
+  "cut_s": 5.0,
+  "place": "BV_HANHLANG",
+  "refs": [
+   "Kim · Bộ lụa tím",
+   "Tài · Vest xám",
+   "Bối cảnh · Hành lang bệnh viện huyện"
+  ],
+  "lines": [
+   {
+    "speaker": "Kim",
+    "text": "Thế là xong việc nhé.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Tài",
+    "text": "Ừ. Chú út lo là chuẩn.",
+    "start": 2.4,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-10.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-11",
+  "scene": "04",
+  "name": "Đỡ mẹ lên xe",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BV_SAN",
+  "refs": [
+   "Nghĩa · Áo bảo hộ xanh",
+   "Bà Hậu · Áo cánh nâu, có khuyên",
+   "Đạo cụ · Xe lăn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c04/04-11.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1180,7 +1295,7 @@
  {
   "shot": "05-07",
   "scene": "05",
-  "name": "Góp được đồng nào chưa",
+  "name": "Đã ai về thăm chưa",
   "duration_s": 6,
   "cut_s": 3.6,
   "place": "SAN",
@@ -1192,7 +1307,7 @@
   "lines": [
    {
     "speaker": "Bà Xoan",
-    "text": "Ba nhà kia góp được đồng nào chưa?",
+    "text": "Ba nhà kia đã ai về thăm chưa?",
     "start": 0.5,
     "end": 2.7
    }
@@ -1287,6 +1402,40 @@
   ],
   "lines": [],
   "prompt_file": "film/v1/c05/05-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-12",
+  "scene": "05",
+  "name": "Chợ sớm",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CHO",
+  "refs": [
+   "Nết · Sơ mi hoa nhí"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c05/05-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-13",
+  "scene": "05",
+  "name": "Vuốt tóc con dâu",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BUONG_DEM",
+  "refs": [
+   "Nết · Sơ mi hoa nhí",
+   "Bà Hậu · Áo cánh nâu, có khuyên",
+   "Bối cảnh · Giường bà Hậu"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c05/05-13.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1394,6 +1543,23 @@
  {
   "shot": "06-06",
   "scene": "06",
+  "name": "Đo đất bằng bước chân",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "VUON",
+  "refs": [
+   "Hưng · Sơ mi hoa",
+   "Bối cảnh · Vườn sau và cây bưởi"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c06/06-06.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-07",
+  "scene": "06",
   "name": "Chục tỷ",
   "duration_s": 4,
   "cut_s": 2.8,
@@ -1410,13 +1576,13 @@
     "end": 1.9
    }
   ],
-  "prompt_file": "film/v1/c06/06-06.txt",
+  "prompt_file": "film/v1/c06/06-07.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
  },
  {
-  "shot": "06-07",
+  "shot": "06-08",
   "scene": "06",
   "name": "Bà cụ đang ốm",
   "duration_s": 4,
@@ -1434,17 +1600,17 @@
     "end": 2.4
    }
   ],
-  "prompt_file": "film/v1/c06/06-07.txt",
+  "prompt_file": "film/v1/c06/06-08.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
  },
  {
-  "shot": "06-08",
+  "shot": "06-09",
   "scene": "06",
   "name": "Gọi chị Diễm",
   "duration_s": 4,
-  "cut_s": 3.3,
+  "cut_s": 3.9,
   "place": "QUAN",
   "refs": [
    "Hưng · Sơ mi hoa",
@@ -1453,18 +1619,18 @@
   "lines": [
    {
     "speaker": "Hưng",
-    "text": "Chị Diễm ạ? Em có tin này.",
+    "text": "Chị Diễm ạ? Em Hưng đây. Có tin này.",
     "start": 0.5,
-    "end": 2.4
+    "end": 3.0
    }
   ],
-  "prompt_file": "film/v1/c06/06-08.txt",
+  "prompt_file": "film/v1/c06/06-09.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
  },
  {
-  "shot": "06-09",
+  "shot": "06-10",
   "scene": "06",
   "name": "Tin gì",
   "duration_s": 4,
@@ -1481,13 +1647,13 @@
     "end": 1.3
    }
   ],
-  "prompt_file": "film/v1/c06/06-09.txt",
+  "prompt_file": "film/v1/c06/06-10.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
  },
  {
-  "shot": "06-10",
+  "shot": "06-11",
   "scene": "06",
   "name": "Đứng bật dậy",
   "duration_s": 4,
@@ -1497,7 +1663,76 @@
    "Diễm · Váy đỏ đô"
   ],
   "lines": [],
-  "prompt_file": "film/v1/c06/06-10.txt",
+  "prompt_file": "film/v1/c06/06-11.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-12",
+  "scene": "06",
+  "name": "Về thăm mẹ",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "SPA",
+  "refs": [
+   "Diễm · Váy đỏ đô"
+  ],
+  "lines": [
+   {
+    "speaker": "Diễm",
+    "text": "Anh ơi, cuối tuần mình về thăm mẹ.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-12.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-13",
+  "scene": "06",
+  "name": "Tự nhiên lại về",
+  "duration_s": 4,
+  "cut_s": 2.5,
+  "place": "OTO",
+  "refs": [
+   "Tài · Vest xám"
+  ],
+  "lines": [
+   {
+    "speaker": "Tài",
+    "text": "Tự nhiên lại về?",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-13.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-14",
+  "scene": "06",
+  "name": "Kẻo mất phần",
+  "duration_s": 4,
+  "cut_s": 2.8,
+  "place": "SPA",
+  "refs": [
+   "Diễm · Váy đỏ đô"
+  ],
+  "lines": [
+   {
+    "speaker": "Diễm",
+    "text": "Về sớm kẻo mất phần.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-14.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"

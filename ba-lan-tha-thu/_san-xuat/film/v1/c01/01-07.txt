@@ -4,20 +4,26 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway. Match the attached location image (Bối cảnh · Quán phở): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a white cotton shirt with the sleeves rolled to the elbows, charcoal trousers, brown leather shoes, a steel-bracelet wristwatch on his left wrist. Attached character: Phong · Sơ mi trắng.
 - Also in frame: an unnamed young female customer in a pale office blouse sitting at a table with a bowl of phở, her face clearly visible. Not one of the attached people.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 50mm two-shot at a table, the seated customer on the left, Phong standing on the right, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (01-06): Phong charmed an older regular customer at the left-side cashier counter during the 7:00 AM rush. Moments later in the same sunlit dining room, Phong stands on the right leaning casually on a wooden table where a young female customer sits on the left over her steaming bowl of phở.
+
 [ACTION] A young customer looks up from her bowl, beaming; Phong leans one hand on her table with an easy grin and takes the compliment as his own.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.9s, an unnamed person (young female customer in a pale office blouse sitting at a table with a bowl of phở) (woman of 25, cheerful light voice): Phở anh nấu ngon thế!
-- 2.4s–3.8s, @Phong (man of 38, smooth bright baritone, quick and charming, pleading when cornered): Nghề gia truyền mà em.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–4.2s: core action + Northern Hanoi Vietnamese dialogue on beat | 4.2s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] After Phong beams and finishes 'Nghề gia truyền mà em.', hold his proud easy grin and the happy customer's smile with lips closed for the final 1.2s, handing off via a crisp L-cut (0.35s audio carry) straight behind the kitchen curtain into 01-08.
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–2.2s, an unnamed person (young female customer in a pale office blouse sitting at a table with a bowl of phở) (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 25 from Hanoi, cheerful light voice): Phở anh nấu ngon thế!
+- 2.7s–4.2s, @Phong (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Nghề gia truyền mà em.
+Before 0.8s and after 4.2s until 6.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] chopsticks and spoons on bowls, cheerful chatter, the street waking up outside. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

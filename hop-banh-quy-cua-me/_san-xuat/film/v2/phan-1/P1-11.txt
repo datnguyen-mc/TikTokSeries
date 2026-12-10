@@ -1,0 +1,60 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 8s, 13s; continues immediately inside the exact same Sunday hospital ward as the previous scene, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta district hospital today; ARRI Alexa 35 look, unpolished lived-in clinical realism identical to the attached previous hospital-bed frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cold flat white overhead fluorescent tube lighting identical to the attached previous hospital-bed frame, pale peeling green walls, soft flat Sunday daylight through the barred back window.
+
+[LOCATION]
+The exact same lived-in district hospital ward from the attached previous ward frame: pale peeling green walls, LEFT metal bed with white pillow and IV stand, worn wooden bedside cabinet clearly visible right beside the head of the left bed holding the red-cased thermos and ceramic mug, barred back window, wooden corridor doorway OFF-SCREEN TO THE RIGHT FOREGROUND. Match the attached previous hospital-bed frame identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the hospital bed, white pillow, wooden bedside cabinet, IV stand and pale green walls from the attached previous ward frame.
+- @BaHau = Bà Hậu, 72, lying propped naturally on the exact same white pillow in the LEFT metal bed as in the attached previous frame; silver-white hair in her slightly loosened black velvet headband (khăn vấn), small gold stud earrings, pale-blue striped hospital gown; IV cannula taped neatly to her limp weak RIGHT arm along her right side, her functional LEFT arm resting naturally relaxed with softly curved fingers under the cotton sheet edge; eyes open and silent throughout.
+- @ChiKim = Kim, 48, eldest daughter, goldsmith-shop owner standing right beside the wooden bedside cabinet; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, black leather handbag, holding a plain thin white envelope (Đạo cụ · Phong bì) and her small thick black leatherette notebook with ballpoint pen (Đạo cụ · Sổ bìa đen của Kim).
+- @Ngoan = Ngoan, 38, second sister-in-law; plain makeup-free oval face, black hair in a neat low bun, serene gentle half-smile, brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse and matching trousers, holding a tiny green glass medicated-oil bottle.
+No other people appear in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 45mm medium shot beside the exact same left hospital bed — @BaHau (pale-blue striped hospital gown, black velvet headband, gold stud earrings) lies silently on the left white pillow while @ChiKim (loose purple silk blouse, gold bangles) stands center-right setting a plain thin white envelope flat onto the wooden bedside cabinet top right next to the red thermos and opening her small black notebook; locked off.
+- Shot 2, 5–8s: 85mm tight close-up on @ChiKim (loose purple silk blouse, gold bangles)'s gold-bangled hands making one crisp unreadable pen stroke across a page of her small black leatherette notebook and snapping the cover shut cleanly; locked off, 100% SILENT of speech.
+- Shot 3, 8–13s: 50mm medium shot beside the wooden bedside cabinet — @ChiKim (loose purple silk blouse, gold bangles) has stepped smoothly aside off-right and @Ngoan (plain pale blue-grey blouse, brown wooden bead bracelet) leans politely forward to place a tiny green medicated-oil bottle gently onto the wooden cabinet top right next to the white envelope, speaking very softly with a calm serene half-smile; locked off.
+- Shot 4, 13–15s: 65mm close-up of @BaHau (pale-blue striped hospital gown, black velvet headband, gold stud earrings) lying motionless on the white pillow eyeing the thin white envelope and tiny green oil bottle sitting on the wooden cabinet in complete silence; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached previous hospital-bed frame (same left bed, white pillow, pale green wall, IV stand, wooden bedside cabinet with red thermos); establishes both the thin white envelope and tiny green oil bottle on the wooden cabinet top.
+- Incoming handoff: Continues seamlessly from the cleared bedside space beside the attached left hospital bed and wooden bedside cabinet; Kim enters smoothly from right, then clears right for Ngoan.
+- Outgoing handoff: Settles on @BaHau lying motionless on the white pillow eyeing the flat thin white envelope and tiny green oil bottle now resting side-by-side on the wooden bedside cabinet.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau on left bed watching right; @ChiKim and @Ngoan stand right of the wooden cabinet facing left toward @BaHau.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, crisp businesslike bookkeeping vs smooth soft-spoken hypocrisy; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly from the cleared bedside space beside the left hospital bed, @ChiKim steps smoothly into position from the right, placing the plain thin white envelope squarely flat onto the wooden bedside cabinet top right next to the red thermos and starting to speak clearly in her firm brisk 48-year-old alto.
+- 1–2s (Second 2, Shot 1): @ChiKim speaks loud enough for the room to hear as she opens her small black leatherette notebook with a soft clink of thin gold bangles.
+- 2–3s (Second 3, Shot 1): @ChiKim clicks her ballpoint pen neatly while explaining she writes it down clearly so nobody forgets.
+- 3–4s (Second 4, Shot 1): @ChiKim finishes her final word cleanly by 4.1s and closes her mouth with a brisk satisfied look.
+- 4–5s (Second 5, Shot 1): A quiet silent beat as @BaHau's calm dark eyes watch from the white pillow before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Total silence — tight close-up on @ChiKim's gold-bangled wrists holding the small black leatherette notebook open while her pen draws one neat unreadable line across the page.
+- 6–7s (Second 7, Shot 2): @ChiKim clips the pen smoothly to the spine and snaps the black notebook cover shut with a crisp subtle sound.
+- 7–8s (Second 8, Shot 2): The thin gold bangles clink softly once as @ChiKim lowers the closed notebook and shifts clearly back off-screen right to clear the wooden bedside cabinet before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Stepping smoothly from the right into the cleared space beside the wooden bedside cabinet (holding the red thermos and flat white envelope), @Ngoan wears her serene half-smile, gently sets a tiny green glass medicated-oil bottle right beside the white envelope and begins speaking very softly in her smooth 38-year-old voice.
+- 9–10s (Second 10, Shot 3): @Ngoan clasps her hands gently near her waist showing the brown wooden bead bracelet on her left wrist, speaking slowly and sweetly.
+- 10–11s (Second 11, Shot 3): @Ngoan tells mother smoothly that she has already prayed for her recovery, keeping her voice soft and completely unraised.
+- 11–12s (Second 12, Shot 3): @Ngoan finishes her last word cleanly by 12.0s and closes her mouth while holding her gentle polite half-smile.
+- 12–13s (Second 13, Shot 3): @Ngoan inclines her head softly in silent polite deference before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — close-up on @BaHau lying propped on the white pillow, black velvet headband neat, gold stud earrings visible, her clear dark eyes resting calmly on the thin envelope and tiny oil bottle on the cabinet.
+- 14–15s (Second 15, Shot 4): @BaHau blinks slowly once without a word or expression of complaint. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, speaking at a natural, even conversational pace, brisk and clear): "Con biếu mẹ ít quà. Chị ghi sổ cho rõ, khỏi ai quên."
+- Turn 2, 8.3–12.0s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, speaking slowly and softly, unhurried, with a short natural pause between phrases, smoothly gentle): "Mẹ cố lên nhé. Con cầu an cho mẹ rồi ạ."
+- Pacing: @ChiKim announces briskly (0.4–4.1s), silent notebook-writing insert (4.1–8.3s), @Ngoan murmurs smoothly (8.3–12.0s), then quiet silent gaze from @BaHau (12.0–15.0s).
+- Throughout, only the active speaker moves the lips; @BaHau stays completely silent throughout; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between 48yo brisk alto @ChiKim and 38yo ultra-soft slow @Ngoan.
+- All speech is over by 12.0s. From 12.0s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: thin paper envelope set flat onto wooden cabinet, crisp clink of thin gold bangles, ballpoint pen click and light scratch on paper, soft snap of black notebook closing, tiny glass oil bottle clinking lightly onto wood, faint fluorescent tube hum. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable writing on the notebook or envelope, envelope placed on the bedsheet or on @BaHau, theatrical grimacing, exaggerated expressions, stiff upturned palm-up hand pose, @Ngoan raising her voice, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 8s, 13s, jump cuts, extra people in focus, extra or fused fingers, face, headband or costume changes, pillow changing color from white, IV on the left arm, @BaHau speaking aloud, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

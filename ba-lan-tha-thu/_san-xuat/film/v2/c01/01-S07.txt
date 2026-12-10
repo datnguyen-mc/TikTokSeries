@@ -1,0 +1,32 @@
+A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
+
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway. Match attached 'Bối cảnh · Quán phở' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a slim black phone tripod with a glowing white ring light and a smartphone held in the clamp at its centre, the phone seen from behind or edge-on so its screen is never visible (Đạo cụ · Chân máy đèn tròn).
+
+[PREV CLIP REFERENCE] Use attached final frame from previous clip (REF-01-S06-END) strictly to lock Tra's exact white dress, beauty mark, table position, glowing white ring-light tripod and 7:00 AM shop light. Pick up right after the ring light turned ON — do NOT replay her entrance or setup.
+
+[CAMERA] Single unbroken 8-second shot opening 85mm close-up with the glowing white ring light reflected as two tiny circles in Tra's eyes, then pulling back smoothly into a 50mm medium shot arcing gently left beside the tripod; no cuts. Eyeline: Tra looks directly at her phone clamped in the glowing ring light, speaking to her viewers.
+
+[PREV STEP] 5 seconds earlier (01-S06): Tra placed her slim tripod on the wooden table in the sunlit 7:00 AM phở shop and clicked the ring light ON. This shot picks up immediately on the next breath with the white ring light already glowing onto her face.
+
+[ACTION] Tra tilts her head, presses both palms lightly to her cheeks and greets her phone in a honeyed Northern Hanoi voice; then as the camera pulls back and arcs gently left beside the glowing tripod, she sweeps one graceful hand around the sunlit shop like a charming hostess, eyes sparkling.
+
+[TIMED BEATS] 0.0s–0.8s: silent entry close-up with glowing ring-light catchlights in Tra's eyes (lips closed) | 0.8s–2.0s: honeyed greeting 'Cả nhà ơi…' with palms to cheeks | 2.0s–2.6s: smooth pullback & gentle left arc | 2.6s–6.0s: sweeps hand around the shop delivering 'Hôm nay Trà ghé một quán phở siêu xinh ạ.' in sweet Northern Hanoi Vietnamese | 6.0s–8.0s: holds radiant sparkling smile toward her phone as the arc settles, lips closed.
+
+[NEXT STEP] Hold Tra's sparkling smile toward the glowing tripod steady with lips closed for the final 1.5s, handing off directly via a continuous hard cut across the room to 01-S08 (the shop owner behind the left counter watching her).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.0s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Cả nhà ơi…
+- 2.6s–6.0s, @Tra (same Hanoi voice): Hôm nay Trà ghé một quán phở siêu xinh ạ.
+Silent (lips closed) before 0.8s and after 6.0s until 8.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] chopsticks and spoons on bowls, cheerful chatter, the street waking up outside. No music.
+
+[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

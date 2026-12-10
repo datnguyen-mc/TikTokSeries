@@ -31,7 +31,9 @@ OVERLAY = {'S03-C04': '2 đồng hồ nam – khách hàng: Trần Khánh Vy',
 # clip Flow quên đặt tiêu đề
 ALIAS = {'vy_and_minh_talking': 'S02-C08'}
 # sửa khi dựng: cắt bỏ đoạn đầu (giây) và phóng để bỏ viền đen / khung bo góc
-TRIM_START = {'S03-C03': 3.35}
+TRIM_START = {'S03-C03': 3.35, 'S07-C07': 3.8, 'S15-C07': 2.0}
+TRIM_END = {'S02-C08': 7.7, 'S12-C05': 4.05, 'S12-C08': 8.9, 'S15-C08': 6.5}  # cắt câu lặp / cú cắt / morph cuối clip
+CUSTOM_CROP = {'S09-C04': 'crop=iw*0.80:ih*0.80:0:ih*0.14'}  # cắt mép phải người thừa, giữ Ly + đèn trăng tròn
 BARS = os.path.join(ROOT, 'build', 'qc', 'bars.json')
 ZOOM = {'S11-C04': 1.08}
 try:
@@ -40,8 +42,8 @@ try:
 except FileNotFoundError:
     pass
 DIALOGUE = set()
-# clip bỏ khỏi bản dựng (S17-C04: Vy đứng trong nhà, mâu thuẫn với C05 Minh mở cửa kính)
-SKIP = {'S17-C04'}
+# S17-C04 đã thay bằng bản v4 Vy đứng ngoài cửa kính, không cần bỏ nữa
+SKIP = set()
 
 
 def run(cmd):
@@ -87,9 +89,54 @@ def textfile(work, text):
     return p
 
 
+def has_drawtext():
+    out = subprocess.run(['ffmpeg', '-hide_banner', '-filters'], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True).stdout
+    return ' drawtext ' in out
+
+
+HAS_DRAWTEXT = has_drawtext()
+
+
+def render_overlay_png(work, text, fontsize=34, box_pad=18, bottom_margin=70):
+    from PIL import Image, ImageDraw, ImageFont
+    p = os.path.join(work, 'ov_' + hashlib.md5(f'{text}_{fontsize}'.encode()).hexdigest()[:10] + '.png')
+    if os.path.exists(p):
+        return p
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(im)
+    fnt = ImageFont.truetype(FONT, fontsize)
+    bbox = dr.multiline_textbbox((0, 0), text, font=fnt, align='center')
+    tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
+    x = (W - tw) // 2
+    y = H - th - bottom_margin
+    dr.rectangle([x - box_pad, y - box_pad, x + tw + box_pad, y + th + box_pad], fill=(0, 0, 0, int(255 * 0.55)))
+    dr.multiline_text((x - bbox[0], y - bbox[1]), text, font=fnt, fill=(255, 255, 255, 255), align='center')
+    im.save(p)
+    return p
+
+
+def render_card_png(work, text, size=56):
+    from PIL import Image, ImageDraw, ImageFont
+    p = os.path.join(work, 'cardimg_' + hashlib.md5(f'{text}_{size}'.encode()).hexdigest()[:10] + '.png')
+    if os.path.exists(p):
+        return p
+    im = Image.new('RGB', (W, H), (0, 0, 0))
+    dr = ImageDraw.Draw(im)
+    fnt = ImageFont.truetype(FONT, size)
+    bbox = dr.multiline_textbbox((0, 0), text, font=fnt, spacing=22, align='center')
+    tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
+    x = (W - tw) // 2 - bbox[0]
+    y = (H - th) // 2 - bbox[1]
+    dr.multiline_text((x, y), text, font=fnt, fill=(255, 255, 255), spacing=22, align='center')
+    im.save(p)
+    return p
+
+
 def normalize(src, dst, work, overlay=None, cid=''):
     dur, has_audio = probe(src)
     ss = TRIM_START.get(cid, 0.0)
+    if cid in TRIM_END:
+        dur = min(dur, TRIM_END[cid])
     dur -= ss
     gain, lufs = 0.0, None
     if has_audio:
@@ -102,32 +149,60 @@ def normalize(src, dst, work, overlay=None, cid=''):
             gain = min(12.0, -30 - lufs)
         gain = min(gain, PEAK_CEIL - tp)
     z = ZOOM.get(cid, 1.0)
-    pre = f'crop=iw/{z}:ih/{z}:(iw-iw/{z})/2:(ih-ih/{z})/2,' if z > 1.0 else ''
+    if cid in CUSTOM_CROP:
+        pre = CUSTOM_CROP[cid] + ','
+    elif z > 1.0:
+        pre = f'crop=iw/{z}:ih/{z}:(iw-iw/{z})/2:(ih-ih/{z})/2,'
+    else:
+        pre = ''
     vf = (pre + f'scale={W}:{H}:force_original_aspect_ratio=decrease:flags=lanczos,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,'
           f'fps={FPS},setsar=1')
-    if overlay:
+    use_png_ov = bool(overlay) and not HAS_DRAWTEXT
+    if overlay and HAS_DRAWTEXT:
         tf = textfile(work, overlay)
         vf += (f",drawtext=fontfile={FONT}:textfile={tf}:fontcolor=white:fontsize=34:"
                f"box=1:boxcolor=black@0.55:boxborderw=18:x=(w-text_w)/2:y=h-text_h-70:"
                f"enable='between(t,1.0,{max(2.0, dur - 1.0):.2f})'")
-    cmd = ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y'] + (['-ss', f'{ss:.2f}'] if ss else []) + ['-i', src]
-    if has_audio:
-        af = f'volume={gain:.2f}dB,afade=t=in:d=0.02,afade=t=out:st={max(0, dur - 0.05):.3f}:d=0.05'
-        cmd += ['-vf', vf, '-af', af]
+    cmd = ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y'] + (['-ss', f'{ss:.2f}'] if ss else []) + ['-i', src] + (['-t', f'{dur:.3f}'] if cid in TRIM_END else [])
+    if use_png_ov:
+        ov_png = render_overlay_png(work, overlay)
+        cmd += ['-i', ov_png]
+        fc = f"[0:v]{vf}[base];[base][1:v]overlay=0:0:enable='between(t,1.0,{max(2.0, dur - 1.0):.2f})'[v]"
+        if has_audio:
+            af = f'volume={gain:.2f}dB,afade=t=in:d=0.02,afade=t=out:st={max(0, dur - 0.05):.3f}:d=0.05'
+            cmd += ['-filter_complex', fc, '-map', '[v]', '-map', '0:a:0', '-af', af]
+        else:
+            cmd += ['-f', 'lavfi', '-t', f'{dur:.3f}', '-i', 'anullsrc=r=48000:cl=stereo',
+                    '-filter_complex', fc, '-map', '[v]', '-map', '2:a:0', '-shortest']
     else:
-        cmd += ['-f', 'lavfi', '-t', f'{dur:.3f}', '-i', 'anullsrc=r=48000:cl=stereo', '-vf', vf,
-                '-map', '0:v:0', '-map', '1:a:0', '-shortest']
+        if has_audio:
+            af = f'volume={gain:.2f}dB,afade=t=in:d=0.02,afade=t=out:st={max(0, dur - 0.05):.3f}:d=0.05'
+            cmd += ['-vf', vf, '-af', af]
+        else:
+            cmd += ['-f', 'lavfi', '-t', f'{dur:.3f}', '-i', 'anullsrc=r=48000:cl=stereo', '-vf', vf,
+                    '-map', '0:v:0', '-map', '1:a:0', '-shortest']
     run(cmd + VENC + AENC + [dst])
     return dur, lufs, gain
 
 
 def card(text, dst, work, dur=2.4, size=56):
-    tf = textfile(work, text)
-    vf = (f"drawtext=fontfile={FONT}:textfile={tf}:fontcolor=white:fontsize={size}:line_spacing=22:"
-          f"x=(w-text_w)/2:y=(h-text_h)/2,fade=t=in:d=0.4,fade=t=out:st={dur - 0.4:.2f}:d=0.4")
-    run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i',
-         f'color=black:s={W}x{H}:r={FPS}:d={dur}', '-f', 'lavfi', '-t', str(dur), '-i',
-         'anullsrc=r=48000:cl=stereo', '-vf', vf, '-shortest'] + VENC + AENC + [dst])
+    if os.path.exists(dst) and os.path.getsize(dst) > 1000:
+        d, _ = probe(dst)
+        if abs(d - dur) < 0.2:
+            return dur
+    if HAS_DRAWTEXT:
+        tf = textfile(work, text)
+        vf = (f"drawtext=fontfile={FONT}:textfile={tf}:fontcolor=white:fontsize={size}:line_spacing=22:"
+              f"x=(w-text_w)/2:y=(h-text_h)/2,fade=t=in:d=0.4,fade=t=out:st={dur - 0.4:.2f}:d=0.4")
+        run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i',
+             f'color=black:s={W}x{H}:r={FPS}:d={dur}', '-f', 'lavfi', '-t', str(dur), '-i',
+             'anullsrc=r=48000:cl=stereo', '-vf', vf, '-shortest'] + VENC + AENC + [dst])
+    else:
+        img = render_card_png(work, text, size=size)
+        vf = f"fade=t=in:d=0.4,fade=t=out:st={dur - 0.4:.2f}:d=0.4,fps={FPS},setsar=1"
+        run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-loop', '1', '-t', str(dur), '-i', img,
+             '-f', 'lavfi', '-t', str(dur), '-i', 'anullsrc=r=48000:cl=stereo',
+             '-vf', vf, '-shortest'] + VENC + AENC + [dst])
     return dur
 
 
@@ -172,7 +247,11 @@ def main():
             missing.append(cid); report.append(f'{t:8.1f}s  {cid}  THIẾU'); return
         src = found[cid][0]
         st = os.stat(src)
-        dst = os.path.join(work, f'{cid}_{int(st.st_mtime)}_{st.st_size}_v3.mp4')
+        tag = ''
+        if cid in TRIM_END: tag += f'_e{TRIM_END[cid]}'
+        if cid in TRIM_START and cid not in ('S03-C03', 'S07-C07'): tag += f'_s{TRIM_START[cid]}'
+        if cid in CUSTOM_CROP: tag += '_crop'
+        dst = os.path.join(work, f'{cid}_{int(st.st_mtime)}_{st.st_size}_v3{tag}.mp4')
         meta = dst + '.json'
         if os.path.exists(dst) and os.path.exists(meta):
             dur, lufs, gain = json.load(open(meta))

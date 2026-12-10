@@ -1,22 +1,28 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cooler, cleaner tones with a hard white LED edge.
 
 [PLACE] The same small old kitchen-living room in the alley house late at night: one weak yellow bulb, the altar shelf with its incense bowl and no portrait in shadow, the wooden door to the dark alley. Match the attached location image (Bối cảnh · Nhà bà Lành): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a loose cream cotton blouse with three-quarter sleeves, dark-blue trousers, plain flat sandals, the same low bun with the wooden hairpin, no apron. Attached character: Thảo · Đồ ở nhà.
 - @BaLanh = Bà Lành, the wife's mother (a 62-year-old Vietnamese woman with grey hair in a low bun and a jade bangle); wears a dark plum traditional blouse with cloth buttons, loose black trousers, cloth slippers, a thin jade-green bangle on her right wrist. Attached character: Bà Lành · Áo cánh mận.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[CAMERA] 35mm medium shot at floor level, handheld.
+[CAMERA] 35mm medium shot at floor level, BaLanh sinking on the left, Thao catching her from the right, handheld.
+
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (15-04, same location & lighting): BaLanh's hand goes to her chest; the colour leaves her face; she reaches for the door frame and slowly sinks to her knees. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
 [ACTION] Thao drops the bag and catches her mother under the arms before she reaches the floor.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.3s, @Thao (woman of 35, soft warm alto, slow and quiet, never raises her voice): Mẹ! Mẹ ơi!
-After the last word nobody speaks until 4.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–1.7s: core action + Northern Hanoi Vietnamese dialogue on beat | 1.7s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via 0.40s dissolve to the next 5s (15-06: Morning in a hospital room: BaLanh lies propped on pillows in a patient gown, an IV line in her forearm, pale but awake).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–1.7s, @Thao (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Mẹ! Mẹ ơi!
+Before 0.8s and after 1.7s until 5.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] a clock ticking, a dog barking far off; a bag hitting the floor. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

@@ -1,4 +1,4 @@
-A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm but muted autumn tones.
 
@@ -15,9 +15,11 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] AnhThat holds out a small pearl hair clip on his rough palm; ChiHue takes it with a distracted smile.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–3.3s: the action plays out in step with the spoken lines; 3.3–5.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–3.0s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Anh mua ở chợ công trình. Em cài thử.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+- 0.5s–3.0s, @AnhThat says: "Anh mua ở chợ công trình. Em cài thử." (no subtitles) — man of 38, soft low baritone, slow and plain, few words, never raises his voice
+After the last word nobody speaks until 5.0s. Never read these directions aloud.
 
 [SOUND] sparrows, a neighbour's radio far off. No music.
 

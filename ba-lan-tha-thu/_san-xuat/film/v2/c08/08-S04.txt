@@ -1,0 +1,28 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
+
+[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Đồ ngủ'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (Đạo cụ · Cốc nước ấm).
+
+[CAMERA] 35mm medium-wide from the foot of the bed, Phong asleep on the left, Thao sitting on the right edge, locked off.
+
+[PREV STEP] 5 seconds earlier (08-S03, same space & light): Thao sits on her edge of the bed in the dark; the phone in her hand lights up and buzzes; then Thao holds the phone to her ear and listens; then sh.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] In the quiet warm-lit evening bedroom, Phong rests peacefully asleep under the blanket on the left side of the bed; Thao sits very still upright on the right edge of the bed looking quietly across the room; the single clear glass of warm water stands untouched on its white saucer on the wooden bedside table beside the warm lamp.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 08-S05 (the young woman in white off camera glances once at her phone turned away from the camera, locks it, drops it on the pillo...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] a wall clock ticking, a fan on low, the street far below. No music.
+
+[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

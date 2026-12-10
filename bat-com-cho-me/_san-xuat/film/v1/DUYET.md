@@ -57,7 +57,7 @@ File gốc nằm trong `film/v1/clips/`, đặt tên `BCM_<shot>_<mã>.mp4` (mã
 | 03-09 | — | — | **Chưa có**: lần tạo bị Flow chặn, cần tạo lại |
 | 03-10 | b758902a | 4b9347de | **Đổi sau review QC 09/12**: bản 4b9347de có bà cụ áo xám lạ đi ngang hậu cảnh và có tiếng suốt clip |
 
-**Review QC đầy đủ cảnh 01–03 (09/12):** xem `REVIEW_QC_canh01-03.md`.
+**Review QC đầy đủ cảnh 01–03 (09/12):** xem `REVIEW_QC_canh01-03.md`. **Review tổng thể vòng 2 (09/12 tối):** `REVIEW_QC_tong-the.md`.
 
 ## Cảnh 04 · bản chọn (04-01 → 04-03; 04-04 trở đi chưa có)
 

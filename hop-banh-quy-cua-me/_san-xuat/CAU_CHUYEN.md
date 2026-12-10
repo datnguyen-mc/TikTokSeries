@@ -1,8 +1,10 @@
 # Hộp Bánh Quy Của Mẹ — Câu chuyện
 
-*Bản 1 (ý tưởng, chờ duyệt) · 09/12/2026 · Phim tâm lý gia đình, làng ven sông ngoại thành Hà Nội hôm nay, 16:9 YouTube, khoảng 30 phút · 30 cảnh · Gemini Omni 1.2 Flash · 100% thoại trên hình, giọng Bắc, không lời dẫn*
+*Bản 2 (sau vòng review tổng thể) · 09/12/2026 · Phim tâm lý gia đình, làng ven sông ngoại thành Hà Nội hôm nay, 16:9 YouTube, khoảng 30 phút · 30 cảnh · Gemini Omni 1.2 Flash · 100% thoại trên hình, giọng Bắc, không lời dẫn*
 
 *Yêu cầu: "phim về gia đình tầm 30 phút, thể loại gia đình tình cảm, giành giật đất đai tiền của của các nàng dâu. Nhà có 1 chị gái, 2 anh trai và 1 út. Út nghèo, có vợ nhưng lo cho mẹ. Còn lại thì bỏ mặc và khinh bỉ. Thiết kế thật cuốn và gây ức chế cho người xem để dễ viral."*
+
+**Bản 2 sửa gì (review 09/12):** bà Hậu không còn "đã lập di chúc rồi để ngỏ" (tự mâu thuẫn), đổi thành đã hỏi thủ tục ở phòng công chứng nhưng chưa ký · đôi khuyên có chỗ ở rõ ràng từ cảnh 16 đến 26 (Diễm giữ) · tờ cam kết Nghĩa ký ở cảnh 20 được trả ở cảnh 29 · cú ngã của bà ở cảnh 01 được quay ra hình · Hưng có lý do quen Diễm · cảnh 06 kết bằng câu treo dẫn sang Phần 2 · Ngoan bỏ hết hình ảnh tôn giáo · ba nhà về ở vào cuối tuần, Diễm ở hẳn từ cảnh 18.
 
 **Tên dự phòng:** *Đất Chia Ba, Mẹ Phần Út* · *Mẹ Chưa Chết* · *Chín Tháng Mười Ngày Không Ghi Sổ* · *Ba Nàng Dâu, Một Mảnh Vườn*
 
@@ -42,16 +44,16 @@ Kết: không ai bị đánh, không ai vào tù, không ai bị từ mặt. Bà
 
 | Tag trên Flow | Nhân vật | Muốn gì | Sợ gì / Bí mật |
 |---|---|---|---|
-| `@BaHau` | **Bà Hậu**, 72 tuổi. Tóc bạc vấn khăn nhung đen, áo cánh nâu, đôi khuyên vàng nhỏ. Sau tai biến: **tay phải yếu, mọi việc làm bằng tay trái**, chống gậy tre | Ngày giỗ ông, bốn đứa con ngồi chung một mâm | Còn một hộp bánh quy thứ hai. Đã lập di chúc ở phòng công chứng ba năm trước và để ngỏ, chờ xem có đứa nào về mà không hỏi đất. Từ cảnh 14 bà nói lại được nhưng chỉ Nết biết. |
+| `@BaHau` | **Bà Hậu**, 72 tuổi. Tóc bạc vấn khăn nhung đen, áo cánh nâu, đôi khuyên vàng nhỏ. Sau tai biến: **tay phải yếu, mọi việc làm bằng tay trái**, chống gậy tre | Ngày giỗ ông, bốn đứa con ngồi chung một mâm | Còn một hộp bánh quy thứ hai. Ba năm trước đã ra phòng công chứng hỏi thủ tục để lại đất, rồi chưa ký: chờ xem có đứa nào về mà không hỏi đất. Từ cảnh 14 bà nói lại được nhưng chỉ Nết biết. |
 | `@Net` | **Nết**, 30 tuổi, dâu út, trồng rau bán chợ sớm. Sơ mi hoa nhí xanh than đã bạc, tóc buộc thấp, nón lá, nốt ruồi nhỏ ở cằm | Mẹ ăn hết bát cháo | Mồ côi mẹ từ năm lên chín, về làm dâu mới lại được gọi tiếng "mẹ". Sợ nhất là chồng phải chọn giữa vợ và mẹ. Không biết cãi, nhưng chuyện thuốc men, bữa ăn của mẹ thì không nhường ai. |
 | `@Nghia` | **Nghĩa**, 34 tuổi, con út, sửa xe máy đầu ngõ. Áo bảo hộ xanh bạc màu, **mười đầu ngón tay đen dầu**, người gầy, da ngăm | Mẹ khỏe lại | Bỏ học năm lớp 11 lúc bố ốm để anh chị học tiếp, chưa kể với ai. Sợ mang tiếng tranh đất với anh chị. Điểm yếu: nhường đến mức ký cả tờ giấy không nên ký. |
 | `@ChiKim` | **Kim**, 48 tuổi, chị cả, chủ hiệu vàng thị trấn. Bộ lụa tím, vàng đeo kín cổ tay, **cuốn sổ bìa đen** luôn trong túi | Không bao giờ bị thiệt | Cả đời nghe câu "con gái là con người ta" nên việc gì cũng ghi sổ. Mỗi lần biếu mẹ đồng nào đều ghi ngày tháng. Là người duy nhất trong ba anh chị khóc thật ở cuối phim. |
 | `@AnhTai` | **Tài**, 45 tuổi, trưởng nam, giám đốc công ty xây dựng. Vest xám, bụng phệ, chìa khóa ô tô xoay trên ngón tay | Giữ tiếng "người thành đạt nhất làng" | Công ty sắp vỡ, nhà trên phố đang thế chấp. Giấu vợ. Quen núp sau câu "anh là anh cả". |
 | `@Diem` | **Diễm**, 42 tuổi, dâu trưởng, chủ spa. Luôn mặc **màu đỏ**, kính râm cài tóc, móng tay đỏ dài, khăn giấy che mũi | Bán được đất trong một tháng | Có khoản nợ riêng đến hạn, giấu chồng. Đã nhận cọc của cò đất khi chưa có quyền gì trên mảnh đất. |
 | `@AnhLoc` | **Lộc**, 40 tuổi, con thứ, kế toán. Gầy, kính gọng mỏng, sơ mi kẻ cài kín cổ, **luôn nhìn vợ trước khi trả lời** | Được yên | Biết là sai, và im. Tội của Lộc là im lặng. Ba lần mở miệng, ba lần ngậm lại. |
-| `@Ngoan` | **Ngoan**, 38 tuổi, dâu thứ. Bộ đồ **màu lam nhạt**, chuỗi hạt gỗ ở cổ tay, không son phấn, không bao giờ to tiếng | Đất đứng tên một mình chồng mình | Miệng luôn nói chuyện nhân quả, tay thì chuẩn bị sẵn giấy và hộp mực. Không phải người tu hành, chỉ mượn lời đạo đức. |
+| `@Ngoan` | **Ngoan**, 38 tuổi, dâu thứ. Bộ đồ **màu lam nhạt**, chuỗi hạt gỗ ở cổ tay, không son phấn, không bao giờ to tiếng | Đất đứng tên một mình chồng mình | Miệng luôn nói chuyện nhân quả, tay thì chuẩn bị sẵn giấy và hộp mực. Không phải người tu hành, chỉ mượn lời đạo đức. **Không mặc đồ lam đi chùa, không có tượng, chùa hay lễ trên hình**: phim chê thói đạo đức giả, không chê một tôn giáo nào. |
 | `@BaXoan` | **Bà Xoan**, 60 tuổi, bán nước chè đầu ngõ. Áo bà ba hoa, phích nước vỏ đỏ, quạt nan | Bà Hậu được yên | Quán nước của bà dựng trên chính lô đất bà Hậu bán năm 2015 để lấy tiền cho Tài mở công ty. Nói hộ khán giả những câu Nết không nói. |
-| `@Hung` | **Hưng**, 35 tuổi, cò đất. Sơ mi hoa, túi da kẹp nách, thước dây, xe tay ga | Sang tên trong một tháng | Không ác, chỉ cần lời. Chính hắn nói ra sự thật pháp lý, vì quyền lợi của hắn. |
+| `@Hung` | **Hưng**, 35 tuổi, cò đất quen của Diễm (từng môi giới cho Diễm mua bán đất). Sơ mi hoa, túi da kẹp nách, thước dây, xe tay ga | Sang tên trong một tháng | Không ác, chỉ cần lời. Chính hắn nói ra sự thật pháp lý, vì quyền lợi của hắn. |
 
 Không có ảnh tham chiếu (một shot, đứng trong khung, nói câu ngắn): cô y tá và người mua xe (02), bác sĩ (04), bà đi chợ (12), hai người đo đất (18, mờ), họ hàng ngày giỗ (mờ ở hậu cảnh), công chứng viên (30).
 
@@ -95,20 +97,21 @@ Nguyên tắc: **mỗi cú tức đều có hóa đơn**. Không có sự sỉ n
 | 5 | "Chú út có hiếu mà" (04) | "Đất thì chia ba. Mẹ thì phần chú út." (19, 24) → "Mẹ là phần thằng út. Có điều đất đi theo mẹ." (29) |
 | 6 | "Nhà em tầng mười tám, bà đi lại sao được" (04) | "Chung cư nhà con có thang máy" (08). Người xem tự bắt lỗi và viết vào bình luận. |
 | 7 | Khăn giấy che mũi (03) | Ôm chầm: "Mẹ ơi, con nhớ mẹ quá" (07) |
-| 8 | "Mỗi nhà góp một triệu một tháng" (04) | Không ai gửi (05), nhưng tiền chợ thì chia tư, ghi nợ út (09) |
+| 8 | "Mỗi nhà góp một phần. Chị ghi vào sổ." (04) | Không ai gửi (05), nhưng tiền chợ thì chia tư, ghi nợ út (09) |
 | 9 | Mâm trên, mâm dưới (09, 24) | Bà tự chống gậy xuống bếp: "Mẹ ngồi mâm này." (30) |
 | 10 | Hũ dưa cà bị bê ra hè (09) | Đĩa dưa cà trên mâm dưới, bà gắp đầu tiên (30) |
 | 11 | "Mẹ bảo ừ" (11) | "Tôi nói được." (25) |
 | 12 | Lộc mở miệng rồi ngậm (11, 19, 22) | Đứng lại ở bậc thềm, vẫn không nói hết câu (29) → cánh cổng để hé (30) |
 | 13 | "Đất nhà anh ngày xưa rộng đến tận chỗ anh ngồi đấy" (12) | "Phần anh Tài, tôi mua năm mười lăm." (27) |
 | 14 | "Cưới sáu năm chưa có nổi mụn con" (13) | Chiếc vòng bạc buộc chỉ đỏ: "Sau này đeo cho cháu." (30) |
-| 15 | Đôi khuyên vàng: "Con giữ hộ mẹ" (15) → khám đồ Nết (16) | "Chị tháo khỏi tai tôi." Diễm đặt đôi khuyên xuống bàn (26) → bà đeo lại (30) |
+| 15 | Đôi khuyên vàng: "Con giữ hộ mẹ" (15) → khám đồ Nết, Diễm bỏ vào ví mình "Chị giữ cho mẹ" (16) | "Chị tháo khỏi tai tôi." Diễm đặt đôi khuyên xuống bàn (26) → bà đeo lại (30) |
 | 16 | "Mày chọn vợ hay chọn mẹ?" (16) | "Thế anh chọn gì?" (26) |
 | 17 | Bát cháo nguội, thìa cháo luồn qua song cửa (17) | "Ký thì được vào chăm mẹ" (20) → ba mẹ con ăn chung một mâm (30) |
 | 18 | Cây bưởi bố trồng năm Nghĩa sinh (01, 18) | Quả bưởi trên bàn thờ ngày giỗ (23) |
 | 19 | Cọc mốc đỏ đóng giữa luống cải (18) | Nết nhổ cọc, gieo lại luống (30) |
 | 20 | Phong bì cọc, "đền gấp đôi", ba người nhìn thấy (18) | "Trả cọc tôi. Gấp đôi." (26) |
-| 21 | "Mình không có đất cũng được. Mình có mẹ." (20) | "Mẹ không cho. Mẹ trả phần của con." (30) |
+| 21 | Tờ cam kết không tranh chấp Nghĩa ký (20), Tài khoe trước họ (24) | "Đất có phải của anh đâu mà bắt em anh ký." (29) |
+| 21b | "Mình không có đất cũng được. Mình có mẹ." (20) | "Mẹ không cho. Mẹ trả phần của con." (30) |
 | 22 | Lăn tay lúc mẹ ngủ, vệt đỏ ở kẽ móng (21) | "Tôi thức." (26) → bà tự lăn tay ở phòng công chứng, mắt mở (30) |
 | 23 | Tin cây cầu (06) | Cầu xây ở làng bên, đất lại rẻ như cũ (30) |
 | 24 | "Cuối năm giỗ bố, con về nhé" – "Con bận lắm" (01) | Cả ba về giỗ, nhưng vì đất (23, 24) → "Bao giờ về mà không hỏi đất thì về." (29) |
@@ -127,6 +130,8 @@ Nguyên tắc: **mỗi cú tức đều có hóa đơn**. Không có sự sỉ n
 - **Đất của ai.** Đất bên ngoại để lại riêng cho bà Hậu, giấy tờ đứng tên một mình bà. Bà còn sống thì chưa có thừa kế nào để chia; bà cho ai là quyền của bà. Con đã thành niên, còn sức lao động không thuộc diện được hưởng phần bắt buộc khi cha mẹ lập di chúc (Điều 644 Bộ luật Dân sự 2015). Giấy tặng cho, ủy quyền về đất phải công chứng hoặc chứng thực (khoản 3 Điều 27 Luật Đất đai 2024), nên tờ lăn tay nửa đêm là giấy lộn. Phim không giảng luật: Hưng và bà Xoan nói mỗi người một câu. **Trước khi quay, nhờ người rành luật đọc lại thoại cảnh 26, 27, 29, 30.**
 - **Chia rồi là thế nào.** Trước khi mất (12 năm trước), ông vẽ sơ đồ chia đất làm bốn ô bằng nhau. Bà lần lượt bán ba ô theo lời xin của ba đứa lớn: 2015 cho Tài mở công ty (bà Xoan mua), 2017 cho Kim mở hiệu vàng, 2019 cho vợ chồng Lộc mua chung cư. Mỗi lần, người nhận ký một tờ giấy nhận phần. Giấy này là giấy gia đình, nặng về đạo lý chứ không phải căn cứ pháp lý, và phim không nói khác đi. Ô còn lại có ngôi nhà: phần của út.
 - **Ai biết gì.** Ba anh chị biết mình đã nhận tiền, nhưng tự kể lại thành "mẹ cho vay", "hồi đó đất rẻ". Cái họ không biết: bố có sơ đồ, mẹ còn giữ giấy, mẹ đã lập di chúc, và mẹ nói lại được.
+- **Đôi khuyên ở đâu.** Diễm tháo (15), "tìm thấy" trong túi áo Nết rồi bỏ vào ví mình (16), giữ đến khi bà gọi tên (26), bà đeo lại (30).
+- **Ba nhà ở đâu.** Phần 2: về ở cuối tuần (ai cũng có việc trên phố). Phần 3: Diễm ở hẳn từ cảnh 18 vì hạn cọc một tháng; Ngoan và Kim về theo cuối tuần.
 - **Vì sao bà im từ cảnh 14 đến 25.** Bà muốn nghe cho hết, và chờ ngày giỗ có đủ họ hàng. Bà không xui ai làm gì: mọi việc ba nhà làm đều do họ tự chọn.
 - **Vì sao phải gấp.** Diễm nhận cọc với hạn một tháng (18). Vì thế phải đuổi út (15–17), phải có chữ ký của út (20), phải có dấu tay của mẹ (21, 24).
 - **Continuity cứng.** Nghĩa bán xe máy ở cảnh 02, từ đó chỉ đi xe đạp. Tay phải bà Hậu yếu suốt phim. Bà nằm hoặc ngồi xe lăn (02–13) → ngồi, chống gậy tập đi (15–22) → đi chậm bằng gậy (23–30). Vợ chồng út ở lán vườn từ 17, được vào nhà lại từ 20.
@@ -138,28 +143,28 @@ Nguyên tắc: **mỗi cú tức đều có hóa đơn**. Không có sự sỉ n
 ### PHẦN 1 · ĐÙN (cuối tháng Chín)
 
 **01 · Hộp bánh quy** · sáng sớm · hiên nhà, cổng, vườn
-Mở: Bà Hậu ngồi bậc thềm, mở hộp bánh quy sắt: toàn kim chỉ. Bà vá áo bảo hộ cho Nghĩa. Nết bưng cháo ra: "Hộp bánh mà toàn kim chỉ, mẹ nhỉ." "Nhà nào chả thế. Hộp quý của mẹ, mẹ cất chỗ khác." Ngoài cổng, Nghĩa vá săm cho khách, mười đầu ngón tay đen dầu. Bà gọi cho Tài: "Cuối năm giỗ bố, con về nhé." Tài, trong ô tô: "Con bận lắm. Mẹ cứ làm cơm, con gửi tiền."
-Câu treo: Bà ra vườn: "Để mẹ hái quả bưởi phần chúng nó." Một quả bưởi lăn qua sân gạch. Nết buông rổ rau: "Mẹ ơi!"
+Mở: Bà Hậu ngồi bậc thềm, mở hộp bánh quy sắt: toàn kim chỉ. Bà vá áo bảo hộ cho Nghĩa. Nết bưng cháo ra: "Hộp bánh mà toàn kim chỉ, mẹ nhỉ." "Nhà nào chả thế. Hộp quý của mẹ, mẹ cất chỗ khác." Ngoài cổng, Nghĩa vá săm cho khách, mười đầu ngón tay đen dầu. Bà gọi cho Tài: "Cuối năm giỗ bố, con về nhé." Tài, trong ô tô: "Con bận lắm. Mẹ cứ làm cơm, con gửi về sau."
+Câu treo: Bà ra vườn: "Để mẹ hái quả bưởi phần chúng nó." Một quả bưởi lăn qua sân gạch. Nết buông rổ rau: "Mẹ ơi!" Bà nằm nghiêng dưới gốc bưởi, cây sào bên cạnh, mắt mở mà không nói được. Nết ôm đầu mẹ gọi chồng, Nghĩa đánh rơi cái săm, chạy vào.
 
 **02 · Ba cuộc gọi** · trưa → chiều · bệnh viện huyện
-Mở: Bà nằm giường bệnh, mắt mở, môi mấp máy mà không ra tiếng. Cô y tá: "Tai biến nhẹ. Bà chưa nói được. Nhà mình đóng viện phí trước nhé." Ở hành lang, Nghĩa gọi ba cuộc. Kim, sau quầy vàng: "Chị là con gái đi lấy chồng. Việc này của trưởng nam." Tài, trong ô tô: "Anh đang kẹt vốn. Chú cứ ứng, anh tính sau." Máy Lộc, Ngoan nghe: "Anh Lộc đang bận. Em sẽ cầu an cho mẹ ạ." Dưới sân viện, Nghĩa đưa chìa khóa xe máy cho người mua, nhận một phong bì. Nết: "Xe là cần câu cơm của mình." "Mẹ thì chỉ có một."
+Mở: Bà nằm giường bệnh, mắt mở, môi mấp máy mà không ra tiếng. Cô y tá: "Tai biến nhẹ. Bà chưa nói được. Nhà mình làm thủ tục cho bà nhé." Ở hành lang, Nghĩa gọi ba cuộc, xin anh chị về với mẹ. Kim, sau quầy vàng: "Chị là con gái đi lấy chồng. Việc này của trưởng nam." Tài, trong ô tô: "Anh đang bận việc. Chú cứ lo trước đi." Máy Lộc, Ngoan nghe: "Anh Lộc đang bận. Em sẽ cầu an cho mẹ ạ." Dưới sân viện, Nghĩa đưa chìa khóa xe máy cho người mua, nhận một phong bì. Nết: "Xe là cần câu cơm của mình." "Mẹ thì chỉ có một."
 Câu treo: Nết lau tay cho mẹ: "Mẹ nghe thấy con thì nắm tay con một cái. Không thì hai cái." Bàn tay trái của bà siết lại. Một cái.
 
 **03 · Thăm mười phút** · chủ nhật · phòng bệnh
 Mở: Ba nhà đến cùng lúc. Diễm che mũi bằng khăn giấy, không ngồi xuống giường, giơ điện thoại chụp một kiểu với mẹ chồng. Kim đặt phong bì mỏng lên tủ, nói to: "Con biếu mẹ hai triệu", rồi mở cuốn sổ bìa đen ghi lại. Ngoan đặt lọ dầu gió: "Con cầu an cho mẹ rồi ạ." Nghĩa chìa tay chào anh; Tài nhìn bàn tay đen dầu, không bắt. Diễm quay sang Nết: "Chăm kiểu gì mà để mẹ ngã?"
-Câu treo: Mười phút, ba nhà về. Nết quay lại giường: nước mắt bà chảy xuống gối, không một tiếng.
+Câu treo: Mười phút, ba nhà về. Nết quay lại giường: nước mắt bà chảy xuống gối, không một tiếng. Nết lấy ngón tay lau cho mẹ: "Mẹ đừng khóc. Các anh chị bận thôi mẹ."
 
 **04 · Chú út có hiếu mà** · ngày ra viện · hành lang viện
-Mở: Bác sĩ dặn phải có người chăm cả ngày. Diễm: "Nhà em tầng mười tám, bà đi lại sao được." Kim: "Chị còn bố mẹ chồng." Ngoan: "Nhà em chật, sợ mẹ không tĩnh ạ." Tài chốt: "Chú út đang ở sẵn với mẹ. Chú có hiếu mà." Kim: "Mỗi nhà góp một triệu một tháng. Chị ghi sổ."
-Câu treo: Bà Hậu ngồi xe lăn ngay đó, nghe hết. Nghĩa quỳ xuống cài lại quai dép cho mẹ: "Con đưa mẹ về."
+Mở: Bác sĩ dặn phải có người chăm cả ngày. Diễm: "Nhà em tầng mười tám, bà đi lại sao được." Kim: "Chị còn bố mẹ chồng." Ngoan: "Nhà em chật, sợ mẹ không tĩnh ạ." Tài chốt: "Chú út đang ở sẵn với mẹ. Chú có hiếu mà." Kim: "Mỗi nhà góp một phần. Chị ghi vào sổ."
+Câu treo: Bà Hậu ngồi xe lăn ngay đó, nghe hết. Nghĩa quỳ xuống cài lại quai dép cho mẹ: "Con đưa mẹ về." Xe lăn vừa khuất, Kim gập sổ: "Thế là xong việc nhé." Tài: "Ừ. Chú út lo là chuẩn."
 
 **05 · Tập nói** · đêm → sáng · buồng mẹ, hiên
-Mở: Nết xay cháo, bón từng thìa, bóp bàn tay phải cho mẹ. "Mẹ nói theo con nhé: Nết." Bà chỉ ra được tiếng "ư…". Ngoài hiên, Nghĩa sửa xe dưới bóng đèn đến khuya; sáng anh đạp xe đạp chở hòm đồ nghề đi. Bà Xoan sang, đặt chục trứng: "Ba nhà kia góp được đồng nào chưa?" Nết cười: "Chắc các bác bận ạ."
-Câu treo: Bà Xoan nhìn ra ngõ vắng: "Bà ấy đẻ được Tài, được Lộc, được cả Kim. Lúc ốm thì còn mỗi Nghĩa."
+Mở: Nết xay cháo, bón từng thìa, bóp bàn tay phải cho mẹ. "Mẹ nói theo con nhé: Nết." Bà chỉ ra được tiếng "ư…". Ngoài hiên, Nghĩa sửa xe dưới bóng đèn đến khuya; sáng anh đạp xe đạp chở hòm đồ nghề đi. Bà Xoan sang, đặt chục trứng: "Ba nhà kia đã ai về thăm chưa?" Nết cười: "Chắc anh chị bận ạ."
+Câu treo: Bà Xoan nhìn ra ngõ vắng: "Bà ấy đẻ được Tài, được Lộc, được cả Kim. Lúc ốm thì còn mỗi Nghĩa." Đêm, Nết ngủ gục bên mép giường; bàn tay trái của bà vuốt tóc con dâu.
 
 **06 · Tin cây cầu** · sáng · quán nước đầu ngõ
 Mở: Hưng dừng xe tay ga, trải tấm bản đồ lên bàn nước: "Cầu bắc qua sông ngay đầu làng. Hai chục triệu một mét." Hắn nhìn sang mảnh vườn: "Năm trăm mét. Chục tỷ." Bà Xoan: "Đất ấy của bà cụ đang ốm."
-Câu treo: Hưng bấm máy: "Chị Diễm ạ? Em có tin này chị phải nghe ngay." Cắt: Diễm đang sơn móng, đứng bật dậy.
+Câu treo: Hưng bấm máy: "Chị Diễm ạ? Em Hưng đây. Có tin này." Cắt: Diễm đang sơn móng, đứng bật dậy, lọ sơn đổ. Chị gọi ngay cho chồng: "Anh ơi, cuối tuần mình về thăm mẹ." "Tự nhiên lại về?" Diễm nhìn mình trong gương: "Về sớm kẻo mất phần."
 
 ### PHẦN 2 · GIÀNH (cuối tháng Mười)
 
@@ -169,7 +174,7 @@ Câu treo: Bà Hậu tìm tay Nết. Siết. Hai cái.
 
 **08 · Giành mẹ** · trưa · gian giữa
 Mở: Diễm: "Mẹ lên chung cư nhà con, có thang máy." Kim: "Mẹ về với con gái." Ngoan: "Nhà con yên tĩnh, hợp người ốm ạ." Ba bàn tay cùng đặt lên tay vịn xe lăn. Nết: "Bác sĩ dặn mẹ chưa đi xa được ạ." Diễm: "Ở đây ai hỏi thím?"
-Câu treo: Tài: "Không ai đón đi đâu cả. Ba nhà dọn về đây ở." Diễm kéo va li vào buồng của vợ chồng út.
+Câu treo: Tài: "Không ai đón đi đâu cả. Từ nay cuối tuần ba nhà về đây ở với mẹ." Diễm kéo va li vào buồng của vợ chồng út. (Các cảnh đêm của Phần 2 đều rơi vào cuối tuần; từ cảnh 18 Diễm ở hẳn vì hạn cọc.)
 
 **09 · Mâm trên, mâm dưới** · tối · gian giữa, bếp
 Mở: Diễm bày mâm trên phản cho ba nhà. "Vợ chồng thím ăn dưới bếp cho tiện đi lại." Hũ dưa cà của Nết bị bê ra hè: "Mùi nhà quê, mẹ ngửi vào lại mệt." Bà Hậu ngồi mâm trên, không ăn, mắt nhìn xuống bếp. Dưới bếp, Nghĩa gắp rau cho vợ: "Rau vườn nhà mình ngọt nhỉ."
@@ -202,7 +207,7 @@ Mở: Đêm. Một bàn tay móng đỏ tháo đôi khuyên vàng khỏi tai bà
 Câu treo: "Khám đồ con Nết."
 
 **16 · Khám đồ** · sáng · sân gạch
-Mở: Túi quần áo của Nết bị dốc ngược giữa sân: mấy cái áo cũ, lọ dầu gió, sổ khám bệnh của mẹ. Hàng xóm đứng kín cổng. Diễm thò tay vào túi áo khoác của Nết đang phơi trên dây: đôi khuyên. "Đây. Nhà có trộm." Nết: "Em không lấy." Kim: "Chị nói có sách, mách có chứng." Nghĩa bước ra chắn trước vợ: "Vợ em không lấy." Tài: "Mày chọn vợ hay chọn mẹ?" Trong buồng, bà Hậu với tay: "Ư… ư…" Ngoan khép cửa buồng: "Mẹ mệt rồi, để mẹ nghỉ ạ."
+Mở: Túi quần áo của Nết bị dốc ngược giữa sân: mấy cái áo cũ, lọ dầu gió, sổ khám bệnh của mẹ. Hàng xóm đứng kín cổng. Diễm thò tay vào túi áo khoác của Nết đang phơi trên dây: đôi khuyên. "Đây. Nhà có trộm." Chị bỏ đôi khuyên vào ví mình: "Chị giữ cho mẹ, kẻo lại mất." Nết: "Em không lấy." Kim: "Chị nói có sách, mách có chứng." Nghĩa bước ra chắn trước vợ: "Vợ em không lấy." Tài: "Mày chọn vợ hay chọn mẹ?" Trong buồng, bà Hậu với tay: "Ư… ư…" Ngoan khép cửa buồng: "Mẹ mệt rồi, để mẹ nghỉ ạ."
 Câu treo: Nết quỳ nhặt từng cái áo. Bà Xoan nói vọng qua cổng: "Trộm gì mà giấu vàng trong áo phơi ngoài dây."
 
 **17 · Song cửa** · chiều mưa → đêm · sân, lán vườn, cửa sổ buồng mẹ
@@ -256,7 +261,7 @@ Mở: Nết đọc giúp, giọng run: "Tết năm ngoái, biếu mẹ hai tri�
 Câu treo: "Chín tháng mười ngày… mẹ mang chị. Mẹ không ghi sổ." Kim bật khóc thành tiếng.
 
 **29 · Đất đi theo mẹ** · gian giữa, bậc thềm
-Mở: Chiếc chỉ xanh cho Tài, chỉ trắng cho Lộc: "Của ai… người ấy cầm về. Từ nay… không ai nợ ai." Bà nắm lấy bàn tay đen dầu của Nghĩa trước cả họ: "Chị Diễm chia đúng đấy. Mẹ… là phần thằng út. Có điều… đất đi theo mẹ." Rồi: "Di chúc… mẹ lập ở phòng công chứng… ba năm rồi. Mẹ để ngỏ… chờ xem đứa nào về… mà không hỏi đất." Bà nhìn một lượt ba đứa con. "Không đứa nào."
+Mở: Chiếc chỉ xanh cho Tài, chỉ trắng cho Lộc: "Của ai… người ấy cầm về. Từ nay… không ai nợ ai." Bà nắm lấy bàn tay đen dầu của Nghĩa trước cả họ: "Chị Diễm chia đúng đấy. Mẹ… là phần thằng út. Có điều… đất đi theo mẹ." Bà cầm tờ cam kết Nghĩa ký ở lán vườn, gấp đôi: "Đất có phải của anh đâu… mà bắt em anh ký." Rồi: "Ba năm trước… mẹ ra phòng công chứng hỏi rồi. Mẹ chưa ký… chờ xem đứa nào về… mà không hỏi đất." Bà nhìn một lượt ba đứa con. "Không đứa nào."
 Câu treo: Ba chiếc ô tô nổ máy. Lộc là người cuối cùng, đứng lại ở bậc thềm, chiếc vòng trong tay: "Mẹ… con…" Ngoan gọi: "Anh Lộc!" Anh đi. Bà nhìn theo: "Bao giờ về… mà không hỏi đất… thì về."
 
 **30 · Mâm dưới** · chiều tối → sáng hôm sau → tối · bếp, phòng công chứng, vườn, cổng
@@ -302,7 +307,7 @@ Kết: Tối. Nghĩa ra khép cổng. Bà: "Đừng khóa." Cánh cổng để h
 
 ## Khối lượng (ước tính)
 
-Theo nhịp cắt của *Bát Cơm Chờ Mẹ* (169 shot cho 12–13 phút), phim 30 phút cần khoảng 400 shot. Làm theo bốn đợt đúng bốn phần, soát xong đợt trước mới làm đợt sau. Phần 4 (cảnh 24–29) gần như một bối cảnh, một buổi trưa, đủ mười người: nên tạo ảnh bối cảnh "gian giữa ngày giỗ" thật kỹ trước.
+Theo nhịp cắt của *Bát Cơm Chờ Mẹ* (169 shot cho 12–13 phút), phim 30 phút cần khoảng 400 shot. Phần 1 (bản 2) có 80 shot, dựng khoảng 5,2 phút; muốn đủ 30 phút, trung bình mỗi cảnh cần khoảng 60 giây, nên Phần 2–4 phải viết dày hơn (Phần 4 nhiều thoại sẽ tự dài). Cổng kiểm tra báo khi một cảnh dưới 50 giây. Làm theo bốn đợt đúng bốn phần, soát xong đợt trước mới làm đợt sau. Phần 4 (cảnh 24–29) gần như một bối cảnh, một buổi trưa, đủ mười người: nên tạo ảnh bối cảnh "gian giữa ngày giỗ" thật kỹ trước.
 
 ## Cần chốt trước khi viết tiếp
 

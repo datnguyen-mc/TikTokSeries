@@ -7,7 +7,7 @@ Phim có dùng AI: bật nhãn "Nội dung AI" (TikTok) / "Altered or synthetic 
 
 ---
 
-## 01_tat_khung_long.mp4 · 30s · Phần 1
+## 01_tat_khung_long.mp4 · 29s · Phần 1
 **Tiêu đề Shorts:** Con gái hỏi: “Tất khủng long của ai thế?” 😶
 **Caption:**
 Sáng nào chồng cũng "đi công trình"… cho đến khi con gái nhìn thấy chiếc tất trẻ con trong túi áo bố. Nhà mình làm gì có con trai? 🦖
@@ -56,4 +56,4 @@ Có những thứ trả lại rồi thì không lấy về được nữa.
 ---
 
 **Bình luận ghim (dán cho mọi video):**
-Xem trọn bộ 30 phần “Chồng Tôi Có Hai Nhà” (31 phút) 👉 [dán link YouTube bản full]
+Xem trọn bộ 30 phần “Chồng Tôi Có Hai Nhà” (30 phút) 👉 [dán link YouTube bản full]

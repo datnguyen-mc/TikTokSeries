@@ -8,12 +8,12 @@ A single continuous 4-second shot, 16:9, one camera angle, no cuts.
 - @Minh = Minh, her husband, the son of the house (a 33-year-old Vietnamese man with short slightly messy hair); wears a pale-blue short-sleeved button-up shirt worn untucked, dark-grey trousers, brown sandals. Attached character: Minh · Sơ mi xanh nhạt.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 85mm close-up, locked off.
+[CAMERA] 85mm close-up, locked off. Eyeline: Minh looks toward screen-left, at the person just off camera, never into the lens.
 
 [ACTION] Minh, barely audible.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.3s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Anh biết.
+- 0.6s–1.4s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Anh biết.
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] a ceiling fan, sparrows outside the window, a tap dripping in the yard. No music.

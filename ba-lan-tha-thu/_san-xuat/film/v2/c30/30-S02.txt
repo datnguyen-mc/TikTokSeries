@@ -1,0 +1,27 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: soft warm winter-morning tones, gentle and hopeful.
+
+[PLACE] A quiet corridor of a district courthouse: pale-yellow walls, a long wooden bench, tall windows with cold winter light, closed wooden doors with blank plates and no readable text. Match attached 'Bối cảnh · Hành lang tòa án' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] 85mm close-up in three-quarter front view, locked off. Eyeline: Phong looks ahead off-axis in three-quarter front view, never into the camera lens.
+
+[PREV STEP] 5 seconds earlier (30-S01, same space & light): Two hands sign at the bottom of a sheet of paper, one after the other: first the cook off camera's hand with the small pale burn scar on her wrist.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Phong stares straight ahead down the corridor as he asks it, his face and lips clearly visible.
+
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–2.8s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 2.8s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 30-S03 (the cook off camera thinks about it honestly before she answers).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.8s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Em hết thương anh từ bao giờ?
+Silent (lips closed) before 0.8s and after 2.8s until 5.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] footsteps echoing far off, a door closing, a clock. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

@@ -1,0 +1,59 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s, 12s; continuous morning scenes at the old village house, sound continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in realism, warm muted autumn daylight with soft morning mist, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Early morning hazy autumn sun filtering through a tall pomelo tree and thin mist from the river beyond the garden; natural daylight on ochre-washed walls, weathered red bricks and modest dim wood-stove kitchen.
+
+[LOCATION]
+An old three-bay tile-roofed village house in the Red River Delta: brick veranda steps with light moss in the joints, dark wooden lattice doors, low bamboo stools; a separate wide red-brick courtyard corner beneath a tall pomelo tree heavy with green fruit (far from the veranda steps, no stools or tin there); and a low rustic wood-stove kitchen with soot-dark pots and an open wooden doorway facing out to the sunlit courtyard. Match the attached location image (Bối cảnh · Hiên nhà bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, outfits and props only — never copy their grey studio backgrounds and never flash a reference card; characters are already in place in the very first frame.
+- @BaHau = Bà Hậu, 72, small dignified Vietnamese village grandmother; soft deeply wrinkled face, silver-white hair wrapped neatly in a black velvet headband (khăn vấn), small gold stud earrings in both ears; faded brown traditional blouse with cloth buttons, loose black satin trousers, plastic sandals.
+- @Net = Nết, 30, gentle village daughter-in-law; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals.
+- Prop (attached: Đạo cụ · Hộp kim chỉ): an old round faded solid-blue painted metal tin with chipped rusted edges, completely blank plain metal lid and sides with NO cookie drawings, NO illustrations and NO text, open to show spools of thread, needles and buttons.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium two-shot on the brick veranda steps — @Net (left) setting a steaming ceramic bowl of rice porridge beside @BaHau (right) opening the plain solid-blue metal tin; locked off.
+- Shot 2, 5–10s: 85mm close-up of @BaHau holding the plain solid-blue metal tin on her lap, tapping the blank blue lid lightly with her thimble finger; gentle push-in.
+- Shot 3, 10–12s: 35mm low-angle shot of the open red-brick courtyard corner directly under the pomelo tree branches (no stools, no tin in frame); locked off.
+- Shot 4, 12–15s: 50mm medium shot inside the low rustic wood-stove kitchen facing the open doorway out to the courtyard (no pomelo on the kitchen floor); locked off.
+- Continuity: new camera setup; characters are already in place in frame 1 and @Net starts speaking at 0.4s.
+- Every cut keeps the same natural morning light, wardrobe, black velvet headband, gold stud earrings and props; whoever is speaking has face and lips clearly visible on screen, and finishes speaking at least 0.5s before any cut.
+- Eyelines: strict 180-degree rule — @Net on left and @BaHau on right looking warmly toward each other across Shots 1–2.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle natural micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @Net crouches naturally beside the low brick step setting down a steaming bowl of rice porridge next to @BaHau, glancing into the open plain solid-blue tin of thread spools and starting to speak warmly.
+- 1–2s (Shot 1): @Net keeps speaking gently as real steam rises from the bowl, while @BaHau listens with crinkled eyes and closed mouth.
+- 2–3s (Shot 1): @Net nudges the porcelain spoon neatly beside the bowl while finishing her warm remark.
+- 3–4s (Shot 1): @Net finishes her last word cleanly and closes her mouth with a quiet everyday smile.
+- 4–5s (Shot 1): @BaHau chuckles softly without words and lifts the blank blue tin lid, still silent before the cut.
+- 5–6s (CUT to Shot 2): @BaHau taps the blank blue metal lid lightly with her thimble finger and begins speaking slowly in her thin weathered 72-year-old grandmother voice.
+- 6–7s (Shot 2): @BaHau keeps speaking unhurriedly in a plain rural Northern cadence, eyes warm and steady toward @Net off-left.
+- 7–8s (Shot 2): @BaHau settles the blank blue lid gently onto the tin as she nears the end of her sentence.
+- 8–9s (Shot 2): @BaHau finishes her final word cleanly and closes her mouth with a quiet knowing smile.
+- 9–10s (Shot 2): @BaHau rests her wrinkled hand naturally on the plain blue tin in peaceful morning silence.
+- 10–11s (CUT to Shot 3): Under the pomelo branches in the empty red-brick courtyard corner (no tin, no stools), a heavy ripe green pomelo drops straight down onto the bricks with one heavy realistic dull thud and a tiny low bounce of a few centimetres, a bamboo picking pole resting on the ground beside the tree trunk.
+- 11–12s (Shot 3): The heavy green pomelo rolls slowly a short distance across the damp red bricks and stops naturally against an old clay plant pot in sudden courtyard stillness.
+- 12–13s (CUT to Shot 4): Inside the dim wood-stove kitchen (clean brick floor, no pomelo inside), @Net looks up sharply from a woven basket of fresh greens at the sound outside and calls out urgently.
+- 13–14s (Shot 4): @Net sets the basket of greens down on the floor and hurries cleanly toward the open wooden doorway leading out to the sunlit courtyard, finishing her call.
+- 14–15s (Shot 4): @Net steps swiftly out through the open wooden doorway into the courtyard, mouth closed, leaving the kitchen quiet behind her. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, warm and teasing): "Hộp bánh toàn kim chỉ, mẹ nhỉ. Mẹ ăn cháo kẻo nguội ạ."
+- Turn 2, 5.3–9.1s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, speaking slowly and softly, unhurried, with a short natural pause between phrases, fond warm chuckle): "Nhà nào chả thế. Hộp quý mẹ cất chỗ khác rồi."
+- Turn 3, 12.2–13.9s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, speaking quickly in short lively phrases, every word still clear, startled and urgent): "Mẹ ơi! Anh Nghĩa ơi!"
+- Pacing: @Net speaks naturally (0.4–4.1s, silent 4.1–5.0s), then @BaHau answers slowly in a fragile 72-year-old voice (5.3–9.1s, silent 9.1–10.0s), then complete silence over courtyard SFX (10.0–12.2s), then @Net calls out urgently from the kitchen (12.2–13.9s).
+- Throughout, each speaker's face and lips stay clearly visible while speaking and every turn finishes completely before the shot cut; no voice ever bleeds across a cut. No narrator and no other voices.
+- Voices: every character speaks standard Hà Nội Northern Vietnamese (never Southern or Central accents), says each word once clearly, with an unmistakable age contrast between 30-year-old @Net and 72-year-old @BaHau.
+- All speech is over by 13.9s. From 13.9s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft morning sparrows, distant rooster, light metal tap on tin lid, one heavy dull thud of a pomelo hitting bricks and short slow roll, woven basket set on floor, quick sandals stepping out the wooden door. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), cookie drawings or printed pictures on the blue tin, rubbery high bounce physics, pomelo appearing inside the kitchen, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, cuts at any moment other than 5s, 10s, 12s, jump cuts, extra people, extra or fused fingers, face, headband or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

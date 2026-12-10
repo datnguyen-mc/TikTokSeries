@@ -12,6 +12,8 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] BeNa sits on the doorstep in her school uniform signing a school form on her knee with a ballpoint pen, pressing hard; the paper is blank-looking and unreadable.
 
+[TIMING] 0–1.2s: the opening of the moment as described; 1.2–3.0s: its main beat as described; 3.0–4.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] sparrows, a neighbour's radio far off. No music.

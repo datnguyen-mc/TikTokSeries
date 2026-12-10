@@ -4,17 +4,23 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. Match the attached location image (Bối cảnh · Bếp quán): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a creased dark-grey zip jacket over a wrinkled white shirt, charcoal trousers, two days of stubble, thinner in the face, the same steel-bracelet wristwatch. Attached character: Phong · Áo khoác nhàu.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a loose cream cotton blouse with three-quarter sleeves, dark-blue trousers, plain flat sandals, the same low bun with the wooden hairpin, no apron. Attached character: Thảo · Đồ ở nhà.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 35mm medium-wide in strict profile, Phong kneeling on the left, Thao standing on the right, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (23-03, same location & lighting): A sound behind her; she turns from the stove. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
+
 [ACTION] Phong, just out of hospital, thin and unshaven in a creased jacket, is on both knees on the tiled floor in the kitchen doorway, hands flat on his thighs, head bowed.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–5.0s: core silent action at feature-film pace | 5.0s–6.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (23-05: Phong raises a gaunt face).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] broth at a low simmer, the gas flame hissing, deep night silence outside. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

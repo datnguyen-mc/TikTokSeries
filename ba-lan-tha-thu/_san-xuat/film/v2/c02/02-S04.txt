@@ -1,0 +1,29 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
+
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway. Match attached 'Bối cảnh · Quán phở' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Tạp dề bếp'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-02-S02-END) strictly to lock the exact lighting, room layout, colours and character continuity in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
+
+[CAMERA] 85mm close-up, slightly low angle, locked off. Eyeline: Thao looks toward screen-left, at the person just off camera, never into the lens.
+
+[PREV STEP] 5 seconds earlier (02-S03, same space & light): the husband off camera chuckles and looks down into the till drawer; he does not correct her. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Thao wipes her hands on her apron and answers evenly, looking straight at the girl in white off-screen.
+
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–2.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 2.2s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S05 (the young woman in white off camera gasps and claps both hands to her cheeks, eyes huge with apology).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.2s, @Thao (Hanoi accent; woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Chị là vợ anh ấy.
+Silent (lips closed) before 0.8s and after 2.2s until 5.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] chopsticks and spoons on bowls, cheerful chatter, the street waking up outside. No music.
+
+[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

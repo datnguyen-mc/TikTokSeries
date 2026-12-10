@@ -1,0 +1,31 @@
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: soft warm tones, a fragile calm before winter.
+
+[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Đồ ngủ'.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (Đạo cụ · Cốc nước ấm).
+
+[CAMERA] Single unbroken 7-second continuous shot (50mm two-shot across the bed, Phong on the left with the empty glass, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] 5 seconds earlier (24-S03, adjacent space): Phong walks the child off camera to the school gate carrying her purple backpack on one shoulder; she lets him; then At the gate the child off came.... Pick up the narrative momentum immediately in this space from 0.0s.
+
+[ACTION] At night Phong sits on the edge of the bed and drinks the whole glass of warm water in one go, then looks at the empty glass as if seeing it for the first time; then Phong turns the empty glass in his fingers; Thao, folding a blanket, answers lightly; then Thao switches off the bedside lamp; in the dark she lies down and, for the first time in months, rests her hand lightly on Phong's arm; he covers it with his own.
+
+[TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–5.0s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.0s–7.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 24-S05 (the young woman in white off camera sits at her round lit mirror in silk pyjamas, a tissue box at her elbow, studying her...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 1.6s–3.0s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Nước em rót… ngon thật.
+- 3.6s–5.0s, @Thao (Hanoi accent; woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Nước lọc thôi mà anh.
+Silent (lips closed) before 1.6s and after 5.0s until 7.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] a wall clock ticking, a fan on low, the street far below; a lamp switch. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

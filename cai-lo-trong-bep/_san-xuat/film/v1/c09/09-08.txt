@@ -14,7 +14,7 @@ Each named person appears exactly once. Nobody looks into the camera. Any other 
 [ACTION] Minh goes on, and Lien's hands stop moving on the box.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–4.9s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Anh tính để lúc người ta tới sát cửa, em có bực cũng cho họ lấy.
+- 1.0s–5.4s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Anh tính để lúc người ta tới sát cửa, em có bực cũng cho họ lấy.
 After the last word nobody speaks until 8.0s. Never read these directions aloud.
 
 [SOUND] a ceiling fan, sparrows outside the window, a tap dripping in the yard. No music.

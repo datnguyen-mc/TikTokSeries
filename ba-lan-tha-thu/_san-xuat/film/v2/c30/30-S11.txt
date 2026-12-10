@@ -1,0 +1,23 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: soft warm winter-morning tones, gentle and hopeful.
+
+[PLACE] The mouth of the alley where it meets a tree-lined street on a cold misty winter morning: a small phở stall under a tin awning with a tall steaming stockpot on a charcoal stove and four low plastic tables with stools along the wall; across the street an old shop with its metal shutter pulled down and no readable sign. Match attached 'Bối cảnh · Đầu ngõ gánh phở' layout; lighting as described.
+
+[CHARACTERS] No named characters; background people stay distant and blurred.
+
+[CAMERA] Wide 28mm, slow pull-back.
+
+[PREV STEP] 5 seconds earlier (30-S10, same space & light): the cook off camera pours warm water from a kettle into a plain glass on a small white saucer; steam rises in the cold air; then She wraps both han.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] The little stall in the mist: steam rising, the line of customers, an old woman ladling, a child at a table, a woman holding a glass in both hands; across the street the shutter is closed and the pavement in front of it is empty.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final posture, eyeline and props completely steady for the final 1.2s (lips closed) to hand off cleanly into a 0.60s dip-to-black closing Scene 30.
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] broth simmering, spoons on bowls, soft morning traffic. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

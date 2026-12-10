@@ -1,4 +1,4 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm golden tones with a soft steam haze.
 
@@ -10,10 +10,16 @@ A single continuous 4-second shot, 16:9, one camera angle, no cuts.
 
 [CAMERA] Macro insert on the surface of the stockpot, locked off.
 
+[PREV 5s — CONTINUITY IN] Opening shot of Scene 01 (six months earlier, 3:00 AM in the dark phở shop kitchen, rising smoothly from a 0.8s fade-from-black): the tall dented aluminium stockpot has already been simmering quietly for hours over a low blue gas flame in deep pre-dawn silence.
+
 [ACTION] Clear broth trembles at a bare simmer around marrow bones and charred ginger; steam rises into the dark kitchen.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–4.0s: core silent action at feature-film pace | 4.0s–5.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Keep the gentle simmer and thin curls of steam rising steadily through the final 1.0s with locked camera, handing off directly via a continuous cut into 01-02 (medium shot beside this exact steaming stockpot in the same 3:00 AM light).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] broth at a low simmer, the gas flame hissing, deep night silence outside; a slow bubble breaking. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

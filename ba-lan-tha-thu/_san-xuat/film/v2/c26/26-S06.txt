@@ -1,0 +1,32 @@
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] The small old kitchen-living room of a ground-floor house deep in a narrow Hanoi alley: yellowed lime walls, a wooden altar shelf holding only an incense bowl, a vase of yellow chrysanthemums and one old teacup (no portrait), a small table with two low stools, a nail in the wall beside a charcoal stove where an old ladle hangs, a door open onto the alley; grey morning light. Match attached 'Bối cảnh · Nhà bà Lành' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @BaLanh (Bà Lành, a 62-year-old Vietnamese woman with grey hair in a low bun and a jade bangle): exact outfit/face/voice of attached 'Bà Lành · Áo cánh mận'.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-26-S05-END) strictly to lock the exact lighting, room layout, colours and character continuity in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
+
+[CAMERA] 50mm two-shot, BaLanh on the left, Thao on the right, locked off.
+
+[PREV STEP] 5 seconds earlier (26-S05, same space & light): BaLanh says the three words she has never said in her life; then Thao stands one step from her mother with the ladle held against her chest, head b.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] BaLanh wipes her eyes with her sleeve and becomes practical; Thao nods.
+
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–5.4s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.4s–7.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final posture, eyeline and props completely steady for the final 1.2s (lips closed) to hand off cleanly into a 0.60s dip-to-black closing Scene 26.
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.8s, @BaLanh (Hanoi accent; woman of 62 from old Hanoi, soft slightly hoarse voice, slow and resigned): Nước dùng ấy là của nhà mình.
+- 3.2s–4.0s, @BaLanh (same Hanoi voice): Mang về.
+- 4.6s–5.4s, @Thao (Hanoi accent; woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Vâng.
+Silent (lips closed) before 0.8s and after 5.4s until 7.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] a kettle ticking on the stove, sparrows, a bicycle bell in the alley. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

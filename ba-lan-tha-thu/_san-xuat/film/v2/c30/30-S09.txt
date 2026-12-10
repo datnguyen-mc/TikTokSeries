@@ -1,0 +1,29 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: soft warm winter-morning tones, gentle and hopeful.
+
+[PLACE] The mouth of the alley where it meets a tree-lined street on a cold misty winter morning: a small phở stall under a tin awning with a tall steaming stockpot on a charcoal stove and four low plastic tables with stools along the wall; across the street an old shop with its metal shutter pulled down and no readable sign. Match attached 'Bối cảnh · Đầu ngõ gánh phở' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
+- @CoXuyen (Cô Xuyến, a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder): exact outfit/face/voice of attached 'Cô Xuyến · Áo bông'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] Single unbroken 6-second continuous shot (65mm medium close-up, the stall steaming behind her, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] 5 seconds earlier (30-S08, same space & light): the child off camera looks up, sees him and glances at her mother; the cook off camera follows her look across the street and nods; the child off c.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Phong lifts one hand to his daughter; he tries to smile and almost manages; then CoXuyen looks across the street, the checked towel over her shoulder, and delivers her verdict to no one in particular.
+
+[TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–4.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.6s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 30-S10 (the cook off camera pours warm water from a kettle into a plain glass on a small white saucer; steam rises in the cold air...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 1.6s–3.0s, @CoXuyen (Hanoi accent; woman of 55 from Hanoi, loud dry crisp voice, fast and blunt, with sharp Hanoi comic timing): Thiếu trà thì sống được.
+- 3.4s–4.6s, @CoXuyen (same Hanoi voice): Thiếu nước thì không.
+Silent (lips closed) before 1.6s and after 4.6s until 6.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] broth simmering, spoons on bowls, soft morning traffic. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

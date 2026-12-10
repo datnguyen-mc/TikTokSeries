@@ -38,6 +38,7 @@ Lệnh chạy, đứng ở thư mục `TikTokSeries`: `python3 bat-com-cho-me/_t
 | **fk-gen-refs** | Ảnh nhân vật dọc, toàn thân, nền xám; ảnh đạo cụ ngang 16:9. Ảnh cưới tạo từ ảnh ★ của hai vợ chồng để khớp mặt. | `NHAN_VAT_FLOW.md` |
 | **fk-review-video** | Soát theo đợt: 4–8 khung mỗi shot, soi bốn góc tìm logo, nghe lại thoại bằng máy so với kịch bản. | Mục *Soát* bên dưới |
 | **fk-thumbnail-guide / fk-youtube-seo** | Đề xuất ảnh thu nhỏ và hướng đặt tiêu đề có sẵn ở cuối file này. Bộ mô tả đầy đủ sẽ viết khi có bản dựng. | Cuối file |
+| **flowkit/docs/OMNI_FLASH.md** (soát lại 10/12) | Omni 1.2 Flash tạo 3–15 giây, bước 1 giây: shot thoại chỉ tạo dài hơn phần dùng khoảng 0,5 s (trừ shot chừa rộng có chủ ý và 14-04, 14-11 khóc nói chậm). Prompt tả chuyển động, máy, mốc giây và âm thanh; ảnh tham chiếu giữ mặt. Thêm dòng `[TIMING]` chia ba nhịp theo giây (fk-scriptwriter C2), phần cuối giữ yên, không thêm hành động hay lời. Thoại viết đúng cú pháp `@Tên says: "…" (no subtitles) — giọng` (fk-scriptwriter E, fk-camera-guide). Hai cặp cùng cỡ cảnh liền nhau được đổi (07-07 sang cận sát, 17-03 sang qua vai) theo luật xen cỡ cảnh (C7). Không dùng phần tạo video tự động của FlowKit. | `timing()`, `timing_line()`, `prompt()` |
 | **OMNI_FLASH.md** | Omni 1.2: 4/6/8/10 giây, Ingredients, 720p. Prompt chỉ tả chuyển động, máy quay và thoại; ảnh tham chiếu lo phần ngoại hình. | `OMNI_DURS`, dòng đầu mỗi prompt |
 
 ## Công thức viral (áp vào dựng và đăng)
@@ -107,7 +108,7 @@ Nguồn: [Hook Engineering 2026](https://dev.to/bulkdl/hook-engineering-the-scie
 
 ## Dựng
 
-- Ghép bằng `_tools/ghep_phim.py` (đọc `film/v1/picks.json`): tự cắt viền đen, nới điểm cắt khi còn tiếng, cân mức âm từng shot, thẻ chữ thời gian, tên nhân vật lần đầu, chuẩn hoá −16 LUFS / −1,5 dBTP.
+- Ghép bằng `_tools/ghep_phim.py` (đọc `film/v1/picks.json`): tự cắt viền đen, nới điểm cắt khi còn tiếng, cân mức thoại −19 LUFS và cân âm nền shot không thoại theo nền của cảnh, nối 0,3 s đuôi tiếng qua điểm cắt, tên phim và thẻ thời gian chồng lên hình (không dùng thẻ đen), mờ qua đen giữa các cảnh, mờ cuối phim, chuẩn hoá −16 LUFS / −1,5 dBTP.
 
 - **Cảnh tua trước 8 giây** (xem mục Công thức viral), sau đó phim chạy đúng thứ tự thời gian.
 - **Tiêu đề** "BÁT CƠM CHỜ MẸ" đặt sau shot 01-04, ngay câu "Mẹ đi họp hội phụ nữ", rồi cắt sang 01-05 (tiếng quân bài đập).

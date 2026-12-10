@@ -1,19 +1,27 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: desaturated blue-grey tones, heavier shadows.
 
 [PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match the attached location image (Bối cảnh · Bếp quán): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @CoXuyen = Cô Xuyến, the long-time kitchen helper of the phở shop (a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder); wears a short-sleeved floral polyester blouse under a navy bib apron, black trousers, rubber boots, a checked cotton towel over her left shoulder. Attached character: Cô Xuyến · Áo hoa tạp dề.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[CAMERA] 50mm medium shot at the sink, locked off.
+[CAMERA] 50mm medium shot at the sink, locked off. Eyeline: CoXuyen looks toward screen-right, at the person just off camera, never into the lens.
 
-[ACTION] CoXuyen turns her back on them and scrubs a pot so hard the water flies.
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (18-12, same location & lighting): the young woman in white off camera turns to him with the apron held against her dress like a girl trying on a gown; the husband off camera smiles.... This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[ACTION] CoXuyen, at the sink, watches the girl in white out of frame and bangs a clean pot down on the drainer.
 
-[SOUND] broth simmering, a knife on a chopping block, the extractor fan; furious scrubbing. No music.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–2.8s: core action + Northern Hanoi Vietnamese dialogue on beat | 2.8s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[NEXT 5s — CONTINUITY OUT] Hold the final pose, eyeline and prop placement completely steady for the final 1.0s (mouth closed, zero stray movement) to hand off cleanly into a 0.60s dip-to-black closing Scene 18.
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–2.8s, @CoXuyen (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 55 from Hanoi, loud dry crisp voice, fast and blunt, with sharp Hanoi comic timing): Áo người ta còn ấm đã mặc.
+Before 0.8s and after 2.8s until 5.0s nobody speaks (lips closed). Never read these directions aloud.
+
+[SOUND] broth simmering, a knife on a chopping block, the extractor fan; a pot banging on steel. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

@@ -12,8 +12,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] BeBin tugs at his father's sleeve from the edge of frame and asks.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–2.7s: the action plays out in step with the spoken lines; 2.7–4.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @BeBin (boy of 6, high small voice, slightly lisping, full of questions): Bố ơi, xe máy của bố đâu?
+- 0.5s–2.4s, @BeBin says: "Bố ơi, xe máy của bố đâu?" (no subtitles) — boy of 6, high small voice, slightly lisping, full of questions
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] a motorbike passing in the lane, chickens. No music.

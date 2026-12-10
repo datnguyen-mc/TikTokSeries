@@ -1,17 +1,14 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 4-second shot, 16:9, one camera angle, no cuts. Photoreal feature-film look, Vietnamese rural family drama: ARRI Alexa 35, 24 fps, fine 35mm grain, shallow depth of field, natural motivated light, restrained truthful acting. Grade: warm muted autumn tones at home; cold flat white in the hospital.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+Setting: The garden behind the old house: rows of mustard greens and herbs, the tall pomelo tree heavy with fruit, a small tin-roofed shed at the far end; soft morning light. Match the attached location image (Bối cảnh · Vườn sau và cây bưởi) for layout and walls.
+No named characters; any people are distant, blurred, seen from behind or below the waist.
 
-[PLACE] The garden behind the old house: rows of mustard greens and herbs, the tall pomelo tree heavy with fruit, a small tin-roofed shed at the far end; soft morning light. Match the attached location image (Bối cảnh · Vườn sau và cây bưởi): same layout, walls and furniture; time of day and light exactly as described here.
+Action: 0–4s: The old house's long vegetable garden and the pomelo tree glow in the morning sun, seen from the tea stall.
 
-[CHARACTERS] No named characters; any people in frame are distant, blurred, seen only from behind or below the waist.
+Camera: Wide shot across the lane, slow pan.
 
-[CAMERA] Wide shot across the lane, slow pan.
+Dialogue: none; every mouth stays closed.
 
-[ACTION] The old house's long vegetable garden and the pomelo tree glow in the morning sun, seen from the tea stall.
+Audio: wind in leaves, a dove cooing. Music: none.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
-
-[SOUND] wind in leaves, a dove cooing. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+Negative: subtitles, captions, on-screen text, logos, watermarks, channel bugs, cuts, duplicate people, extra people in focus, deformed hands, face, earring or costume change, grey studio backdrop, narrator, background music, stuttered words, Southern accent.

@@ -1,8 +1,8 @@
 A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 
-[LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cool damp early-morning tones after a night of rain, muted greens and greys, the oven's small red light the only warm accent.
+[LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: late-morning tones in the same house, the damp greys now cut by one warm bar of sunlight from the door.
 
-[PLACE] Late morning: the same ground-floor room of the alley house seen from the kitchen looking toward the front: the wooden front door stands open and, outside it, a dark metal screen door with fine mesh; beyond it a small tiled porch with potted plants and the concrete alley; a shoe rack and a narrow ledge beside the door, now dry, with a bar of bright sunlight falling in across the floor. Match the attached location image (Bối cảnh · Cửa nhà bà Thu): same layout, walls and furniture; time of day and light exactly as described here.
+[PLACE] Late morning: the same ground-floor room of the alley house seen from the kitchen looking toward the front: the wooden front door stands open and, outside it, a dark metal screen door with fine mesh; beyond it a small tiled porch with potted plants and the concrete alley; a shoe rack, a narrow wall ledge and a low wooden side table beside the door, now dry, with a bar of bright sunlight falling in across the floor. Match the attached location image (Bối cảnh · Cửa nhà bà Thu): same layout, walls and furniture; time of day and light exactly as described here.
 
 [CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
 - @BaThu = Bà Thu, Minh's widowed mother, the owner of the house (a thin 58-year-old Vietnamese woman with greying hair in a tight low bun); wears a dark-purple short-sleeved blouse with a small pale floral print and cloth buttons, loose black trousers, rubber house sandals. Attached character: Bà Thu · Áo hoa tím sẫm.
@@ -12,7 +12,7 @@ Each named person appears exactly once. Nobody looks into the camera. Any other 
 
 [CAMERA] 35mm medium shot, locked off.
 
-[ACTION] BaThu carries the tray of banana cakes with both hands to the small table beside the door and sets it down just outside the bar of sunlight, then drapes a thin clean cloth over it.
+[ACTION] BaThu carries the tray of banana cakes with both hands to the low side table beside the door and sets it down just outside the bar of sunlight, then drapes a thin clean cloth over it.
 
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 

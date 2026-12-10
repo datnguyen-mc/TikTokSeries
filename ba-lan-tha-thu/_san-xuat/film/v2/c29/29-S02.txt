@@ -1,0 +1,34 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] A narrow Hanoi alley outside the old house on a grey winter afternoon: mossy walls, tangled overhead wires, a tin awning over a wooden door, potted plants on the step, a low stool. Match attached 'Bối cảnh · Ngõ nhà bà Lành' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Mặt mộc'.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Áo bông gánh phở'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (Đạo cụ · Cốc nước ấm).
+
+[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-29-S01-END) strictly to lock the exact lighting, room layout, colours and character continuity in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
+
+[CAMERA] Single unbroken 10-second continuous shot (50mm two-shot, Tra on the left, Thao in the doorway on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] 5 seconds earlier (29-S01, same space & light): Grey afternoon: Tra, bare-faced under a dark hood, stands at the wooden door under the tin awning and knocks with one knuckle, glancing over her sh.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Tra clasps her hands in front of her chest; the words come out fast; then For once her face is blotchy and unlovely with real fear; then Thao goes inside for a moment and comes back with a plain glass of water on its small white saucer; she holds it out in both hands.
+
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–8.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.2s–10.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 29-S03 (Thao speaks gently, as to a tired child; then Tra takes the glass without understanding; she looks down into the clear wat...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.8s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Chị ơi, em xin lỗi chị ạ.
+- 3.2s–5.5s, @Tra (same Hanoi voice): Chị nói giúp em một câu trên mạng…
+- 5.9s–8.2s, @Tra (same Hanoi voice): Họ hủy hết hợp đồng của em rồi.
+Silent (lips closed) before 0.8s and after 8.2s until 10.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] a distant street vendor's call, sparrows, a scooter far off. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

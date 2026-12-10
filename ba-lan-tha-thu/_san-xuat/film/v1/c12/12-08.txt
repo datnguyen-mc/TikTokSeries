@@ -4,20 +4,28 @@ A single continuous 8-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. Match the attached location image (Bối cảnh · Bếp quán): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a fitted navy blazer over a white shirt with an open collar, slim grey trousers, polished black shoes, hair styled back with gel, the same steel-bracelet wristwatch. Attached character: Phong · Áo vest anh chủ.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a plain grey short-sleeved T-shirt under a worn brown canvas bib apron, black trousers, rubber kitchen clogs, her hair in a low bun held by a plain wooden hairpin. Attached character: Thảo · Tạp dề bếp.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
+[PROPS] Use the attached object image exactly, same shape and colour: a tall dented aluminium stockpot of clear simmering beef broth with marrow bones, charred ginger and onion, steam rising (attached image: Đạo cụ · Nồi nước dùng).
+
 [CAMERA] 50mm two-shot, Phong in the doorway on the left, Thao at the stockpot on the right, locked off.
 
-[ACTION] Phong stops in the kitchen doorway, surprised to find her; Thao does not turn round at first.
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (12-07, adjacent space/beat): On the white collar of his shirt, just below the jaw, there is a small smear of pink lipstick. This shot picks up the narrative beat immediately in the new location with matching emotional momentum from 0.0s.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–3.3s, @Phong (man of 38, smooth bright baritone, quick and charming, pleading when cornered): Em dậy sớm thế. Anh đi khảo sát về muộn.
-- 3.8s–6.0s, @Thao (woman of 35, soft warm alto, slow and quiet, never raises her voice): Hôm qua con múa. Con tìm anh mãi.
-After the last word nobody speaks until 8.0s. Never read these directions aloud.
+[ACTION] Phong stops in the kitchen doorway, surprised to find her; Thao stands in three-quarter profile at the stockpot so her face and lips are clearly visible as she answers calmly.
+
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–6.4s: core action + Northern Hanoi Vietnamese dialogue on beat | 6.4s–8.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (12-09: Phong taps his own forehead, a little too theatrically).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–3.7s, @Phong (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Em dậy sớm thế. Anh đi khảo sát về muộn.
+- 4.2s–6.4s, @Thao (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Hôm qua con múa. Con tìm anh mãi.
+Before 0.8s and after 6.4s until 8.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] broth at a low simmer, the gas flame hissing, deep night silence outside. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

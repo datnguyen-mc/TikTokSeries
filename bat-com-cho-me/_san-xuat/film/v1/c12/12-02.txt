@@ -1,4 +1,4 @@
-A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cooler, desaturated early-winter tones.
 
@@ -13,10 +13,12 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] ChiHue, hollow-eyed, holds out an empty hand over the mat; BaTuLien shakes her head and keeps fanning.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–5.5s: the action plays out in step with the spoken lines; 5.5–7.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered): Cho em thêm một ván nữa thôi.
-- 2.9s–5.2s, @BaTuLien (woman of 55, hoarse loud voice): Thôi Huệ ơi. Mày nợ cả làng rồi.
-After the last word nobody speaks until 8.0s. Never read these directions aloud.
+- 0.5s–2.4s, @ChiHue says: "Cho em thêm một ván nữa thôi." (no subtitles) — woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered
+- 2.9s–5.2s, @BaTuLien says: "Thôi Huệ ơi. Mày nợ cả làng rồi." (no subtitles) — woman of 55, hoarse loud voice
+After the last word nobody speaks until 7.0s. Never read these directions aloud.
 
 [SOUND] cards slapping on the mat, chatter and laughter, the ceiling fan. No music.
 

@@ -1,0 +1,32 @@
+A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
+
+[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @CoXuyen (Cô Xuyến, a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder): exact outfit/face/voice of attached 'Cô Xuyến · Áo hoa tạp dề'.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Tạp dề bếp'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PREV CLIP REFERENCE] Use attached kitchen frame (REF-01-S01-BEP) strictly to lock the exact cramped kitchen layout, stockpot corner and Thao's exact face/bun/brown apron — now lit by bright 7:00 AM morning daylight from the window mixed with one warm bulb.
+
+[CAMERA] Single unbroken 8-second 50mm two-shot inside the steamy morning kitchen beside the curtained dining-room doorway: CoXuyen stacking white bowls on the left, Thao ladling broth at the prep table on the right; locked off, no cuts.
+
+[PREV STEP] 5 seconds earlier (01-S04): just beyond the faded kitchen curtain, the husband off camera boasted 'Nghề gia truyền mà em.' Inside the steamy 7:00 AM kitchen, both women hear every word.
+
+[ACTION] Thao's ladling hand pauses for half a beat above a steaming white bowl then calmly resumes pouring; CoXuyen on the left jerks her chin sharply toward the curtain and mutters out of the side of her mouth; Thao gives a tiny tired shake of her head, wipes the bowl rim with her thumb and answers softly glancing left at CoXuyen before sliding the finished bowl left.
+
+[TIMED BEATS] 0.0s–1.4s: silent entry — Thao's ladling hand pauses half a second overhearing the boast, then resumes pouring (lips closed) | 1.4s–3.1s: CoXuyen (left) mutters crisply | 3.8s–6.6s: Thao (right) shakes her head gently, wipes the bowl rim and answers softly in two calm phrases | 6.6s–8.0s: Thao slides the finished bowl left with a small tired smile, lips closed.
+
+[NEXT STEP] Hold Thao's calm lowered gaze and the quiet steamy kitchen steady with lips closed for the final 1.2s as the bowl rests ready, handing off cleanly via a 0.40s dissolve out to the bright sunlit shop entrance in 01-S06.
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 1.4s–3.1s, @CoXuyen (Hanoi accent; woman of 55 from Hanoi, loud dry crisp voice, fast and blunt, with sharp Hanoi comic timing): Gia truyền nhà ai không biết.
+- 3.8s–5.0s, @Thao (Hanoi accent; woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Kệ anh ấy, cô ạ.
+- 5.3s–6.6s, @Thao (same Hanoi voice): Khách vui là được.
+Silent (lips closed) before 1.4s and after 6.6s until 8.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] broth simmering, a knife on a chopping block, the extractor fan; broth simmering, clinking porcelain bowls. No music.
+
+[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

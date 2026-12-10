@@ -2,15 +2,17 @@ A single continuous 4-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cool damp early-morning tones after a night of rain, muted greens and greys, the oven's small red light the only warm accent.
 
-[PLACE] Early morning: the same ground-floor room of the alley house seen from the kitchen looking toward the front: the wooden front door stands open and, outside it, a dark metal screen door with fine mesh; beyond it a small tiled porch with potted plants and the concrete alley; a shoe rack and a narrow ledge beside the door, wet after rain, in soft grey daylight. Match the attached location image (Bối cảnh · Cửa nhà bà Thu): same layout, walls and furniture; time of day and light exactly as described here.
+[PLACE] Early morning: the same ground-floor room of the alley house seen from the kitchen looking toward the front: the wooden front door stands open and, outside it, a dark metal screen door with fine mesh; beyond it a small tiled porch with potted plants and the concrete alley; a shoe rack, a narrow wall ledge and a low wooden side table beside the door, wet after rain, in soft grey daylight. Match the attached location image (Bối cảnh · Cửa nhà bà Thu): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] No named characters. If a person is in frame, only hands or a distant figure seen from behind are visible; no face is shown.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @AnhTan = Anh Tấn, the man buying the used oven for his new eatery (a stocky 40-year-old Vietnamese man with a short crew cut); wears a dark-green polo shirt, khaki work trousers, worn sneakers, a yellow steel tape measure clipped to his belt. Attached character: Anh Tấn · Thun xanh rêu đậm.
+Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
 [PROPS] Use the attached object image exactly, same shape and colour: a large silver stainless-steel countertop convection oven of about 60 litres with a glass door and a black handle, three round control knobs in a column on its right side (temperature at the top, function in the middle, a mechanical timer at the bottom), a small red indicator light, and one small strip of blue masking tape stuck beside the top knob; no brand name, no logo, no readable text (attached image: Đạo cụ · Lò nướng bạc).
 
-[CAMERA] Macro insert on a smartphone held out in a man's hand, shallow focus.
+[CAMERA] Macro insert on a smartphone held out in AnhTan's hand, shallow focus.
 
-[ACTION] On the phone's screen is a photograph of the silver oven standing on a kitchen counter, the small strip of blue tape clearly visible beside its top knob; the screen shows only the photo, no text or icons.
+[ACTION] On the phone's screen is a photograph of the silver oven standing on a kitchen counter, the small strip of blue tape clearly visible beside its top knob; the screen shows only the photo, no text or icons; only AnhTan's hand and dark-green sleeve are in frame, his face stays out of frame.
 
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 

@@ -1,0 +1,61 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 12s; bright crisp morning at Bà Xoan's roadside tea stall at the village lane mouth, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in roadside village realism, crisp natural autumn morning daylight under shade leaves, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Dappled crisp autumn morning sunlight filtering through the wide canopy of a big banyan/village shade tree onto the roadside tea stall table, with bright morning sun illuminating the lane and garden across the road.
+
+[LOCATION]
+Bà Xoan's modest roadside tea stall at the mouth of the concrete village lane under a large shade tree: low weathered wooden table, scuffed blue plastic stools, red-cased thermos, small glasses of amber-green tea, plain glass jar of peanut candy; directly across the narrow lane sit the lush vegetable garden and tall pomelo tree of the old house. Match the attached location image (Bối cảnh · Quán nước bà Xoan).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; characters are already in place in the very first frame.
+- @Hung = Hưng, 35, slick village-and-suburban land broker; wiry, sun-tanned, buzz-cut black hair, quick restless sharp eyes, thin gold chain around his neck; loud short-sleeved floral patterned shirt, beige trousers, black leather clutch bag tucked under one arm, yellow measuring tape clipped on his belt; riding an ordinary unbranded scooter parked right by the stall.
+- @BaXoan = Bà Xoan, 60, lively tea-stall owner sitting behind the low wooden table; round sunburnt face with deep laugh lines, short grey-streaked hair, sharp observant eyes; faded floral cotton bà ba blouse, black trousers, bamboo hand fan tucked in her waistband.
+- Prop (attached: Đạo cụ · Bản đồ quy hoạch): a large folded paper planning map showing only a blue river band, simple coloured land patches and a clear dashed bridge line across the river, with zero readable printed text or labels.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 35mm wide shot from across the lane at the shaded roadside tea stall — @Hung steps off his parked scooter, drops briskly onto a low blue plastic stool across from @BaXoan (faded floral bà ba blouse, black trousers) and spreads the folded paper planning map flat across the low wooden tea table; locked off, 100% SILENT of speech.
+- Shot 2, 4–8s: 50mm angled top-down shot of the spread planning map on the low wooden table — @Hung (loud short-sleeved floral shirt, beige trousers, black leather clutch)'s eager finger taps briskly along the dashed bridge line crossing the blue river band as he pitches the bridge news smoothly; locked off.
+- Shot 3, 8–12s: 50mm medium two-shot across the low wooden table — @BaXoan (faded floral bà ba blouse, black trousers) calmly pours steaming green tea from her red-cased thermos into a small glass while @Hung leans eagerly forward dropping the sky-high land price; locked off.
+- Shot 4, 12–15s: 65mm close-up of @BaXoan (faded floral bà ba blouse, black trousers) setting the red-cased thermos down firmly on the table, fixing @Hung with sharp skeptical amusement as she questions him briskly; locked off.
+- Continuity: master tea-stall setup locking dappled tree light, wooden table with spread planning map, red thermos and lane view.
+- Incoming handoff: Next crisp morning at the village lane mouth under the big shade tree — establishes master roadside tea-stall frame with wooden table, red thermos, blue stools and spread planning map.
+- Outgoing handoff: Settles on @BaXoan sliding green tea across the table while @Hung's restless eyes lock onto the sunlit vegetable garden across the lane as he starts rising.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Hung on left side of table facing right toward @BaXoan; @BaXoan on right side facing left toward @Hung.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, slick eager real-estate hustle vs seasoned village skepticism; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Under the shade tree at the village lane mouth, @Hung kicks down his scooter stand neatly and strides two brisk steps to @BaXoan's low wooden tea table.
+- 1–2s (Second 2, Shot 1): @Hung sits cleanly onto a low blue plastic stool, sliding his black leather clutch bag under his left arm.
+- 2–3s (Second 3, Shot 1): @Hung pulls the folded paper planning map cleanly from his clutch and unfolds it flat across the weathered wooden table beside the teacups.
+- 3–4s (Second 4, Shot 1): @Hung smooths the crisp paper creases flat with both palms while @BaXoan watches curiously over her red thermos before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Angled top-down shot over the spread planning map (blue river band, coloured patches, dashed bridge line, zero text) — @Hung's index finger taps cleanly along the dashed line across the river as he begins speaking fast in his smooth 35-year-old salesman tenor.
+- 5–6s (Second 6, Shot 2): @Hung traces the dashed bridge crossing right up to the mouth of this village lane with eager confidence.
+- 6–7s (Second 7, Shot 2): @Hung finishes cleanly by 6.9s and lifts his finger off the paper map.
+- 7–8s (Second 8, Shot 2): A crisp silent beat holds on the unfolded map beside the green tea glass before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Two-shot across the low tea table — @BaXoan tilts her red-cased thermos pouring a thin steaming stream of green tea calmly into a small glass while @Hung leans in eagerly starting to speak fast.
+- 9–10s (Second 10, Shot 3): @Hung gestures lightly toward the lane outside as he announces the land price is about to jump to twenty million per square metre.
+- 10–11s (Second 11, Shot 3): @Hung finishes his pitch cleanly by 10.6s and sits back slightly with a confident slick grin.
+- 11–12s (Second 12, Shot 3): @BaXoan finishes pouring the glass of green tea calmly without flinching before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Close-up on @BaXoan setting her red-cased thermos down decisively on the wooden table, narrowing her amused sharp eyes at @Hung and asking briskly in her raspy 60-year-old village voice.
+- 13–14s (Second 14, Shot 4): @BaXoan finishes her short skeptical question cleanly by 13.5s and closes her mouth with dry amusement.
+- 14–15s (Second 15, Shot 4): @BaXoan slides the small glass of green tea politely across the wooden table toward @Hung, whose sharp restless eyes immediately dart across the sunlit lane toward the lush vegetable garden and pomelo tree as he starts rising from his stool. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 4.3–6.9s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, speaking quickly in short lively phrases, every word still clear, eager and confidential): "Cầu bắc qua sông ngay đầu làng này cô ạ."
+- Turn 2, 8.3–10.6s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, speaking quickly in short lively phrases, every word still clear, hyped and slick): "Đất đây sắp lên hai chục triệu một mét."
+- Turn 3, 12.3–13.5s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, quick sharp teasing rural Northern Hà Nội accent, speaking at a natural, even conversational pace, skeptical and amused): "Thật không đấy chú?"
+- Pacing: quiet arrival and unfolding paper map (0.0–4.3s), @Hung's bridge tip (4.3–6.9s, silent 6.9–8.3s), @Hung's price hype (8.3–10.6s, silent 10.6–12.3s), @BaXoan's dry skepticism (12.3–13.5s, silent 13.5–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), crisp contrast between 35yo fast slick @Hung and 60yo raspy rural @BaXoan.
+- All speech is over by 13.5s. From 13.5s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: metallic scooter kickstand click, crisp rustle of folding paper map opening onto wood, steaming green tea pouring cleanly into small glass, thermos set onto wooden table, morning village sparrows and rustling tree leaves. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable printed words or numbers on the planning map, scooter brand logos, theatrical grimacing, exaggerated cartoon scheming, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

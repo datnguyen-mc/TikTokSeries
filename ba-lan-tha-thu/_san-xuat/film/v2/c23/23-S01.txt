@@ -1,0 +1,27 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
+
+[PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Bếp quán', NEVER its daytime brightness.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a tall dented aluminium stockpot of clear simmering beef broth with marrow bones, charred ginger and onion, steam rising (Đạo cụ · Nồi nước dùng).
+
+[CAMERA] Single unbroken 10-second continuous shot (50mm medium shot from the doorway side, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] Opening step of Scene 23 (Ba giờ sáng, đêm đầu tiên sau khi ra viện · Bếp quán · phòng khách · nhà bà Lành), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
+
+[ACTION] Three in the morning: the big stockpot stands cold and empty; beside it Thao simmers one small pot of broth, just enough for a child's breakfast; then She tastes from a spoon and, for the first time in weeks, almost smiles at the taste; then A sound behind her; she turns from the stove.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–8.8s: core continuous silent action at feature-film cadence | 8.8s–10.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 23-S02 (the husband off camera, just out of hospital, thin and unshaven in a creased jacket, is on both knees on the tiled floor i...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] broth at a low simmer, the gas flame hissing, deep night silence outside; cloth brushing a door frame. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.

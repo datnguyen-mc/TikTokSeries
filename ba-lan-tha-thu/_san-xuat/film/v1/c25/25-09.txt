@@ -1,17 +1,25 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue winter tones, deep shadows.
 
 [PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. Match the attached location image (Bối cảnh · Phòng khách): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] No named characters; any people in frame are distant, blurred, seen only from behind or below the waist.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
+- @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a loose cream cotton blouse with three-quarter sleeves, dark-blue trousers, plain flat sandals, the same low bun with the wooden hairpin, no apron. Attached character: Thảo · Đồ ở nhà.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 65mm close-up on the tiled floor beside the low table, locked off.
 
-[ACTION] A soup ladle slips from a woman's fingers and clatters onto the tiles, spinning once before it lies still.
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (25-08, same location & lighting): the child off camera looks up from the dolls in her lap, simply wanting to know. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[ACTION] A soup ladle slips from Thao's fingers, only her hand in frame, and clatters onto the tiles, spinning once before it lies still.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–4.0s: core silent action at feature-film pace | 4.0s–5.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (25-10: Thao stares at her daughter; the question goes through her like cold water; no answer comes).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] a wall clock ticking, a television murmuring next door; a ladle clattering on tiles. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

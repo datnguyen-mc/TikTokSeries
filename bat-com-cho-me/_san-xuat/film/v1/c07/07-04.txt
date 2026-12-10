@@ -12,8 +12,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] ChiHue's chin lifts, defensive.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–2.2s: the action plays out in step with the spoken lines; 2.2–4.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.9s, @ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered): Anh rình em đấy à?
+- 0.5s–1.9s, @ChiHue says: "Anh rình em đấy à?" (no subtitles) — woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] crickets, a dog barking far off, wind in banana leaves. No music.

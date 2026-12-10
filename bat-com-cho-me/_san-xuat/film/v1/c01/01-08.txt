@@ -13,9 +13,11 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] BaTuLien nods at the buzzing phone; ChiHue waves it off and picks up new cards.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–4.1s: the action plays out in step with the spoken lines; 4.1–6.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.2s, @BaTuLien (woman of 55, hoarse loud voice): Con bé nhà mày gọi kìa.
-- 2.7s–3.8s, @ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered): Kệ nó. Đang đỏ.
+- 0.5s–2.2s, @BaTuLien says: "Con bé nhà mày gọi kìa." (no subtitles) — woman of 55, hoarse loud voice
+- 2.7s–3.8s, @ChiHue says: "Kệ nó. Đang đỏ." (no subtitles) — woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered
 After the last word nobody speaks until 6.0s. Never read these directions aloud.
 
 [SOUND] cards slapping on the mat, chatter and laughter, the ceiling fan. No music.

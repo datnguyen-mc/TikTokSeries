@@ -1,0 +1,28 @@
+A single continuous 12-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
+
+[PLACE] A stylish small studio apartment at night: a bed with white linen, a white bedside shelf, a vanity table with a round lit mirror, a ring light on a tripod in the corner, pastel walls, a string of fairy lights; cool white and soft pink light. Match attached 'Bối cảnh · Phòng Trà' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Đồ ngủ'.
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Đồ ngủ lụa'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: two delicate double-walled glass teacups of pale golden jasmine tea on a small bamboo tray (Đạo cụ · Ly trà của Trà).
+
+[CAMERA] Single unbroken 12-second continuous shot (35mm medium-wide from the foot of the bed, Phong sitting on the left edge, Tra asleep on the right side with her back turned, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] Opening step of Scene 21 (Đêm → hôm sau · Phòng Trà · quán phở · bệnh viện), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
+
+[ACTION] Deep night in the studio apartment: Phong wakes on the white bed, throat dry, and gropes toward the bedside shelf without opening his eyes; then Phong's groping hand finds only a glass teacup of cold dark tea with a pink lipstick print on the rim; the hand stops, and slowly withdraws; then Tra sleeps on the far side of the bed in her silk pyjamas with her back turned; Phong sits up alone on the near edge in the cold light of a charging phone.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 21-S02 (Phong stares at the empty bedside shelf; for the first time something like homesickness crosses his face).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] an air conditioner humming, city traffic far below. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

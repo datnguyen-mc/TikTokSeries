@@ -1,0 +1,8324 @@
+[
+ {
+  "shot": "01-01",
+  "scene": "01",
+  "name": "Bàn số ba",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_VH",
+  "refs": [
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c01/01-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-02",
+  "scene": "01",
+  "name": "Tiếng còi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_VH",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c01/01-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-03",
+  "scene": "01",
+  "name": "Loa phường",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "QUAN_VH",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "A lô, a lô. Hội Chị Em xin thông báo.",
+    "start": 0.5,
+    "end": 3.3
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Bàn số ba có người quên vợ ở nhà.",
+    "start": 3.8,
+    "end": 6.3
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-04",
+  "scene": "01",
+  "name": "Ba không",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "QUAN_VH",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Hội có ba không.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Không chạm. Không chửi. Không nhầm người.",
+    "start": 2.1,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-05",
+  "scene": "01",
+  "name": "Ông chồng nhìn còi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_VH",
+  "refs": [
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c01/01-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-06",
+  "scene": "01",
+  "name": "Tôi gọi người đấy",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "QUAN_VH",
+  "refs": [
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "balding man of about 50 in a beige polo shirt",
+    "text": "Các cô là ai? Tôi gọi người đấy!",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-07",
+  "scene": "01",
+  "name": "Anh khỏi về",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "QUAN_VH",
+  "refs": [
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "composed woman of about 48 in a neat grey blazer",
+    "text": "Anh khỏi về.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-08",
+  "scene": "01",
+  "name": "Chìa khóa nhà",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_VH",
+  "refs": [
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c01/01-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-09",
+  "scene": "01",
+  "name": "Đừng đăng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_VH",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Xem thì xem, đừng đăng nhé ạ.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-10",
+  "scene": "01",
+  "name": "Em không biết",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_VH",
+  "refs": [
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "young woman of about 22 in a pink blouse",
+    "text": "Em không biết anh ấy có vợ.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-11",
+  "scene": "01",
+  "name": "Không thương",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "QUAN_VH",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Câu ấy đứa nào cũng nói.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Loại giật chồng, chị không thương.",
+    "start": 2.7,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-12",
+  "scene": "01",
+  "name": "Đơn chín chín",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "QUAN_VH",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Đơn chín chín, xong!",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-13",
+  "scene": "01",
+  "name": "Chuông reo",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_VH",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c01/01-13.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "01-14",
+  "scene": "01",
+  "name": "Đầu máy bên kia",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "TUONG_HOA",
+  "refs": [
+   "Hân · Áo len vàng kem"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Chị ơi, em muốn thuê đánh ghen ạ.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c01/01-14.txt",
+  "alt_prompt_file": "film/v1/c01/01-14_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-01",
+  "scene": "02",
+  "name": "Xe trắng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CUA_QUAN",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Đạo cụ · Xe trắng",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c02/02-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-02",
+  "scene": "02",
+  "name": "Che đầu",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CUA_QUAN",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Ánh · Áo khoác bò",
+   "Đạo cụ · Xe trắng",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c02/02-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-03",
+  "scene": "02",
+  "name": "Không thằng nào bằng",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "CUA_QUAN",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Quán vỉa hè"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Chín chín thằng, không thằng nào bằng thằng Vinh.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c02/02-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-04",
+  "scene": "02",
+  "name": "Móc chìa khóa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c02/02-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-05",
+  "scene": "02",
+  "name": "Mẹ gọi",
+  "duration_s": 6,
+  "cut_s": 5.3,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Bao giờ cô bỏ cái nghề đi bới nhà người ta?",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "prompt_file": "film/v1/c02/02-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-06",
+  "scene": "02",
+  "name": "Ánh nghe máy",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "BEP",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Con chào mẹ ạ.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c02/02-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-07",
+  "scene": "02",
+  "name": "Vinh cầm máy",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mẹ. Vợ con làm việc tử tế.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c02/02-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-08",
+  "scene": "02",
+  "name": "Mẹ dịu giọng",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Ừ. Mẹ nói thế thôi.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c02/02-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-09",
+  "scene": "02",
+  "name": "Nâng cốc",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mười năm rồi đấy.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Lấy được em là anh trúng số.",
+    "start": 2.1,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c02/02-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-10",
+  "scene": "02",
+  "name": "Hộp vòng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c02/02-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-11",
+  "scene": "02",
+  "name": "Đặt riêng",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Ánh · Áo len ở nhà",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Anh đặt riêng.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Cả thành phố có một cái.",
+    "start": 1.8,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c02/02-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-12",
+  "scene": "02",
+  "name": "Ánh cười",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c02/02-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "02-13",
+  "scene": "02",
+  "name": "Tựa vai",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Vinh · Tạp dề ở nhà",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c02/02-13.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-01",
+  "scene": "03",
+  "name": "Sân thượng hội",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c03/03-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-02",
+  "scene": "03",
+  "name": "Khách mới",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Em chào các cô, các chị ạ.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-03",
+  "scene": "03",
+  "name": "Vợ cũ bám dai",
+  "duration_s": 8,
+  "cut_s": 7.7,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Bọn em yêu ba năm, sắp cưới.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Hân",
+    "text": "Anh ấy ly hôn rồi, mà vợ cũ chưa dọn đi.",
+    "start": 2.9,
+    "end": 6.0
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-04",
+  "scene": "03",
+  "name": "Dây buộc tóc",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Đạo cụ · Dây buộc tóc hồng",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Em nhặt trong xe anh ấy.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Hân",
+    "text": "Không phải của em.",
+    "start": 2.7,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-05",
+  "scene": "03",
+  "name": "Số lạ",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Rồi có số lạ nhắn em số của hội.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-06",
+  "scene": "03",
+  "name": "Để cô gào",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Vợ cũ bám dai hả. Để cô gào cho.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-07",
+  "scene": "03",
+  "name": "Ảnh anh ấy",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Ảnh anh ấy đây ạ.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Hân",
+    "text": "Chiều nay anh còn hẹn em đi ăn.",
+    "start": 2.4,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-08",
+  "scene": "03",
+  "name": "Nụ cười đứng lại",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c03/03-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-09",
+  "scene": "03",
+  "name": "Bơ bịt miệng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c03/03-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-10",
+  "scene": "03",
+  "name": "Đẹp trai chị nhỉ",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Anh ấy đẹp trai chị nhỉ?",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Ánh",
+    "text": "…Đẹp.",
+    "start": 2.7,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-11",
+  "scene": "03",
+  "name": "Vòng trên tay Hân",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Anh ấy đặt riêng.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Hân",
+    "text": "Cả thành phố có một cái.",
+    "start": 2.1,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-12",
+  "scene": "03",
+  "name": "Kéo tay áo",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Chị nhận đơn.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-13",
+  "scene": "03",
+  "name": "Hân về",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Em cảm ơn chị nhiều ạ.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-13.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "03-14",
+  "scene": "03",
+  "name": "Đánh ai",
+  "duration_s": 6,
+  "cut_s": 5.4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Đơn này mình đánh ai hả chị?",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Đánh tao.",
+    "start": 2.9,
+    "end": 3.7
+   }
+  ],
+  "prompt_file": "film/v1/c03/03-14.txt",
+  "alt_prompt_file": "film/v1/c03/03-14_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-01",
+  "scene": "04",
+  "name": "Vớ loa",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Để tao sang gào cho cả phố biết!",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-02",
+  "scene": "04",
+  "name": "Giữ lại",
+  "duration_s": 5,
+  "cut_s": 4.6,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ba không, cô ạ.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Không nhầm người.",
+    "start": 2.1,
+    "end": 2.9
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-03",
+  "scene": "04",
+  "name": "Chị là vợ mà",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Nhầm gì nữa. Chị là vợ mà.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-04",
+  "scene": "04",
+  "name": "Nó cũng tưởng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Cô kia cũng tưởng mình là vợ.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-05",
+  "scene": "04",
+  "name": "Đặt còi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c04/04-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-06",
+  "scene": "04",
+  "name": "Bảy ngày",
+  "duration_s": 8,
+  "cut_s": 7.7,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Bảy ngày. Ba bằng chứng. Như mọi đơn.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Không ai nói với Hân. Không ai nói với lão.",
+    "start": 3.2,
+    "end": 6.0
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-07",
+  "scene": "04",
+  "name": "Làm nổi không",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Mày làm nổi không?",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Chín chín đơn cháu làm nổi.",
+    "start": 2.1,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-08",
+  "scene": "04",
+  "name": "Ai nhắn",
+  "duration_s": 6,
+  "cut_s": 5.3,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Đạo cụ · Dây buộc tóc hồng",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Mà chị ơi, ai đưa số của hội cho cô ấy?",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-09",
+  "scene": "04",
+  "name": "Không ai trả lời",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c04/04-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "04-10",
+  "scene": "04",
+  "name": "Không tháo",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Về đã. Hôm nay lão nấu cơm.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c04/04-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-01",
+  "scene": "05",
+  "name": "Gắp thức ăn",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c05/05-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-02",
+  "scene": "05",
+  "name": "Đơn khó",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "BEP",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Đơn mới khó quá anh.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Thằng này khôn. Không nhắn, không chuyển khoản.",
+    "start": 2.4,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c05/05-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-03",
+  "scene": "05",
+  "name": "Lên giọng thầy",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Loại ấy em đừng theo điện thoại.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Theo thói quen.",
+    "start": 2.9,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c05/05-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-04",
+  "scene": "05",
+  "name": "Thói quen",
+  "duration_s": 5,
+  "cut_s": 5.0,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Thằng nào cũng có một thói quen không bỏ được.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "prompt_file": "film/v1/c05/05-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-05",
+  "scene": "05",
+  "name": "Chìa khóa xoay",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c05/05-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-06",
+  "scene": "05",
+  "name": "Ghế phụ",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Tạp dề ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Rồi xem ghế phụ.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Ghế lùi sâu là có người chân dài ngồi.",
+    "start": 2.1,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c05/05-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-07",
+  "scene": "05",
+  "name": "Gắp trả",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Vinh · Tạp dề ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c05/05-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-08",
+  "scene": "05",
+  "name": "Anh rành nhỉ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Vinh · Tạp dề ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Anh rành nhỉ.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Lái xe cho hội ba năm, gì chả biết.",
+    "start": 1.8,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c05/05-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-09",
+  "scene": "05",
+  "name": "Gara",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "GARA",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Đạo cụ · Xe trắng",
+   "Bối cảnh · Gara nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c05/05-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-10",
+  "scene": "05",
+  "name": "Chân không chạm",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "GARA",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Gara nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c05/05-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05-11",
+  "scene": "05",
+  "name": "Một",
+  "duration_s": 6,
+  "cut_s": 5.7,
+  "place": "GARA",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Gara nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Hôm qua ghế này còn vừa chân tao.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Một.",
+    "start": 3.2,
+    "end": 4.0
+   }
+  ],
+  "prompt_file": "film/v1/c05/05-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-01",
+  "scene": "06",
+  "name": "Quán sân vườn",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c06/06-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-02",
+  "scene": "06",
+  "name": "Canh ngon",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Anh ấy nấu canh ngon lắm chị ạ.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-03",
+  "scene": "06",
+  "name": "Trúng số",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Anh hay bảo lấy được em là trúng số.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Ánh",
+    "text": "…là anh trúng số.",
+    "start": 3.5,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-04",
+  "scene": "06",
+  "name": "Phong bì vẽ hoa",
+  "duration_s": 8,
+  "cut_s": 7.7,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Đạo cụ · Phong bì vẽ hoa",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Em gửi anh hết tiền tiết kiệm rồi.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Hân",
+    "text": "Bỏ vào phong bì các con lớp em vẽ hoa.",
+    "start": 3.2,
+    "end": 6.0
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-05",
+  "scene": "06",
+  "name": "Nhà ở đâu",
+  "duration_s": 7,
+  "cut_s": 6.6,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Nhà xây ở đâu?",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Hân",
+    "text": "Anh bảo xong mới cho xem. Nhưng em biết chỗ.",
+    "start": 2.1,
+    "end": 4.9
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-06",
+  "scene": "06",
+  "name": "Thương chị vợ cũ",
+  "duration_s": 7,
+  "cut_s": 6.9,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Em cũng thương chị vợ cũ ấy.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Hân",
+    "text": "Nhưng hết duyên thì phải buông, chị nhỉ.",
+    "start": 2.9,
+    "end": 5.2
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-07",
+  "scene": "06",
+  "name": "Phải buông",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "…Ừ. Phải buông.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-08",
+  "scene": "06",
+  "name": "Hân cười",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c06/06-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-09",
+  "scene": "06",
+  "name": "Thứ Bảy",
+  "duration_s": 7,
+  "cut_s": 6.9,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Thứ Bảy mẹ em ở quê lên.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Hân",
+    "text": "Chị xong trước thứ Bảy giúp em nhé.",
+    "start": 2.9,
+    "end": 5.2
+   }
+  ],
+  "prompt_file": "film/v1/c06/06-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "06-10",
+  "scene": "06",
+  "name": "Cốc nước",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c06/06-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-01",
+  "scene": "07",
+  "name": "Bãi rau",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BAI_DAT",
+  "refs": [
+   "Bối cảnh · Bãi rau"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c07/07-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-02",
+  "scene": "07",
+  "name": "Ở đây",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BAI_DAT",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Bãi rau"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Anh chỉ cho em từ trên xe.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Hân",
+    "text": "Nhà cưới xây ở đây.",
+    "start": 2.9,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c07/07-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-03",
+  "scene": "07",
+  "name": "Chia phòng",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "BAI_DAT",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Bãi rau"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Bếp ở đây.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Hân",
+    "text": "Chỗ này sau làm phòng cho con.",
+    "start": 1.8,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c07/07-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-04",
+  "scene": "07",
+  "name": "Vào bao giờ chưa",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "BAI_DAT",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Bãi rau"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Em vào trong bao giờ chưa?",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Hân",
+    "text": "Chưa ạ. Anh bảo đang làm giấy.",
+    "start": 2.7,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c07/07-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-05",
+  "scene": "07",
+  "name": "Bác tưới rau",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BAI_DAT",
+  "refs": [
+   "Bối cảnh · Bãi rau"
+  ],
+  "lines": [
+   {
+    "speaker": "old farmer of about 65 in a conical hat holding a watering can",
+    "text": "Hai cô tìm ai?",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "old farmer of about 65 in a conical hat holding a watering can",
+    "text": "Đất nhà tôi trồng rau hai chục năm.",
+    "start": 2.1,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c07/07-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-06",
+  "scene": "07",
+  "name": "Nhầm lô",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "BAI_DAT",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Bãi rau"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Chắc em nhớ nhầm lô.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c07/07-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-07",
+  "scene": "07",
+  "name": "Định nói",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "BAI_DAT",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Bãi rau"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ừ. Chắc nhầm lô.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c07/07-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07-08",
+  "scene": "07",
+  "name": "Đường về",
+  "duration_s": 5,
+  "cut_s": 4.6,
+  "place": "BAI_DAT",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Bãi rau"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Việc mình thì quáng.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Nó cũng thế.",
+    "start": 2.1,
+    "end": 2.9
+   }
+  ],
+  "prompt_file": "film/v1/c07/07-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-01",
+  "scene": "08",
+  "name": "Tiệm hoa",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Bài tiệm hoa gọi nhầm?",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Lão nghĩ ra bài ấy.",
+    "start": 2.4,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c08/08-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-02",
+  "scene": "08",
+  "name": "Shipper",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Bài shipper giao nhầm?",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Lão đóng shipper mười hai lần.",
+    "start": 2.1,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c08/08-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-03",
+  "scene": "08",
+  "name": "Định vị",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Gắn định vị gầm xe?",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Thằng Vinh là đứa đi gắn.",
+    "start": 2.4,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c08/08-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-04",
+  "scene": "08",
+  "name": "Ông tổ nghề",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Thế là mình đi bắt ông tổ nghề.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c08/08-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-05",
+  "scene": "08",
+  "name": "Còn một bài",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Còn một bài lão chưa thuộc.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c08/08-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-06",
+  "scene": "08",
+  "name": "Thói quen",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Bài gì ạ?",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Bài lão vừa dạy tao. Thói quen.",
+    "start": 1.8,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c08/08-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-07",
+  "scene": "08",
+  "name": "Ống nhòm",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Đạo cụ · Ống nhòm",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Tối nay không đi xe hội.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Lão thuộc từng vết xước.",
+    "start": 2.7,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c08/08-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "08-08",
+  "scene": "08",
+  "name": "Cải trang",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Đi bám chứ có đi cướp đâu.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c08/08-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-01",
+  "scene": "09",
+  "name": "Quán nước",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_NUOC",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Cô Loan · Đồ bộ hoa"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c09/09-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-02",
+  "scene": "09",
+  "name": "Nâng ống nhòm",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_NUOC",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Đạo cụ · Ống nhòm"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c09/09-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-03",
+  "scene": "09",
+  "name": "Che đầu lần hai",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "NGO_TRO",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Hân · Áo len vàng kem",
+   "Đạo cụ · Xe trắng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c09/09-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-04",
+  "scene": "09",
+  "name": "Xe chạy",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NGO_TRO",
+  "refs": [
+   "Đạo cụ · Xe trắng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c09/09-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-05",
+  "scene": "09",
+  "name": "Cho cô xuống",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "QUAN_NUOC",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Cho cô xuống.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c09/09-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-06",
+  "scene": "09",
+  "name": "Chưa đủ ba",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "QUAN_NUOC",
+  "refs": [
+   "Ánh · Áo khoác bò"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Chưa đủ ba.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c09/09-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-07",
+  "scene": "09",
+  "name": "Tay run",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_NUOC",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Đạo cụ · Ống nhòm"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c09/09-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-08",
+  "scene": "09",
+  "name": "Trả đơn",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "QUAN_NUOC",
+  "refs": [
+   "Bơ · Mũ tai bèo"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Chị ơi, hay mình trả đơn.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c09/09-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-09",
+  "scene": "09",
+  "name": "Hai",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "QUAN_NUOC",
+  "refs": [
+   "Ánh · Áo khoác bò"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Hai.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c09/09-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "09-10",
+  "scene": "09",
+  "name": "Che đầu",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "QUAN_NUOC",
+  "refs": [
+   "Ánh · Áo khoác bò"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Mười năm, tao tưởng…",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Ánh",
+    "text": "…cái che đầu ấy chỉ có mình tao.",
+    "start": 2.1,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c09/09-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-01",
+  "scene": "10",
+  "name": "Nước gừng",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "PHONG_NGU",
+  "refs": [
+   "Vinh · Đồ ngủ",
+   "Ánh · Đồ ngủ"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Đi đơn về muộn thế. Tay lạnh ngắt.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c10/10-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-02",
+  "scene": "10",
+  "name": "Bóp vai",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_NGU",
+  "refs": [
+   "Vinh · Đồ ngủ",
+   "Ánh · Đồ ngủ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c10/10-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-03",
+  "scene": "10",
+  "name": "Nếu một ngày",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "PHONG_NGU",
+  "refs": [
+   "Ánh · Đồ ngủ",
+   "Vinh · Đồ ngủ"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Nếu một ngày em bị đánh ghen…",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Ánh",
+    "text": "…anh làm gì?",
+    "start": 2.9,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c10/10-03.txt",
+  "alt_prompt_file": "film/v1/c10/10-03_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-04",
+  "scene": "10",
+  "name": "Bà trùm",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "PHONG_NGU",
+  "refs": [
+   "Vinh · Đồ ngủ"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Ai dám đánh ghen bà trùm.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c10/10-04.txt",
+  "alt_prompt_file": "film/v1/c10/10-04_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-05",
+  "scene": "10",
+  "name": "Đứng chắn",
+  "duration_s": 5,
+  "cut_s": 4.6,
+  "place": "PHONG_NGU",
+  "refs": [
+   "Ánh · Đồ ngủ",
+   "Vinh · Đồ ngủ"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Em hỏi thật.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Thì anh đứng chắn.",
+    "start": 1.8,
+    "end": 2.9
+   }
+  ],
+  "prompt_file": "film/v1/c10/10-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-06",
+  "scene": "10",
+  "name": "Tắt đèn",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_NGU",
+  "refs": [
+   "Vinh · Đồ ngủ",
+   "Ánh · Đồ ngủ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c10/10-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-07",
+  "scene": "10",
+  "name": "Vòi nước",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "NHA_TAM",
+  "refs": [
+   "Vinh · Đồ ngủ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c10/10-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-08",
+  "scene": "10",
+  "name": "Trúng số lần ba",
+  "duration_s": 6,
+  "cut_s": 5.4,
+  "place": "NHA_TAM",
+  "refs": [
+   "Vinh · Đồ ngủ"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Sắp rồi.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Lấy được em là anh trúng số.",
+    "start": 1.8,
+    "end": 3.7
+   }
+  ],
+  "prompt_file": "film/v1/c10/10-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "10-09",
+  "scene": "10",
+  "name": "Mở mắt",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_NGU",
+  "refs": [
+   "Ánh · Đồ ngủ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c10/10-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-01",
+  "scene": "11",
+  "name": "Giàn hoa giấy",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_BASINH",
+  "refs": [
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c11/11-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-02",
+  "scene": "11",
+  "name": "Bới nhà ai",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "SAN_BASINH",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Lại sắp đi bới nhà ai?",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c11/11-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-03",
+  "scene": "11",
+  "name": "Giả sử",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "SAN_BASINH",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Mẹ ơi, giả sử anh Vinh có người khác…",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c11/11-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-04",
+  "scene": "11",
+  "name": "Ngoan nhất họ",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "SAN_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Thằng Vinh á? Nó ngoan nhất họ.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tôi đẻ ra tôi biết.",
+    "start": 2.9,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c11/11-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-05",
+  "scene": "11",
+  "name": "Sổ tiết kiệm",
+  "duration_s": 6,
+  "cut_s": 5.3,
+  "place": "SAN_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tôi đưa cả sổ tiết kiệm cho nó mở trung tâm.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "prompt_file": "film/v1/c11/11-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-06",
+  "scene": "11",
+  "name": "Trung tâm nào",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "SAN_BASINH",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Trung tâm nào hả mẹ?",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "Nó bảo xong mới cho xem.",
+    "start": 2.4,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c11/11-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-07",
+  "scene": "11",
+  "name": "Bới lại nhà cô",
+  "duration_s": 7,
+  "cut_s": 6.6,
+  "place": "SAN_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Cô đi bới nhà người ta mãi…",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "…có ngày nó bới lại nhà cô.",
+    "start": 2.9,
+    "end": 4.9
+   }
+  ],
+  "prompt_file": "film/v1/c11/11-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11-08",
+  "scene": "11",
+  "name": "Tiền đi đâu",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Tiền của Hân. Sổ của mẹ.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Thế tiền đi đâu?",
+    "start": 2.7,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c11/11-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-01",
+  "scene": "12",
+  "name": "Bám theo",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c12/12-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-02",
+  "scene": "12",
+  "name": "Cổng xanh",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CONG_XANH",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Đạo cụ · Xe trắng",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c12/12-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-03",
+  "scene": "12",
+  "name": "Bày bát",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c12/12-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-04",
+  "scene": "12",
+  "name": "Nhìn mặt chị ta",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Hôm nay em phải nhìn mặt chị ta.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c12/12-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-05",
+  "scene": "12",
+  "name": "Bấm chuông",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c12/12-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-06",
+  "scene": "12",
+  "name": "Cửa mở",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c12/12-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-07",
+  "scene": "12",
+  "name": "Chị Ánh",
+  "duration_s": 6,
+  "cut_s": 5.7,
+  "place": "CONG_XANH",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Chị… Ánh?",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Hân",
+    "text": "Sao chị ở nhà vợ cũ anh ấy?",
+    "start": 1.8,
+    "end": 4.0
+   }
+  ],
+  "prompt_file": "film/v1/c12/12-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-08",
+  "scene": "12",
+  "name": "Không có chữ cũ",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Vì chị là vợ. Không có chữ cũ.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c12/12-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-09",
+  "scene": "12",
+  "name": "Lùi một bước",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c12/12-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "12-10",
+  "scene": "12",
+  "name": "Vòng trên tay Ánh",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c12/12-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "13-01",
+  "scene": "13",
+  "name": "Chị biết từ đầu",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CONG_XANH",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Chị biết từ đầu!",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Hân",
+    "text": "Chị nghe em kể như nghe con ngốc!",
+    "start": 2.1,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c13/13-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "13-02",
+  "scene": "13",
+  "name": "Ngốc mười năm",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CONG_XANH",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Chị cũng là con ngốc.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Chị ngốc mười năm, em mới ba.",
+    "start": 2.4,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c13/13-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "13-03",
+  "scene": "13",
+  "name": "Ai giật của ai",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "CONG_XANH",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Thế ai giật chồng của ai?",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c13/13-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "13-04",
+  "scene": "13",
+  "name": "Không ai trả lời",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c13/13-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "13-05",
+  "scene": "13",
+  "name": "Ra hiên",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c13/13-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "13-06",
+  "scene": "13",
+  "name": "Chìa khóa đứng lại",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c13/13-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "13-07",
+  "scene": "13",
+  "name": "Nộp học phí",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "CONG_XANH",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Ơ, Hân.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Em đến nộp học phí à?",
+    "start": 1.8,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c13/13-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "13-08",
+  "scene": "13",
+  "name": "Ánh nhìn chồng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_XANH",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Cổng xanh nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c13/13-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-01",
+  "scene": "14",
+  "name": "Trong xe",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "XE_TRONG",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c14/14-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-02",
+  "scene": "14",
+  "name": "Không chịu ký",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "XE_TRONG",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Cô ấy không chịu ký đơn, em hiểu chưa.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c14/14-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-03",
+  "scene": "14",
+  "name": "Sợ em khổ",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "XE_TRONG",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Ba năm anh giấu vì sợ em khổ.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c14/14-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-04",
+  "scene": "14",
+  "name": "Chị ấy là vợ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "XE_TRONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Chị ấy bảo chị ấy là vợ.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c14/14-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-05",
+  "scene": "14",
+  "name": "Dựng chuyện",
+  "duration_s": 8,
+  "cut_s": 7.4,
+  "place": "XE_TRONG",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Nghề của cô ấy là dựng chuyện.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Em tin anh, hay tin người sống bằng nghề ấy?",
+    "start": 2.9,
+    "end": 5.7
+   }
+  ],
+  "prompt_file": "film/v1/c14/14-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-06",
+  "scene": "14",
+  "name": "Nhìn chiếc vòng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "XE_TRONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c14/14-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-07",
+  "scene": "14",
+  "name": "Mẹ em lên",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "XE_TRONG",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Thứ Bảy mẹ em lên rồi.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Em muốn mẹ nghe chuyện này à?",
+    "start": 2.7,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c14/14-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-08",
+  "scene": "14",
+  "name": "Lắc đầu",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "XE_TRONG",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c14/14-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-09",
+  "scene": "14",
+  "name": "Phụ nữ dễ nói",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "XE_TRONG",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Trong xe trắng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Ngoan. Mai em sang nói với cô ấy một câu.",
+    "start": 0.5,
+    "end": 3.3
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Phụ nữ với nhau dễ nói.",
+    "start": 3.8,
+    "end": 5.4
+   }
+  ],
+  "prompt_file": "film/v1/c14/14-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14-10",
+  "scene": "14",
+  "name": "Xuống xe",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NGO_TRO",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Đạo cụ · Xe trắng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c14/14-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15-01",
+  "scene": "15",
+  "name": "Hai cốc nước",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Cô học viên ấy tưởng tượng thôi.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c15/15-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15-02",
+  "scene": "15",
+  "name": "Ghế phụ",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Em làm nghề mà không biết loại ấy à?",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Ghế phụ xe anh lùi sâu lắm.",
+    "start": 3.5,
+    "end": 5.4
+   }
+  ],
+  "prompt_file": "film/v1/c15/15-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15-03",
+  "scene": "15",
+  "name": "Đơn thứ một trăm",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Đơn thứ một trăm của em là anh à?",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c15/15-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15-04",
+  "scene": "15",
+  "name": "Cái camera",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mười năm anh sống với một cái camera.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c15/15-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15-05",
+  "scene": "15",
+  "name": "Có bệnh rồi",
+  "duration_s": 7,
+  "cut_s": 6.6,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Em nhìn nhà ai cũng ra ngoại tình.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Em có bệnh rồi, Ánh ạ.",
+    "start": 3.2,
+    "end": 4.9
+   }
+  ],
+  "prompt_file": "film/v1/c15/15-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15-06",
+  "scene": "15",
+  "name": "Lên gác",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c15/15-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15-07",
+  "scene": "15",
+  "name": "Hai bàn tay",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP",
+  "refs": [
+   "Ánh · Áo len ở nhà",
+   "Bối cảnh · Bếp nhà Ánh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c15/15-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15-08",
+  "scene": "15",
+  "name": "Hủy đơn",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "PHONG_TRO",
+  "refs": [
+   "Hân · Áo len vàng kem"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Chị ơi, em hủy đơn.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Hân",
+    "text": "Chị buông anh ấy ra đi.",
+    "start": 2.4,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c15/15-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-01",
+  "scene": "16",
+  "name": "Ngõ chợ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NGO_CHO",
+  "refs": [
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c16/16-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-02",
+  "scene": "16",
+  "name": "Buông anh ấy ra",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "NGO_CHO",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Chị buông anh ấy ra đi!",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Hân",
+    "text": "Bỏ nhau rồi còn bám!",
+    "start": 2.7,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c16/16-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-03",
+  "scene": "16",
+  "name": "Ánh ra cửa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NGO_CHO",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c16/16-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-04",
+  "scene": "16",
+  "name": "Bà Sinh tới",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "NGO_CHO",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tôi đã bảo mà!",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "Đi đánh ghen thuê cho thiên hạ, giờ theo dõi cả chồng!",
+    "start": 2.1,
+    "end": 5.4
+   }
+  ],
+  "prompt_file": "film/v1/c16/16-04.txt",
+  "alt_prompt_file": "film/v1/c16/16-04_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-05",
+  "scene": "16",
+  "name": "Thuê mà cũng bị",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "NGO_CHO",
+  "refs": [
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "market shopper of about 50 holding a basket of vegetables",
+    "text": "Đánh ghen thuê mà cũng bị đánh ghen à?",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c16/16-05.txt",
+  "alt_prompt_file": "film/v1/c16/16-05_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-06",
+  "scene": "16",
+  "name": "Ai mà thương",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "NGO_CHO",
+  "refs": [
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "market shopper of about 40 with a plastic bag of fish",
+    "text": "Loại giật chồng, ai mà thương.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c16/16-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-07",
+  "scene": "16",
+  "name": "Cô Loan giơ loa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NGO_CHO",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c16/16-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-08",
+  "scene": "16",
+  "name": "Ấn loa xuống",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "NGO_CHO",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ba không, cô ạ.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c16/16-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-09",
+  "scene": "16",
+  "name": "Đứng yên",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "NGO_CHO",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c16/16-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-10",
+  "scene": "16",
+  "name": "Đừng quay",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "NGO_CHO",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Đừng quay, đừng đăng ạ!",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c16/16-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-11",
+  "scene": "16",
+  "name": "Hân khóc",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NGO_CHO",
+  "refs": [
+   "Hân · Áo len vàng kem",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c16/16-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-12",
+  "scene": "16",
+  "name": "Xe bên kia đường",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "NGO_CHO_XE",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Đạo cụ · Xe trắng",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c16/16-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16-13",
+  "scene": "16",
+  "name": "Kéo kính",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NGO_CHO_XE",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Đạo cụ · Xe trắng",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c16/16-13.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17-01",
+  "scene": "17",
+  "name": "Bà chị",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "DAU_NGO",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Bà chị. Con bà chị đẻ, bà chị bênh.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c17/17-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17-02",
+  "scene": "17",
+  "name": "Dạy tôi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "DAU_NGO",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Cô là cái gì mà dạy tôi?",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c17/17-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17-03",
+  "scene": "17",
+  "name": "Cái loa",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "DAU_NGO",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Tôi là cái loa.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Loa thì chỉ nói to cái có thật.",
+    "start": 2.1,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c17/17-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17-04",
+  "scene": "17",
+  "name": "Con Ánh kể",
+  "duration_s": 6,
+  "cut_s": 5.3,
+  "place": "DAU_NGO",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Con Ánh kể bà chị đưa nó cả sổ tiết kiệm.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "prompt_file": "film/v1/c17/17-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17-05",
+  "scene": "17",
+  "name": "Phố nào",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "DAU_NGO",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Bà chị về hỏi nó một câu.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Cái trung tâm ở phố nào.",
+    "start": 2.9,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c17/17-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17-06",
+  "scene": "17",
+  "name": "Tôi đẻ ra",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "DAU_NGO",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tôi đẻ ra tôi biết.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c17/17-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17-07",
+  "scene": "17",
+  "name": "Biết lòng",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "DAU_NGO",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Đẻ ra thì biết mặt.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Biết lòng thì phải hỏi.",
+    "start": 2.4,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c17/17-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17-08",
+  "scene": "17",
+  "name": "Quạt dừng",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "DAU_NGO",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Ngõ chợ"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c17/17-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-01",
+  "scene": "18",
+  "name": "Tháo còi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Chín chín đơn, cháu chưa nhầm ai.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-02",
+  "scene": "18",
+  "name": "Có bệnh thật",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Hay lần này cháu nhầm thật?",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Hay cháu có bệnh thật?",
+    "start": 2.7,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-03",
+  "scene": "18",
+  "name": "Việc người thì sáng",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Việc người thì sáng, việc mình thì quáng.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-04",
+  "scene": "18",
+  "name": "Không dám tin",
+  "duration_s": 5,
+  "cut_s": 4.9,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Mày không nhầm.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Mày chỉ không dám tin.",
+    "start": 1.8,
+    "end": 3.2
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-05",
+  "scene": "18",
+  "name": "Xe trắng",
+  "duration_s": 5,
+  "cut_s": 5.0,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Chị ơi, lúc nãy xe trắng đỗ bên kia đường.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-06",
+  "scene": "18",
+  "name": "Ngồi xem",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Lão ngồi xem từ đầu đến cuối.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-07",
+  "scene": "18",
+  "name": "Đứng chắn",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Lão bảo lão đứng chắn.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-08",
+  "scene": "18",
+  "name": "Năm mười hai tuổi",
+  "duration_s": 6,
+  "cut_s": 5.3,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Năm cháu mười hai tuổi, mẹ đi đánh ghen một mình.",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-08.txt",
+  "alt_prompt_file": "film/v1/c18/18-08_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-09",
+  "scene": "18",
+  "name": "Cả xóm cười",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Mẹ gào khản cổ, không ai nghe.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Cả xóm đứng cười.",
+    "start": 2.9,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-10",
+  "scene": "18",
+  "name": "Cái còi",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Cháu mua cái còi này từ hôm ấy.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-11",
+  "scene": "18",
+  "name": "Màu hồng",
+  "duration_s": 7,
+  "cut_s": 6.6,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Đạo cụ · Dây buộc tóc hồng",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Cái này không phải của Hân.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Cháu có bao giờ dùng màu hồng đâu.",
+    "start": 2.7,
+    "end": 4.9
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-12",
+  "scene": "18",
+  "name": "Tiệm bạc",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Quanh sân tập có mỗi một tiệm bạc.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "18-13",
+  "scene": "18",
+  "name": "Ba cái",
+  "duration_s": 5,
+  "cut_s": 4.6,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Em hỏi rồi.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Bơ",
+    "text": "Lão lấy ba cái.",
+    "start": 1.8,
+    "end": 2.9
+   }
+  ],
+  "prompt_file": "film/v1/c18/18-13.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "19-01",
+  "scene": "19",
+  "name": "Giá sỉ",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "TIEM_BAC",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi"
+  ],
+  "lines": [
+   {
+    "speaker": "silversmith of about 55 with reading glasses on his nose",
+    "text": "Anh ấy khách quen.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "silversmith of about 55 with reading glasses on his nose",
+    "text": "Lấy ba cái, tôi để giá sỉ.",
+    "start": 2.1,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c19/19-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "19-02",
+  "scene": "19",
+  "name": "Ánh nghe",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "TIEM_BAC",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c19/19-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "19-03",
+  "scene": "19",
+  "name": "Hàng rào",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_TAP",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân tập lái"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c19/19-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "19-04",
+  "scene": "19",
+  "name": "Che đầu lần ba",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "SAN_TAP",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Trâm · Áo đỏ",
+   "Đạo cụ · Xe trắng",
+   "Bối cảnh · Sân tập lái"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c19/19-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "19-05",
+  "scene": "19",
+  "name": "Dây hồng, vòng bạc",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_TAP",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Đạo cụ · Dây buộc tóc hồng",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Sân tập lái"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c19/19-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "19-06",
+  "scene": "19",
+  "name": "Ba",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "SAN_TAP",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Đạo cụ · Ống nhòm",
+   "Bối cảnh · Sân tập lái"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ba.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c19/19-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "19-07",
+  "scene": "19",
+  "name": "Xếp hàng",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "SAN_TAP",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Sân tập lái"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Thế là mày không mất chồng vì một đứa.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Vâng. Xếp hàng.",
+    "start": 3.5,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c19/19-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "19-08",
+  "scene": "19",
+  "name": "Bám nó",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "SAN_TAP",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bơ · Mũ tai bèo",
+   "Bối cảnh · Sân tập lái"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Bám cô ta.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Xem nó hay ngồi quán nào.",
+    "start": 1.8,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c19/19-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-01",
+  "scene": "20",
+  "name": "Bốn giờ",
+  "duration_s": 5,
+  "cut_s": 5.0,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Chiều nào bốn giờ nó cũng ngồi quán sân vườn.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-02",
+  "scene": "20",
+  "name": "Trả bằng chứng",
+  "duration_s": 8,
+  "cut_s": 7.4,
+  "place": "SAN_THUONG",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Đơn hủy chị vẫn phải trả bằng chứng.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Bốn giờ, quán sân vườn. Em ngồi nghe thôi.",
+    "start": 3.2,
+    "end": 5.7
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-03",
+  "scene": "20",
+  "name": "Bàn sau lưng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo khoác tối",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c20/20-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-04",
+  "scene": "20",
+  "name": "Trâm khuấy nước",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c20/20-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-05",
+  "scene": "20",
+  "name": "Em biết chị",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Em biết chị. Vợ anh Vinh.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Em biết từ đầu.",
+    "start": 2.7,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-06",
+  "scene": "20",
+  "name": "Thì sao ạ",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Biết mà vẫn…",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Thì sao ạ?",
+    "start": 1.8,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-07",
+  "scene": "20",
+  "name": "Giữ hộ",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Chồng chị, chị không giữ được, em giữ hộ.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-08",
+  "scene": "20",
+  "name": "Đặt riêng cho em",
+  "duration_s": 7,
+  "cut_s": 6.9,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Anh ấy đặt riêng cho em đấy.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Anh bảo lấy được em là trúng số.",
+    "start": 2.9,
+    "end": 5.2
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-09",
+  "scene": "20",
+  "name": "Trúng ba lần",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ừ. Riêng. Cho ba đứa.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Lão trúng ba lần.",
+    "start": 2.4,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-10",
+  "scene": "20",
+  "name": "Quá khứ",
+  "duration_s": 5,
+  "cut_s": 4.9,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Thì đã sao.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Hai chị là quá khứ.",
+    "start": 1.8,
+    "end": 3.2
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-11",
+  "scene": "20",
+  "name": "Tự tìm ra",
+  "duration_s": 6,
+  "cut_s": 5.3,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Chị tưởng cô giáo mầm non tự tìm ra hội à?",
+    "start": 0.5,
+    "end": 3.6
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-12",
+  "scene": "20",
+  "name": "Em gửi, em để",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Đạo cụ · Dây buộc tóc hồng",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Số của hội, em gửi.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Cái dây buộc tóc, em để.",
+    "start": 2.4,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-13",
+  "scene": "20",
+  "name": "Để làm gì",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Để làm gì?",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Để xem chị đi đánh ghen chính chị.",
+    "start": 1.8,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-13.txt",
+  "alt_prompt_file": "film/v1/c20/20-13_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-14",
+  "scene": "20",
+  "name": "Sang tên",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Hai chị cắn nhau xong, anh ấy sang tên nhà cho em.",
+    "start": 0.5,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-14.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-15",
+  "scene": "20",
+  "name": "Tội hiền",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Cô ấy thì có tội gì?",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Tội hiền.",
+    "start": 2.7,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-15.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-16",
+  "scene": "20",
+  "name": "Bán đất",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Anh bảo nó dễ bảo.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Nhà nó lại sắp bán đất.",
+    "start": 2.4,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c20/20-16.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "20-17",
+  "scene": "20",
+  "name": "Vai run",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo khoác tối",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c20/20-17.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-01",
+  "scene": "21",
+  "name": "Hân quay lại",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo khoác tối",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c21/21-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-02",
+  "scene": "21",
+  "name": "Ba người một bàn",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo khoác tối",
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c21/21-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-03",
+  "scene": "21",
+  "name": "Vòng của Hân",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c21/21-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-04",
+  "scene": "21",
+  "name": "Vòng của Ánh",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c21/21-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-05",
+  "scene": "21",
+  "name": "Của em là thật",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Của em là thật.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-06",
+  "scene": "21",
+  "name": "Anh ấy chọn em",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Hai chị cứ ngồi mà khóc.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Anh ấy chọn em.",
+    "start": 2.7,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-07",
+  "scene": "21",
+  "name": "Mười một giờ",
+  "duration_s": 7,
+  "cut_s": 7,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Mai mười một giờ, anh ấy ra mắt mẹ cô bé này.",
+    "start": 0.5,
+    "end": 3.8
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Phòng riêng, có hoa.",
+    "start": 4.3,
+    "end": 5.4
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-08",
+  "scene": "21",
+  "name": "Khựng lại",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Trâm · Áo đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c21/21-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-09",
+  "scene": "21",
+  "name": "Xin lỗi chị",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo khoác tối",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Em xin lỗi chị.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Hân",
+    "text": "Cả chuyện ở ngõ chợ.",
+    "start": 2.1,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-10",
+  "scene": "21",
+  "name": "Vẫn xin lỗi",
+  "duration_s": 5,
+  "cut_s": 4.9,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo khoác tối",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Em không biết.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Hân",
+    "text": "Nhưng em vẫn xin lỗi.",
+    "start": 1.8,
+    "end": 3.2
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-11",
+  "scene": "21",
+  "name": "Không giật gì",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Em không giật của chị cái gì cả.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-12",
+  "scene": "21",
+  "name": "Chồng tự đi",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ví mới bị giật.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Chồng thì có chân, nó tự đi.",
+    "start": 2.1,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-13",
+  "scene": "21",
+  "name": "Nhận lại đơn",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "QUAN_SV",
+  "refs": [
+   "Hân · Áo khoác tối",
+   "Ánh · Áo khoác bò, không còi",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Đơn của em còn nhận lại được không chị?",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Được.",
+    "start": 3.5,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-13.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "21-14",
+  "scene": "21",
+  "name": "Đeo lại còi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "QUAN_SV",
+  "refs": [
+   "Ánh · Áo khoác bò, không còi",
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Quán sân vườn"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Nhưng phải sửa tên người bị đánh.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c21/21-14.txt",
+  "alt_prompt_file": "film/v1/c21/21-14_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-01",
+  "scene": "22",
+  "name": "Túi cam",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mẹ, con mua cam cho mẹ.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-02",
+  "scene": "22",
+  "name": "Phố nào",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Cái trung tâm của mày ở phố nào?",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-03",
+  "scene": "22",
+  "name": "Xong con đưa",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mẹ hỏi làm gì. Xong con đưa mẹ sang.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-04",
+  "scene": "22",
+  "name": "Tao hỏi phố nào",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tao hỏi phố nào.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-05",
+  "scene": "22",
+  "name": "Nghe con Ánh",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mẹ lại nghe con Ánh rồi.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-06",
+  "scene": "22",
+  "name": "Đặt túi cam",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Vinh · Polo đi dạy",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c22/22-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-07",
+  "scene": "22",
+  "name": "Chuông",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "A lô.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-08",
+  "scene": "22",
+  "name": "Hàng nhà mẹ",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Mai mẹ ở nhà nhé.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Con mang trả mẹ một thứ.",
+    "start": 2.4,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-09",
+  "scene": "22",
+  "name": "Trả cái gì",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Trả cái gì?",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-10",
+  "scene": "22",
+  "name": "Hàng lỗi",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Hàng nhà mẹ.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c22/22-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "22-11",
+  "scene": "22",
+  "name": "Không mắng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "NHA_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Trong nhà bà Sinh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c22/22-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-01",
+  "scene": "23",
+  "name": "Thử giọng",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "A lô, một hai ba.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c23/23-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-02",
+  "scene": "23",
+  "name": "Sạc loa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Đạo cụ · Loa kéo",
+   "Đạo cụ · Khay gỗ",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c23/23-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-03",
+  "scene": "23",
+  "name": "Buộc tóc cao",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c23/23-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-04",
+  "scene": "23",
+  "name": "Kế hoạch",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Mười một giờ, phòng riêng.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Trâm sẽ tự đến.",
+    "start": 2.4,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c23/23-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-05",
+  "scene": "23",
+  "name": "Sao chị biết",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Sao chị biết?",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Vì chị vừa cho nó biết giờ.",
+    "start": 1.8,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c23/23-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-06",
+  "scene": "23",
+  "name": "Tay trong túi",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Ba không nhé.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Tay ai cũng để yên trong túi.",
+    "start": 1.8,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c23/23-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-07",
+  "scene": "23",
+  "name": "Em run",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Mai em run thì sao chị?",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c23/23-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-08",
+  "scene": "23",
+  "name": "Không đi một mình",
+  "duration_s": 7,
+  "cut_s": 6.6,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Thì đứng cạnh chị.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Hội lập ra để không ai phải đi một mình.",
+    "start": 2.1,
+    "end": 4.9
+   }
+  ],
+  "prompt_file": "film/v1/c23/23-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "23-09",
+  "scene": "23",
+  "name": "Còi đêm",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG_DEM",
+  "refs": [
+   "Ánh · Áo khoác bò",
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c23/23-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-01",
+  "scene": "24",
+  "name": "Hoa trên bàn",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c24/24-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-02",
+  "scene": "24",
+  "name": "Mẹ đâu em",
+  "duration_s": 5,
+  "cut_s": 5,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mẹ đâu em?",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Hân",
+    "text": "Dưới sảnh. Em bảo mẹ chờ.",
+    "start": 1.8,
+    "end": 3.5
+   }
+  ],
+  "prompt_file": "film/v1/c24/24-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-03",
+  "scene": "24",
+  "name": "Sau lưng Hân",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c24/24-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-04",
+  "scene": "24",
+  "name": "Lại theo dõi",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Em lại theo dõi anh.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c24/24-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-05",
+  "scene": "24",
+  "name": "Trâm xông vào",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Trâm · Váy đỏ sẫm",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Cô giáo mầm non! Ai cho mày ra mắt?",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c24/24-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-06",
+  "scene": "24",
+  "name": "Lao tới",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Trâm · Váy đỏ sẫm",
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c24/24-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-07",
+  "scene": "24",
+  "name": "Tiếng còi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Đạo cụ · Còi đỏ",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c24/24-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-08",
+  "scene": "24",
+  "name": "Cái không thứ nhất",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Cô Loan · Áo dài nhung",
+   "Trâm · Váy đỏ sẫm",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Hội có ba không.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Em phạm cái không thứ nhất rồi đấy.",
+    "start": 2.1,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c24/24-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-09",
+  "scene": "24",
+  "name": "Một hàng",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c24/24-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-10",
+  "scene": "24",
+  "name": "Nhìn từng người",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c24/24-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "24-11",
+  "scene": "24",
+  "name": "Chìa khóa rơi",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c24/24-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-01",
+  "scene": "25",
+  "name": "Mất mặt",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mẹ em đang chờ dưới kia.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Em định để mẹ mất mặt à?",
+    "start": 2.7,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c25/25-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-02",
+  "scene": "25",
+  "name": "Mất đất",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Mẹ em mất mặt còn hơn mất đất.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c25/25-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-03",
+  "scene": "25",
+  "name": "Giải thích luôn",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Trâm · Váy đỏ sẫm",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Em về đi. Tối anh giải thích.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Trâm",
+    "text": "Giải thích luôn ở đây.",
+    "start": 2.9,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c25/25-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-04",
+  "scene": "25",
+  "name": "Tại cái nghề",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Em thấy chưa. Tại cái nghề của em.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Em có bệnh rồi.",
+    "start": 3.2,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c25/25-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-05",
+  "scene": "25",
+  "name": "Hôm nay khỏi",
+  "duration_s": 5,
+  "cut_s": 4.9,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ừ. Em bệnh mười năm.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Hôm nay khỏi.",
+    "start": 2.4,
+    "end": 3.2
+   }
+  ],
+  "prompt_file": "film/v1/c25/25-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-06",
+  "scene": "25",
+  "name": "Ngồi trong xe",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Anh bảo anh đứng chắn.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Hôm ở ngõ chợ, anh ngồi trong xe.",
+    "start": 2.4,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c25/25-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-07",
+  "scene": "25",
+  "name": "Hết câu",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c25/25-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-08",
+  "scene": "25",
+  "name": "Bơ nhặt chìa",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c25/25-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "25-09",
+  "scene": "25",
+  "name": "Khay hai vòng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Đạo cụ · Khay gỗ",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c25/25-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-01",
+  "scene": "26",
+  "name": "Còn thiếu một",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Đạo cụ · Khay gỗ",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Còn thiếu một.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-02",
+  "scene": "26",
+  "name": "Ôm cổ tay",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Trâm · Váy đỏ sẫm",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c26/26-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-03",
+  "scene": "26",
+  "name": "Dựng chuyện",
+  "duration_s": 5,
+  "cut_s": 4.9,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Trâm · Váy đỏ sẫm",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Em tin anh.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Hai người này dựng chuyện.",
+    "start": 1.8,
+    "end": 3.2
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-04",
+  "scene": "26",
+  "name": "Đứng tên ai",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Em hỏi anh ấy đi.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Cái nhà sắp sang tên, đứng tên ai.",
+    "start": 2.4,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-05",
+  "scene": "26",
+  "name": "Im",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Trâm · Váy đỏ sẫm",
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c26/26-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-06",
+  "scene": "26",
+  "name": "Chưa viên gạch",
+  "duration_s": 7,
+  "cut_s": 6.9,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Tên mẹ anh ấy. Xe thì trả góp.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Trung tâm chưa có viên gạch nào.",
+    "start": 3.2,
+    "end": 5.2
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-07",
+  "scene": "26",
+  "name": "Phong bì",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Trâm · Váy đỏ sẫm",
+   "Đạo cụ · Phong bì vẽ hoa",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Thế tháng nào anh cũng đưa em cái này…",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-08",
+  "scene": "26",
+  "name": "Các con lớp em vẽ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Đạo cụ · Phong bì vẽ hoa",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Hoa ấy… các con lớp em vẽ.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-09",
+  "scene": "26",
+  "name": "Bày cả một ván",
+  "duration_s": 5,
+  "cut_s": 5.0,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Trâm · Váy đỏ sẫm",
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Em bày cả một ván để thắng cái này à?",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-10",
+  "scene": "26",
+  "name": "Giải thưởng",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ván của em hay đấy.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Tiếc là giải thưởng không có gì.",
+    "start": 2.4,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-11",
+  "scene": "26",
+  "name": "Ba chiếc",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Đạo cụ · Khay gỗ",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c26/26-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-12",
+  "scene": "26",
+  "name": "Vợ không nhận",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Đạo cụ · Bìa kẹp hồ sơ",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Vợ: không nhận.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-13",
+  "scene": "26",
+  "name": "Vợ sắp cưới",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Vợ sắp cưới: không nhận.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-13.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-14",
+  "scene": "26",
+  "name": "Em cũng không",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Trâm · Váy đỏ sẫm",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Em cũng không nhận!",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-14.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-15",
+  "scene": "26",
+  "name": "Nơi sản xuất",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Đạo cụ · Bìa kẹp hồ sơ",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Hàng ba người dùng, không ai nhận.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Trả về nơi sản xuất.",
+    "start": 2.9,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-15.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-16",
+  "scene": "26",
+  "name": "Bằng lái",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Vinh · Sơ mi ra mắt",
+   "Đạo cụ · Chùm chìa khóa",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Xe anh, em lái.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Bơ",
+    "text": "Bằng lái em học thầy đấy.",
+    "start": 2.1,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c26/26-16.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "26-17",
+  "scene": "26",
+  "name": "Chìa khóa của mình",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "PHONG_RIENG",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c26/26-17.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-01",
+  "scene": "27",
+  "name": "Mẹ chờ",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SANH",
+  "refs": [
+   "Bà Thơm · Áo mới đi phố",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c27/27-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-02",
+  "scene": "27",
+  "name": "Nó đâu",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "SANH",
+  "refs": [
+   "Bà Thơm · Áo mới đi phố",
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thơm",
+    "text": "Thế nó đâu con?",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c27/27-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-03",
+  "scene": "27",
+  "name": "Không ai ra mắt",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "SANH",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Không có ai ra mắt nữa mẹ ạ.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Hân",
+    "text": "Con xin lỗi.",
+    "start": 3.2,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c27/27-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-04",
+  "scene": "27",
+  "name": "Chưa mất đời",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SANH",
+  "refs": [
+   "Bà Thơm · Áo mới đi phố",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thơm",
+    "text": "Đất chưa bán.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Bà Thơm",
+    "text": "Con mất tiền, chứ chưa mất đời.",
+    "start": 1.8,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c27/27-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-05",
+  "scene": "27",
+  "name": "Mẹ mừng",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "SANH",
+  "refs": [
+   "Bà Thơm · Áo mới đi phố",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thơm",
+    "text": "Mất thằng ấy thì mẹ mừng.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c27/27-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-06",
+  "scene": "27",
+  "name": "Vừa khóc vừa cười",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SANH",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c27/27-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-07",
+  "scene": "27",
+  "name": "Người con thuê",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SANH",
+  "refs": [
+   "Bà Thơm · Áo mới đi phố",
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thơm",
+    "text": "Cô kia là ai?",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Hân",
+    "text": "Chị ấy là… người con thuê.",
+    "start": 2.1,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c27/27-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-08",
+  "scene": "27",
+  "name": "Mẹ về trước",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "SANH",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Bà Thơm · Áo mới đi phố",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Mẹ về phòng con nghỉ trước.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Hân",
+    "text": "Con đi trả nốt một thứ.",
+    "start": 2.7,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c27/27-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-09",
+  "scene": "27",
+  "name": "Nải chuối",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "SANH",
+  "refs": [
+   "Bà Thơm · Áo mới đi phố",
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Thơm",
+    "text": "Cô cầm lấy. Của nhà trồng.",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c27/27-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "27-10",
+  "scene": "27",
+  "name": "Ôm nải chuối",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SANH",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Phòng riêng nhà hàng"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c27/27-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-01",
+  "scene": "28",
+  "name": "Đoàn xe",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Đạo cụ · Xe trắng",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c28/28-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-02",
+  "scene": "28",
+  "name": "A lô",
+  "duration_s": 9,
+  "cut_s": 8.5,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Cô Loan · Áo dài nhung",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "A lô, a lô. Hội Chị Em xin thông báo.",
+    "start": 0.5,
+    "end": 3.3
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Có một anh dạy lái xe, đi ba làn một lúc.",
+    "start": 3.8,
+    "end": 6.8
+   }
+  ],
+  "prompt_file": "film/v1/c28/28-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-03",
+  "scene": "28",
+  "name": "Tự biết",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Cô Loan · Áo dài nhung",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Anh nào thì anh ấy tự biết.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c28/28-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-04",
+  "scene": "28",
+  "name": "Hàng xóm",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c28/28-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-05",
+  "scene": "28",
+  "name": "Bà Sinh ra",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c28/28-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-06",
+  "scene": "28",
+  "name": "Hàng lỗi",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Khay gỗ",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Con trả mẹ. Hàng lỗi.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c28/28-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-07",
+  "scene": "28",
+  "name": "Ba chiếc vòng",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Khay gỗ",
+   "Đạo cụ · Vòng bạc đá xanh",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c28/28-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-08",
+  "scene": "28",
+  "name": "Sổ tiết kiệm",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tiền mua ba cái này…",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "…là sổ tiết kiệm của tao?",
+    "start": 2.4,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c28/28-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-09",
+  "scene": "28",
+  "name": "Mẹ, con",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Mẹ, con…",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c28/28-09.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "28-10",
+  "scene": "28",
+  "name": "Tôi nhận",
+  "duration_s": 5,
+  "cut_s": 4.9,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Đạo cụ · Quạt nan",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tôi đẻ ra, tôi nhận.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "Vào nhà.",
+    "start": 2.4,
+    "end": 3.2
+   }
+  ],
+  "prompt_file": "film/v1/c28/28-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-01",
+  "scene": "29",
+  "name": "Ngoái lại",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Vinh",
+    "text": "Ánh. Em làm nghề này nên…",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Vinh",
+    "text": "…em nhìn ai cũng…",
+    "start": 2.7,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c29/29-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-02",
+  "scene": "29",
+  "name": "Thuộc chứ",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Ba không của hội, anh thuộc chứ?",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Vinh",
+    "text": "Không chạm, không chửi…",
+    "start": 2.9,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c29/29-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-03",
+  "scene": "29",
+  "name": "Hôm nay mới không nhầm",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Không nhầm người.",
+    "start": 0.5,
+    "end": 1.3
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Mười năm, hôm nay em mới không nhầm.",
+    "start": 1.8,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c29/29-03.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-04",
+  "scene": "29",
+  "name": "Dọn hộ",
+  "duration_s": 7,
+  "cut_s": 6.6,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Ánh · Sơ mi ra quân",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Mười năm tôi chê nghề của cô.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "Hôm nay cô dọn hộ nhà tôi.",
+    "start": 2.9,
+    "end": 4.9
+   }
+  ],
+  "prompt_file": "film/v1/c29/29-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-05",
+  "scene": "29",
+  "name": "Tôi đứng ra",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tiền của cháu, nó đi làm mà trả.",
+    "start": 0.5,
+    "end": 2.7
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "Tôi đứng ra nhận.",
+    "start": 3.2,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c29/29-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-06",
+  "scene": "29",
+  "name": "Vào nhà",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "CONG_BASINH",
+  "refs": [
+   "Vinh · Sơ mi ra mắt",
+   "Bối cảnh · Nhà bà Sinh"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c29/29-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-07",
+  "scene": "29",
+  "name": "Xe im",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "XE_HOI",
+  "refs": [
+   "Ánh · Sơ mi ra quân",
+   "Cô Loan · Áo dài nhung"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c29/29-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-08",
+  "scene": "29",
+  "name": "Chỉ thấy trống",
+  "duration_s": 7,
+  "cut_s": 6.6,
+  "place": "XE_HOI",
+  "refs": [
+   "Ánh · Sơ mi ra quân"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Chín chín đơn, xong đơn nào cháu cũng sướng.",
+    "start": 0.5,
+    "end": 3.0
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Đơn này chỉ thấy trống.",
+    "start": 3.5,
+    "end": 4.9
+   }
+  ],
+  "prompt_file": "film/v1/c29/29-08.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-09",
+  "scene": "29",
+  "name": "Đau thật",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "XE_HOI",
+  "refs": [
+   "Cô Loan · Áo dài nhung"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Chín chín đơn kia mày đánh hộ.",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "Đơn này mày đau thật.",
+    "start": 2.9,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c29/29-09.txt",
+  "alt_prompt_file": "film/v1/c29/29-09_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-10",
+  "scene": "29",
+  "name": "Nhẫn vào hộp",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "XE_HOI",
+  "refs": [
+   "Đạo cụ · Nhẫn cưới"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c29/29-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "29-11",
+  "scene": "29",
+  "name": "Cửa sổ xe",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "XE_HOI",
+  "refs": [
+   "Ánh · Sơ mi ra quân"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c29/29-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-01",
+  "scene": "30",
+  "name": "Bình minh",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c30/30-01.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-02",
+  "scene": "30",
+  "name": "Phí đơn",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Đạo cụ · Phong bì vẽ hoa",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Phí đơn một trăm, em trả đủ.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-02.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-03",
+  "scene": "30",
+  "name": "Đẩy lại",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Ánh · Một tháng sau",
+   "Đạo cụ · Phong bì vẽ hoa",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Đánh hộ mình, ai lại lấy tiền.",
+    "start": 0.5,
+    "end": 2.4
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-03.txt",
+  "alt_prompt_file": "film/v1/c30/30-03_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-04",
+  "scene": "30",
+  "name": "Theo hội",
+  "duration_s": 6,
+  "cut_s": 5.8,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Ánh · Một tháng sau",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Thế chị cho em theo hội.",
+    "start": 0.5,
+    "end": 2.2
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Hội không tuyển người hiền.",
+    "start": 2.7,
+    "end": 4.1
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-04.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-05",
+  "scene": "30",
+  "name": "Hết hiền",
+  "duration_s": 4,
+  "cut_s": 3.3,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "Em hết hiền rồi.",
+    "start": 0.5,
+    "end": 1.6
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-05.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-06",
+  "scene": "30",
+  "name": "Loa dự phòng",
+  "duration_s": 4,
+  "cut_s": 3.6,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Cô Loan · Đồ bộ hoa",
+   "Hân · Sơ mi xanh",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Cô Loan",
+    "text": "Cầm lấy. Loa dự phòng.",
+    "start": 0.5,
+    "end": 1.9
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-06.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-07",
+  "scene": "30",
+  "name": "Chuông",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Ánh · Một tháng sau",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c30/30-07.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-08",
+  "scene": "30",
+  "name": "Khách mới",
+  "duration_s": 5,
+  "cut_s": 5.0,
+  "place": "DUONG_PHO",
+  "refs": [],
+  "lines": [
+   {
+    "speaker": "upset woman of about 30 in an office blouse",
+    "text": "Chị ơi, em muốn thuê đánh con giật chồng em.",
+    "start": 0.5,
+    "end": 3.3
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-08.txt",
+  "alt_prompt_file": "film/v1/c30/30-08_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-09",
+  "scene": "30",
+  "name": "Không đánh con nào",
+  "duration_s": 5,
+  "cut_s": 4.7,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Ánh · Một tháng sau",
+   "Hân · Sơ mi xanh",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Bên chị không đánh con nào nữa em ạ.",
+    "start": 0.5,
+    "end": 3.0
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-09.txt",
+  "alt_prompt_file": "film/v1/c30/30-09_b.txt",
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-10",
+  "scene": "30",
+  "name": "Thằng ở giữa",
+  "duration_s": 5,
+  "cut_s": 4.4,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Ánh · Một tháng sau",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Ánh",
+    "text": "Bên chị chỉ hỏi tội thằng ở giữa.",
+    "start": 0.5,
+    "end": 2.7
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-10.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-11",
+  "scene": "30",
+  "name": "Tự ký",
+  "duration_s": 7,
+  "cut_s": 6.3,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Bơ · Mũ tai bèo",
+   "Ánh · Một tháng sau",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Bơ",
+    "text": "Đơn một trăm lẻ một hả chị?",
+    "start": 0.5,
+    "end": 2.4
+   },
+   {
+    "speaker": "Ánh",
+    "text": "Ừ. Đơn này chị tự ký.",
+    "start": 2.9,
+    "end": 4.6
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-11.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-12",
+  "scene": "30",
+  "name": "Thử loa",
+  "duration_s": 5,
+  "cut_s": 4.9,
+  "place": "SAN_THUONG_SANG",
+  "refs": [
+   "Hân · Sơ mi xanh",
+   "Cô Loan · Đồ bộ hoa",
+   "Đạo cụ · Loa cầm tay",
+   "Bối cảnh · Sân thượng hội"
+  ],
+  "lines": [
+   {
+    "speaker": "Hân",
+    "text": "A lô… một hai ba.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Cô Loan",
+    "text": "To lên!",
+    "start": 2.4,
+    "end": 3.2
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-12.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-13",
+  "scene": "30",
+  "name": "Rửa bát",
+  "duration_s": 4,
+  "cut_s": 4,
+  "place": "BEP_BASINH",
+  "refs": [
+   "Vinh · Rửa bát"
+  ],
+  "lines": [],
+  "prompt_file": "film/v1/c30/30-13.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-14",
+  "scene": "30",
+  "name": "Bà nhấc máy",
+  "duration_s": 3,
+  "cut_s": 3,
+  "place": "BEP_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Vinh · Rửa bát"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "A lô.",
+    "start": 0.5,
+    "end": 1.3
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-14.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-15",
+  "scene": "30",
+  "name": "Tiền nhà",
+  "duration_s": 4,
+  "cut_s": 3.9,
+  "place": "PHONG_TRAM",
+  "refs": [
+   "Trâm · Áo đỏ"
+  ],
+  "lines": [
+   {
+    "speaker": "Trâm",
+    "text": "Anh ơi, tiền nhà tháng này…",
+    "start": 0.5,
+    "end": 2.2
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-15.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-16",
+  "scene": "30",
+  "name": "Hết bảo hành",
+  "duration_s": 6,
+  "cut_s": 6,
+  "place": "BEP_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "Nơi sản xuất nghe.",
+    "start": 0.5,
+    "end": 1.6
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "Hàng này hết bảo hành rồi cháu ạ.",
+    "start": 2.1,
+    "end": 4.3
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-16.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "30-17",
+  "scene": "30",
+  "name": "Rửa cho sạch",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "BEP_BASINH",
+  "refs": [
+   "Bà Sinh · Áo len nâu",
+   "Vinh · Rửa bát",
+   "Đạo cụ · Loa cầm tay"
+  ],
+  "lines": [
+   {
+    "speaker": "Bà Sinh",
+    "text": "A lô. Rửa cho sạch.",
+    "start": 0.5,
+    "end": 1.9
+   },
+   {
+    "speaker": "Bà Sinh",
+    "text": "Rồi đi làm trả nợ.",
+    "start": 2.4,
+    "end": 3.8
+   }
+  ],
+  "prompt_file": "film/v1/c30/30-17.txt",
+  "alt_prompt_file": null,
+  "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ }
+]

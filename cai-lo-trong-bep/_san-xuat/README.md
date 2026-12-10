@@ -1,6 +1,6 @@
 # Cái Lò Trong Bếp
 
-Phim tâm lý gia đình, một căn nhà trong hẻm Sài Gòn, 16:9, thoại tiếng Việt giọng Nam. 11 cảnh, 262 shot hình + 3 clip tiếng, dựng xong khoảng 26:45 (mục tiêu kịch bản 27:30). Omni 1.2 Flash trên Google Flow.
+Phim tâm lý gia đình, một căn nhà trong hẻm Sài Gòn, 16:9, thoại tiếng Việt giọng Nam. 11 cảnh, 263 shot hình + 3 clip tiếng, dựng xong khoảng 26:50 (mục tiêu kịch bản 27:30). Omni 1.2 Flash trên Google Flow.
 
 Đọc theo thứ tự:
 1. [KICH_BAN_GOC.md](KICH_BAN_GOC.md): kịch bản gốc, chép nguyên văn.
@@ -9,6 +9,7 @@ Phim tâm lý gia đình, một căn nhà trong hẻm Sài Gòn, 16:9, thoại t
 4. [kich-ban/README.md](kich-ban/README.md): bảng shot từng cảnh.
 5. `film/v1/cNN/NN-SS.txt`: prompt từng shot, dán thẳng vào Flow.
 6. [QUY_TAC_SAN_XUAT.md](QUY_TAC_SAN_XUAT.md): thiết lập Flow, cách soát, cách dựng, shorts.
+7. [film/v1/REVIEW_HO_SO.md](film/v1/REVIEW_HO_SO.md): bản rà soát hồ sơ quay ngày 09/12 và các chỗ đã sửa.
 
 Sửa kịch bản quay trong `_tools/build_phim.py`, rồi chạy từ thư mục `TikTokSeries`:
 

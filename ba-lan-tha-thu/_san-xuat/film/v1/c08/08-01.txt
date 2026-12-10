@@ -1,4 +1,4 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm golden tones with a soft steam haze.
 
@@ -10,10 +10,16 @@ A single continuous 4-second shot, 16:9, one camera angle, no cuts.
 
 [CAMERA] 50mm medium shot of the wardrobe shelf, locked off.
 
-[ACTION] The red roses stand in a glass vase on the wardrobe shelf in the dim bedroom, still in their kraft paper.
+[PREV 5s — CONTINUITY IN] Opening of Scene 08 (Đêm cùng ngày · Phòng ngủ · phòng Trà), rising cleanly out of a 0.6s dip-to-black from the previous scene: establish the exact location, lighting and character posture immediately from 0.0s with zero abrupt jump.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[ACTION] The red roses stand in a glass vase on the wardrobe shelf in the dim bedroom, still in their kraft paper; one dark-red petal has already fallen onto the shelf.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–4.0s: core silent action at feature-film pace | 4.0s–5.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (08-02: the cook off camera sets the glass of warm water on the bedside table at the left; the husband off camera, lying on his side, a...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] a wall clock ticking, a fan on low, the street far below. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

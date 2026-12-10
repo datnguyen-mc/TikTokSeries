@@ -5,8 +5,8 @@ IN FRAME: Minh (MI2: white shirt with rolled sleeves, grey trousers); Khang (KH1
 CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
 CHARACTER KHANG: Vietnamese man, 40, short cropped black hair, clean-shaven, thin metal-frame glasses. VOICE: low, calm, measured.
 SHOT: 50 mm two-shot across the drafting table, static.
-ACTION: Khang asks. Minh lifts the envelope slightly as he answers.
+ACTION: Khang asks gently across the drafting table. Minh lifts a plain deep-red paper envelope slightly as he answers calmly.
 PROPS: 1 RED ENVELOPE, 1 desk lamp. RED ENVELOPE = plain deep-red letter-size envelope, no writing.
-DIALOGUE: Khang: "Còn nếu cô ấy không nghe?" / Minh: "Thì phong bì này là của cô ấy."
-EMOTION: Khang doubtful. Minh resolved.
-END: Minh lowers the envelope to the table.
+DIALOGUE: Khang: "Còn nếu cô ấy không nghe?" / Minh: "Thì đây sẽ là món quà tôi tặng cô ấy."
+EMOTION: Khang thoughtful and concerned. Minh calm and steady.
+END: Minh sets the red envelope gently down on the drafting table.

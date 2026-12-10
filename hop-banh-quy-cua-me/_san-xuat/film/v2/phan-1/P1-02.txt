@@ -1,0 +1,60 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 9s, 13s; same autumn morning moving from Nghĩa's roadside repair stand to Bà Hậu's phone call to Tài on the city road, sound natural and continuous within each shot.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in northern Vietnam today; ARRI Alexa 35 look, unpolished lived-in realism, natural daylight with realistic contrast between dusty village morning and sleek tinted car interior, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Hazy morning autumn sunlight at the village lane mouth and house veranda in Shots 1, 2 and 4; cool overcast city daylight filtering through tinted car windows onto leather seats in Shot 3.
+
+[LOCATION]
+Shot 1: the tiny roadside motorbike repair stand just outside the open iron gate of the village house under a weathered blue tarpaulin — a plastic water tub for finding tyre punctures, rubber inner tubes, hand pump, low wooden stool (match attached: Bối cảnh · Chỗ sửa xe đầu ngõ). Shots 2 and 4: the exact same front brick veranda step of the old three-bay house from the previous scene (match attached: Bối cảnh · Hiên nhà bà Hậu). Shot 3: the quiet dark-leather interior of a modern sedan moving slowly along a city avenue, urban traffic softly blurred outside the side window.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; each character is already in place at the first frame of their shot.
+- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic; thin, dark tanned skin, short untidy black hair, shy honest face, ALL TEN FINGERTIPS PERMANENTLY STAINED BLACK WITH ENGINE GREASE; faded blue denim work jacket with a small mended patch on the left shoulder over a grey T-shirt, dark grease-stained work trousers.
+- @BaHau = Bà Hậu, 72, small dignified village grandmother; soft deeply wrinkled face, silver-white hair wrapped in a black velvet headband (khăn vấn), small gold stud earrings in both ears; faded brown traditional blouse with cloth buttons, loose black satin trousers, holding an old scratched black keypad mobile phone.
+- @AnhTai = Tài, 45, eldest son, businessman; broad and pot-bellied, fleshy face, side-parted slicked black hair; grey business suit with an open-collared white shirt and no tie, gold wristwatch, sleek black smartphone in hand.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 50mm medium-tight shot at the roadside repair stand under the blue tarpaulin — @Nghia crouches over a plastic tub of water dipping a black rubber motorbike inner tube to find tiny air bubbles, clearly displaying his ten grease-blackened fingertips; locked off, 100% SILENT of speech.
+- Shot 2, 4–9s: 50mm medium shot on the veranda brick step — @BaHau sits holding her old keypad phone gently to her right ear, looking out toward the garden with hopeful warmth as she calls her eldest son; locked off.
+- Shot 3, 9–13s: 65mm medium close-up from the front passenger angle inside a modern city car — @AnhTai in his grey suit sits casually in the back/passenger leather seat holding his smartphone to his ear while tapping his gold-watched wrist impatiently on the armrest; locked off.
+- Shot 4, 13–15s: 65mm close-up back on @BaHau on the veranda — she lowers the old keypad phone slowly to her lap in quiet silence, her dark eyes dimming slightly as she glances toward the pomelo tree; locked off.
+- Continuity: matches exact morning light, veranda walls, @BaHau's brown blouse, black headband and gold earrings from the previous scene; introduces @Nghia's permanently grease-stained fingers and @AnhTai's polished urban indifference.
+- Incoming handoff: Same misty autumn morning right outside the open iron gate from the opening veranda scene; matches exact morning haze and @BaHau's brown blouse, black headband and gold earrings.
+- Outgoing handoff: Settles on @BaHau lowering her keypad phone on the veranda and turning her quiet gaze straight toward the tall pomelo tree across the courtyard.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut so zero speech crosses between phone locations.
+- Eyelines: @BaHau faces slightly screen-right on the phone; @AnhTai faces slightly screen-left inside the car.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, honest unhurried physical work and subtle understated expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Under the faded blue tarpaulin at the lane mouth, @Nghia dips a black rubber inner tube slowly into a murky water tub, all ten fingertips visibly blackened with dark engine grease.
+- 1–2s (Second 2, Shot 1): @Nghia rotates the wet inner tube steadily through the water, spotting a tiny stream of air bubbles and marking the puncture with a thumb.
+- 2–3s (Second 3, Shot 1): @Nghia lifts the wet rubber tube from the tub and wipes his forehead briefly with the back of his denim wrist, keeping his grease-darkened fingers off his face.
+- 3–4s (Second 4, Shot 1): @Nghia reaches down for a small metal rasp on his low wooden stool in quiet concentration before the cut.
+- 4–5s (Second 5, CUT to Shot 2): On the brick veranda step of the old house, @BaHau holds her worn black keypad phone gently to her ear and begins speaking slowly in her thin warm 72-year-old voice.
+- 5–6s (Second 6, Shot 2): @BaHau keeps speaking unhurriedly with quiet maternal hope, her free left hand resting softly on her knee.
+- 6–7s (Second 7, Shot 2): @BaHau gently invites her eldest son home for his father's year-end memorial meal.
+- 7–8s (Second 8, Shot 2): @BaHau finishes her final word cleanly by 8.0s and closes her mouth, waiting expectantly on the line.
+- 8–9s (Second 9, Shot 2): A brief quiet expectant pause on @BaHau's wrinkled face before the cut to the city car.
+- 9–10s (Second 10, CUT to Shot 3): Inside the sleek dark-leather car interior, @AnhTai listens with cool mild impatience, glances briefly out the tinted window, and begins replying briskly in his loud commanding 45-year-old baritone.
+- 10–11s (Second 11, Shot 3): @AnhTai speaks fast and dismissively while resting his forearm with the gold wristwatch casually on the armrest.
+- 11–12s (Second 12, Shot 3): @AnhTai finishes his dismissive promise to send something later cleanly by 12.0s and lowers his phone slightly.
+- 12–13s (Second 13, Shot 3): @AnhTai closes his mouth with a flat businesslike expression as the car glides smoothly ahead before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Back on the sunlit village veranda in total silence, @BaHau lowers the old keypad phone slowly onto her lap, giving one tiny quiet nod.
+- 14–15s (Second 15, Shot 4): @BaHau's dark eyes turn gently outward toward the tall pomelo tree across the courtyard without a word. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 4.3–8.0s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, speaking slowly and softly, unhurried, with a short natural pause between phrases, hopeful and gentle): "Tài à, cuối năm giỗ bố, con về ăn cơm nhé."
+- Turn 2, 9.3–12.0s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, speaking quickly in short lively phrases, every word still clear, clipped and impatient): "Con bận lắm. Mẹ cứ làm cơm, con gửi về sau."
+- Pacing: 0.0–4.3s silent roadside repair work, then @BaHau speaks slowly (4.3–8.0s, silent 8.0–9.3s), then @AnhTai replies briskly inside his car (9.3–12.0s), then silent reaction on @BaHau (12.0–15.0s).
+- Throughout, only the on-screen speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp unmistakable contrast between 72-year-old fragile grandmother @BaHau and 45-year-old loud commanding son @AnhTai.
+- All speech is over by 12.0s. From 12.0s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft water splash and faint hiss of air bubbles in tub (0–4s), quiet rural veranda breeze and distant sparrows (4–9s & 13–15s), muffled luxury car cabin hum and distant city traffic (9–13s), faint keypad phone click. Ambience matches each location cleanly to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), brand logos on car interior or phone, theatrical grimacing, exaggerated expressions, clean unstained fingers on @Nghia, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 9s, 13s, jump cuts, extra people in focus, extra or fused fingers, face, headband or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

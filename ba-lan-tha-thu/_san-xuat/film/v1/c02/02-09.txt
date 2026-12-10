@@ -1,23 +1,29 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm golden tones with a soft steam haze.
 
 [PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway. Match the attached location image (Bối cảnh · Quán phở): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under her right eye); wears a simple white knee-length dress with short puff sleeves, a thin gold necklace, small pearl stud earrings, white low-heeled sandals, a small cream shoulder bag, light natural-looking makeup. Attached character: Trà · Váy trắng.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
+- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)); wears a simple white knee-length dress with short puff sleeves, a thin gold necklace, small pearl stud earrings, white low-heeled sandals, a small cream shoulder bag, light natural-looking makeup. Attached character: Trà · Váy trắng.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [PROPS] Use the attached object image exactly, same shape and colour: a slim black phone tripod with a glowing white ring light and a smartphone held in the clamp at its centre, the phone seen from behind or edge-on so its screen is never visible (attached image: Đạo cụ · Chân máy đèn tròn).
 
-[CAMERA] 50mm medium shot from the tripod side, locked off.
+[CAMERA] 50mm medium shot from the tripod side, locked off. Eyeline: Tra looks directly at her phone clamped in the ring light, speaking to her viewers.
+
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (02-08, same location & lighting): the husband off camera finally speaks up, waving a hand toward the kitchen as if introducing a piece of furniture; Tra nods eagerly. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
 [ACTION] Tra takes one dainty sip of broth from a spoon, widens her eyes and fans her face with her hand for her phone.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.2s, @Tra (woman of 26, high sweet breathy voice, slow and syrupy, stretching the polite word endings): Ngon xỉu luôn cả nhà ơi!
-After the last word nobody speaks until 4.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–2.5s: core action + Northern Hanoi Vietnamese dialogue on beat | 2.5s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (02-10: Tra takes both of the cook off camera's work-roughened hands in hers and swings them a little like a schoolgirl; the cook off c...).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–2.5s, @Tra (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Ngon xỉu luôn cả nhà ơi!
+Before 0.8s and after 2.5s until 5.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] chopsticks and spoons on bowls, cheerful chatter, the street waking up outside. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

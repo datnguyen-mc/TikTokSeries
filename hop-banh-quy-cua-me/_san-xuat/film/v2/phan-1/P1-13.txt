@@ -1,0 +1,60 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 11s; closes the ten-minute visit inside the exact same hospital ward as the previous scene, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta district hospital today; ARRI Alexa 35 look, unpolished lived-in clinical realism identical to the attached previous saved ward frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cold flat white overhead fluorescent tube lighting identical to the attached previous hospital-bed frame, pale peeling green walls, flat grey daylight through the barred back window.
+
+[LOCATION]
+The exact same lived-in district hospital ward from the attached previous saved frame: pale peeling green walls, LEFT metal bed with white pillow and IV stand, worn wooden bedside cabinet right beside the head of the left bed holding the red-cased thermos, the flat thin white envelope and the tiny green medicated-oil bottle, barred window on the back wall; the ward's wooden corridor doorway is OFF-SCREEN TO THE RIGHT FOREGROUND. Match the attached previous ward frame identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the hospital bed, white pillow, wooden bedside cabinet, IV stand and pale green walls from the attached previous saved frame.
+- @Net = Nết, 30, gentle village daughter-in-law; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers.
+- @ChiKim = Kim, 48, eldest daughter, goldsmith-shop owner; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, black leather handbag, small black notebook tucked into handbag.
+- @BaHau = Bà Hậu, 72, lying propped naturally on the exact same white pillow in the LEFT metal bed as in the attached previous frame; silver-white hair in her slightly loosened black velvet headband (khăn vấn), small gold stud earrings, pale-blue striped hospital gown; IV cannula taped neatly to her limp weak RIGHT arm along her right side, her functional LEFT arm resting naturally relaxed with softly curved fingers under the cotton sheet edge; eyes open and silent throughout.
+No other people appear in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 85mm close-up of @Net (faded navy-blue tiny-flower shirt, black trousers) standing quietly near the bed reacting silently to Diễm's accusation — she lowers her eyes without arguing back, folding her hands patiently as crisp footsteps click away off-screen right; locked off, 100% SILENT of speech.
+- Shot 2, 4–8s: 45mm medium shot beside the exact same left hospital bed from the previous scene (wooden bedside cabinet with red thermos, thin white envelope and tiny green oil bottle clearly visible) — @ChiKim (loose purple silk blouse, gold bangles) slings her black leather handbag onto her arm, says a brisk closing line and turns right to step OFF-SCREEN TO THE RIGHT FOREGROUND toward the wooden corridor doorway, leaving the ward empty; locked off.
+- Shot 3, 8–11s: 85mm close-up of @BaHau (pale-blue striped hospital gown, black velvet headband, gold stud earrings) lying motionless on the white hospital pillow — a single clear tear wells at the corner of her dark eye and slides slowly down her wrinkled cheek onto the white pillowcase without a sound; slow subtle push-in, 100% SILENT of speech.
+- Shot 4, 11–15s: 50mm tender two-shot beside the left bed — @Net (faded navy-blue tiny-flower shirt, black trousers) sits quietly on the low stool on the right, gently wiping the tear track from @BaHau (pale-blue striped hospital gown, black velvet headband, gold stud earrings)'s cheek with her thumb and whispering gentle comfort; locked off.
+- Continuity: continues seamlessly from the attached previous hospital-bed frame (same white pillow, pale green walls, IV on right arm, wooden bedside cabinet with red thermos, white envelope and green oil bottle); @ChiKim exits strictly OFF-SCREEN RIGHT FOREGROUND toward the corridor doorway.
+- Incoming handoff: Continues immediately on @Net's silent reaction to Diễm's accusation and retreating heels off-screen right, returning to the exact attached hospital-bed frame with white envelope and green oil bottle on the wooden cabinet.
+- Outgoing handoff: Settles on @Net resting her warm palm beside @BaHau on the left white pillow in the empty quiet ward, closing the hospital-stay chapter.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau on left bed; @ChiKim and @Net on right facing left.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet dignity under unfair blame and unspoken maternal heartbreak; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Total silence of speech — close-up on @Net lowering her gentle dark eyes in quiet endurance, mouth closed, absorbing the blame without replying.
+- 1–2s (Second 2, Shot 1): @Net swallows softly as sharp heels and dress shoes click steadily away off-screen right toward the corridor.
+- 2–3s (Second 3, Shot 1): @Net's fingers clasp gently together in front of her faded navy floral shirt.
+- 3–4s (Second 4, Shot 1): @Net raises her eyes calmly toward the bed as the ward empties before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Beside the exact same left hospital bed where @BaHau lies still on the white pillow (wooden cabinet showing red thermos, white envelope and tiny green oil bottle), @ChiKim adjusts her black leather handbag and starts speaking briskly in her firm 48-year-old alto.
+- 5–6s (Second 6, Shot 2): @ChiKim announces briskly that she has to get back to her gold shop and leaves @Net to stay with mother.
+- 6–7s (Second 7, Shot 2): @ChiKim finishes speaking cleanly by 7.4s, closes her mouth firmly, and turns right toward the corridor doorway.
+- 7–8s (Second 8, Shot 2): @ChiKim steps completely OFF-SCREEN TO THE RIGHT FOREGROUND toward the wooden corridor doorway, leaving the ward suddenly hollow and still.
+- 8–9s (Second 9, CUT to Shot 3): Total silence — tight close-up on @BaHau resting on the white hospital pillow, black velvet headband neat, gold stud earrings visible; her clear dark eyes glisten softly.
+- 9–10s (Second 10, Shot 3): A single clear tear swells at the corner of @BaHau's eye and begins rolling slowly down her deeply wrinkled cheek.
+- 10–11s (Second 11, Shot 3): The silent tear glides onto the white cotton pillowcase while @BaHau's mouth stays completely closed without a sound.
+- 11–12s (Second 12, CUT to Shot 4): Beside the left bed, @Net sits gently on the low right stool, reaches over softly to dab the tear from @BaHau's cheek with her thumb, and starts speaking tenderly in her calm 30-year-old voice.
+- 12–13s (Second 13, Shot 4): @Net speaks slowly and soothingly, gently telling mother not to cry because the older siblings are simply busy.
+- 13–14s (Second 14, Shot 4): @Net finishes her last word cleanly by 14.2s and closes her mouth with quiet warmth.
+- 14–15s (Second 15, Shot 4): @Net rests her warm palm softly near @BaHau's shoulder as mother and daughter-in-law share the silent ward. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 4.3–7.4s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, speaking quickly in short lively phrases, every word still clear, brisk and hurried): "Thôi chị về hiệu vàng đây. Mợ út ở lại trông mẹ nhé."
+- Turn 2, 11.2–14.2s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking slowly and softly, unhurried, with a short natural pause between phrases, tender and soothing): "Mẹ đừng khóc. Các anh chị bận thôi mẹ."
+- Pacing: silent endured hurt and departing footsteps (0.0–4.3s), @ChiKim's brisk departure (4.3–7.4s), pure silence over the lone tear rolling onto the pillow (7.4–11.2s), then @Net's gentle consolation (11.2–14.2s, quiet finish 14.2–15.0s).
+- Throughout, only the active speaker moves the lips; @BaHau stays completely silent throughout; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp emotional contrast between 48yo brisk @ChiKim and 30yo tender @Net.
+- All speech is over by 14.2s. From 14.2s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: departing high heels and leather shoes retreating down tiled corridor (0–4s), crisp clink of gold bangles and soft steps exiting right foreground (6–8s), faint distant ward door latch, quiet hospital fluorescent hum, soft cotton sheet rustle. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), @ChiKim walking toward the barred back window, theatrical grimacing, exaggerated weeping or melodrama, stiff upturned palm-up hand pose, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 11s, jump cuts, extra people in focus, extra or fused fingers, face, headband or costume changes, pillow changing color from white, IV on the left arm, @BaHau speaking aloud, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

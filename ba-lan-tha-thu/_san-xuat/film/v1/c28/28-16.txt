@@ -1,23 +1,29 @@
-A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue winter tones, deep shadows.
 
-[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; dressed for a launch party: a red ribbon across the doorway, gold and white balloons, flower stands with blank ribbons, hard white LED light and a glowing ring light; cold winter daylight outside. Match the attached location image (Bối cảnh · Quán phở): same layout, walls and furniture; time of day and light exactly as described here.
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; dressed for a launch party: a red ribbon across the doorway, gold and white balloons, flower stands with blank ribbons, hard white LED light and a glowing ring light; cold winter daylight outside. Match the attached location image (Bối cảnh · Quán phở khai trương): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @BacKhach = Bác khách quen, an old regular customer of the phở shop (a grey-haired 60-year-old Vietnamese man in a dark flat cap); wears a faded brown cotton work jacket over a white collared shirt, grey trousers, a dark flat cap, plastic sandals. Attached character: Bác khách quen · Áo nâu.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a fitted navy blazer over a white shirt with an open collar, slim grey trousers, polished black shoes, hair styled back with gel, the same steel-bracelet wristwatch. Attached character: Phong · Áo vest anh chủ.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[CAMERA] 50mm two-shot across the counter, BacKhach on the left, Phong on the right, locked off.
+[CAMERA] 50mm two-shot across the counter, Phong behind the counter on the left, BacKhach on the right, locked off.
+
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (28-15, same location & lighting): The guests look at her, at their phones, at one another; a young man snorts; someone begins to laugh. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
 [ACTION] BacKhach comes up to the counter and asks him straight; Phong answers at last, to everyone and to no one.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.9s, @BacKhach (man of 60, slow gravelly voice, few words): Thế rốt cuộc ai nấu?
-- 2.4s–4.9s, @Phong (man of 38, smooth bright baritone, quick and charming, pleading when cornered): Vợ tôi. Từ đầu đến giờ là vợ tôi.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–5.3s: core action + Northern Hanoi Vietnamese dialogue on beat | 5.3s–7.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (28-17: He takes the folded paper out of his pocket and holds it in both hands as if it might still be undone).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–2.2s, @BacKhach (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 60 from old Hanoi, slow gravelly voice, few words): Thế rốt cuộc ai nấu?
+- 2.7s–5.3s, @Phong (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Vợ tôi. Từ đầu đến giờ là vợ tôi.
+Before 0.8s and after 5.3s until 7.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] murmuring guests, a balloon squeaking, phone camera clicks. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

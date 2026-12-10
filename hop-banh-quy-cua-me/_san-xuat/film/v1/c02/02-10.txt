@@ -1,21 +1,16 @@
-A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+A single continuous 6-second shot, 16:9, one camera angle, no cuts. Photoreal feature-film look, Vietnamese rural family drama: ARRI Alexa 35, 24 fps, fine 35mm grain, shallow depth of field, natural motivated light, restrained truthful acting. Grade: warm muted autumn tones at home; cold flat white in the hospital.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+Setting: The courtyard and parking area of a district hospital: rows of parked motorbikes, a tree, the hospital gate; hard midday light.
+Characters (attached; keep face, outfit and voice exactly; each appears once):
+- @Nghia = Nghĩa, the youngest son, wearing a faded blue denim work jacket with a small mended patch on the left shoulder over a grey T-shirt.
+Props (attached images, same shape and colour): Xe máy cũ của Nghĩa.
 
-[PLACE] The courtyard and parking area of a district hospital: rows of parked motorbikes, a tree, the hospital gate; hard midday light.
+Action: 0–6s: Nghia hands the key of his old dark-blue motorbike to an unnamed middle-aged buyer seen only from behind, and takes a white envelope.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @Nghia = Nghĩa, the youngest son, a motorbike mechanic (a thin 34-year-old Vietnamese mechanic with grease-blackened fingertips); wears a faded blue cotton work jacket with a mended left shoulder over a grey T-shirt, dark work trousers with grease stains, worn canvas shoes. Attached character: Nghĩa · Áo bảo hộ xanh.
-Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+Camera: 50mm medium-wide in the parking area, locked off.
 
-[PROPS] Use the attached object image exactly, same shape and colour: an old dark-blue step-through motorbike with no badges or logos, a scratched seat, a toolbox strapped behind (attached image: Đạo cụ · Xe máy cũ của Nghĩa).
+Dialogue: none; every mouth stays closed.
 
-[CAMERA] 50mm medium-wide in the parking area, locked off.
+Audio: motorbike engines, people talking far off. SFX: a motorbike starting and leaving. Music: none.
 
-[ACTION] Nghia hands the key of his old dark-blue motorbike to an unnamed middle-aged buyer seen only from behind, and takes a white envelope.
-
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
-
-[SOUND] motorbike engines, people talking far off; a motorbike starting and leaving. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+Negative: subtitles, captions, on-screen text, logos, watermarks, channel bugs, cuts, duplicate people, extra people in focus, deformed hands, face, earring or costume change, grey studio backdrop, narrator, background music, stuttered words, Southern accent.

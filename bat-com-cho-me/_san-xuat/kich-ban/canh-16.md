@@ -17,9 +17,9 @@
 | Shot | Tên | Tạo | Dùng | Máy | Đính | Thoại |
 |---|---|---|---|---|---|---|
 | 16-01 | Người đến đo đất | 6s | 6s | 35mm low angle from the courtyard, locked off | Long · Sơ mi hoa, Bối cảnh · Cổng nhà Thật |  |
-| 16-02 | Bà chắn cổng | 6s | 3.9s | 50mm medium shot, locked off | Bà Sáu · Áo cánh nâu, Bối cảnh · Cổng nhà Thật | Bà Sáu: Đứa nào bước qua đây, tao liều với nó! |
+| 16-02 | Bà chắn cổng | 5s | 3.9s | 50mm medium shot, locked off | Bà Sáu · Áo cánh nâu, Bối cảnh · Cổng nhà Thật | Bà Sáu: Đứa nào bước qua đây, tao liều với nó! |
 | 16-03 | Cả xóm | 4s | 4s | Wide shot, locked off | Bối cảnh · Cổng nhà Thật |  |
-| 16-04 | Giấy trắng mực đen | 6s | 3.9s | 65mm close-up, locked off | Long · Sơ mi hoa, Bối cảnh · Cổng nhà Thật | Long: Giấy trắng mực đen. Bà muốn kiện thì kiện. |
+| 16-04 | Giấy trắng mực đen | 5s | 3.9s | 65mm close-up, locked off | Long · Sơ mi hoa, Bối cảnh · Cổng nhà Thật | Long: Giấy trắng mực đen. Bà muốn kiện thì kiện. |
 | 16-05 | Thật đi ra | 4s | 4s | 35mm medium-wide from the lane, locked off | Anh Thật · Áo len xám, Bối cảnh · Cổng nhà Thật |  |
 | 16-06 | Không nợ ai | 4s | 3.3s | 85mm close-up, locked off | Anh Thật · Áo len xám, Bối cảnh · Cổng nhà Thật | Anh Thật: Nhà tôi nghèo, nhưng không nợ ai. |
 | 16-07 | Anh đếm đi | 6s | 3.1s | 50mm two-shot, locked off | Anh Thật · Áo len xám, Long · Sơ mi hoa, Bối cảnh · Cổng nhà Thật | Anh Thật: Đủ cả rồi. Anh đếm đi. |

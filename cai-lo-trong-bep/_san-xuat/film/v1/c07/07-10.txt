@@ -5,10 +5,10 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 [PLACE] Mid-morning in the roomy ground-floor kitchen of a neighbour who sells breakfast from home, in the same Saigon alley: a long stainless-steel counter along the wall with a large black oven with a dark glass door standing beside a louvered window, big aluminium stockpots and stacked plastic baskets, a stainless-steel work table in the middle with a cupboard compartment under it, two metal stools; a side door open to a small back yard with a water tap. Clean bright daylight from the window. Match the attached location image (Bối cảnh · Bếp nhà Hương): same layout, walls and furniture; time of day and light exactly as described here.
 
 [CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @Huong = Hương, the neighbour who sells breakfast from her kitchen (a sturdy 35-year-old Vietnamese woman with her hair in a high bun held by a claw clip); wears a mustard-yellow short-sleeved T-shirt, a navy-and-white checked half apron tied at the waist, black cropped trousers, rubber clogs. Attached character: Hương · Áo vàng mù tạt.
+- @Huong = Hương, the neighbour who sells breakfast from her kitchen (a sturdy 35-year-old Vietnamese woman with her hair in a high bun held by a claw clip); wears a mustard-yellow short-sleeved T-shirt, a navy-and-white checked half apron tied at the waist, black cropped trousers, rubber clogs, a plain black wristwatch. Attached character: Hương · Áo vàng mù tạt.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 65mm medium close-up, locked off.
+[CAMERA] 65mm medium close-up, locked off. Eyeline: Huong keeps her eyes on the counter she is wiping, glancing up at the person just off camera, never into the lens.
 
 [ACTION] Huong wipes the counter with a cloth, practical, not making a fuss.
 

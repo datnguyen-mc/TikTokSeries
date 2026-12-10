@@ -4,16 +4,22 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; late morning, half the tables taken, flat bright daylight. Match the attached location image (Bối cảnh · Quán phở): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @BacKhach = Bác khách quen, an old regular customer of the phở shop (a grey-haired 60-year-old Vietnamese man in a dark flat cap); wears a faded brown cotton work jacket over a white collared shirt, grey trousers, a dark flat cap, plastic sandals. Attached character: Bác khách quen · Áo nâu.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 65mm medium close-up at his table, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (20-04, adjacent space/beat): A young cook's hands tear open an unmarked foil pouch and squeeze brown concentrate into a pot of boiling water. This shot picks up the narrative beat immediately in the new location with matching emotional momentum from 0.0s.
+
 [ACTION] BacKhach lifts a spoon of broth, tastes and stops; his eyebrows draw together; he tastes again to be sure.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–5.0s: core silent action at feature-film pace | 5.0s–6.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (20-06: BacKhach lays his chopsticks across the full bowl, leaves a folded note under the saucer and gets to his feet).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] a few spoons on bowls, the wall fan, scooters passing outside. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

@@ -13,7 +13,7 @@ import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILM = "film/v1"
-OMNI_DURS = (4, 6, 8, 10)          # Omni 1.2 Flash: script chỉ dùng 4/6/8/10 giây
+OMNI_DURS = tuple(range(3, 16))    # Omni 1.2 Flash (flowkit/docs/OMNI_FLASH.md): 3–15 giây, bước 1 giây
 RATE = 3.6                          # âm tiết/giây khi nói (an toàn, < 4,5)
 LEAD, GAP, TAIL = 0.5, 0.5, 0.9     # im lặng trước câu đầu, giữa hai câu, sau câu cuối
 
@@ -272,9 +272,9 @@ SCENES = {
   "Late morning: ChiHue walks in through the gate still in last night's red coat, sunglasses pushed up, yawning", [], ""),
  ("03-08", "Kẹp tóc ngọc trai", 6, "SAN", ["AT2", "HU1", "P_KEP"], "50mm two-shot, locked off",
   "AnhThat holds out a small pearl hair clip on his rough palm; ChiHue takes it with a distracted smile", [T("AT2", "Anh mua ở chợ công trình. Em cài thử.")], ""),
- ("03-09", "Tiền hụi", 6, "SAN", ["AT2", "HU1"], "65mm over-the-shoulder from behind AnhThat, locked off",
-  "ChiHue drops the clip into her coat pocket without looking and asks; AnhThat pulls his whole pay envelope from his pocket and hands it over",
-  [T("HU1", "Anh có lương chưa? Em đóng tiền hụi.")], ""),
+ ("03-09", "Tiền điện", 6, "SAN", ["AT2", "HU1"], "65mm over-the-shoulder from behind AnhThat, locked off",
+  "ChiHue drops the hair clip into her coat pocket without looking, then holds out her open palm towards him as she asks; AnhThat looks at her hand for a moment and reaches into his shirt pocket",
+  [T("HU1", "Anh có lương chưa? Em đóng tiền điện.")], ""),
  ("03-10", "Bàn tay còn ngửa", 4, "SAN", ["AT2"], "85mm close-up, locked off",
   "AnhThat watches her walk into the house, his empty hand still open where the envelope was", [], ""),
 ]),
@@ -344,7 +344,7 @@ SCENES = {
  ("07-05", "Anh thấy rồi", 4, "CONG_DEM", ["AT4"], "85mm close-up, locked off", "AnhThat answers without anger", [T("AT4", "Anh thấy rồi. Ở quán hát.")], ""),
  ("07-06", "Như cái bóng", 6, "CONG_DEM", ["HU1"], "65mm close-up, slow push-in", "ChiHue's voice breaks between anger and tears",
   [T("HU1", "Anh đi biền biệt. Em ở cái nhà này như cái bóng.")], ""),
- ("07-07", "Chưa ai hỏi", 6, "CONG_DEM", ["HU1"], "85mm close-up, locked off", "Tears run through her makeup; she wipes them roughly",
+ ("07-07", "Chưa ai hỏi", 6, "CONG_DEM", ["HU1"], "100mm extreme close-up of her face from brow to chin, locked off", "Tears run through her makeup; she wipes them roughly",
   [T("HU1", "Mười ba năm, chưa ai hỏi em muốn gì.")], ""),
  ("07-08", "Thế em muốn gì", 4, "CONG_DEM", ["AT4"], "85mm close-up, locked off", "AnhThat asks it simply, really wanting to know", [T("AT4", "Thế em muốn gì?")], ""),
  ("07-09", "Đừng hỏi", 6, "CONG_DEM", ["HU1", "AT4"], "35mm two-shot, locked off",
@@ -509,7 +509,7 @@ SCENES = {
 "17": dict(act=3, ten="Lần này mẹ đi làm thật", khi="Tối rằm → sáng 16 tháng Chạp", noi="Nhà · điểm chờ xe đầu làng", shots=[
  ("17-01", "Xếp đồ", 4, "NHA_DEM", ["HU4"], "50mm medium shot, locked off", "ChiHue folds a few clothes into a canvas bag on the bed", [], ""),
  ("17-02", "Đứng ở cửa", 4, "NHA_DEM", ["AT4"], "50mm medium shot from the bed toward the doorway, locked off", "AnhThat stands in the doorway, arms hanging", [], ""),
- ("17-03", "Công ty may", 6, "NHA_DEM", ["HU4"], "65mm close-up, locked off", "ChiHue keeps folding while she speaks, steadier than ever before",
+ ("17-03", "Công ty may", 6, "NHA_DEM", ["HU4", "AT4"], "Over-the-shoulder from behind AnhThat in the doorway, 50mm, ChiHue sharp at the bed, locked off", "ChiHue keeps folding while she speaks, steadier than ever before",
   [T("HU4", "Em xin vào công ty may trên khu công nghiệp.")], ""),
  ("17-04", "Em trả", 6, "NHA_DEM", ["HU4"], "85mm close-up, locked off", "She looks up at him for the first time",
   [T("HU4", "Tiền anh vay anh em công trình, em trả.")], ""),
@@ -575,8 +575,22 @@ def timing(shot):
         t += d + GAP
     need = (t - GAP + TAIL) if lines else mind
     dur = next((x for x in OMNI_DURS if x >= max(need, mind)), None)
+    if lines and dur and mind - need < 2.5 and code not in ("14-04", "14-11"):      # chừa rộng có chủ ý (khóc, nói chậm, ký giấy) thì giữ nguyên
+        # Omni 1.2 tạo đúng từng giây: shot thoại chỉ cần dài hơn phần dùng ~0,5 s (đủ chỗ nới điểm cắt),
+        # ngắn hơn thì đỡ tín dụng và mô hình ít tự thêm câu thừa vào khoảng trống cuối clip
+        dur = min(dur, next(x for x in OMNI_DURS if x >= max(3, need + 0.5)))
     cut = round(min(dur, need), 1) if lines else mind
     return out, dur, cut
+
+def timing_line(timed, dur):
+    """Nhịp 3 phần theo fk-scriptwriter (C2) và mốc giây theo OMNI_FLASH.md; phần cuối giữ yên để cắt sạch."""
+    if timed:
+        a = timed[0][2]; e = min(dur, round(timed[-1][3] + 0.3, 1))
+        return (f"[TIMING] 0–{a:.1f}s: the shot opens mid-moment, everyone already in place; {a:.1f}–{e:.1f}s: the action plays out "
+                f"in step with the spoken lines; {e:.1f}–{dur:.1f}s: the moment continues quietly, no new action starts and nobody speaks.")
+    t1, t2 = round(dur * 0.3, 1), round(dur * 0.75, 1)
+    return (f"[TIMING] 0–{t1:.1f}s: the opening of the moment as described; {t1:.1f}–{t2:.1f}s: its main beat as described; "
+            f"{t2:.1f}–{dur:.1f}s: it continues quietly to the end, no new action starts.")
 
 def prompt(shot, act):
     code, name, mind, place, looks, cam, action, lines, extra = shot
@@ -605,13 +619,13 @@ def prompt(shot, act):
     if props:
         out += ["", "[PROPS] Use the attached object image exactly, same shape and colour: " +
                 "; ".join(f"{PROPS[p][1]} (attached image: {PROPS[p][0]})" for p in props) + "."]
-    out += ["", f"[CAMERA] {cam}.", "", f"[ACTION] {action}.", ""]
+    out += ["", f"[CAMERA] {cam}.", "", f"[ACTION] {action}.", "", timing_line(timed, dur), ""]
     if timed:
         out.append("[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, "
                    "on camera, by a person visible in frame; only the speaker moves the lips:")
         for c, s, a, b in timed:
             who, voice, _ = speaker(c)
-            out.append(f"- {a:.1f}s–{b:.1f}s, {who} ({voice}): {s}")
+            out.append(f'- {a:.1f}s–{b:.1f}s, {who} says: "{s}" (no subtitles) — {voice}')
         out.append(f"After the last word nobody speaks until {dur:.1f}s. Never read these directions aloud.")
     else:
         out.append("[DIALOGUE] None. Every mouth stays closed; no voices at all.")

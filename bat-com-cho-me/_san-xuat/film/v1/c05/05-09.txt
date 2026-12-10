@@ -14,8 +14,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] Under her blanket BeNa writes in the blue notebook by flashlight, whispering the words as she writes; the page is not readable.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–2.7s: the action plays out in step with the spoken lines; 2.7–6.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age): Mẹ nợ con: một con heo đất.
+- 0.5s–2.4s, @BeNa says: "Mẹ nợ con: một con heo đất." (no subtitles) — girl of 12, quiet clear voice, calm and grown-up beyond her age
 After the last word nobody speaks until 6.0s. Never read these directions aloud.
 
 [SOUND] crickets, the soft breathing of a sleeping child; a pen scratching. No music.

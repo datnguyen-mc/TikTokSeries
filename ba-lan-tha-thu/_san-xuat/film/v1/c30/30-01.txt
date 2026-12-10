@@ -2,16 +2,25 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: soft warm winter-morning tones, gentle and hopeful.
 
-[PLACE] A quiet corridor of a district courthouse: pale-yellow walls, a long wooden bench, tall windows with cold winter light, closed wooden doors with blank plates and no readable text.
+[PLACE] A quiet corridor of a district courthouse: pale-yellow walls, a long wooden bench, tall windows with cold winter light, closed wooden doors with blank plates and no readable text. Match the attached location image (Bối cảnh · Hành lang tòa án): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] No named characters; any people in frame are distant, blurred, seen only from behind or below the waist.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
+- @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a crisp plain white long-sleeved shirt tucked into black trousers, flat black shoes, the same low bun with the wooden hairpin, no apron and no jewellery. Attached character: Thảo · Sơ mi trắng.
+- @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a creased dark-grey zip jacket over a wrinkled white shirt, charcoal trousers, two days of stubble, thinner in the face, the same steel-bracelet wristwatch. Attached character: Phong · Áo khoác nhàu.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[CAMERA] 65mm close-up on a folder resting on the wooden bench, the page seen at a flat angle, locked off.
+[CAMERA] 65mm close-up on a folder resting on the wooden bench, Phong's hand from the left, Thao's hand from the right, the page seen at a flat angle, locked off.
 
-[ACTION] Two hands sign at the bottom of a sheet of paper, one after the other: first a woman's hand with a small pale burn scar on the wrist, then a man's hand with a steel watch.
+[PREV 5s — CONTINUITY IN] Opening of Scene 30 (Mấy tuần sau · ba tháng sau, một sáng rét · Hành lang tòa án · đầu ngõ), rising cleanly out of a 0.6s dip-to-black from the previous scene: establish the exact location, lighting and character posture immediately from 0.0s with zero abrupt jump.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[ACTION] Two hands sign at the bottom of a sheet of paper, one after the other: first Thao's hand with the small pale burn scar on her wrist, then Phong's hand with the steel watch; only their hands and forearms are in frame.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–5.0s: core silent action at feature-film pace | 5.0s–6.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (30-02: Thao and Phong sit at opposite ends of the long wooden bench, a wide empty space between them).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] footsteps echoing far off, a door closing, a clock; a pen scratching twice. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

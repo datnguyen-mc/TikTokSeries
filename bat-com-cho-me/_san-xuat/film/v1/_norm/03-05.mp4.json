@@ -1,1 +1,1 @@
-{"key": [2, "4fa374c5", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 8.4, "lufs_in": -35.4}
+{"key": [4, [4, "4fa374c5", {}, null, null], 3.4, {}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 3.4, "lufs_in": -35.4, "floor": -45.2, "tail": 0.0, "deco": {}}

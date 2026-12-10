@@ -8,13 +8,13 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 - @BaThu = Bà Thu, Minh's widowed mother, the owner of the house (a thin 58-year-old Vietnamese woman with greying hair in a tight low bun); wears a soft lilac short-sleeved blouse with a faint white pattern, loose black trousers, flat brown sandals. Attached character: Bà Thu · Áo tím nhạt đi chợ.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 65mm medium close-up in the doorway, golden backlight, locked off.
+[CAMERA] 65mm medium close-up in the doorway, golden backlight, locked off. Eyeline: BaThu looks into the room at the person just off camera, never into the lens.
 
 [ACTION] BaThu lifts the bag of oranges a little as she speaks, then waits for the answer without stepping in.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.2s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Mẹ qua chợ, thấy cam ngọt.
-- 2.7s–3.8s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Mẹ vô được không?
+- 1.1s–2.8s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Mẹ qua chợ, thấy cam ngọt.
+- 3.3s–4.4s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Mẹ vô được không?
 After the last word nobody speaks until 7.0s. Never read these directions aloud.
 
 [SOUND] late-afternoon alley sounds, a distant vendor's bell. No music.

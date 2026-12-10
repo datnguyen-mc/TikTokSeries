@@ -16,6 +16,6 @@ Sửa kịch bản trong `_tools/build_phim.py`, rồi chạy `python3 hop-banh-
 - Đôi khuyên vàng: có ở 01–14 và 30, mất ở 15–29 (bộ đồ BH4, BH3).
 - Xe máy của Nghĩa bán ở cảnh 02, từ đó chỉ có xe đạp.
 
-**Tiến độ:** đã viết Phần 1 (cảnh 01–06, 69 shot). Phần 2–4 viết tiếp theo đợt.
+**Tiến độ:** đã viết Phần 1 (cảnh 01–06, 80 shot, bản 2 sau review). Phần 2–4 viết tiếp theo đợt.
 
 Khi đăng YouTube nhớ bật "Nội dung bị thay đổi hoặc tổng hợp: Có".

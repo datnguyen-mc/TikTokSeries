@@ -1,0 +1,30 @@
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
+
+[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Tạp dề bếp'.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Đồ ngủ'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (Đạo cụ · Cốc nước ấm).
+
+[PREV CLIP REFERENCE] Use attached previous video clip (BL2-01-S01) strictly to lock Thao's exact appearance, her brown apron, the exact clear glass of warm water on its small white saucer, and the dim 3:00 AM warm-bulb mood. Do NOT replay the kitchen footage; open directly in the upstairs bedroom.
+
+[CAMERA] 35mm medium-wide from the foot of the bed, Phong sleeping on the right, wooden bedside table on the left, locked off.
+
+[PREV STEP] 5 seconds earlier (01-S01): Thao finished pouring steaming warm water into the plain clear glass on its white saucer in the 3:00 AM kitchen. Carrying that exact single glass on its white saucer upstairs into the dim bedroom, she tiptoes quietly to the left side of the bed.
+
+[ACTION] Phong sleeps peacefully on the right side of the bed; standing right beside the small wooden side table to the left of the bed, Thao gently sets the single clear glass of warm water on its white saucer onto the flat wooden tabletop right next to the glowing bedside lamp and leaves it standing neatly beside the lamp; then with both hands empty she reaches over to tuck the blanket gently up over Phong's shoulder and quietly steps back.
+
+[TIMED BEATS] 0.0s–1.0s: quiet entry cushion as Thao approaches the left bedside table holding the single glass on saucer while Phong sleeps right | 1.0s–5.4s: sets glass firmly on the bedside table centre, leaves it there, tucks blanket with both hands clearly empty and steps quietly back | 5.4s–7.0s: calm silent hold — glass undisturbed on table, Thao's hands completely empty, zero prop duplication.
+
+[NEXT STEP] Hold the quiet dim bedroom completely steady for the final 1.4s (single glass resting undisturbed on the left bedside table, Thao stepped back with empty hands) to hand off cleanly into a 0.80s dip-to-black 4-hour time jump (3:00 AM → 7:00 AM).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] a wall clock ticking, a fan on low, the street far below; a glass touching wood softly. No music.
+
+[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

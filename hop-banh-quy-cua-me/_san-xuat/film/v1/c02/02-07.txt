@@ -1,21 +1,17 @@
-A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+A single continuous 4-second shot, 16:9, one camera angle, no cuts. Photoreal feature-film look, Vietnamese rural family drama: ARRI Alexa 35, 24 fps, fine 35mm grain, shallow depth of field, natural motivated light, restrained truthful acting. Grade: warm muted autumn tones at home; cold flat white in the hospital.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+Setting: Inside an ordinary dark-grey car parked on a city street: the driver's seat, a plain steering wheel with no badge, tinted side windows with blurred traffic outside; flat daylight.
+Characters (attached; keep face, outfit and voice exactly; each appears once):
+- @AnhTai = Tài, the eldest son, wearing a grey business suit with an open-collared white shirt and no tie, a car key fob spinning on one finger (no brand logo).
 
-[PLACE] Inside a large dark luxury car parked in a city street, leather seats, tinted windows with blurred traffic outside, no badges on the wheel.
+Action: 0–4s: Tai, in the parked car, sighs and spins the key fob on his finger.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @AnhTai = Tài, the eldest son (a pot-bellied 45-year-old Vietnamese businessman in a grey suit); wears a grey business suit with an open-collared white shirt and no tie, a gold wristwatch, polished black shoes, a car key fob spinning on one finger (no brand logo). Attached character: Tài · Vest xám.
-Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+Camera: 50mm medium shot through the windscreen, locked off.
 
-[CAMERA] 50mm medium shot through the windscreen, locked off.
+Dialogue (Vietnamese, Northern accent, exact lip-sync, each line once, only the on-screen speaker's lips move):
+- 0.5–3.0s: Tài says (man of 45, loud deep voice, commanding): Anh đang bận việc. Chú cứ lo trước đi. (no subtitles)
+Silence after the last line until 4s.
 
-[ACTION] Tai, in the parked car, sighs and spins the key fob on his finger.
+Audio: muffled city traffic, the air-conditioning. Music: none.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–3.3s, @AnhTai (man of 45, loud deep voice, commanding, talks down): Anh đang kẹt vốn. Chú cứ ứng, anh tính sau.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
-
-[SOUND] muffled city traffic, the air-conditioning. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+Negative: subtitles, captions, on-screen text, logos, watermarks, channel bugs, cuts, duplicate people, extra people in focus, deformed hands, face, earring or costume change, grey studio backdrop, narrator, background music, stuttered words, Southern accent.

@@ -1,0 +1,23 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
+
+[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described.
+
+[CHARACTERS] No named characters; background people stay distant and blurred.
+
+[CAMERA] Macro insert over a pot of boiling water, locked off.
+
+[PREV STEP] 5 seconds earlier (20-S01, adjacent space): the young woman in white off camera, in pastel pink with the worn brown apron tied over it, switches on the ring light at the counter and checks he.... Pick up the narrative momentum immediately in this space from 0.0s.
+
+[ACTION] A young cook's hands tear open an unmarked foil pouch and squeeze brown concentrate into a pot of boiling water.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 20-S03 (the old regular customer off camera lifts a spoon of broth, tastes and stops; his eyebrows draw together; he tastes again...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] broth simmering, a knife on a chopping block, the extractor fan; foil tearing. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

@@ -1,0 +1,28 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
+
+[PLACE] A shared room in a public Hanoi hospital in daytime: metal-framed beds with pale-green sheets, an IV stand, a small steel bedside cabinet, a window with blinds, a doorway to a corridor; cold white light mixed with pale daylight. Match attached 'Bối cảnh · Phòng bệnh' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] 85mm close-up, locked off. Eyeline: Phong looks up toward screen-right at the standing person off camera, never into the lens.
+
+[PREV STEP] 5 seconds earlier (15-S05, same space & light): Phong appears in the doorway, unshaven, his blazer creased, a bag of milk and fruit in his hand, and stops as if afraid to come in; then Phong cros.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Phong lifts his face; this time the tears are real and he does not wipe them.
+
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.3s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 15-S07 (Standing beside the hospital bed, the child off camera tugs gently at the hem of her mother's cream blouse looking up at h...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.5s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Con xin mẹ. Con sai rồi.
+- 2.9s–4.3s, @Phong (same Hanoi voice): Anh xin em, Thảo ơi.
+Silent (lips closed) before 0.8s and after 4.3s until 6.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] a monitor beeping softly, trolley wheels in the corridor, low voices. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

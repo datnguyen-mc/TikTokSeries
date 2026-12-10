@@ -4,17 +4,23 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] The same narrow Hanoi alley on a rainy winter night: rain falling through the light of a single lamp, wet paving stones shining, and under the tin awning a small charcoal stove glowing red beneath a pot. Match the attached location image (Bối cảnh · Ngõ nhà bà Lành): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a padded dusty-rose winter jacket under a new dark-blue bib apron, a grey wool scarf, black trousers, the same low bun with the wooden hairpin. Attached character: Thảo · Áo bông gánh phở.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a creased dark-grey zip jacket over a wrinkled white shirt, charcoal trousers, two days of stubble, thinner in the face, the same steel-bracelet wristwatch. Attached character: Phong · Áo khoác nhàu.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[CAMERA] 65mm close-up on their hands in the rain, locked off.
+[CAMERA] 65mm close-up on their hands in the rain, Phong's hand on the left, Thao's hand on the right, locked off.
 
-[ACTION] She takes a ballpoint pen from her apron pocket, opens his wet fist and lays the pen in his palm on top of the crumpled paper.
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (29-16, same location & lighting): Rain runs down her face; she looks straight at him and says it slowly, so that he will remember every word. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[ACTION] Thao takes a ballpoint pen from her apron pocket, opens Phong's wet fist and lays the pen in his palm on top of the crumpled paper.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–5.0s: core silent action at feature-film pace | 5.0s–6.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (29-18: Phong looks at the pen in his hand; rain and tears can no longer be told apart; he nods, once).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] steady rain on tin, charcoal crackling, water running in a gutter. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

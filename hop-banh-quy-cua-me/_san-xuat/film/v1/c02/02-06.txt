@@ -1,21 +1,17 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 4-second shot, 16:9, one camera angle, no cuts. Photoreal feature-film look, Vietnamese rural family drama: ARRI Alexa 35, 24 fps, fine 35mm grain, shallow depth of field, natural motivated light, restrained truthful acting. Grade: warm muted autumn tones at home; cold flat white in the hospital.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+Setting: The corridor of a district hospital: pale green walls, a row of plastic chairs, families waiting at the far end, a fluorescent tube; cold light. Match the attached location image (Bối cảnh · Hành lang bệnh viện huyện) for layout and walls.
+Characters (attached; keep face, outfit and voice exactly; each appears once):
+- @Nghia = Nghĩa, the youngest son, wearing a faded blue denim work jacket with a small mended patch on the left shoulder over a grey T-shirt.
 
-[PLACE] The corridor of a district hospital: pale green walls, a row of plastic chairs, families waiting at the far end, a fluorescent tube; cold light. Match the attached location image (Bối cảnh · Hành lang bệnh viện huyện): same layout, walls and furniture; time of day and light exactly as described here.
+Action: 0–4s: Nghia dials again and waits, eyes shut.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @Nghia = Nghĩa, the youngest son, a motorbike mechanic (a thin 34-year-old Vietnamese mechanic with grease-blackened fingertips); wears a faded blue cotton work jacket with a mended left shoulder over a grey T-shirt, dark work trousers with grease stains, worn canvas shoes. Attached character: Nghĩa · Áo bảo hộ xanh.
-Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+Camera: 85mm close-up, locked off.
 
-[CAMERA] 85mm close-up, locked off.
+Dialogue (Vietnamese, Northern accent, exact lip-sync, each line once, only the on-screen speaker's lips move):
+- 0.5–2.7s: Nghĩa says (man of 34, quiet husky baritone, plain): Anh ơi, anh về thăm mẹ được không? (no subtitles)
+Silence after the last line until 4s.
 
-[ACTION] Nghia dials again and waits, eyes shut.
+Audio: footsteps, a distant announcement without words. Music: none.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @Nghia (man of 34, quiet husky baritone, plain, short sentences): Anh ơi, mẹ cần đóng viện phí.
-After the last word nobody speaks until 4.0s. Never read these directions aloud.
-
-[SOUND] footsteps, a distant announcement without words. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+Negative: subtitles, captions, on-screen text, logos, watermarks, channel bugs, cuts, duplicate people, extra people in focus, deformed hands, face, earring or costume change, grey studio backdrop, narrator, background music, stuttered words, Southern accent.

@@ -1,1 +1,1 @@
-{"key": [2, "b41d2461", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 0.6, "lufs_in": -27.6}
+{"key": [4, [4, "b41d2461", {}, null, null], -4.4, {}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": -4.4, "lufs_in": -27.6, "floor": -35.0, "tail": 0.0, "deco": {}}

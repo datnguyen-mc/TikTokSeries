@@ -12,8 +12,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] ChiHue laughs nervously, her cheeks flushing.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–2.7s: the action plays out in step with the spoken lines; 2.7–4.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered): Anh Long tốt thế, ai chịu nổi.
+- 0.5s–2.4s, @ChiHue says: "Anh Long tốt thế, ai chịu nổi." (no subtitles) — woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] the hum of a fridge, motorbikes passing outside. No music.

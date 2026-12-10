@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|
 | 10-01 | Mưa cổng trường | 4s | 4s | Wide shot, locked off | Bối cảnh · Cổng trường tiểu học |  |
 | 10-02 | Bin đợi | 4s | 4s | 50mm medium shot, locked off | Bin · Đồng phục lớp 1, Bối cảnh · Cổng trường tiểu học |  |
-| 10-03 | Cô giáo | 6s | 4.2s | 50mm two-shot, locked off | Bin · Đồng phục lớp 1, Bối cảnh · Cổng trường tiểu học | young female teacher in a light-blue áo dài holding a black umbrella: Mẹ con vẫn tắt máy. Có ai đón con không? |
+| 10-03 | Cô giáo | 5s | 4.2s | 50mm two-shot, locked off | Bin · Đồng phục lớp 1, Bối cảnh · Cổng trường tiểu học | young female teacher in a light-blue áo dài holding a black umbrella: Mẹ con vẫn tắt máy. Có ai đón con không? |
 | 10-04 | Mẹ hứa rồi | 4s | 3.3s | 85mm close-up, locked off | Bin · Đồng phục lớp 1, Bối cảnh · Cổng trường tiểu học | Bin: Mẹ bảo mẹ đến. Mẹ hứa rồi. |
 | 10-05 | Na chạy | 6s | 6s | Lateral tracking shot alongside her | Na · Đồng phục |  |
 | 10-06 | Tàu lá chuối | 4s | 2.8s | 50mm two-shot, locked off | Na · Đồng phục, Bin · Đồng phục lớp 1, Bối cảnh · Cổng trường tiểu học | Bin: Mẹ quên con à chị? |

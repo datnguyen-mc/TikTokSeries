@@ -15,6 +15,8 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] BeNa pedals hard through the rain and mud, her brother slumped against her back, the weak bicycle lamp shaking.
 
+[TIMING] 0–2.4s: the opening of the moment as described; 2.4–6.0s: its main beat as described; 6.0–8.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] heavy rain, wind howling, a bicycle chain rattling. No music.

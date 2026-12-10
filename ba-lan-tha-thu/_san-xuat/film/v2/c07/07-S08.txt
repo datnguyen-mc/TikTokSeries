@@ -1,0 +1,27 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
+
+[PLACE] The small living room upstairs from the shop: a carved wooden sofa set with a low table, a glass-door cabinet with drawers against the wall, a staircase with an iron banister coming up at the back, a window to the street; soft afternoon daylight. Match attached 'Bối cảnh · Phòng khách' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a large bouquet of red roses wrapped in plain brown kraft paper with a cream ribbon and no card (Đạo cụ · Bó hồng đỏ).
+
+[CAMERA] 35mm medium-wide by the stairs, slow push-in.
+
+[PREV STEP] 5 seconds earlier (07-S07, same space & light): the husband off camera scoops the child off camera's schoolbag off the sofa and swings it onto his shoulder as if nothing had happened; the child o.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Left alone by the stairs with the big bouquet, Thao watches the two of them; her smile slowly fades into thought.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final posture, eyeline and props completely steady for the final 1.2s (lips closed) to hand off cleanly into a 0.60s dip-to-black closing Scene 07.
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] a ceiling fan, street sounds from below. No music.
+
+[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

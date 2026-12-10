@@ -1,0 +1,25 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
+
+[PLACE] A primary-school hall during an evening performance: a small stage with red curtains, paper flowers and paper star lanterns for the Mid-Autumn festival, but no banner or lettering, rows of red plastic chairs filled with parents, warm stage light, the audience in half darkness.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Váy múa'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] 50mm medium shot directly up on the warmly lit wooden school stage in front of a dark red velvet curtain decorated with bamboo star lanterns and paper flowers (NO red plastic audience chairs anywhere in frame), slow gentle push-in on BeCom.
+
+[PREV STEP] 5 seconds earlier (11-S06, same space & light): Up on the warm-lit stage, BeCom dances in the row of little girls a beat behind the others while glancing down toward the dark hall; smoothly panni.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Standing shoulder-to-shoulder up on the elevated wooden stage in the middle of a row of five little girls in matching pink dance dresses directly in front of the dark red velvet curtain, the dance ends and all the girls bow together toward the front edge of the stage; BeCom bows last, straightens up looking quietly down off-camera toward the empty seat below, and does not smile.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 11-S08 (Over the husband off camera's shoulder the young woman in white off camera's eyes are open and perfectly calm; she looks d...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] a muffled children's performance, rhythmic clapping, chairs creaking; applause. No melody, no singing, no recognisable song.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

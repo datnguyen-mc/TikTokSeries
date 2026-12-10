@@ -1,0 +1,31 @@
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
+
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway. Match attached 'Bối cảnh · Quán phở' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Sơ mi trắng'.
+- Unnamed in frame: an unnamed young female customer in a pale office blouse sitting at a table with a bowl of phở, her face clearly visible.
+Each named person appears once. Background people stay distant and blurred.
+
+[PREV CLIP REFERENCE] Use attached previous video clip (BL2-01-S03) strictly to lock the exact 7:00 AM golden sunlight, phở shop tables, Phong's exact face, white rolled-sleeve shirt, steel watch and Northern Hanoi voice timbre. Do NOT replay the counter scene and do NOT include the older customer from 01-S03.
+
+[CAMERA] 50mm two-shot at a sunlit wooden table, the seated young female customer on the left, Phong standing on the right leaning one hand on the table, locked off.
+
+[PREV STEP] 5 seconds earlier (01-S03): Phong charmed an older customer at the left cashier counter during the 7:00 AM rush. Moments later in the exact same golden sunlit dining room, he stands on the right beside a wooden table where a young female office worker sits on the left over her steaming bowl of phở.
+
+[ACTION] The young female customer looks up from her steaming bowl beaming with genuine admiration; Phong leans one hand casually on her table with a proud easy grin and effortlessly claims credit for the broth.
+
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion at the sunlit table matching 01-S03 light (lips closed) | 0.8s–5.2s: young customer praises the phở and Phong grins claiming family craft in crisp Northern Hanoi Vietnamese | 5.2s–7.0s: Phong holds his proud charming smile, lips closed.
+
+[NEXT STEP] Hold Phong's proud easy grin and the delighted customer steady with lips closed for the final 1.4s, handing off via a sharp L-cut (0.35s audio carry) straight behind the kitchen curtain into 01-S05 where the cook overhears his boast.
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.5s, an unnamed person (young female customer in a pale office blouse sitting at a table with a bowl of phở) (Hanoi accent; woman of 25 from Hanoi, cheerful light voice): Phở anh nấu ngon thế!
+- 3.1s–4.9s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Nghề gia truyền mà em.
+Silent (lips closed) before 0.8s and after 4.9s until 7.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] chopsticks and spoons on bowls, cheerful chatter, the street waking up outside. No music.
+
+[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

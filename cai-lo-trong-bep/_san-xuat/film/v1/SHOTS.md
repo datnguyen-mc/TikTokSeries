@@ -8,22 +8,22 @@
 | Shot | Tạo (s) | Dùng (s) | Đính trên Flow | Thoại / ghi chú dựng |
 |---|---|---|---|---|
 | 01-01 · Hẻm sau mưa | 5 | 5 | Bối cảnh · Hẻm | chèn chữ: 6 giờ 40 sáng |
-| 01-02 · Núm hẹn giờ | 6 | 6 | Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
-| 01-03 · Băng keo xanh | 4 | 4 | Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
+| 01-02 · Núm hẹn giờ | 6 | 6 | Liên · Áo kem tạp dề nâu, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
+| 01-03 · Băng keo xanh | 4 | 4 | Liên · Áo kem tạp dề nâu, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
 | 01-04 · Bánh trong lò | 4 | 4 | Đạo cụ · Lò nướng bạc, Đạo cụ · Khay bánh chuối, Bối cảnh · Bếp nhà bà Thu |  |
 | 01-05 · Hai khay bột | 5 | 5 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu |  |
 | 01-06 · Thau hứng nước | 4 | 4 | Bối cảnh · Bếp nhà bà Thu |  |
 | 01-07 · Sáu mươi cái | 9 | 8.6 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Dạ, sáu mươi cái. Chị dặn mười một rưỡi em có mặt. / Liên: Mấy hộp buộc dây vàng em để riêng để chị khỏi tìm. |
-| 01-08 · Dây vàng | 4 | 4 | Đạo cụ · Hộp bánh, Bối cảnh · Bếp nhà bà Thu |  |
+| 01-08 · Dây vàng | 4 | 4 | Liên · Áo kem tạp dề nâu, Đạo cụ · Hộp bánh, Bối cảnh · Bếp nhà bà Thu |  |
 | 01-09 · Tiếng gõ cửa | 4 | 4 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu |  |
 | 01-10 · Người lạ | 8 | 8 | Anh Tấn · Thun xanh rêu đậm, Liên · Áo kem tạp dề nâu, Bối cảnh · Cửa nhà bà Thu | Anh Tấn: Chị cho em hỏi lò nướng cô Thu bán. / Anh Tấn: Em qua đo cửa trước, chín giờ xe vô lấy. |
 | 01-11 · Lò nướng nào | 4 | 4 | Liên · Áo kem tạp dề nâu, Bối cảnh · Cửa nhà bà Thu | Liên: Lò nướng nào anh? |
-| 01-12 · Tấm ảnh | 4 | 4 | Đạo cụ · Lò nướng bạc, Bối cảnh · Cửa nhà bà Thu |  |
+| 01-12 · Tấm ảnh | 4 | 4 | Anh Tấn · Thun xanh rêu đậm, Đạo cụ · Lò nướng bạc, Bối cảnh · Cửa nhà bà Thu |  |
 | 01-13 · Chừa lại hai cái khay | 6 | 6 | Anh Tấn · Thun xanh rêu đậm, Liên · Áo kem tạp dề nâu, Bối cảnh · Cửa nhà bà Thu | Anh Tấn: Cái này. Cô dặn chừa lại hai cái khay cho chị. |
 | 01-14 · Đèn đỏ | 5 | 5 | Liên · Áo kem tạp dề nâu, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
 | 01-15 · Bà Thu xuống | 5 | 5 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Ủa, cô hẹn chín giờ mà. |
 | 01-16 · Ghé đo | 6 | 6 | Anh Tấn · Thun xanh rêu đậm, Bối cảnh · Cửa nhà bà Thu | Anh Tấn: Dạ, lát em có chuyến khác. Em ghé đo rồi qua đón xe. |
-| 01-17 · Đo cửa | 4 | 4 | Bối cảnh · Cửa nhà bà Thu |  |
+| 01-17 · Đo cửa | 4 | 4 | Anh Tấn · Thun xanh rêu đậm, Bối cảnh · Cửa nhà bà Thu |  |
 | 01-18 · Mẹ bán cái lò | 5 | 5 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Mẹ bán cái lò của con hả? |
 | 01-19 · Nhấc cái thau | 7 | 7 | Bà Thu · Áo hoa tím sẫm, Liên · Áo kem tạp dề nâu, Anh Tấn · Thun xanh rêu đậm, Bối cảnh · Bếp nhà bà Thu |  |
 | 01-20 · Để người ta đo | 6 | 6 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Để người ta đo xong đã. Nước tới chân rồi kìa. |
@@ -51,7 +51,7 @@
 | 02-14 · Chặt con gà | 7 | 7 | Bà Thu · Áo hoa tím sẫm, Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Giờ mẹ muốn chặt con gà cũng phải hỏi có đụng vô cái gì của con không. |
 | 02-15 · Dọn bàn được mà | 4 | 4 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Mẹ nói con dọn bàn được mà. |
 | 02-16 · Cái ổ cắm nóng | 6 | 6 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Mẹ nói bao nhiêu lần cái ổ cắm nóng. Con có nghe đâu. |
-| 02-17 · Phích cắm ấm | 5 | 5 | Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
+| 02-17 · Phích cắm ấm | 5 | 5 | Liên · Áo kem tạp dề nâu, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
 | 02-18 · Mẹ nói với ai | 9 | 8.0 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Mẹ lo cái ổ thì hôm nay con ngưng dùng ổ đó. / Liên: Còn cái lò, mẹ nói với ai trước khi bán? |
 | 02-19 · Uống hết nước | 5 | 5 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu |  |
 | 02-20 · Chồng con rồi | 4 | 4 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Mẹ nói với chồng con rồi. |
@@ -72,7 +72,7 @@
 | 03-07 · Con tưởng | 5 | 5 | Minh · Sơ mi xanh nhạt, Bối cảnh · Bếp nhà bà Thu | Minh: Thì con tưởng mẹ nói chuyện với Liên rồi. |
 | 03-08 · Mẹ nhắn rõ | 6 | 6 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Mẹ nhắn rõ vợ con mà biết thì nó lại không chịu. |
 | 03-09 · Liên nghe | 4 | 4 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu |  |
-| 03-10 · Dây thun đứt | 5 | 5 | Bối cảnh · Bếp nhà bà Thu |  |
+| 03-10 · Dây thun đứt | 5 | 5 | Minh · Sơ mi xanh nhạt, Bối cảnh · Bếp nhà bà Thu |  |
 | 03-11 · Nói từ từ | 5 | 5 | Minh · Sơ mi xanh nhạt, Bối cảnh · Bếp nhà bà Thu | Minh: Giờ mình nói từ từ. Đứng ngoài cửa nghe hết. |
 | 03-12 · Vậy vô đây | 7 | 7 | Liên · Áo kem tạp dề nâu, Minh · Sơ mi xanh nhạt, Bối cảnh · Bếp nhà bà Thu | Liên: Vậy vô đây. Anh đứng đây nói với em. |
 | 03-13 · Tối qua | 5 | 5 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Tối qua em nói gì với anh trước khi ngủ? |
@@ -102,10 +102,10 @@
 | 04-08 · Cứ qua coi mà | 5 | 5 | Minh · Sơ mi xanh nhạt, Bối cảnh · Hiên nhà bà Thu | Minh: Bữa qua em nói cứ qua coi mà anh. |
 | 04-09 · Bấm phát | 5 | 5 | Anh Tấn · Thun xanh rêu đậm, Bối cảnh · Hiên nhà bà Thu | lồng tiếng từ 04-A1 |
 | 04-10 · Liên nghe | 9 | 9 | Liên · Áo kem tạp dề nâu, Bối cảnh · Hiên nhà bà Thu | lồng tiếng từ 04-A1 |
-| 04-11 · Bàn tay trên cửa lưới | 4 | 4 | Bối cảnh · Hiên nhà bà Thu | lồng tiếng từ 04-A1 |
+| 04-11 · Bàn tay trên cửa lưới | 4 | 4 | Minh · Sơ mi xanh nhạt, Bối cảnh · Hiên nhà bà Thu | lồng tiếng từ 04-A1 |
 | 04-A1 · TIẾNG · Minh ghi âm | 10 | — | Minh · Sơ mi xanh nhạt | Minh: Dạ, anh cứ chuyển cọc cho mẹ em. / Minh: Vợ em đồng ý rồi. / Minh: Sáng anh tới em nói cô ấy dọn khay ra trước. — **chỉ lấy tiếng**, lồng qua loa điện thoại |
 | 04-12 · Tắt loa | 4 | 4 | Anh Tấn · Thun xanh rêu đậm, Bối cảnh · Hiên nhà bà Thu |  |
-| 04-13 · Đồng ý hồi nào | 7 | 7 | Liên · Áo kem tạp dề nâu, Bối cảnh · Hiên nhà bà Thu | Liên: Vợ anh đồng ý hồi nào? |
+| 04-13 · Đồng ý hồi nào | 6 | 6 | Liên · Áo kem tạp dề nâu, Bối cảnh · Hiên nhà bà Thu | Liên: Vợ anh đồng ý hồi nào? |
 | 04-14 · Em sẽ đồng ý | 6 | 6 | Minh · Sơ mi xanh nhạt, Bối cảnh · Hiên nhà bà Thu | Minh: Anh nghĩ nếu nói rõ tiền sửa mái, em sẽ đồng ý. |
 | 04-15 · Lúc nào để nghe | 6 | 6 | Liên · Áo kem tạp dề nâu, Bối cảnh · Hiên nhà bà Thu | Liên: Rồi anh có dành cho em lúc nào để nghe cái chuyện đó không? |
 | 04-16 · Thả tay | 7 | 7 | Minh · Sơ mi xanh nhạt, Bối cảnh · Hiên nhà bà Thu |  |
@@ -139,10 +139,10 @@
 | 05-A1 · TIẾNG · Chị Ngọc qua điện thoại | 9 | — | — (không đính ảnh) | Chị Ngọc (điện thoại): Mười hai giờ chị còn xoay được. / Chị Ngọc (điện thoại): Em gọi đúng mười giờ giùm chị. / Chị Ngọc (điện thoại): Chị đang bận thay đồ cho con bé. — **chỉ lấy tiếng**, lồng qua loa điện thoại |
 | 05-15 · Dạ em nhớ | 4 | 4 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Dạ. Em nhớ. |
 | 05-16 · Cúp máy | 5 | 5 | Liên · Áo kem tạp dề nâu, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
-| 05-17 · Tin nhắn cũ | 6 | 6 | Bối cảnh · Bếp nhà bà Thu | chèn chữ: Tin nhắn cũ — Liên: «Để em» |
+| 05-17 · Tin nhắn cũ | 6 | 6 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | chèn chữ: Tin nhắn cũ — Liên: «Để em» |
 | 05-18 · Gọi chị Hương | 8 | 8 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Chị Hương, bếp chị sáng nay mấy giờ trống? / Liên: Em hỏi thuê hai mẻ. Chị tính tiền giúp em luôn. |
 | 05-19 · Gập nhầm mép | 7 | 7 | Minh · Sơ mi xanh nhạt, Đạo cụ · Hộp bánh, Bối cảnh · Bếp nhà bà Thu |  |
-| 05-20 · Đường gấp trắng | 4 | 4 | Đạo cụ · Hộp bánh, Bối cảnh · Bếp nhà bà Thu |  |
+| 05-20 · Đường gấp trắng | 4 | 4 | Minh · Sơ mi xanh nhạt, Đạo cụ · Hộp bánh, Bối cảnh · Bếp nhà bà Thu |  |
 
 ## Cảnh 06 · Em hỏi anh ba lần
 *Sáng cùng ngày · Bếp nhà bà Thu · mốc kịch bản 11:45–14:45*
@@ -157,13 +157,13 @@
 | 06-06 · Hủy cả hai bên | 7 | 6.1 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Mẹ đã hẹn thợ rồi. / Bà Thu: Con tính để mẹ gọi hủy cả hai bên hả? |
 | 06-07 · Thợ cứ tới coi mái | 9 | 9 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Thợ cứ tới coi mái. / Liên: Con muốn xem báo giá rồi vợ chồng con góp. / Liên: Anh Minh trả tiền cho người mua. |
 | 06-08 · Chia nửa cái nhà | 10 | 9.1 | Bà Thu · Áo hoa tím sẫm, Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Tiền nó với tiền con, chia ra nghe hay quá. / Bà Thu: Lúc dọn vô ở, mẹ có chia nửa cái nhà ra cho hai đứa trả không? |
-| 06-09 · Buông tay | 4 | 4 | Bối cảnh · Bếp nhà bà Thu |  |
+| 06-09 · Buông tay | 4 | 4 | Liên · Áo kem tạp dề nâu, Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu |  |
 | 06-10 · Con nghe thiệt | 6 | 6 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Hồi dọn vô, mẹ nói con cứ coi đây là nhà. Con nghe thiệt. |
 | 06-11 · Cái bàn sát cửa sổ | 9 | 9 | Liên · Áo kem tạp dề nâu, Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Liên: Ba mất, con còn đem cái bàn làm bánh ra sát cửa sổ để mẹ có chỗ ngồi ăn dưới bếp. / Liên: Mẹ nhớ không? |
 | 06-12 · Mẹ nhớ bữa đó | 8 | 7.2 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Mẹ nhớ bữa đó. / Bà Thu: Mẹ cũng nhớ sau đám tang, cái gì trong nhà hư là mẹ gọi thợ. |
 | 06-13 · Công chuyện có tự hết đâu | 7 | 7 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Tiền thiếu mẹ đi mượn. / Bà Thu: Ba nó mất rồi, công chuyện có tự hết đâu. |
 | 06-14 · Chuyện của mẹ | 6 | 6 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Vậy lúc con hỏi có cần góp thêm, sao mẹ nói chuyện của mẹ? |
-| 06-15 · Khóa chốt | 5 | 5 | Bối cảnh · Bếp nhà bà Thu |  |
+| 06-15 · Khóa chốt | 5 | 5 | Liên · Áo kem tạp dề nâu, Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu |  |
 | 06-16 · Ngửa tay xin | 9 | 9 | Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Cái gì cũng ngửa tay xin tụi con, / Bà Thu: tới lúc muốn làm cái gì trong nhà mình cũng phải chờ tụi con gật đầu hả? |
 | 06-17 · Đồ con kiếm tiền | 7 | 7 | Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp nhà bà Thu | Liên: Cái lò là đồ con kiếm tiền. / Liên: Mẹ gọi cho người lạ trước khi gọi cho con. |
 | 06-18 · Ai phải đứng trước cửa xin | 6 | 6 | Liên · Áo kem tạp dề nâu, Bà Thu · Áo hoa tím sẫm, Bối cảnh · Bếp nhà bà Thu | Liên: Mẹ thử nghĩ coi, sáng nay ai là người phải đứng trước cửa xin? |
@@ -279,7 +279,7 @@
 | 10-03 · Xe đẩy nhỏ | 6 | 6 | Liên · Áo xanh rêu, Hương · Áo vàng mù tạt, Bối cảnh · Cửa nhà bà Thu |  |
 | 10-04 · Khiêng từ dưới đáy | 6 | 6 | Bà Thu · Áo xanh cổ vịt, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Hai người khiêng từ dưới đáy. / Bà Thu: Cái tay nắm lỏng một con ốc. |
 | 10-05 · Túi nhỏ | 6 | 6 | Bà Thu · Áo xanh cổ vịt, Liên · Áo xanh rêu, Bối cảnh · Bếp nhà bà Thu |  |
-| 10-06 · Cái chân cao su | 4 | 4 | Bối cảnh · Bếp nhà bà Thu |  |
+| 10-06 · Cái chân cao su | 4 | 4 | Liên · Áo xanh rêu, Bối cảnh · Bếp nhà bà Thu |  |
 | 10-07 · Con tìm mấy tháng | 5 | 5 | Liên · Áo xanh rêu, Bối cảnh · Bếp nhà bà Thu | Liên: Con tìm cái chân này mấy tháng. |
 | 10-08 · Dưới tủ gạo | 5 | 5 | Bà Thu · Áo xanh cổ vịt, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Nó văng dưới tủ gạo. Bữa mẹ quét thấy. |
 | 10-09 · Miếng bìa | 6 | 6 | Minh · Thun xám, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
@@ -298,9 +298,10 @@
 | 10-22 · Lò con mang đi hôm nay | 9 | 9 | Liên · Áo xanh rêu, Bối cảnh · Bếp nhà bà Thu | Liên: Dạ. Chuyện góp bao nhiêu con sẽ nói với anh Minh. / Liên: Còn lò con mang qua chị Hương hôm nay. |
 | 10-23 · Chèn khe cửa kính | 8 | 8 | Bà Thu · Áo xanh cổ vịt, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
 | 10-24 · Đi chậm thôi | 5 | 5 | Bà Thu · Áo xanh cổ vịt, Bối cảnh · Bếp nhà bà Thu | Bà Thu: Đường ngoài hẻm xóc. Đi chậm thôi. |
-| 10-25 · Bánh xe mắc lại | 7 | 7 | Minh · Thun xám, Đạo cụ · Lò nướng bạc, Bối cảnh · Cửa nhà bà Thu |  |
-| 10-26 · Cùng nhấc | 8 | 8 | Bà Thu · Áo xanh cổ vịt, Liên · Áo xanh rêu, Đạo cụ · Lò nướng bạc, Bối cảnh · Cửa nhà bà Thu |  |
-| 10-27 · Buông tay | 5 | 5 | Bà Thu · Áo xanh cổ vịt, Liên · Áo xanh rêu, Bối cảnh · Cửa nhà bà Thu |  |
+| 10-25 · Khiêng từ dưới đáy | 8 | 8 | Minh · Thun xám, Liên · Áo xanh rêu, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp nhà bà Thu |  |
+| 10-26 · Bánh xe mắc lại | 7 | 7 | Minh · Thun xám, Đạo cụ · Lò nướng bạc, Bối cảnh · Cửa nhà bà Thu |  |
+| 10-27 · Cùng nhấc | 8 | 8 | Bà Thu · Áo xanh cổ vịt, Liên · Áo xanh rêu, Đạo cụ · Lò nướng bạc, Bối cảnh · Cửa nhà bà Thu |  |
+| 10-28 · Buông tay | 5 | 5 | Bà Thu · Áo xanh cổ vịt, Liên · Áo xanh rêu, Bối cảnh · Cửa nhà bà Thu |  |
 
 ## Cảnh 11 · Nửa trái cam
 *Ba tuần sau · Bếp thuê của Liên · mốc kịch bản 24:50–27:30*
@@ -329,8 +330,8 @@
 | 11-19 · Cười nhẹ | 5 | 5 | Bà Thu · Áo tím nhạt đi chợ, Bối cảnh · Bếp thuê của Liên |  |
 | 11-20 · Vỏ mỏng | 8 | 8 | Bà Thu · Áo tím nhạt đi chợ, Bối cảnh · Bếp thuê của Liên |  |
 | 11-21 · Cái đĩa | 7 | 7 | Bà Thu · Áo tím nhạt đi chợ, Liên · Áo kem tạp dề nâu, Bối cảnh · Bếp thuê của Liên |  |
-| 11-22 · Chuông lò | 4 | 4 | Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp thuê của Liên |  |
+| 11-22 · Chuông lò | 4 | 4 | Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp thuê của Liên | dùng lại đúng tiếng chuông của 03-19 |
 | 11-23 · Mở lò | 6 | 6 | Liên · Áo kem tạp dề nâu, Đạo cụ · Lò nướng bạc, Đạo cụ · Khay bánh chuối, Bối cảnh · Bếp thuê của Liên |  |
 | 11-24 · Nửa trái cam | 15 | 15 | Liên · Áo kem tạp dề nâu, Bà Thu · Áo tím nhạt đi chợ, Đạo cụ · Khay bánh chuối, Đạo cụ · Lò nướng bạc, Bối cảnh · Bếp thuê của Liên |  |
 
-**Tổng 262 shot hình + 3 clip tiếng · tạo 1623 giây ≈ 4869 tín dụng (x1) · dùng khi dựng ≈ 26:28, cộng tựa phim và thẻ chữ ≈ 26:44 (mục tiêu 27:30).**
+**Tổng 263 shot hình + 3 clip tiếng · tạo 1630 giây ≈ 4890 tín dụng (x1) · dùng khi dựng ≈ 26:35, cộng tựa phim và thẻ chữ ≈ 26:51 (mục tiêu 27:30).**

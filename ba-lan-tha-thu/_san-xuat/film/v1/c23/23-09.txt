@@ -4,18 +4,24 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. Match the attached location image (Bối cảnh · Bếp quán): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a loose cream cotton blouse with three-quarter sleeves, dark-blue trousers, plain flat sandals, the same low bun with the wooden hairpin, no apron. Attached character: Thảo · Đồ ở nhà.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[CAMERA] 85mm close-up in profile facing the stove, locked off.
+[CAMERA] 85mm close-up in profile facing the stove, locked off. Eyeline: Thao looks toward screen-right, at the person just off camera, never into the lens.
+
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (23-08, same location & lighting): She turns away from him and switches off the flame under the small pot. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
 [ACTION] She says it to the stove, not to him.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.6s, @Thao (woman of 35, soft warm alto, slow and quiet, never raises her voice): Lần này thôi nhé.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–1.9s: core action + Northern Hanoi Vietnamese dialogue on beat | 1.9s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (23-10: the husband off camera's shoulders drop with relief; he presses his forehead against the door frame).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–1.9s, @Thao (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Lần này thôi nhé.
+Before 0.8s and after 1.9s until 6.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] broth at a low simmer, the gas flame hissing, deep night silence outside. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

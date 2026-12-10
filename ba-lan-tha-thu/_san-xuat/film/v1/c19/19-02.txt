@@ -4,20 +4,26 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match the attached location image (Bối cảnh · Phòng ngủ): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a loose cream cotton blouse with three-quarter sleeves, dark-blue trousers, plain flat sandals, the same low bun with the wooden hairpin, no apron. Attached character: Thảo · Đồ ở nhà.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a fitted navy blazer over a white shirt with an open collar, slim grey trousers, polished black shoes, hair styled back with gel, the same steel-bracelet wristwatch. Attached character: Phong · Áo vest anh chủ.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 50mm two-shot, Thao in the doorway on the left, Phong at the bed on the right, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (19-01, same location & lighting): Phong lays shirts into an open black suitcase on the bed, fast, without folding them properly. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
+
 [ACTION] Thao stops in the bedroom doorway; Phong keeps packing.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.3s, @Thao (woman of 35, soft warm alto, slow and quiet, never raises her voice): Anh đi đâu?
-- 1.8s–3.2s, @Phong (man of 38, smooth bright baritone, quick and charming, pleading when cornered): Anh cần thở, Thảo ạ.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–3.6s: core action + Northern Hanoi Vietnamese dialogue on beat | 3.6s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (19-03: Phong straightens up and finally says what he has rehearsed).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–1.7s, @Thao (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Anh đi đâu?
+- 2.2s–3.6s, @Phong (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Anh cần thở, Thảo ạ.
+Before 0.8s and after 3.6s until 6.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] a wall clock ticking, a fan on low, the street far below. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

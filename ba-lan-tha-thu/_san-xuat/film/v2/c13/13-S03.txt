@@ -1,0 +1,28 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
+
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway. Match attached 'Bối cảnh · Quán phở' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] 65mm medium close-up at kneeling height, slightly high angle, locked off. Eyeline: Tra looks up toward screen-right at the standing person off camera, never into the lens.
+
+[PREV STEP] 5 seconds earlier (13-05): in the crowded morning phở shop, Tra dropped onto both knees on the tiled floor with her fruit basket tipped beside her, sobbing loudly in front of the standing cook off-screen right. This shot opens immediately with Tra already kneeling, tears glistening, looking up toward screen-right.
+
+[ACTION] Tra, an adult 26-year-old woman in a white dress kneeling on the tiled floor with her tipped fruit basket beside her, turns her face three-quarters toward screen-right and lifts a tear-streaked face with pleading eyes upward; blurred seated diners in the background turn to watch.
+
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.1s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.1s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold Tra's tearful pleading gaze upward toward screen-right for the final 1.2s with lips closed and shoulders trembling softly, handing off directly via a continuous cut to 13-07.
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.2s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Chị mắng em đi ạ.
+- 2.6s–4.1s, @Tra (same Hanoi voice): Em có lỗi với chị.
+Silent (lips closed) before 0.8s and after 4.1s until 6.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] chopsticks and spoons on bowls, cheerful chatter, the street waking up outside. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

@@ -1,0 +1,26 @@
+A single continuous 9-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: soft warm winter-morning tones, gentle and hopeful.
+
+[PLACE] The mouth of the alley where it meets a tree-lined street on a cold misty winter morning: a small phở stall under a tin awning with a tall steaming stockpot on a charcoal stove and four low plastic tables with stools along the wall; across the street an old shop with its metal shutter pulled down and no readable sign. Match attached 'Bối cảnh · Đầu ngõ gánh phở' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Áo ấm'.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] Single unbroken 9-second continuous shot (50mm two-shot, BeCom on the left, Phong on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] 5 seconds earlier (30-S06, same space & light): the kitchen helper off camera sets a steaming bowl down in front of the old regular customer off camera with a flourish; he rubs his cold hands and.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] BeCom, in a red puffer jacket and a cream beanie, does her homework at the end of a low table, counting on her fingers; then Across the street the old shop's metal shutter is down; Phong stands in front of it with his hands in his jacket pockets, watching the stall.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 30-S08 (BeCom looks up, sees him and glances at her mother; the cook off camera follows her look across the street and nods; BeCom...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] broth simmering, spoons on bowls, soft morning traffic. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

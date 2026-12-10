@@ -1,0 +1,354 @@
+# Trả Chồng Về Nơi Sản Xuất — Shot cần tạo trên Flow
+
+*Sinh bởi `_tools/build_phim.py`.* Tạo tay từng shot (bài học 15 của *Bát Cơm Chờ Mẹ*: không gửi Flow bằng script). Đặt tên trên Flow `TC-<shot> · <tên>`, tải về đặt tên `TC-<shot>_<id8>.mp4` vào `film/v1/clips/`.
+
+## Đợt 0 · Tạo thử (trước mọi đợt)
+
+Các shot có chữ "đánh" hoặc cảnh đối đầu. Bị chặn thì dùng file `_b.txt` cùng tên.
+
+- [ ] `03-14` → `film/v1/c03/03-14.txt`
+- [ ] `16-04` → `film/v1/c16/16-04.txt`
+- [ ] `24-05` → `film/v1/c24/24-05.txt`
+- [ ] `24-08` → `film/v1/c24/24-08.txt`
+- [ ] `28-02` → `film/v1/c28/28-02.txt`
+
+## Đợt 1 · Hồi 1 · Nhận đơn (cảnh 01–07)
+
+- [ ] `01-01` Bàn số ba · 4s
+- [ ] `01-02` Tiếng còi · 4s
+- [ ] `01-03` Loa phường · 8s
+- [ ] `01-04` Ba không · 6s
+- [ ] `01-05` Ông chồng nhìn còi · 4s
+- [ ] `01-06` Tôi gọi người đấy · 5s
+- [ ] `01-07` Anh khỏi về · 3s
+- [ ] `01-08` Chìa khóa nhà · 4s
+- [ ] `01-09` Đừng đăng · 4s
+- [ ] `01-10` Em không biết · 4s
+- [ ] `01-11` Không thương · 6s
+- [ ] `01-12` Đơn chín chín · 4s
+- [ ] `01-13` Chuông reo · 4s
+- [ ] `01-14` Đầu máy bên kia · 5s · ⓑ
+- [ ] `02-01` Xe trắng · 4s
+- [ ] `02-02` Che đầu · 6s
+- [ ] `02-03` Không thằng nào bằng · 5s
+- [ ] `02-04` Móc chìa khóa · 4s
+- [ ] `02-05` Mẹ gọi · 6s
+- [ ] `02-06` Ánh nghe máy · 4s
+- [ ] `02-07` Vinh cầm máy · 4s
+- [ ] `02-08` Mẹ dịu giọng · 4s
+- [ ] `02-09` Nâng cốc · 6s
+- [ ] `02-10` Hộp vòng · 4s
+- [ ] `02-11` Đặt riêng · 5s
+- [ ] `02-12` Ánh cười · 4s
+- [ ] `02-13` Tựa vai · 6s
+- [ ] `03-01` Sân thượng hội · 4s
+- [ ] `03-02` Khách mới · 4s
+- [ ] `03-03` Vợ cũ bám dai · 8s
+- [ ] `03-04` Dây buộc tóc · 6s
+- [ ] `03-05` Số lạ · 5s
+- [ ] `03-06` Để cô gào · 5s
+- [ ] `03-07` Ảnh anh ấy · 7s
+- [ ] `03-08` Nụ cười đứng lại · 4s
+- [ ] `03-09` Bơ bịt miệng · 4s
+- [ ] `03-10` Đẹp trai chị nhỉ · 5s
+- [ ] `03-11` Vòng trên tay Hân · 6s
+- [ ] `03-12` Kéo tay áo · 3s
+- [ ] `03-13` Hân về · 4s
+- [ ] `03-14` Đánh ai · 6s · ⓑ
+- [ ] `04-01` Vớ loa · 5s
+- [ ] `04-02` Giữ lại · 5s
+- [ ] `04-03` Chị là vợ mà · 4s
+- [ ] `04-04` Nó cũng tưởng · 4s
+- [ ] `04-05` Đặt còi · 4s
+- [ ] `04-06` Bảy ngày · 8s
+- [ ] `04-07` Làm nổi không · 6s
+- [ ] `04-08` Ai nhắn · 6s
+- [ ] `04-09` Không ai trả lời · 4s
+- [ ] `04-10` Không tháo · 4s
+- [ ] `05-01` Gắp thức ăn · 4s
+- [ ] `05-02` Đơn khó · 7s
+- [ ] `05-03` Lên giọng thầy · 6s
+- [ ] `05-04` Thói quen · 5s
+- [ ] `05-05` Chìa khóa xoay · 4s
+- [ ] `05-06` Ghế phụ · 7s
+- [ ] `05-07` Gắp trả · 4s
+- [ ] `05-08` Anh rành nhỉ · 6s
+- [ ] `05-09` Gara · 4s
+- [ ] `05-10` Chân không chạm · 6s
+- [ ] `05-11` Một · 6s
+- [ ] `06-01` Quán sân vườn · 4s
+- [ ] `06-02` Canh ngon · 5s
+- [ ] `06-03` Trúng số · 7s
+- [ ] `06-04` Phong bì vẽ hoa · 8s
+- [ ] `06-05` Nhà ở đâu · 7s
+- [ ] `06-06` Thương chị vợ cũ · 7s
+- [ ] `06-07` Phải buông · 3s
+- [ ] `06-08` Hân cười · 4s
+- [ ] `06-09` Thứ Bảy · 7s
+- [ ] `06-10` Cốc nước · 4s
+- [ ] `07-01` Bãi rau · 4s
+- [ ] `07-02` Ở đây · 6s
+- [ ] `07-03` Chia phòng · 6s
+- [ ] `07-04` Vào bao giờ chưa · 7s
+- [ ] `07-05` Bác tưới rau · 6s
+- [ ] `07-06` Nhầm lô · 4s
+- [ ] `07-07` Định nói · 4s
+- [ ] `07-08` Đường về · 5s
+
+## Đợt 2 · Hồi 2 · Thuộc bài (cảnh 08–15)
+
+- [ ] `08-01` Tiệm hoa · 6s
+- [ ] `08-02` Shipper · 6s
+- [ ] `08-03` Định vị · 6s
+- [ ] `08-04` Ông tổ nghề · 5s
+- [ ] `08-05` Còn một bài · 4s
+- [ ] `08-06` Thói quen · 6s
+- [ ] `08-07` Ống nhòm · 6s
+- [ ] `08-08` Cải trang · 4s
+- [ ] `09-01` Quán nước · 4s
+- [ ] `09-02` Nâng ống nhòm · 4s
+- [ ] `09-03` Che đầu lần hai · 6s
+- [ ] `09-04` Xe chạy · 4s
+- [ ] `09-05` Cho cô xuống · 3s
+- [ ] `09-06` Chưa đủ ba · 3s
+- [ ] `09-07` Tay run · 4s
+- [ ] `09-08` Trả đơn · 4s
+- [ ] `09-09` Hai · 3s
+- [ ] `09-10` Che đầu · 6s
+- [ ] `10-01` Nước gừng · 5s
+- [ ] `10-02` Bóp vai · 4s
+- [ ] `10-03` Nếu một ngày · 6s · ⓑ
+- [ ] `10-04` Bà trùm · 4s · ⓑ
+- [ ] `10-05` Đứng chắn · 5s
+- [ ] `10-06` Tắt đèn · 4s
+- [ ] `10-07` Vòi nước · 6s
+- [ ] `10-08` Trúng số lần ba · 6s
+- [ ] `10-09` Mở mắt · 4s
+- [ ] `11-01` Giàn hoa giấy · 4s
+- [ ] `11-02` Bới nhà ai · 4s
+- [ ] `11-03` Giả sử · 5s
+- [ ] `11-04` Ngoan nhất họ · 6s
+- [ ] `11-05` Sổ tiết kiệm · 6s
+- [ ] `11-06` Trung tâm nào · 6s
+- [ ] `11-07` Bới lại nhà cô · 7s
+- [ ] `11-08` Tiền đi đâu · 6s
+- [ ] `12-01` Bám theo · 4s
+- [ ] `12-02` Cổng xanh · 6s
+- [ ] `12-03` Bày bát · 4s
+- [ ] `12-04` Nhìn mặt chị ta · 5s
+- [ ] `12-05` Bấm chuông · 4s
+- [ ] `12-06` Cửa mở · 4s
+- [ ] `12-07` Chị Ánh · 6s
+- [ ] `12-08` Không có chữ cũ · 5s
+- [ ] `12-09` Lùi một bước · 4s
+- [ ] `12-10` Vòng trên tay Ánh · 4s
+- [ ] `13-01` Chị biết từ đầu · 6s
+- [ ] `13-02` Ngốc mười năm · 6s
+- [ ] `13-03` Ai giật của ai · 4s
+- [ ] `13-04` Không ai trả lời · 4s
+- [ ] `13-05` Ra hiên · 4s
+- [ ] `13-06` Chìa khóa đứng lại · 4s
+- [ ] `13-07` Nộp học phí · 5s
+- [ ] `13-08` Ánh nhìn chồng · 4s
+- [ ] `14-01` Trong xe · 4s
+- [ ] `14-02` Không chịu ký · 5s
+- [ ] `14-03` Sợ em khổ · 5s
+- [ ] `14-04` Chị ấy là vợ · 4s
+- [ ] `14-05` Dựng chuyện · 8s
+- [ ] `14-06` Nhìn chiếc vòng · 4s
+- [ ] `14-07` Mẹ em lên · 7s
+- [ ] `14-08` Lắc đầu · 4s
+- [ ] `14-09` Phụ nữ dễ nói · 7s
+- [ ] `14-10` Xuống xe · 4s
+- [ ] `15-01` Hai cốc nước · 4s
+- [ ] `15-02` Ghế phụ · 7s
+- [ ] `15-03` Đơn thứ một trăm · 5s
+- [ ] `15-04` Cái camera · 5s
+- [ ] `15-05` Có bệnh rồi · 7s
+- [ ] `15-06` Lên gác · 4s
+- [ ] `15-07` Hai bàn tay · 6s
+- [ ] `15-08` Hủy đơn · 6s
+
+## Đợt 3 · Hồi 3 · Đánh nhầm người (cảnh 16–23)
+
+- [ ] `16-01` Ngõ chợ · 4s
+- [ ] `16-02` Buông anh ấy ra · 6s
+- [ ] `16-03` Ánh ra cửa · 4s
+- [ ] `16-04` Bà Sinh tới · 7s · ⓑ
+- [ ] `16-05` Thuê mà cũng bị · 5s · ⓑ
+- [ ] `16-06` Ai mà thương · 4s
+- [ ] `16-07` Cô Loan giơ loa · 4s
+- [ ] `16-08` Ấn loa xuống · 4s
+- [ ] `16-09` Đứng yên · 6s
+- [ ] `16-10` Đừng quay · 4s
+- [ ] `16-11` Hân khóc · 4s
+- [ ] `16-12` Xe bên kia đường · 6s
+- [ ] `16-13` Kéo kính · 4s
+- [ ] `17-01` Bà chị · 5s
+- [ ] `17-02` Dạy tôi · 4s
+- [ ] `17-03` Cái loa · 6s
+- [ ] `17-04` Con Ánh kể · 6s
+- [ ] `17-05` Phố nào · 7s
+- [ ] `17-06` Tôi đẻ ra · 4s
+- [ ] `17-07` Biết lòng · 6s
+- [ ] `17-08` Quạt dừng · 6s
+- [ ] `18-01` Tháo còi · 4s
+- [ ] `18-02` Có bệnh thật · 6s
+- [ ] `18-03` Việc người thì sáng · 5s
+- [ ] `18-04` Không dám tin · 5s
+- [ ] `18-05` Xe trắng · 5s
+- [ ] `18-06` Ngồi xem · 4s
+- [ ] `18-07` Đứng chắn · 4s
+- [ ] `18-08` Năm mười hai tuổi · 6s · ⓑ
+- [ ] `18-09` Cả xóm cười · 6s
+- [ ] `18-10` Cái còi · 5s
+- [ ] `18-11` Màu hồng · 7s
+- [ ] `18-12` Tiệm bạc · 5s
+- [ ] `18-13` Ba cái · 5s
+- [ ] `19-01` Giá sỉ · 6s
+- [ ] `19-02` Ánh nghe · 4s
+- [ ] `19-03` Hàng rào · 4s
+- [ ] `19-04` Che đầu lần ba · 6s
+- [ ] `19-05` Dây hồng, vòng bạc · 4s
+- [ ] `19-06` Ba · 3s
+- [ ] `19-07` Xếp hàng · 6s
+- [ ] `19-08` Bám nó · 5s
+- [ ] `20-01` Bốn giờ · 5s
+- [ ] `20-02` Trả bằng chứng · 8s
+- [ ] `20-03` Bàn sau lưng · 4s
+- [ ] `20-04` Trâm khuấy nước · 4s
+- [ ] `20-05` Em biết chị · 6s
+- [ ] `20-06` Thì sao ạ · 5s
+- [ ] `20-07` Giữ hộ · 5s
+- [ ] `20-08` Đặt riêng cho em · 7s
+- [ ] `20-09` Trúng ba lần · 5s
+- [ ] `20-10` Quá khứ · 5s
+- [ ] `20-11` Tự tìm ra · 6s
+- [ ] `20-12` Em gửi, em để · 6s
+- [ ] `20-13` Để làm gì · 6s · ⓑ
+- [ ] `20-14` Sang tên · 6s
+- [ ] `20-15` Tội hiền · 5s
+- [ ] `20-16` Bán đất · 6s
+- [ ] `20-17` Vai run · 4s
+- [ ] `21-01` Hân quay lại · 4s
+- [ ] `21-02` Ba người một bàn · 4s
+- [ ] `21-03` Vòng của Hân · 4s
+- [ ] `21-04` Vòng của Ánh · 4s
+- [ ] `21-05` Của em là thật · 4s
+- [ ] `21-06` Anh ấy chọn em · 6s
+- [ ] `21-07` Mười một giờ · 7s
+- [ ] `21-08` Khựng lại · 4s
+- [ ] `21-09` Xin lỗi chị · 5s
+- [ ] `21-10` Vẫn xin lỗi · 5s
+- [ ] `21-11` Không giật gì · 5s
+- [ ] `21-12` Chồng tự đi · 6s
+- [ ] `21-13` Nhận lại đơn · 6s
+- [ ] `21-14` Đeo lại còi · 4s · ⓑ
+- [ ] `22-01` Túi cam · 4s
+- [ ] `22-02` Phố nào · 5s
+- [ ] `22-03` Xong con đưa · 5s
+- [ ] `22-04` Tao hỏi phố nào · 4s
+- [ ] `22-05` Nghe con Ánh · 4s
+- [ ] `22-06` Đặt túi cam · 4s
+- [ ] `22-07` Chuông · 3s
+- [ ] `22-08` Hàng nhà mẹ · 6s
+- [ ] `22-09` Trả cái gì · 3s
+- [ ] `22-10` Hàng lỗi · 3s
+- [ ] `22-11` Không mắng · 4s
+- [ ] `23-01` Thử giọng · 4s
+- [ ] `23-02` Sạc loa · 4s
+- [ ] `23-03` Buộc tóc cao · 6s
+- [ ] `23-04` Kế hoạch · 5s
+- [ ] `23-05` Sao chị biết · 6s
+- [ ] `23-06` Tay trong túi · 6s
+- [ ] `23-07` Em run · 4s
+- [ ] `23-08` Không đi một mình · 7s
+- [ ] `23-09` Còi đêm · 4s
+
+## Đợt 4 · Hồi 4 · Trả hàng (cảnh 24–30)
+
+- [ ] `24-01` Hoa trên bàn · 4s
+- [ ] `24-02` Mẹ đâu em · 5s
+- [ ] `24-03` Sau lưng Hân · 4s
+- [ ] `24-04` Lại theo dõi · 4s
+- [ ] `24-05` Trâm xông vào · 5s
+- [ ] `24-06` Lao tới · 4s
+- [ ] `24-07` Tiếng còi · 4s
+- [ ] `24-08` Cái không thứ nhất · 6s
+- [ ] `24-09` Một hàng · 6s
+- [ ] `24-10` Nhìn từng người · 4s
+- [ ] `24-11` Chìa khóa rơi · 4s
+- [ ] `25-01` Mất mặt · 7s
+- [ ] `25-02` Mất đất · 5s
+- [ ] `25-03` Giải thích luôn · 6s
+- [ ] `25-04` Tại cái nghề · 6s
+- [ ] `25-05` Hôm nay khỏi · 5s
+- [ ] `25-06` Ngồi trong xe · 7s
+- [ ] `25-07` Hết câu · 4s
+- [ ] `25-08` Bơ nhặt chìa · 4s
+- [ ] `25-09` Khay hai vòng · 4s
+- [ ] `26-01` Còn thiếu một · 3s
+- [ ] `26-02` Ôm cổ tay · 4s
+- [ ] `26-03` Dựng chuyện · 5s
+- [ ] `26-04` Đứng tên ai · 7s
+- [ ] `26-05` Im · 4s
+- [ ] `26-06` Chưa viên gạch · 7s
+- [ ] `26-07` Phong bì · 5s
+- [ ] `26-08` Các con lớp em vẽ · 4s
+- [ ] `26-09` Bày cả một ván · 5s
+- [ ] `26-10` Giải thưởng · 6s
+- [ ] `26-11` Ba chiếc · 4s
+- [ ] `26-12` Vợ không nhận · 3s
+- [ ] `26-13` Vợ sắp cưới · 4s
+- [ ] `26-14` Em cũng không · 4s
+- [ ] `26-15` Nơi sản xuất · 6s
+- [ ] `26-16` Bằng lái · 6s
+- [ ] `26-17` Chìa khóa của mình · 4s
+- [ ] `27-01` Mẹ chờ · 4s
+- [ ] `27-02` Nó đâu · 4s
+- [ ] `27-03` Không ai ra mắt · 6s
+- [ ] `27-04` Chưa mất đời · 6s
+- [ ] `27-05` Mẹ mừng · 4s
+- [ ] `27-06` Vừa khóc vừa cười · 4s
+- [ ] `27-07` Người con thuê · 6s
+- [ ] `27-08` Mẹ về trước · 6s
+- [ ] `27-09` Nải chuối · 4s
+- [ ] `27-10` Ôm nải chuối · 4s
+- [ ] `28-01` Đoàn xe · 6s
+- [ ] `28-02` A lô · 9s
+- [ ] `28-03` Tự biết · 4s
+- [ ] `28-04` Hàng xóm · 4s
+- [ ] `28-05` Bà Sinh ra · 4s
+- [ ] `28-06` Hàng lỗi · 4s
+- [ ] `28-07` Ba chiếc vòng · 4s
+- [ ] `28-08` Sổ tiết kiệm · 6s
+- [ ] `28-09` Mẹ, con · 3s
+- [ ] `28-10` Tôi nhận · 5s
+- [ ] `29-01` Ngoái lại · 6s
+- [ ] `29-02` Thuộc chứ · 6s
+- [ ] `29-03` Hôm nay mới không nhầm · 6s
+- [ ] `29-04` Dọn hộ · 7s
+- [ ] `29-05` Tôi đứng ra · 6s
+- [ ] `29-06` Vào nhà · 4s
+- [ ] `29-07` Xe im · 6s
+- [ ] `29-08` Chỉ thấy trống · 7s
+- [ ] `29-09` Đau thật · 6s · ⓑ
+- [ ] `29-10` Nhẫn vào hộp · 6s
+- [ ] `29-11` Cửa sổ xe · 6s
+- [ ] `30-01` Bình minh · 4s
+- [ ] `30-02` Phí đơn · 4s
+- [ ] `30-03` Đẩy lại · 4s · ⓑ
+- [ ] `30-04` Theo hội · 6s
+- [ ] `30-05` Hết hiền · 4s
+- [ ] `30-06` Loa dự phòng · 4s
+- [ ] `30-07` Chuông · 4s
+- [ ] `30-08` Khách mới · 5s · ⓑ
+- [ ] `30-09` Không đánh con nào · 5s · ⓑ
+- [ ] `30-10` Thằng ở giữa · 5s
+- [ ] `30-11` Tự ký · 7s
+- [ ] `30-12` Thử loa · 5s
+- [ ] `30-13` Rửa bát · 4s
+- [ ] `30-14` Bà nhấc máy · 3s
+- [ ] `30-15` Tiền nhà · 4s
+- [ ] `30-16` Hết bảo hành · 6s
+- [ ] `30-17` Rửa cho sạch · 6s

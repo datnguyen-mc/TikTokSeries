@@ -14,7 +14,7 @@ Each named person appears exactly once. Nobody looks into the camera. Any other 
 [ACTION] Lien, gently, correcting him.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.2s, @Lien (woman of 29, soft clear mid-pitched voice, polite and measured; when hurt she speaks lower and slower, never shouting): Giờ em nói anh mới biết.
+- 0.7s–2.4s, @Lien (woman of 29, soft clear mid-pitched voice, polite and measured; when hurt she speaks lower and slower, never shouting): Giờ em nói anh mới biết.
 After the last word nobody speaks until 5.0s. Never read these directions aloud.
 
 [SOUND] a ceiling fan, sparrows outside the window, a tap dripping in the yard. No music.

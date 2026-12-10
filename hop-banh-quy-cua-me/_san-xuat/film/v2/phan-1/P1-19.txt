@@ -1,0 +1,60 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 12s; moves from late-night repair work on the house veranda to early-morning departure by old black bicycle through the open village gate, sound natural to each moment.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in working-class realism, stark gentle shift from lonely yellow-bulb night work to pale autumn morning daylight, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Shot 1: single bare warm yellow tungsten bulb hanging under the veranda eaves at deep night, casting dark shadows across the courtyard with a few tiny moths fluttering near the bulb. Shots 2–4: fresh pale early-morning autumn sunlight across the village house gate and narrow concrete lane.
+
+[LOCATION]
+Shot 1: the front veranda of the old three-bay house at night — weathered ochre wall, low bamboo stool, detached motorbike tyre, hand pump and small wrench beside an open dented red metal toolbox (match attached: Bối cảnh · Hiên nhà bà Hậu). Shots 2–4: the iron gate of the old village house opening onto the narrow concrete lane in early morning light (match attached: Bối cảnh · Cổng và ngõ).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; characters are already in place at the start of each shot.
+- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic; thin, dark tanned skin, short untidy black hair, tired honest face, all ten fingertips permanently stained black with engine grease; faded blue denim work jacket with a small mended patch on the left shoulder over a grey T-shirt, dark grease-stained work trousers, worn canvas shoes.
+- @Net = Nết, 30, gentle village daughter-in-law; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals.
+- Prop (attached: Đạo cụ · Xe đạp chở hòm đồ nghề): an old plain black men's steel bicycle with NO brand badges and the dented red metal toolbox securely tied with rubber cords onto its rear luggage rack (no motorbike in frame).
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 35mm medium-wide on the dark village veranda lit by a single bare yellow bulb at night — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) sits hunched quietly on his low bamboo stool working late with a wrench on a customer's wheel rim, sweat shining faintly on his brow and ten grease-stained fingers moving steadily; locked off, 100% SILENT of speech.
+- Shot 2, 4–8s: 50mm medium two-shot in pale morning sun beside the open iron gate — @Net (faded navy-blue tiny-flower shirt, black trousers) ties a plain reusable bottle of warm green tea onto the handlebar of @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers)'s old black bicycle (dented red toolbox strapped on the rear rack) and speaks gently to him; locked off.
+- Shot 3, 8–12s: 65mm close-up of @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) gripping the worn black bicycle handlebar with his grease-blackened fingers, giving @Net (faded navy-blue tiny-flower shirt, black trousers) a tired warm smile as he answers quietly; locked off.
+- Shot 4, 12–15s: 35mm wide shot from inside the red-brick courtyard looking out through the open iron gate — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) pushes the loaded old black bicycle onto the narrow concrete lane, swings onto the saddle and pedals steadily away into the morning village lane; locked off, 100% SILENT of speech.
+- Continuity: establishes permanent story continuity — @Nghia now commutes and works strictly by old black bicycle carrying his dented red metal toolbox.
+- Incoming handoff: Same night just outside on the house veranda under a single yellow bulb (@Nghia working late), progressing naturally to early morning at the open iron gate with his old black bicycle and strapped red toolbox.
+- Outgoing handoff: Settles on @Nghia pedaling calmly down the quiet sunlit village lane through the open iron gate, establishing the empty lane morning.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: in Shots 2–3 @Net stands left facing right toward @Nghia beside his bicycle; @Nghia faces left toward @Net before riding off down the lane.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet tireless rural devotion without self-pity; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Late at night under the bare yellow veranda bulb with tiny moths drifting overhead, @Nghia leans calmly over a tyre rim tightening a spoke bolt with a metal wrench.
+- 1–2s (Second 2, Shot 1): @Nghia wipes a bead of sweat from his brow with the back of his faded denim sleeve, keeping his grease-darkened fingers off his face.
+- 2–3s (Second 3, Shot 1): @Nghia picks up a black rubber inner tube and checks the valve steadily in quiet midnight concentration.
+- 3–4s (Second 4, Shot 1): Only the night crickets and soft metal click of his tools fill the dark veranda before the cut to morning.
+- 4–5s (Second 5, CUT to Shot 2): In soft pale autumn morning sunlight beside the iron gate, @Net loops the cord of a reusable clear tea bottle neatly onto the handlebar of @Nghia's old black bicycle (red toolbox tied on the rear rack) and starts speaking gently in her warm 30-year-old voice.
+- 5–6s (Second 6, Shot 2): @Net pats the tied bottle securely and tells @Nghia his green tea is right here.
+- 6–7s (Second 7, Shot 2): @Net finishes asking him gently to come home early for lunch cleanly by 7.4s and looks up warmly.
+- 7–8s (Second 8, Shot 2): @Net closes her mouth with a quiet devoted half-smile before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Close-up on @Nghia holding the worn black bicycle handlebar grips with grease-stained fingers, offering a tired honest smile as he starts speaking in his low 34-year-old baritone.
+- 9–10s (Second 10, Shot 3): @Nghia tells @Net gently to look after mother at home and make sure she eats her own meals on time.
+- 10–11s (Second 11, Shot 3): @Nghia finishes cleanly by 11.4s and closes his mouth with a quiet warm nod.
+- 11–12s (Second 12, Shot 3): @Nghia turns his gaze out toward the sunny village lane before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Wide shot from inside the courtyard through the open iron gate — @Nghia rolls the old black bicycle with the dented red metal toolbox strapped on the rear rack cleanly through the gate onto the concrete lane.
+- 13–14s (Second 14, Shot 4): @Nghia swings his leg smoothly over the saddle and begins pedaling steadily down the narrow quiet village lane.
+- 14–15s (Second 15, Shot 4): @Nghia pedals calmly away under the pale morning light as the old bicycle chain ticks softly down the lane. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 4.3–7.4s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, caring and quiet): "Nước chè em buộc đây rồi. Trưa anh về sớm nhé."
+- Turn 2, 8.3–11.4s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, speaking at a natural, even conversational pace, tender and plain): "Ừ, em ở nhà trông mẹ, nhớ ăn cơm đúng bữa."
+- Pacing: quiet late-night repair ambience (0.0–4.3s), @Net's morning send-off (4.3–7.4s, silent 7.4–8.3s), @Nghia's quiet reply (8.3–11.4s), then silent bicycle departure down the morning lane (11.4–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), warm tender contrast between 30yo @Net and 34yo husky baritone @Nghia.
+- All speech is over by 11.4s. From 11.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: rural night crickets and faint metallic wrench clink (0–4s), early morning birdsong, plastic bottle cord tightening on handlebar, gentle tick of old bicycle chain and tyres rolling onto concrete lane (12–15s). Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), any motorbike belonging to @Nghia at the gate, theatrical grimacing, exaggerated expressions, clean unstained fingers on @Nghia, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 12s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

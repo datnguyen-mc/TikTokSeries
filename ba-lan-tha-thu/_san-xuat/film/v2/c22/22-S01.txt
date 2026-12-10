@@ -1,0 +1,26 @@
+A single continuous 9-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
+
+[PLACE] A shared room in a public Hanoi hospital in daytime: metal-framed beds with pale-green sheets, an IV stand, a small steel bedside cabinet, a window with blinds, a doorway to a corridor; cold white light mixed with pale daylight. Match attached 'Bối cảnh · Phòng bệnh' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo bệnh nhân'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] Single unbroken 9-second continuous shot (50mm two-shot at the bedside, Phong propped up on the left, Thao seated on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] Opening step of Scene 22 (Mấy ngày sau đó · Bệnh viện), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
+
+[ACTION] Thao blows on a spoonful of rice porridge and feeds it to him; he swallows, watching her face; she watches the spoon; then Thao wipes Phong's forehead and unshaven jaw with a warm damp cloth, efficient and gentle, the way one cares for a patient.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 22-S02 (Phong's eyes fill).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] a monitor beeping softly, trolley wheels in the corridor, low voices. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

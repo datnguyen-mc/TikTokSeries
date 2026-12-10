@@ -12,8 +12,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] BaSau rushes into her courtyard holding the empty cloth and shouts at the whole lane.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–2.7s: the action plays out in step with the spoken lines; 2.7–4.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @BaSau (woman of 66, rough nasal voice, blunt and fast, scolding): Đứa nào lấy sổ đỏ nhà tao?
+- 0.5s–2.4s, @BaSau says: "Đứa nào lấy sổ đỏ nhà tao?" (no subtitles) — woman of 66, rough nasal voice, blunt and fast, scolding
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] hens, wind. No music.

@@ -22,7 +22,8 @@ Phim này dùng lại khuôn của *Bát Cơm Chờ Mẹ* (`bat-com-cho-me/_san-
 - Đính đúng các ảnh ghi ở cột "Đính trên Flow", không thêm ảnh khác. Tối đa 7 ảnh mỗi shot.
 - Mỗi shot là một lần tạo mới, **không** nối khung cuối của clip trước (phim 16:9, theo `FLOW_GUIDE.md`).
 - Tên clip: `CL <mã shot>`, ví dụ `CL 04-10`.
-- Tín dụng: 1.623 giây ≈ 4.900 cho một lượt; tính cả tạo lại ước 6.000–7.000.
+- Tín dụng: 1.631 giây ≈ 4.900 cho một lượt; tính cả tạo lại ước 6.000–7.000.
+- Prompt dài 2.300–4.400 ký tự. Kiểm ở đợt clip thử xem Flow có cắt bớt không.
 - **Không gửi hàng loạt bằng script.** Ngày 08/12 Flow đã báo "hoạt động bất thường" sau khoảng 50 lượt gửi tự động. Tạo bằng thao tác thường, từng cảnh một; nếu Flow báo lỗi đó thì dừng hẳn, không lách.
 
 ## Quy tắc prompt (đã khóa trong script)
@@ -38,6 +39,19 @@ Phim này dùng lại khuôn của *Bát Cơm Chờ Mẹ* (`bat-com-cho-me/_san-
 | Cận tay thì không đính nhân vật, chỉ tả bàn tay và tay áo | Tránh hiện mặt lạc vào khung |
 | Tiền mặt không lên hình | Cảnh báo nếu có từ khóa tiền |
 | Câu dài hơn 17 âm tiết | Cảnh báo để nghe kỹ khi soát (02-12, 04-05, 06-11, 10-18) |
+| Tên nhân vật nhắc trong hành động thì phải đính nhân vật đó | Lỗi nếu thiếu (tránh Omni vẽ ra một người lạ) |
+| Hai người trong khung phải ghi ai trái, ai phải | Cảnh báo nếu thiếu |
+| Cận một người có thoại mang dòng `Eyeline` theo vị trí cố định của cảnh (bảng `NHIN`, ngoại lệ ở `EYE`) | Tự sinh; 68 shot |
+
+## Vị trí cố định (trục 180°)
+
+| Nơi | Trái → phải |
+|---|---|
+| Bếp nhà bà Thu (máy đứng phía cửa trước nhìn vào) | Liên · Minh · bà Thu. Lò bạc ở cuối kệ bếp bên trái; bàn làm bánh sát cửa sổ bên phải; bàn ăn ở giữa |
+| Hiên nhà bà Thu | Tấn (đứng dưới hẻm) · Liên (trên bậc hiên) · cửa lưới, Minh đứng sau cửa |
+| Bếp nhà Hương, cảnh 07 | Hương · Liên |
+| Bếp nhà Hương, cảnh 09 | Liên · Minh |
+| Chiều hôm sau và bếp thuê | Liên · bà Thu |
 
 ## Soát sau mỗi đợt
 
@@ -50,6 +64,7 @@ Phim này dùng lại khuôn của *Bát Cơm Chờ Mẹ* (`bat-com-cho-me/_san-
 
 - Thứ tự theo `shots.json`. Độ dài dùng lấy theo `cut_s`, đo theo luồng hình.
 - **Chữ chèn khi dựng:** "6 giờ 40 sáng" trên 01-01 · tựa **CÁI LÒ TRONG BẾP** sau 01-22 · thẻ "Chiều hôm sau" trước cảnh 10 · "Ba tuần sau" trước cảnh 11 · bong bóng tin nhắn trên 08-23 (*Mẹ ơi, mai con dùng bếp tới trưa nha mẹ.*) và 05-17 (*Để em*).
+- **Tiếng chuông lò ở 11-22** dùng lại đúng tiếng chuông của 03-19 (lần chuông đầu tiên trong phim).
 - **Tiếng điện thoại:** tách tiếng từ `04-A1`, `05-A1`, `11-A1`, lọc dải 300–3400 Hz, hạ nhẹ, đặt dưới các shot có ghi `vo`. Cảnh 04: tiếng Minh chạy xuyên 04-09 → 04-10 → 04-11, câu "Vợ em đồng ý rồi" rơi đúng lúc Liên ngước lên ở 04-10.
 - Không nhạc trong clip. Nếu lót nhạc thì chỉ ở cuối cảnh 06, cuối cảnh 10 và cảnh 11, rất nhỏ, tự hạ khi có thoại.
 - Âm lượng: bản full −16 LUFS, shorts −14 LUFS, đỉnh −1,5 dBFS.

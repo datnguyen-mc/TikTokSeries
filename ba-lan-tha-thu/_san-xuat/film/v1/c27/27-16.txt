@@ -1,0 +1,27 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match the attached location image (Bối cảnh · Bếp quán): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
+- @CoXuyen = Cô Xuyến, the long-time kitchen helper of the phở shop (a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder); wears a maroon padded vest over a long-sleeved floral blouse, a navy bib apron, the same checked cotton towel over her left shoulder. Attached character: Cô Xuyến · Áo bông.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 35mm medium-wide by the back door, locked off. Eyeline: CoXuyen looks toward screen-left, at the person just off camera, never into the lens.
+
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (27-15, same location & lighting): the young woman in white off camera blinks the tears away in a second and looks at the paper in his hand with open delight. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
+
+[ACTION] CoXuyen unties her navy apron, hangs it on the hook by the back door, flips the checked towel over her shoulder, turns toward the kitchen with her face clearly visible as she delivers her line, then opens the back door and steps out into the alley.
+
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–2.5s: core action + Northern Hanoi Vietnamese dialogue on beat | 2.5s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold the final pose, eyeline and prop placement completely steady for the final 1.0s (mouth closed, zero stray movement) to hand off cleanly into a 0.60s dip-to-black closing Scene 27.
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–2.5s, @CoXuyen (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 55 from Hanoi, loud dry crisp voice, fast and blunt, with sharp Hanoi comic timing): Bếp này hết người nấu rồi.
+Before 0.8s and after 2.5s until 6.0s nobody speaks (lips closed). Never read these directions aloud.
+
+[SOUND] broth simmering, a knife on a chopping block, the extractor fan; a door swinging shut. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

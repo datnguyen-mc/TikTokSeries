@@ -4,20 +4,26 @@ A single continuous 8-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; late morning, half the tables taken, flat bright daylight. Match the attached location image (Bối cảnh · Quán phở): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @DauTu = Nhà đầu tư, a franchise investor brought in by Tra (a stout 50-year-old Vietnamese man in rimless glasses); wears a shiny grey business suit, a white shirt without a tie, rimless glasses, a leather folder under his arm. Attached character: Nhà đầu tư · Vest xám.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a fitted navy blazer over a white shirt with an open collar, slim grey trousers, polished black shoes, hair styled back with gel, the same steel-bracelet wristwatch. Attached character: Phong · Áo vest anh chủ.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[CAMERA] 50mm two-shot across the counter, DauTu on the left, Phong on the right, locked off.
+[CAMERA] 50mm two-shot across the counter, Phong behind the counter on the left, DauTu on the right, locked off.
+
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (17-04, same location & lighting): the young woman in white off camera lifts both palms as if to show she carries nothing, eyes lowered, voice soft. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
 [ACTION] DauTu opens his leather folder on the counter and taps it; Phong leans in.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–3.0s, @DauTu (man of 50, brisk confident voice): Chuỗi mười quán. Nước dùng cô đặc đóng gói.
-- 3.5s–5.2s, @DauTu (man of 50, brisk confident voice): Anh làm gương mặt thương hiệu.
-After the last word nobody speaks until 8.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–5.6s: core action + Northern Hanoi Vietnamese dialogue on beat | 5.6s–8.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (17-06: Phong's eyes light up; his hand goes to his hair without his noticing).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–3.4s, @DauTu (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 50 from Hanoi, brisk confident voice): Chuỗi mười quán. Nước dùng cô đặc đóng gói.
+- 3.9s–5.6s, @DauTu (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 50 from Hanoi, brisk confident voice): Anh làm gương mặt thương hiệu.
+Before 0.8s and after 5.6s until 8.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] a few spoons on bowls, the wall fan, scooters passing outside. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

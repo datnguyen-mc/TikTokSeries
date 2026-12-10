@@ -4,14 +4,24 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] A stylish small studio apartment at night: a bed with white linen, a white bedside shelf, a vanity table with a round lit mirror, a ring light on a tripod in the corner, pastel walls, a string of fairy lights; cool white and soft pink light. Match the attached location image (Bối cảnh · Phòng Trà): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] No named characters; any people in frame are distant, blurred, seen only from behind or below the waist.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
+- @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a grey cotton T-shirt and dark-blue pyjama trousers, hair untidy, barefoot. Attached character: Phong · Đồ ngủ.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: two delicate double-walled glass teacups of pale golden jasmine tea on a small bamboo tray (attached image: Đạo cụ · Ly trà của Trà).
 
 [CAMERA] Macro insert on the white bedside shelf, shallow focus, locked off.
 
-[ACTION] A man's hand finds only a glass teacup of cold dark tea with a pink lipstick print on the rim; the hand stops, and slowly withdraws.
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (21-01, same location & lighting): Deep night in the studio apartment: Phong wakes on the white bed, throat dry, and gropes toward the bedside shelf without opening his eyes. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[ACTION] Phong's groping hand finds only a glass teacup of cold dark tea with a pink lipstick print on the rim; the hand stops, and slowly withdraws.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–5.0s: core silent action at feature-film pace | 5.0s–6.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (21-03: the young woman in white off camera sleeps on the far side of the bed in her silk pyjamas with her back turned; Phong sits up a...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] an air conditioner humming, city traffic far below. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

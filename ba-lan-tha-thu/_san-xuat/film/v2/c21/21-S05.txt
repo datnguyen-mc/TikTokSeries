@@ -1,0 +1,29 @@
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
+
+[PLACE] A shared room in a public Hanoi hospital in daytime: metal-framed beds with pale-green sheets, an IV stand, a small steel bedside cabinet, a window with blinds, a doorway to a corridor; cold white light mixed with pale daylight. Match attached 'Bối cảnh · Phòng bệnh' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] 85mm close-up, locked off. Eyeline: Tra looks toward screen-left, at the person just off camera, never into the lens.
+
+[PREV STEP] 5 seconds earlier (21-S04, same space & light): the husband off camera lies in a hospital bed in patient pyjamas, grey-faced, an IV line taped to his hand; then Tra stands in the doorway of the r.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] She lowers the handkerchief just enough to speak, wrinkling her nose prettily.
+
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–5.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.6s–7.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 21-S06 (the husband off camera lifts the hand with the IV toward the doorway, then lets it fall back on the sheet; then the husban...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–2.8s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Em dị ứng mùi bệnh viện ạ.
+- 3.2s–4.3s, @Tra (same Hanoi voice): Em còn lịch quay.
+- 4.7s–5.6s, @Tra (same Hanoi voice): Anh cố nhé.
+Silent (lips closed) before 0.8s and after 5.6s until 7.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] a monitor beeping softly, trolley wheels in the corridor, low voices. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

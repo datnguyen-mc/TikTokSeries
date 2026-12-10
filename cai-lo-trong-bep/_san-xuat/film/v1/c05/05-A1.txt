@@ -2,13 +2,13 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cool damp early-morning tones after a night of rain, muted greens and greys, the oven's small red light the only warm accent.
 
-[PLACE] A small upstairs bedroom in the same alley house: a double bed with a thin flowered blanket, an open wooden shelf with piles of folded clothes, a standing fan, a window with a faded curtain; late-morning daylight.
+[PLACE] A plain quiet room with bare pale walls and soft even light; nothing else in the room.
 
 [CHARACTERS] In frame: an unnamed Vietnamese woman of about 32 in a pale-pink blouse standing in a bright room and holding a phone to her ear, her face clearly visible. Nobody looks into the camera.
 
 [CAMERA] 65mm medium close-up, locked off.
 
-[ACTION] A woman talks on the phone in a hurry while holding a small child's dress over her arm.
+[ACTION] A woman stands still and talks on the phone, warm but in a hurry.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
 - 0.5s–2.4s, the woman in frame (woman of 32, bright warm hurried voice): Mười hai giờ chị còn xoay được.
@@ -16,6 +16,6 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 - 5.4s–7.6s, the woman in frame (woman of 32, bright warm hurried voice): Chị đang bận thay đồ cho con bé.
 After the last word nobody speaks until 9.0s. Never read these directions aloud.
 
-[SOUND] a standing fan turning, muffled alley sounds. No music.
+[SOUND] quiet room tone only, no fan, no traffic, no other sound. No music.
 
 [AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.

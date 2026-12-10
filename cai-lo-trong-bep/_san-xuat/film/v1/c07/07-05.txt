@@ -5,11 +5,11 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 [PLACE] Mid-morning in the roomy ground-floor kitchen of a neighbour who sells breakfast from home, in the same Saigon alley: a long stainless-steel counter along the wall with a large black oven with a dark glass door standing beside a louvered window, big aluminium stockpots and stacked plastic baskets, a stainless-steel work table in the middle with a cupboard compartment under it, two metal stools; a side door open to a small back yard with a water tap. Clean bright daylight from the window. Match the attached location image (Bối cảnh · Bếp nhà Hương): same layout, walls and furniture; time of day and light exactly as described here.
 
 [CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @Huong = Hương, the neighbour who sells breakfast from her kitchen (a sturdy 35-year-old Vietnamese woman with her hair in a high bun held by a claw clip); wears a mustard-yellow short-sleeved T-shirt, a navy-and-white checked half apron tied at the waist, black cropped trousers, rubber clogs. Attached character: Hương · Áo vàng mù tạt.
+- @Huong = Hương, the neighbour who sells breakfast from her kitchen (a sturdy 35-year-old Vietnamese woman with her hair in a high bun held by a claw clip); wears a mustard-yellow short-sleeved T-shirt, a navy-and-white checked half apron tied at the waist, black cropped trousers, rubber clogs, a plain black wristwatch. Attached character: Hương · Áo vàng mù tạt.
 - @Lien = Liên, a home baker, the daughter-in-law of the house (a slim 29-year-old Vietnamese woman with her hair in a low bun); wears a cream cotton shirt with the sleeves rolled to the elbows, a plain brown canvas bib apron tied at the waist, dark-grey ankle trousers, plastic house sandals. Attached character: Liên · Áo kem tạp dề nâu.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 50mm two-shot, locked off.
+[CAMERA] 50mm two-shot, Huong on the left, Lien on the right, locked off.
 
 [ACTION] Huong catches Lien lightly by the forearm and nods down at her hand, which is trembling.
 

@@ -4,20 +4,26 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] The mouth of the alley where it meets a tree-lined street on a cold misty winter morning: a small phở stall under a tin awning with a tall steaming stockpot on a charcoal stove and four low plastic tables with stools along the wall; across the street an old shop with its metal shutter pulled down and no readable sign. Match the attached location image (Bối cảnh · Đầu ngõ gánh phở): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @CoXuyen = Cô Xuyến, the long-time kitchen helper of the phở shop (a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder); wears a maroon padded vest over a long-sleeved floral blouse, a navy bib apron, the same checked cotton towel over her left shoulder. Attached character: Cô Xuyến · Áo bông.
 - @BacKhach = Bác khách quen, an old regular customer of the phở shop (a grey-haired 60-year-old Vietnamese man in a dark flat cap); wears a faded brown cotton work jacket over a white collared shirt, grey trousers, a dark flat cap, plastic sandals. Attached character: Bác khách quen · Áo nâu.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 50mm two-shot at a low table, CoXuyen standing on the left with a bowl, BacKhach seated on the right, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (30-08, same location & lighting): the elderly mother off camera, in a quilted jacket and headscarf, ladles broth into a bowl with the old wooden-handled ladle, proud and exact. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
+
 [ACTION] CoXuyen sets a steaming bowl down in front of BacKhach with a flourish; he rubs his cold hands and smiles.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @CoXuyen (woman of 55, loud dry voice, fast and blunt, with comic timing): Phở cô Thảo đây. Chính chủ nhé!
-- 2.9s–4.3s, @BacKhach (man of 60, slow gravelly voice, few words): Tôi tìm mãi mới ra.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–4.7s: core action + Northern Hanoi Vietnamese dialogue on beat | 4.7s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (30-10: the child off camera, in a red puffer jacket and a cream beanie, does her homework at the end of a low table, counting on her f...).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–2.8s, @CoXuyen (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 55 from Hanoi, loud dry crisp voice, fast and blunt, with sharp Hanoi comic timing): Phở cô Thảo đây. Chính chủ nhé!
+- 3.3s–4.7s, @BacKhach (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 60 from old Hanoi, slow gravelly voice, few words): Tôi tìm mãi mới ra.
+Before 0.8s and after 4.7s until 6.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] broth simmering, spoons on bowls, soft morning traffic. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

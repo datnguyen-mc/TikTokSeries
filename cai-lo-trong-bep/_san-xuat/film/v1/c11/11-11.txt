@@ -8,13 +8,13 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 - @Lien = Liên, a home baker, the daughter-in-law of the house (a slim 29-year-old Vietnamese woman with her hair in a low bun); wears a cream cotton shirt with the sleeves rolled to the elbows, a plain brown canvas bib apron tied at the waist, dark-grey ankle trousers, plastic house sandals. Attached character: Liên · Áo kem tạp dề nâu.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 65mm medium close-up beside the cleared chair, locked off.
+[CAMERA] 65mm medium close-up beside the cleared chair, locked off. Eyeline: Lien looks off camera toward the door, then at the oven, never into the lens.
 
 [ACTION] Lien turns the chair toward the door with one hand and glances at the oven timer.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @Lien (woman of 29, soft clear mid-pitched voice, polite and measured; when hurt she speaks lower and slower, never shouting): Dạ, mẹ vô đi. Mẹ ngồi đây.
-- 2.9s–4.3s, @Lien (woman of 29, soft clear mid-pitched voice, polite and measured; when hurt she speaks lower and slower, never shouting): Mẻ này còn bốn phút.
+- 0.6s–2.5s, @Lien (woman of 29, soft clear mid-pitched voice, polite and measured; when hurt she speaks lower and slower, never shouting): Dạ, mẹ vô đi. Mẹ ngồi đây.
+- 3.0s–4.4s, @Lien (woman of 29, soft clear mid-pitched voice, polite and measured; when hurt she speaks lower and slower, never shouting): Mẻ này còn bốn phút.
 After the last word nobody speaks until 7.0s. Never read these directions aloud.
 
 [SOUND] a ceiling fan, an oven fan humming softly, sparrows, late-afternoon alley sounds. No music.

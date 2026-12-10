@@ -2,7 +2,7 @@ A single continuous 11-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: golden late-afternoon tones, warm and gentle.
 
-[PLACE] A small upstairs bedroom in the same alley house: a double bed with a thin flowered blanket, an open wooden shelf with piles of folded clothes, a standing fan, a window with a faded curtain; late-morning daylight.
+[PLACE] A plain quiet room with bare pale walls and soft even light; nothing else in the room.
 
 [CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
 - @Minh = Minh, her husband, the son of the house (a 33-year-old Vietnamese man with short slightly messy hair); wears a heather-grey polo shirt, dark-blue trousers, brown sandals. Attached character: Minh · Thun xám.
@@ -10,7 +10,7 @@ Each named person appears exactly once. Nobody looks into the camera. Any other 
 
 [CAMERA] 65mm medium close-up, locked off.
 
-[ACTION] Minh stands by the window in late-afternoon light and records a voice message, holding his phone flat just below his chin, careful and a little shy.
+[ACTION] Minh stands still and records a voice message, holding his phone flat just below his chin, careful and a little shy.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
 - 0.5s–3.8s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Anh đặt bàn nhỏ ở quán đầu hẻm, sáu giờ Chủ nhật.
@@ -18,6 +18,6 @@ Each named person appears exactly once. Nobody looks into the camera. Any other 
 - 7.1s–9.6s, @Minh (man of 33, warm medium-low voice, soft and conciliatory, tends to trail off): Nếu hôm đó có đơn thì để bữa khác.
 After the last word nobody speaks until 11.0s. Never read these directions aloud.
 
-[SOUND] a standing fan turning, muffled alley sounds. No music.
+[SOUND] quiet room tone only, no fan, no traffic, no other sound. No music.
 
 [AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.

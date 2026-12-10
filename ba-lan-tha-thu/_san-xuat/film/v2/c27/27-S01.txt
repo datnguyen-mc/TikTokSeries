@@ -1,0 +1,27 @@
+A single continuous 9-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; dressed for a launch party: a red ribbon across the doorway, gold and white balloons, flower stands with blank ribbons, hard white LED light and a glowing ring light; cold winter daylight outside. Match attached 'Bối cảnh · Quán phở khai trương' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy đỏ'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a slim black phone tripod with a glowing white ring light and a smartphone held in the clamp at its centre, the phone seen from behind or edge-on so its screen is never visible (Đạo cụ · Chân máy đèn tròn).
+
+[CAMERA] Single unbroken 9-second continuous shot (50mm medium shot by the counter, slow push-in), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] Opening step of Scene 27 (Sáng ngày khai trương · Quán phở · bếp quán), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
+
+[ACTION] The shop dressed for a launch: a red ribbon across the doorway, gold and white balloons, a ring light on its tripod, flower stands with blank ribbons; then Tra turns from a mirror by the counter in a fitted bright-red dress and red lipstick; for the first time she is not in white; she smooths the dress over her hips, radiant.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 27-S02 (Tra brushes an invisible thread off his blazer lapel).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] murmuring guests, a balloon squeaking, phone camera clicks. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

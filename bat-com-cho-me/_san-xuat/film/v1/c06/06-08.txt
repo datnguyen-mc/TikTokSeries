@@ -13,6 +13,8 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] Inside, Long's arm is around ChiHue's shoulders; they lean close, smiling silently, sharing one microphone under purple light.
 
+[TIMING] 0–1.8s: the opening of the moment as described; 1.8–4.5s: its main beat as described; 4.5–6.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] a dull muffled bass thump through the walls. No melody, no singing, no recognisable song.

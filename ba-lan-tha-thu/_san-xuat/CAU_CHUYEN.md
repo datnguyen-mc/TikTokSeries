@@ -1,6 +1,6 @@
 # Ba Lần Tha Thứ — Câu chuyện
 
-*Bản 1 · 09/12/2026 · Phim tâm lý gia đình, Hà Nội hôm nay, 16:9 YouTube, khoảng 31–32 phút · 30 cảnh · 417 shot · Gemini Omni 1.2 Flash · 100% thoại trên hình, giọng Bắc, không lời dẫn*
+*Bản 1 · 09/12/2026 · Phim tâm lý gia đình, Hà Nội hôm nay, 16:9 YouTube, khoảng 32 phút · 30 cảnh · 418 shot · Gemini Omni 1.2 Flash · 100% thoại trên hình, giọng Bắc, không lời dẫn*
 
 **Tên dự phòng:** *Em Gái Ngoan Của Chồng Tôi* · *Lần Thứ Tư, Em Không Khóc* · *Vợ Tôi Là Nước Lọc*
 
@@ -56,9 +56,9 @@ Tên có chủ ý: **Thảo** là thảo thật, **Thanh Trà** là "trà xanh",
 **Đạo cụ cần ảnh tham chiếu:** cốc thủy tinh nước ấm · cái muôi cán gỗ của bà Lành · tạp dề nâu của Thảo · điện thoại trên chân máy có đèn tròn · bó hồng đỏ · cặp lồng inox · bộ ly trà thủy tinh của Trà · phong bì trắng.
 
 **Ma trận bộ đồ (mỗi bộ là một nhân vật trên Flow):**
-- Thảo: áo phông xám + tạp dề nâu (bếp) → áo len mỏng (ở nhà) → sơ mi trắng, không tạp dề (cảnh 27, 30) → áo bông + tạp dề mới (gánh phở mùa rét).
+- Thảo: áo phông xám + tạp dề nâu (bếp) → áo cotton kem tay lỡ (ở nhà) → sơ mi trắng, không tạp dề (cảnh 27, 30) → áo bông + tạp dề mới (gánh phở mùa rét).
 - Trà: váy trắng (phần 1–2) → đồ pastel + tạp dề của Thảo (cảnh 20) → **váy đỏ** (cảnh 27–28, ngày rơi mặt nạ) → mặt mộc, áo khoác tối (cảnh 29).
-- Phong: sơ mi trắng xắn tay → áo vest "anh chủ" do Trà chọn (từ cảnh 09) → đồ bệnh nhân (21–22) → áo khoác nhàu, ướt mưa (29).
+- Phong: sơ mi trắng xắn tay → áo vest "anh chủ" do Trà chọn (từ cảnh 09) → đồ bệnh nhân (21–22) → áo khoác nhàu sau khi ra viện (23) → áo len, hai tuần yên tháng Chạp (24) → áo khoác nhàu, ướt mưa (29).
 
 ## Bộ mặt nạ của Trà (để người xem ghét đúng chỗ)
 
@@ -156,7 +156,7 @@ Câu treo: Trà chỉnh cổ áo Phong, thì thầm: "Anh sinh ra để đứng 
 Mở: Phong mở ngăn tủ, rút chiếc phong bì trắng dày Thảo để dành tiền học cho Cốm, nhét vào túi áo. Thảo về, thấy ngăn tủ hé: "Anh lấy gì thế?" "Tiền sửa bếp. Tuần sau anh bù."
 Câu treo: Cốm chìa giấy mời: "Thứ Bảy con múa. Bố hứa đến nhé." "Bố hứa."
 
-**11 · Chiếc ghế trống** · tối thứ Bảy · hội trường trường học, nhà gỗ trên núi
+**11 · Chiếc ghế trống** · tối thứ Bảy, đêm hội Trung thu ở trường (tháng Chín) · hội trường trường học, nhà gỗ trên núi
 Mở: Cốm múa trên sân khấu, mắt tìm xuống hàng ghế. Cạnh Thảo là một chiếc ghế trống. Cắt: hiên nhà gỗ mù sương, Phong và Trà "đi khảo sát chi nhánh". Trà tựa vai anh, hai ly trà nóng trên bàn. Điện thoại Phong rung, anh úp xuống.
 Câu treo: Cốm cúi chào khán giả, không cười.
 
@@ -169,7 +169,7 @@ Mở: Trà xách giỏ hoa quả đến "xin lỗi". Thảo chưa kịp nói gì
 Câu treo: Cận mặt Trà úp vào vai Phong: sau làn nước mắt, một bên mép nhếch lên.
 
 **14 · Mắng nhầm người** · mấy ngày sau · quán, cổng trường, nhà
-Mở: Quán vắng. Hai người khách nhìn Thảo, xì xào: "Bà chủ ghen ghê lắm." (Bình luận trên mạng chèn khi dựng.) Cô Xuyến tức: "Cháu lên tiếng đi chứ!" Thảo: "Người ta đến ăn phở, có ăn lời thanh minh đâu cô." Ở cổng trường, bạn hỏi Cốm: "Mẹ cậu đánh người ta à?" Tối, Thảo mở ngăn tủ: chiếc phong bì đã lép.
+Mở: Quán vắng. Hai người khách nhìn Thảo, xì xào: "Bà chủ ghen ghê lắm." (Bình luận trên mạng chèn khi dựng.) Cô Xuyến tức: "Cháu lên tiếng đi chứ!" Thảo: "Người ta đến ăn phở, có ăn lời thanh minh đâu cô." Ở cổng trường, bạn hỏi Cốm: "Mẹ cậu đánh người ta à?" Tối, Thảo mở ngăn tủ xem anh đã trả tiền học chưa: chiếc phong bì đã nằm lại chỗ cũ, nhưng lép. Anh trả lại cái vỏ để chị khỏi để ý.
 Câu treo: Thảo đặt phong bì rỗng lên bàn: "Tiền học của con đâu?" Phong im. Chị dắt Cốm ra khỏi nhà, lần đầu tiên.
 
 **15 · Quỳ lần hai** · đêm → sáng · nhà bà Lành, bệnh viện
@@ -206,8 +206,8 @@ Câu treo: Một chiếc cặp lồng inox đặt xuống bàn đầu giường.
 Mở: Thảo bón cháo, lau mặt, thay khăn. Chị không nhắc chuyện cũ, cũng không cười. Phong khóc: "Sao em còn đến?" "Anh là bố của Cốm." Cốm ngủ gục bên mép giường, tay nắm ngón tay bố.
 Câu treo: Phong nhìn hai mẹ con, rồi nhìn điện thoại: không một cuộc gọi nào từ Trà.
 
-**23 · Quỳ lần ba** · ba giờ sáng · bếp nhà
-Mở: Ngày ra viện. Thảo dậy ninh nồi nước nhỏ cho con ăn sáng. Quay lại, Phong đang quỳ hai gối ở cửa bếp: "Lần cuối. Anh thề trên đầu con." Thảo nhìn anh rất lâu.
+**23 · Quỳ lần ba** · ba giờ sáng, đêm đầu tiên sau khi ra viện · bếp quán
+Mở: Đêm đầu tiên Phong ra viện về nhà. Thảo dậy ninh nồi nước nhỏ cho con ăn sáng. Quay lại, Phong đang quỳ hai gối ở cửa bếp: "Lần cuối. Anh thề trên đầu con." Thảo nhìn anh rất lâu.
 Câu treo: "Lần này thôi nhé." Lần này chị nói mà không nhìn anh. Sáng ra, bà Lành gật gù: "Thấy chưa. Nhịn là nó về."
 
 ### PHẦN 4 · LẦN THỨ TƯ (tháng Chạp)
@@ -226,7 +226,7 @@ Câu treo: Bà gỡ cái muôi cán gỗ trên vách, đặt vào tay con: "Mẹ
 
 **27 · Tờ đơn** · sáng ngày khai trương · bếp quán
 Mở: Quán trang hoàng chờ lễ ra mắt chuỗi. Trà lần đầu mặc váy đỏ. Thảo đến, sơ mi trắng, không tạp dề, gọi chồng vào bếp, đưa chiếc phong bì: đơn ly hôn chị đã ký. "Quán em để lại. Em chỉ xin con." Phong: "Em đừng làm thế hôm nay." "Hôm nào thì cũng thế thôi anh."
-Câu treo: Trà bước vào, mắt đã ngấn nước: "Chị ơi, em xin lỗi chị ạ…" Thảo: "Em không có lỗi với chị. Em chỉ lấy thứ chị không giữ nữa." Chị đi ra bằng cửa sau.
+Câu treo: Trà bước vào, mắt đã ngấn nước: "Chị ơi, em xin lỗi chị ạ…" Thảo: "Em không có lỗi với chị. Em chỉ lấy thứ chị không giữ nữa." Chị đi ra bằng cửa sau. Cô Xuyến cởi tạp dề treo lên móc, đi theo: "Bếp này hết người nấu rồi."
 
 **28 · Quên tắt live** · trưa cùng ngày · quán
 Mở: Lễ ra mắt. Trà cười rạng rỡ trước chân máy: "Em với anh Phong sẽ cùng nhau…" Xong, cô quay lưng, tưởng đã tắt, gọi điện cho bạn: "Xong rồi. Bà vợ tự ký." "Lão Phong á? Cái ví biết đi." "Ký nhượng quyền xong là tao biến." "Mùi phở á? Tao buồn nôn." Cắt qua những gương mặt đang xem: khách trong quán, cô Xuyến ngoài ngõ cười rung cả vai, và Phong sau quầy, nghe giọng Trà phát ra từ chính điện thoại của mình. Trà quay lại. Đèn tròn vẫn sáng.
@@ -271,14 +271,14 @@ Kết: Thảo rót một cốc nước ấm, hai tay ôm cốc, tự mình uốn
 
 ## Khối lượng
 
-Kịch bản shot đã viết xong: **417 shot**, 241 câu thoại, 2.082 giây tạo cho một bản (x2 là khoảng 69 phút video), dựng khoảng 31–32 phút. Làm theo bốn đợt đúng bốn phần, soát xong đợt trước mới làm đợt sau.
+Kịch bản shot đã viết xong và review ngày 09/12: **418 shot**, 245 câu thoại, 2.094 giây tạo cho một bản (x2 là khoảng 70 phút video), dựng 31,3 phút hình, khoảng 32,5 phút khi có tua trước, tiêu đề và thẻ chữ. Làm theo bốn đợt đúng bốn phần, soát xong đợt trước mới làm đợt sau.
 
 | Phần | Cảnh | Shot | Dựng |
 |---|---|---|---|
 | Lần thứ nhất | 01–08 | 105 | 7,6 phút |
 | Lần thứ hai | 09–16 | 108 | 8,0 phút |
 | Lần thứ ba | 17–23 | 96 | 7,1 phút |
-| Lần thứ tư | 24–29 | 91 | 7,1 phút |
+| Lần thứ tư | 24–29 | 92 | 7,2 phút |
 | Kết | 30 | 17 | 1,4 phút |
 
 ## Việc tiếp theo

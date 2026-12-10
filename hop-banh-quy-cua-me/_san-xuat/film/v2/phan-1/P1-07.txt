@@ -1,0 +1,61 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 13s; continues immediately from Nghĩa dialing the next number in the previous scene across the exact same hospital corridor, Tài's car and Ngoan's apartment living room, sound natural to each room.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama set in northern Vietnam today; ARRI Alexa 35 look, unpolished lived-in realism, stark contrast between the cold pale-green district hospital corridor, Tài's dark city car and Ngoan's bright modern apartment, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cold flat white fluorescent tube lighting in the pale green hospital corridor identical to the attached previous corridor frame (Shots 1 and 4); cool overcast daylight through tinted car windows in Shot 2; soft bright window daylight inside a tidy modern apartment living room in Shot 3.
+
+[LOCATION]
+Shots 1 and 4: the exact same pale peeling green district hospital corridor and row of blue plastic waiting chairs from the attached previous saved frame (match the attached previous corridor frame identically). Shot 2: dark leather interior of a modern sedan moving along a city street, blurred traffic outside the windscreen. Shot 3: a clean, minimalist modern apartment living room with a neutral fabric sofa, plain cream wall and simple ceramic teacup on a low table (zero religious statues, altars or temple decor).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; characters are already in place at the first frame of each shot.
+- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic; faded blue denim work jacket with small mended patch on left shoulder over grey T-shirt, dark work trousers, all ten fingertips stained black with engine grease, holding his scratched phone.
+- @AnhTai = Tài, 45, eldest son, businessman; broad and pot-bellied, fleshy face, side-parted slicked black hair; grey business suit with open-collared white shirt and no tie, gold wristwatch, speaking into his smartphone.
+- @Ngoan = Ngoan, 38, second sister-in-law; plain makeup-free oval face, black hair in a neat low bun, serene gentle half-smile, a brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse and matching trousers, sitting calmly on the apartment sofa holding a phone gently to her ear.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 65mm medium close-up in the exact same pale green hospital corridor as the attached previous saved frame — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) holds the phone to his ear pleading quietly with his eldest brother; locked off.
+- Shot 2, 4–8s: 50mm medium shot from the passenger side inside Tài's car — @AnhTai in his grey suit glances impatiently ahead at city traffic while cutting @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) off briskly on his phone; locked off.
+- Shot 3, 8–13s: 50mm medium shot on the neutral apartment sofa — @Ngoan (plain pale blue-grey blouse, brown wooden bead bracelet) sits serenely with her brown wooden bead bracelet resting lightly on her knee, speaking in a very soft, slow, overly polite voice that stays calm and never rises; locked off.
+- Shot 4, 13–15s: 35mm wide shot down the exact same empty pale green hospital corridor from the previous scene — @Nghia slips his phone into his denim pocket and sits down heavily onto the cold row of blue plastic chairs, clasping his grease-stained hands quietly between his knees; locked off, 100% SILENT of speech.
+- Continuity: Shots 1 and 4 match the exact pale green wall, fluorescent light, blue plastic chairs and @Nghia's denim jacket from the attached previous saved corridor frame.
+- Incoming handoff: Continues immediately from @Nghia lifting his phone against the exact same attached pale-green corridor wall and blue waiting chairs.
+- Outgoing handoff: Settles on @Nghia sitting alone on the blue plastic corridor chairs clasping his grease-stained hands quietly, motivating his decision to sell his motorbike.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut so zero speech crosses between locations.
+- Eyelines: @Nghia faces slightly screen-right in Shot 1; @AnhTai and @Ngoan face slightly screen-left in Shots 2–3.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet understated desperation vs polite indifference; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Against the exact same pale green corridor wall from the previous scene, @Nghia lifts the phone to his ear and starts speaking earnestly in his low 34-year-old baritone.
+- 1–2s (Second 2, Shot 1): @Nghia tells his eldest brother calmly that mother suffered a stroke and asks if he can come to the hospital.
+- 2–3s (Second 3, Shot 1): @Nghia finishes his quiet plea cleanly by 3.4s and closes his mouth, waiting anxiously.
+- 3–4s (Second 4, Shot 1): A brief still beat on @Nghia's tired face in the cold corridor before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Inside his sleek city car, @AnhTai adjusts his cuff showing the gold wristwatch and starts answering briskly in his loud patronizing 45-year-old baritone.
+- 5–6s (Second 6, Shot 2): @AnhTai speaks fast and dismissively while glancing out the side window, brushing off the visit.
+- 6–7s (Second 7, Shot 2): @AnhTai finishes telling his younger brother to handle everything first cleanly by 7.2s and closes his mouth.
+- 7–8s (Second 8, Shot 2): @AnhTai taps the screen to end the call with a cool unbothered expression before the cut.
+- 8–9s (Second 9, CUT to Shot 3): On the clean sofa in her bright modern apartment, @Ngoan sits upright with a calm serene half-smile, fingers touching her wooden bead bracelet lightly as she starts speaking softly in her smooth 38-year-old voice.
+- 9–10s (Second 10, Shot 3): @Ngoan says gently and politely that her husband Lộc is busy right now, her voice completely flat, sweet and unhurried.
+- 10–11s (Second 11, Shot 3): @Ngoan adds smoothly that she will pray for mother's peace, keeping her polite half-smile unchanged.
+- 11–12s (Second 12, Shot 3): @Ngoan finishes her final word cleanly by 12.1s and closes her mouth softly.
+- 12–13s (Second 13, Shot 3): @Ngoan lowers the phone serenely toward the tea table in quiet silence before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Wide shot of the long empty pale green hospital corridor — @Nghia tucks his cheap phone slowly into his denim jacket pocket and sits down heavily onto a cold blue plastic chair.
+- 14–15s (Second 15, Shot 4): @Nghia leans forward slightly with elbows on knees, his ten grease-blackened fingers clasped together in total corridor stillness. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.3–3.4s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, speaking at a natural, even conversational pace, anxious and earnest): "Anh Tài ơi, mẹ bị tai biến. Anh về viện nhé?"
+- Turn 2, 4.3–7.2s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, speaking quickly in short lively phrases, every word still clear, brisk and dismissive): "Anh đang bận việc. Chú ở gần cứ lo trước đi."
+- Turn 3, 8.3–12.1s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, speaking slowly and softly, unhurried, with a short natural pause between phrases, smoothly detached): "Anh Lộc đang bận ạ. Em sẽ cầu an cho mẹ."
+- Pacing: @Nghia speaks humbly (0.3–3.4s, silent 3.4–4.3s), @AnhTai cuts him off briskly (4.3–7.2s, silent 7.2–8.3s), @Ngoan responds with chillingly smooth politeness (8.3–12.1s), then silent lonely emptiness in the corridor (12.1–15.0s).
+- Throughout, only the on-screen speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), clear three-way distinction between 34yo husky male @Nghia, 45yo loud deep male @AnhTai, and 38yo soft sweet slow female @Ngoan.
+- All speech is over by 12.1s. From 12.1s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: quiet hospital corridor fluorescent hum (0–4s & 13–15s), muffled luxury car cabin hum and distant city traffic (4–8s), quiet modern apartment air stillness and subtle ceramic cup clink (8–13s), faint creak of plastic hospital chair at 13.5s. Ambience matches each location cleanly to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), religious statues, Buddhist altars, incense, temple decor or prayer shrines in @Ngoan's apartment, theatrical grimacing, exaggerated expressions, @Ngoan raising her voice or looking angry, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

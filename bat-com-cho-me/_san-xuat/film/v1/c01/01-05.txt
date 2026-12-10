@@ -12,6 +12,8 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] ChiHue's hand with red-painted nails slaps a fan of playing cards down onto the mat between piles of folded paper money; other players' hands soft at the frame edges.
 
+[TIMING] 0–1.2s: the opening of the moment as described; 1.2–3.0s: its main beat as described; 3.0–4.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] cards slapping on the mat, chatter and laughter, the ceiling fan; a sharp card slap. No music.

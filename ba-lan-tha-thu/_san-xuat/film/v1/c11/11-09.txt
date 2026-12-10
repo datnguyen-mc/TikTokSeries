@@ -1,23 +1,29 @@
-A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Feature-film cinematography for a premium Vietnamese family drama set in present-day Hanoi: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cooler, cleaner tones with a hard white LED edge.
 
 [PLACE] The wooden veranda of a small hillside lodge in the misty mountains north of Hanoi at dusk: pine trees fading into fog, a wooden bench and a small table, one warm lantern. Match the attached location image (Bối cảnh · Hiên nhà gỗ): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under her right eye); wears a simple white knee-length dress with short puff sleeves, a thin gold necklace, small pearl stud earrings, white low-heeled sandals, a small cream shoulder bag, light natural-looking makeup. Attached character: Trà · Váy trắng.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
+- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)); wears a simple white knee-length dress with short puff sleeves, a thin gold necklace, small pearl stud earrings, white low-heeled sandals, a small cream shoulder bag, light natural-looking makeup. Attached character: Trà · Váy trắng.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a fitted navy blazer over a white shirt with an open collar, slim grey trousers, polished black shoes, hair styled back with gel, the same steel-bracelet wristwatch. Attached character: Phong · Áo vest anh chủ.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[CAMERA] 85mm tight two-shot, both faces toward the camera, locked off.
+[CAMERA] 85mm tight two-shot on the bench, Tra on the left, Phong on the right, both faces toward the camera, locked off.
+
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (11-08, same location & lighting): Phong's phone buzzes on the bench, lighting up; his hand with the steel watch turns it face down. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
 [ACTION] Tra lifts her head from his shoulder with a look of gentle concern; Phong stares into the fog.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–3.0s, @Tra (woman of 26, high sweet breathy voice, slow and syrupy, stretching the polite word endings): Chị gọi kìa. Anh nghe đi, em không sao.
-- 3.5s–4.9s, @Phong (man of 38, smooth bright baritone, quick and charming, pleading when cornered): Kệ. Về anh giải thích.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–5.3s: core action + Northern Hanoi Vietnamese dialogue on beat | 5.3s–7.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via 0.40s dissolve to the next 5s (11-10: the child off camera dances in the line of girls, a beat behind the others because she keeps glancing down at the empty chair).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–3.4s, @Tra (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Chị gọi kìa. Anh nghe đi, em không sao.
+- 3.9s–5.3s, @Phong (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Kệ. Về anh giải thích.
+Before 0.8s and after 5.3s until 7.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] wind in the pines, crickets, a far-off stream. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

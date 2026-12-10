@@ -1,0 +1,20 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Photorealistic Vietnamese family drama with an everyday, lived-in look: feature-film cinematography shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained natural performance with subtle facial movement, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: flat warm afternoon tones, soft contrast, dust in the air.
+
+[PLACE] The next afternoon: the same ground-floor room of the alley house seen from the kitchen looking toward the front: the wooden front door stands open and, outside it, a dark metal screen door with fine mesh; beyond it a small tiled porch with potted plants and the concrete alley; a shoe rack, a narrow wall ledge and a low wooden side table beside the door, dry and dusty in flat warm afternoon light; the door sill is a raised tiled ridge. Match the attached location image (Bối cảnh · Cửa nhà bà Thu): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BaThu = Bà Thu, Minh's widowed mother, the owner of the house (a thin 58-year-old Vietnamese woman with greying hair in a tight low bun); wears a dark-teal short-sleeved blouse with tiny white dots, loose black trousers, rubber house sandals. Attached character: Bà Thu · Áo xanh cổ vịt.
+- @Lien = Liên, a home baker, the daughter-in-law of the house (a slim 29-year-old Vietnamese woman with her hair in a low bun); wears a plain sage-green short-sleeved blouse, dark-grey ankle trousers, flat sandals, no apron, hair in the same low bun. Attached character: Liên · Áo xanh rêu.
+Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot in the doorway, Lien on the left, BaThu on the right, locked off.
+
+[ACTION] The two women straighten up without quite looking at each other; Lien follows the trolley out onto the porch; BaThu stays standing in the doorway.
+
+[DIALOGUE] None. Every mouth stays closed; no voices at all.
+
+[SOUND] alley ambience, children playing far off, a bicycle bell. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.

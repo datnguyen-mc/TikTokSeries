@@ -1,0 +1,28 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
+
+[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Phòng khách', NEVER its daytime brightness.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Đồ ở nhà'.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] Single unbroken 5-second continuous shot (35mm medium-wide at the foot of the stairs, Phong with the suitcase on the left, BeCom on the stairs on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] 5 seconds earlier (19-S04, adjacent space): Phong lifts the suitcase off the bed and says it to a point just beside her face. Pick up the narrative momentum immediately in this space from 0.0s.
+
+[ACTION] BeCom stands on the stairs with both arms wrapped around the iron banister, watching; then Phong stops at the foot of the stairs and opens his arms a little; BeCom does not come down; he lowers them; then The front door at the bottom of the stairs clicks shut; the light from the street disappears from the steps.
+
+[TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–3.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.3s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 19-S06 (By habit the cook off camera pours warm water from the kettle into the glass on its small white saucer; then She carries t...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 1.6s–3.3s, @BeCom (Hanoi accent; girl of 10 from Hanoi, clear small voice, matter-of-fact, asks direct questions): Bố lại hứa rồi bố quên.
+Silent (lips closed) before 1.6s and after 3.3s until 5.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] a wall clock ticking, a television murmuring next door; a door closing, suitcase wheels fading on the pavement. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.

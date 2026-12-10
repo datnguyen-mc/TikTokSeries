@@ -1,0 +1,60 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 6s, 9s, 12s; continuous hazy morning in the back pomelo garden and adjoining red-brick courtyard of the village house, sound continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in realism, hazy autumn morning daylight, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Dappled early autumn morning sun filtering through dense green pomelo leaves onto the garden path and red-brick courtyard across all 4 shots; consistent natural morning daylight throughout.
+
+[LOCATION]
+Shots 1–2: the back garden border beside the tall pomelo tree heavy with green fruit, lush rows of mustard greens behind and a low weathered red-brick garden kerb beside the tree trunk (match attached: Bối cảnh · Vườn sau và cây bưởi). Shot 3: the red-brick path directly beneath the pomelo branches beside a clay plant pot, completely clear of stools or tins. Shot 4: across the sunlit red-brick courtyard near the house veranda steps (clearly separated from the pomelo tree, no split-screen walls) with a plastic washbasin beside the brick step (match attached: Bối cảnh · Sân gạch nhà bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent across every shot. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; characters are already in place in the very first frame.
+- @BaHau = Bà Hậu, 72, small dignified village grandmother; soft deeply wrinkled face, silver-white hair wrapped in a black velvet headband (khăn vấn), small gold stud earrings in both ears; faded brown traditional blouse with cloth buttons, loose black satin trousers, plastic sandals; holding a slender smooth bamboo picking pole.
+- @Net = Nết, 30, gentle village daughter-in-law; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair in a low ponytail, no makeup; ALWAYS wearing her faded navy-blue cotton shirt with tiny white flowers (sleeves rolled to elbow), plain black trousers, plastic sandals; carrying a woven bamboo basket of fresh mustard greens.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–6s: 50mm medium-wide two-shot under the tall pomelo tree — @BaHau (right) holds the slender bamboo pole looking warmly up at the green fruit, while @Net (left, wearing her navy-blue tiny-flower shirt) holds her woven basket of greens offering kindly to help; locked off.
+- Shot 2, 6–9s: 50mm medium shot of @BaHau alone under the pomelo tree after @Net walks away — @BaHau lifts the bamboo pole slightly, pauses suddenly pale and dizzy, lets the pole slip gently to the ground from her weakened right hand, and steadies herself slowly down onto the low brick kerb using her left hand; locked off, 100% SILENT of speech.
+- Shot 3, 9–12s: 35mm low-angle shot at brick level beneath the pomelo tree branches — one heavy ripe green pomelo drops straight down onto the red bricks with a single heavy dull thud and rolls slowly to stop against a clay plant pot; locked off, 100% SILENT of speech.
+- Shot 4, 12–15s: 50mm medium shot across the open sunlit red-brick courtyard near the veranda steps (full single continuous outdoor frame) — @Net (wearing her exact faded navy-blue tiny-flower shirt) crouches setting her woven basket of greens beside a washbasin, snaps her head up sharply toward the garden off-right at the thud, calls out urgently, and sprints off-screen right toward the pomelo tree; locked off.
+- Continuity: exact same autumn morning light, @BaHau's brown blouse, black headband, gold earrings and @Net's faded navy-blue tiny-flower shirt in every single shot.
+- Incoming handoff: Follows directly from @BaHau's gaze toward the pomelo tree in the exact same hazy morning light and brown blouse / navy tiny-flower shirt.
+- Outgoing handoff: Settles on @Net dropping her greens basket and sprinting swiftly off-screen right across the red-brick courtyard toward the pomelo tree.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: in Shot 1 @Net on left faces right toward @BaHau on right; in Shot 4 @Net looks and runs briskly toward off-screen right.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, authentic gravity and natural body mechanics; one clear physical action per second; clothing stays fully worn and unchanged.
+- 0–1s (Second 1, Shot 1): Under the tall pomelo tree heavy with green fruit, @BaHau gazes affectionately up at the branches holding a slender bamboo pole and starts speaking gently in her thin 72-year-old voice.
+- 1–2s (Second 2, Shot 1): @BaHau finishes saying she wants to pick a pomelo for her children, ending cleanly by 3.1s.
+- 2–3s (Second 3, Shot 1): @BaHau closes her mouth with a soft warm smile while @Net stands beside her holding the woven basket of fresh greens.
+- 3–4s (Second 4, Shot 1): @Net begins speaking warmly in her clear 30-year-old voice, gently offering to put the greens away and pick the fruit herself.
+- 4–5s (Second 5, Shot 1): @Net finishes speaking cleanly by 5.3s and turns smoothly left carrying her woven basket toward the veranda.
+- 5–6s (Second 6, Shot 1): @Net walks off-screen left while @BaHau stays alone beneath the sunlit pomelo branches.
+- 6–7s (Second 7, CUT to Shot 2): Alone under the pomelo tree, @BaHau raises the bamboo pole slowly toward a low branch, then pauses suddenly pale and dizzy, blinking softly.
+- 7–8s (Second 8, Shot 2): Her weakened right hand lets the bamboo pole slip cleanly down onto the ground beside the tree trunk.
+- 8–9s (Second 9, Shot 2): Steadying herself with her left hand on the tree trunk, @BaHau eases herself slowly down to sit upright on the low red-brick garden kerb in quiet stillness.
+- 9–10s (Second 10, CUT to Shot 3): On the open red-brick path beneath the pomelo branches, one heavy ripe green pomelo drops straight down onto the bricks with a single heavy dull realistic thud and a tiny low bounce of a few centimetres.
+- 10–11s (Second 11, Shot 3): The heavy green pomelo rolls slowly across two red bricks, losing speed naturally.
+- 11–12s (Second 12, Shot 3): The pomelo stops quietly beside an old clay plant pot in sudden morning stillness.
+- 12–13s (Second 13, CUT to Shot 4): On the open sunlit red-brick courtyard near the veranda steps, @Net in her faded navy-blue tiny-flower shirt hears the dull thud, drops her woven greens basket onto the bricks, looks sharply right and calls out urgently.
+- 13–14s (Second 14, Shot 4): @Net finishes her urgent call cleanly by 13.7s as she springs immediately to her feet turning right toward the pomelo tree.
+- 14–15s (Second 15, Shot 4): @Net runs swiftly off-screen right across the red-brick courtyard with mouth closed, leaving the basket of greens behind on the bricks. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.1s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, speaking slowly and softly, unhurried, with a short natural pause between phrases, warm and fond): "Để mẹ hái quả bưởi phần chúng nó."
+- Turn 2, 3.4–5.3s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, caring and warm): "Để con cất rau rồi con hái ạ."
+- Turn 3, 12.1–13.7s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, speaking quickly in short lively phrases, every word still clear, startled and urgent): "Mẹ ơi! Mẹ làm sao thế!"
+- Pacing: @BaHau speaks slowly (0.4–3.1s), @Net replies warmly (3.4–5.3s, silent 5.3–6.0s), complete vocal silence during dizziness and pomelo drop (6.0–12.1s), then @Net's crisp urgent shout in the courtyard (12.1–13.7s, silent footsteps 13.7–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), distinct 72-year-old grandmother vs 30-year-old daughter-in-law.
+- All speech is over by 13.7s. From 13.7s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: breeze rustling pomelo leaves, soft wooden tap of bamboo pole resting on earth, one heavy dull realistic thud of a ripe pomelo hitting red brick and slow brief roll, woven basket set quickly on red bricks, hurried plastic sandals running across courtyard bricks. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), split-screen framing, doorway bisecting the frame, @Net wearing a brown blouse or changing out of her navy tiny-flower shirt, rubbery high bounce physics, blue biscuit tin or stools in the courtyard corner, falling violently or lying flat motionless on bricks, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 6s, 9s, 12s, jump cuts, extra people, extra or fused fingers, face, headband or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

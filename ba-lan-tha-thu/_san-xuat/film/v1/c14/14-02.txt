@@ -6,14 +6,20 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [CHARACTERS] In frame: an unnamed middle-aged female customer in a green blouse whispering to her friend at a table, both their faces clearly visible. Other people stay distant and blurred.
 
-[CAMERA] 50mm two-shot of two women customers at a table, one whispering behind her hand, locked off.
+[CAMERA] 50mm two-shot of two women customers at a table, speaker on the left, her friend on the right, locked off.
 
-[ACTION] Two women customers lean together over their bowls; one nods toward the kitchen and whispers behind her hand.
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (14-01, same location & lighting): Mid-morning and the shop is almost empty: two tables taken, stools upside down on all the rest. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–3.3s, an unnamed person (middle-aged female customer in a green blouse whispering to her friend at a table) (woman of 45, low gossiping voice): Bà chủ đấy. Ghen ghê lắm, bắt người ta quỳ.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[ACTION] Two women customers lean together over their bowls; the woman on the left nods toward the kitchen and whispers softly with her mouth clearly visible.
+
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–3.7s: core action + Northern Hanoi Vietnamese dialogue on beat | 3.7s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (14-03: the cook off camera, wiping the next table, hears every word; she keeps wiping the same spot).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–3.7s, an unnamed person (middle-aged female customer in a green blouse whispering to her friend at a table) (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 45 from Hanoi, low gossiping voice): Bà chủ đấy. Ghen ghê lắm, bắt người ta quỳ.
+Before 0.8s and after 3.7s until 6.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] the wall fan turning, one spoon on a bowl, a scooter passing. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

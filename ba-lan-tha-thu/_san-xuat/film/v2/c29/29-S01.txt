@@ -1,0 +1,26 @@
+A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] A narrow Hanoi alley outside the old house on a grey winter afternoon: mossy walls, tangled overhead wires, a tin awning over a wooden door, potted plants on the step, a low stool. Match attached 'Bối cảnh · Ngõ nhà bà Lành' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Mặt mộc'.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Áo bông gánh phở'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] Single unbroken 7-second continuous shot (50mm two-shot, Tra on the left, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] Opening step of Scene 29 (Chiều → đêm mưa, mấy hôm sau · Ngõ nhà bà Lành), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
+
+[ACTION] Grey afternoon: Tra, bare-faced under a dark hood, stands at the wooden door under the tin awning and knocks with one knuckle, glancing over her shoulder; then Thao opens the door in a padded jacket and a dark-blue apron, a dish towel in her hand; she is not surprised.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 29-S02 (Tra clasps her hands in front of her chest; the words come out fast; then For once her face is blotchy and unlovely with r...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] a distant street vendor's call, sparrows, a scooter far off; a knuckle on wood. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

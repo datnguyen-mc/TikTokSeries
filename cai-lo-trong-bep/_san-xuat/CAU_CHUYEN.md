@@ -78,4 +78,9 @@ Hình không cho thấy đồng hồ đọc được; các mốc giờ (chín gi
 6. **"Với tạp dề" (cảnh 07):** Liên gõ thêm vài chữ, ngừng, xóa, rồi gửi. Màn hình quay khỏi máy nên không cần chữ.
 7. **Chữ trên hình chỉ chèn khi dựng:** "6 giờ 40 sáng", tựa phim sau cảnh 01, "Chiều hôm sau", "Ba tuần sau", tin nhắn của Liên cho mẹ chồng (08-23), tin nhắn cũ "Để em" (05-17). Clip gốc không có chữ nào.
 8. **Tiền mặt không lên hình** (Flow hay chặn): phong bì "VỎ XE" chỉ thấy phong bì; trả cọc ở đầu hẻm diễn ra ngoài hình.
-9. **Không dựng tiếng trước rồi quay theo** như gợi ý cuối kịch bản: Omni tạo thoại và khẩu hình ngay trong clip, nên nhịp ngập ngừng được viết vào từng shot (ví dụ 04-13: Liên chờ tiếng cửa sắt nhà bên dứt hẳn rồi mới hỏi).
+9. **Bố trí bếp nhà bà Thu theo thoại cảnh 06:** bàn làm bánh của Liên kê sát cửa sổ, bàn ăn nhỏ ở giữa bếp là chỗ bà Thu ngồi. Hộp xôi và chìa khóa nằm trên bàn ăn; khay bột, hộp giấy, cái cân nằm trên bàn làm bánh.
+10. **Cảnh 10 thêm một shot nối (10-25):** Minh và Liên khiêng lò từ dưới đáy đặt lên xe đẩy. Kịch bản nhảy từ "kê miếng bìa dưới lò" sang "đẩy lò qua ngạch cửa"; không có shot này người xem sẽ thấy cái lò tự lên xe.
+11. **Găng lò:** cảnh 04 Liên để găng trên bậu cửa; ở 06-29 cô đeo lại một chiếc trước khi bê khay, để cảnh 07 "bóc chiếc găng ẩm mồ hôi khỏi cổ tay" khớp hình.
+12. **Ba hộp xôi ở 08-15:** một hộp ăn dở (bà Thu), một hộp mở mà chưa đụng (Minh, vì anh trả lời "Chưa"), một hộp còn kín (Liên).
+13. **Tiếng chuông cuối phim (11-22)** dùng lại đúng tiếng chuông của 03-19, theo ghi chú "đúng âm thanh ở đầu phim".
+14. **Không dựng tiếng trước rồi quay theo** như gợi ý cuối kịch bản: Omni tạo thoại và khẩu hình ngay trong clip, nên nhịp ngập ngừng được viết vào từng shot (ví dụ 04-13: Liên chờ tiếng cửa sắt nhà bên dứt hẳn rồi mới hỏi).

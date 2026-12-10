@@ -1,1 +1,1 @@
-{"key": [2, "1ed55877", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 3.3, "lufs_in": -30.3}
+{"key": [4, [4, "1ed55877", {}, null, null], -1.7, {"card": "Chi\u1ec1u th\u1ee9 S\u00e1u \u00b7 Ti\u1ec7m c\u1ea7m \u0111\u1ed3 th\u1ecb tr\u1ea5n", "cs": 2, "vin": 0.3}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": -1.7, "lufs_in": -30.3, "floor": -37.0, "tail": 0.0, "deco": {"card": "Chi\u1ec1u th\u1ee9 S\u00e1u \u00b7 Ti\u1ec7m c\u1ea7m \u0111\u1ed3 th\u1ecb tr\u1ea5n", "cs": 2, "vin": 0.3}}

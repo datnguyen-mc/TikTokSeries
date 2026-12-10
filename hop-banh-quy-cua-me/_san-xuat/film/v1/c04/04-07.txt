@@ -1,23 +1,17 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 4-second shot, 16:9, one camera angle, no cuts. Photoreal feature-film look, Vietnamese rural family drama: ARRI Alexa 35, 24 fps, fine 35mm grain, shallow depth of field, natural motivated light, restrained truthful acting. Grade: warm muted autumn tones at home; cold flat white in the hospital.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
-
-[PLACE] The corridor of a district hospital: pale green walls, a row of plastic chairs, families waiting at the far end, a fluorescent tube; cold light. Match the attached location image (Bối cảnh · Hành lang bệnh viện huyện): same layout, walls and furniture; time of day and light exactly as described here.
-
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @BaHau = Bà Hậu, the mother, the owner of the house and the land (a small 72-year-old Vietnamese grandmother in a black velvet headband); wears a faded brown traditional blouse with cloth buttons, loose black satin trousers, small gold stud earrings in both ears, plastic sandals. Attached character: Bà Hậu · Áo cánh nâu, có khuyên.
-Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+Setting: The corridor of a district hospital: pale green walls, a row of plastic chairs, families waiting at the far end, a fluorescent tube; cold light. Match the attached location image (Bối cảnh · Hành lang bệnh viện huyện) for layout and walls.
+Characters (attached; keep face, outfit and voice exactly; each appears once):
+- @BaHau = Bà Hậu, the mother, wearing a faded brown traditional blouse with cloth buttons, small gold stud earrings in both ears.
 Continuity: since her stroke BaHau's RIGHT hand stays weak, curled and resting still; she reaches, grips and points ONLY with her LEFT hand.
-BaHau cannot form words yet: she can only make a faint broken sound like 'ư', her lips trembling.
+Props (attached images, same shape and colour): Xe lăn.
 
-[PROPS] Use the attached object image exactly, same shape and colour: a plain old steel hospital wheelchair with a worn black seat, no logo (attached image: Đạo cụ · Xe lăn).
+Action: 0–2s: BaHau sits in the wheelchair right beside them, dressed for home. 2–4s: Her eyes move from face to face. She hears everything.
 
-[CAMERA] 85mm close-up, slow push-in.
+Camera: 85mm close-up, slow push-in.
 
-[ACTION] BaHau sits in the wheelchair right beside them, dressed for home; her eyes move from face to face. She hears everything.
+Dialogue: none; every mouth stays closed.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+Audio: footsteps, a distant announcement without words. Music: none.
 
-[SOUND] footsteps, a distant announcement without words. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+Negative: subtitles, captions, on-screen text, logos, watermarks, channel bugs, cuts, duplicate people, extra people in focus, deformed hands, face, earring or costume change, grey studio backdrop, narrator, background music, stuttered words, Southern accent.

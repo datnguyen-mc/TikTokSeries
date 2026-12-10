@@ -15,8 +15,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] Long tosses the red booklet to AnhThat, who catches it; Long turns away with a smirk.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–2.2s: the action plays out in step with the spoken lines; 2.2–6.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.9s, @Long (man of 42, smooth husky voice, slow, smug and honeyed): Nhà này lắm người dại.
+- 0.5s–1.9s, @Long says: "Nhà này lắm người dại." (no subtitles) — man of 42, smooth husky voice, slow, smug and honeyed
 After the last word nobody speaks until 6.0s. Never read these directions aloud.
 
 [SOUND] a motorbike passing in the lane, chickens. No music.

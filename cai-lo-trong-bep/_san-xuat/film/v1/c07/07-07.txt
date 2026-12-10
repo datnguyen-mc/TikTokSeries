@@ -6,12 +6,12 @@ A single continuous 8-second shot, 16:9, one camera angle, no cuts.
 
 [CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
 - @Lien = Liên, a home baker, the daughter-in-law of the house (a slim 29-year-old Vietnamese woman with her hair in a low bun); wears a cream cotton shirt with the sleeves rolled to the elbows, a plain brown canvas bib apron tied at the waist, dark-grey ankle trousers, plastic house sandals. Attached character: Liên · Áo kem tạp dề nâu.
-- @Huong = Hương, the neighbour who sells breakfast from her kitchen (a sturdy 35-year-old Vietnamese woman with her hair in a high bun held by a claw clip); wears a mustard-yellow short-sleeved T-shirt, a navy-and-white checked half apron tied at the waist, black cropped trousers, rubber clogs. Attached character: Hương · Áo vàng mù tạt.
+- @Huong = Hương, the neighbour who sells breakfast from her kitchen (a sturdy 35-year-old Vietnamese woman with her hair in a high bun held by a claw clip); wears a mustard-yellow short-sleeved T-shirt, a navy-and-white checked half apron tied at the waist, black cropped trousers, rubber clogs, a plain black wristwatch. Attached character: Hương · Áo vàng mù tạt.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 35mm two-shot across the table, locked off.
+[CAMERA] 35mm two-shot across the steel table, Huong on the left, Lien on the right, locked off.
 
-[ACTION] Huong slides a glass of water across the steel table; Lien drinks nearly all of it, sets it down, then peels a sweat-damp oven mitt off her wrist.
+[ACTION] Huong slides a glass of water across the steel table; Lien drinks nearly all of it, sets it down, then peels the sweat-damp dark-blue oven mitt off her wrist.
 
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 

@@ -1,0 +1,29 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
+
+[PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Bếp quán', NEVER its daytime brightness.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] 85mm close-up, locked off. Eyeline: Phong looks toward screen-right, at the person just off camera, never into the lens.
+
+[PREV STEP] 5 seconds earlier (12-S05, same space & light): Phong stops in the kitchen doorway, surprised to find her; the cook off camera stands in three-quarter profile at the stockpot so her face and lips.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+
+[ACTION] Phong taps his own forehead, a little too theatrically.
+
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.4s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.4s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 12-S07 (the cook off camera turns at last; her eyes go to his collar and stay there; then the cook off camera asks it very quietly...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 0.8s–1.6s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Ôi.
+- 2.0s–2.9s, @Phong (same Hanoi voice): Anh quên mất.
+- 3.3s–4.4s, @Phong (same Hanoi voice): Anh bù cho con.
+Silent (lips closed) before 0.8s and after 4.4s until 6.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] broth at a low simmer, the gas flame hissing, deep night silence outside. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.

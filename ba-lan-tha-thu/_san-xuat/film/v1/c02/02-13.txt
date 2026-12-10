@@ -4,20 +4,26 @@ A single continuous 8-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match the attached location image (Bối cảnh · Bếp quán): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @CoXuyen = Cô Xuyến, the long-time kitchen helper of the phở shop (a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder); wears a short-sleeved floral polyester blouse under a navy bib apron, black trousers, rubber boots, a checked cotton towel over her left shoulder. Attached character: Cô Xuyến · Áo hoa tạp dề.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a plain grey short-sleeved T-shirt under a worn brown canvas bib apron, black trousers, rubber kitchen clogs, her hair in a low bun held by a plain wooden hairpin. Attached character: Thảo · Tạp dề bếp.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 50mm two-shot, CoXuyen on the left, Thao on the right, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (02-12, adjacent space/beat): the husband off camera meets that look, then looks away quickly and rubs the back of his neck with a guilty half-smile. This shot picks up the narrative beat immediately in the new location with matching emotional momentum from 0.0s.
+
 [ACTION] CoXuyen flings her checked towel down on the prep table; Thao keeps slicing spring onion, calm.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–3.0s, @CoXuyen (woman of 55, loud dry voice, fast and blunt, with comic timing): Phụ bếp cơ đấy. Mắt để đâu không biết.
-- 3.5s–5.2s, @Thao (woman of 35, soft warm alto, slow and quiet, never raises her voice): Thôi cô. Người ta lỡ lời.
-After the last word nobody speaks until 8.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–5.6s: core action + Northern Hanoi Vietnamese dialogue on beat | 5.6s–8.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (02-14: Through the gap in the curtain Thao watches her husband laughing at the counter with the girl in white; she lets the curtain fa...).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–3.4s, @CoXuyen (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 55 from Hanoi, loud dry crisp voice, fast and blunt, with sharp Hanoi comic timing): Phụ bếp cơ đấy. Mắt để đâu không biết.
+- 3.9s–5.6s, @Thao (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Thôi cô. Người ta lỡ lời.
+Before 0.8s and after 5.6s until 8.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] broth simmering, a knife on a chopping block, the extractor fan. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

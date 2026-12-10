@@ -1,21 +1,15 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 4-second shot, 16:9, one camera angle, no cuts. Photoreal feature-film look, Vietnamese rural family drama: ARRI Alexa 35, 24 fps, fine 35mm grain, shallow depth of field, natural motivated light, restrained truthful acting. Grade: warm muted autumn tones at home; cold flat white in the hospital.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+Setting: The garden behind the old house: rows of mustard greens and herbs, the tall pomelo tree heavy with fruit, a small tin-roofed shed at the far end; soft morning light. Match the attached location image (Bối cảnh · Vườn sau và cây bưởi) for layout and walls.
+Characters (attached; keep face, outfit and voice exactly; each appears once):
+- @Hung = Hưng, a land broker who has brokered deals for Diem before, wearing a loud short-sleeved floral shirt, a black leather clutch bag under one arm.
 
-[PLACE] A small tea stall at the mouth of the lane under a big tree: a low wooden table, plastic stools, a thermos, glasses of green tea, a jar of peanut candy; across the lane the vegetable garden and pomelo tree of the old house; morning light. Match the attached location image (Bối cảnh · Quán nước bà Xoan): same layout, walls and furniture; time of day and light exactly as described here.
+Action: 0–4s: Hung crosses the lane, peers over the low garden wall and paces out the length of the frontage with long counted steps.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @Hung = Hưng, a land broker (a wiry 35-year-old Vietnamese land broker with a buzz cut); wears a loud short-sleeved floral shirt, beige trousers, a black leather clutch bag under one arm, a measuring tape on his belt. Attached character: Hưng · Sơ mi hoa.
-Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+Camera: 35mm wide from the lane, locked off.
 
-[CAMERA] 85mm close-up, locked off.
+Dialogue: none; every mouth stays closed.
 
-[ACTION] Hung stares at the garden, doing sums in his head, lips moving.
+Audio: wind in leaves, a dove cooing. SFX: footsteps on gravel. Music: none.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.9s, @Hung (man of 35, fast smooth salesman's voice): Năm trăm mét. Chục tỷ.
-After the last word nobody speaks until 4.0s. Never read these directions aloud.
-
-[SOUND] the kettle, birds, a motorbike passing. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+Negative: subtitles, captions, on-screen text, logos, watermarks, channel bugs, cuts, duplicate people, extra people in focus, deformed hands, face, earring or costume change, grey studio backdrop, narrator, background music, stuttered words, Southern accent.

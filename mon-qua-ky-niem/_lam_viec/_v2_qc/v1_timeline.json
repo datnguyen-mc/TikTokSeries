@@ -1,0 +1,3393 @@
+{
+  "total_dur": 1567.783,
+  "scenes": {
+    "1": [
+      0.0,
+      42.195
+    ],
+    "2": [
+      44.612,
+      136.602
+    ],
+    "3": [
+      136.602,
+      215.55
+    ],
+    "4": [
+      217.967,
+      356.499
+    ],
+    "5": [
+      356.499,
+      430.757
+    ],
+    "6": [
+      433.174,
+      497.404
+    ],
+    "7": [
+      497.404,
+      603.996
+    ],
+    "8": [
+      606.413,
+      738.864
+    ],
+    "9": [
+      738.864,
+      813.123
+    ],
+    "10": [
+      815.54,
+      915.907
+    ],
+    "11": [
+      915.907,
+      1038.332
+    ],
+    "12": [
+      1040.748,
+      1117.946
+    ],
+    "13": [
+      1120.362,
+      1184.597
+    ],
+    "14": [
+      1184.597,
+      1264.912
+    ],
+    "15": [
+      1264.912,
+      1397.898
+    ],
+    "16": [
+      1397.898,
+      1490.16
+    ],
+    "17": [
+      1492.577,
+      1562.783
+    ]
+  },
+  "timeline": [
+    {
+      "idx": 1,
+      "type": "clip",
+      "cid": "S01-C01",
+      "orig_cid": "S01-C01",
+      "scene": 1,
+      "start": 0.0,
+      "end": 8.042,
+      "dur": 8.042,
+      "file": "S01-C01_1796778947_3546020_v3.mp4",
+      "lufs": -29.42,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 2,
+      "type": "clip",
+      "cid": "S01-C02",
+      "orig_cid": "S01-C02",
+      "scene": 1,
+      "start": 8.042,
+      "end": 16.085,
+      "dur": 8.043,
+      "file": "S01-C02_1796883676_3305445_v3.mp4",
+      "lufs": -22.85,
+      "gain": -1.1499999999999986,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 3,
+      "type": "clip",
+      "cid": "S01-C03",
+      "orig_cid": "S01-C03",
+      "scene": 1,
+      "start": 16.085,
+      "end": 24.127,
+      "dur": 8.042,
+      "file": "S01-C03_1796778947_2962245_v3.mp4",
+      "lufs": -27.92,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 4,
+      "type": "clip",
+      "cid": "S01-C04",
+      "orig_cid": "S01-C04",
+      "scene": 1,
+      "start": 24.127,
+      "end": 32.169,
+      "dur": 8.042,
+      "file": "S01-C04_1796797420_2684798_v3.mp4",
+      "lufs": -52.9,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 5,
+      "type": "clip",
+      "cid": "S01-C05",
+      "orig_cid": "S01-C05",
+      "scene": 1,
+      "start": 32.169,
+      "end": 42.195,
+      "dur": 10.027,
+      "file": "S01-C05_1796883676_3699312_v3.mp4",
+      "lufs": -16.51,
+      "gain": -0.24,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Mười năm trước, cô ấy tặng tôi một lời hứa. Hôm nay, tôi có một món quà cho vợ tôi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 6,
+      "type": "card",
+      "cid": "card_0071921ec8",
+      "orig_cid": null,
+      "scene": 1,
+      "start": 42.195,
+      "end": 44.612,
+      "dur": 2.417,
+      "file": "card_0071921ec8.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 7,
+      "type": "clip",
+      "cid": "S02-C01",
+      "orig_cid": "S02-C01",
+      "scene": 2,
+      "start": 44.612,
+      "end": 54.638,
+      "dur": 10.026,
+      "file": "S02-C01_1796778946_3374886_v3.mp4",
+      "lufs": -17.54,
+      "gain": -6.460000000000001,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 8,
+      "type": "clip",
+      "cid": "S02-C02",
+      "orig_cid": "S02-C02",
+      "scene": 2,
+      "start": 54.638,
+      "end": 64.664,
+      "dur": 10.026,
+      "file": "S02-C02_1796778946_3923288_v3.mp4",
+      "lufs": -16.8,
+      "gain": 0.8000000000000007,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Hộp cơm của con nè. Hôm nay có dâu."
+        },
+        {
+          "speaker": "Ly",
+          "text": "Con cảm ơn ba."
+        }
+      ],
+      "crop": "1278:720:0:0",
+      "has_bars": true
+    },
+    {
+      "idx": 9,
+      "type": "clip",
+      "cid": "S02-C03",
+      "orig_cid": "S02-C03",
+      "scene": 2,
+      "start": 64.664,
+      "end": 72.706,
+      "dur": 8.042,
+      "file": "S02-C03_1796778946_4252499_v3.mp4",
+      "lufs": -39.92,
+      "gain": 8.61,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 10,
+      "type": "clip",
+      "cid": "S02-C04",
+      "orig_cid": "S02-C04",
+      "scene": 2,
+      "start": 72.706,
+      "end": 82.732,
+      "dur": 10.026,
+      "file": "S02-C04_1796778946_3322192_v3.mp4",
+      "lufs": -16.64,
+      "gain": -1.41,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Anh làm bánh rồi. Em ăn chút đi."
+        },
+        {
+          "speaker": "Vy",
+          "text": "Em không ăn tinh bột."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 11,
+      "type": "clip",
+      "cid": "S02-C05",
+      "orig_cid": "S02-C05",
+      "scene": 2,
+      "start": 82.732,
+      "end": 92.758,
+      "dur": 10.026,
+      "file": "S02-C05_1796778946_2716969_v3.mp4",
+      "lufs": -16.26,
+      "gain": 0.26000000000000156,
+      "dialogue": [
+        {
+          "speaker": "Ly",
+          "text": "Mẹ ơi, chiều nay con đàn ở trường."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 12,
+      "type": "clip",
+      "cid": "S02-C06",
+      "orig_cid": "S02-C06",
+      "scene": 2,
+      "start": 92.758,
+      "end": 102.784,
+      "dur": 10.026,
+      "file": "S02-C06_1796778946_2822584_v3.mp4",
+      "lufs": -16.76,
+      "gain": 0.7600000000000016,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Mẹ có họp ở phòng tranh. Ba đi với con."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 13,
+      "type": "clip",
+      "cid": "S02-C07",
+      "orig_cid": "S02-C07",
+      "scene": 2,
+      "start": 102.784,
+      "end": 110.826,
+      "dur": 8.042,
+      "file": "S02-C07_1796778946_3133697_v3.mp4",
+      "lufs": -46.23,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 14,
+      "type": "clip",
+      "cid": "S02-C08",
+      "orig_cid": "S02-C08",
+      "scene": 2,
+      "start": 110.826,
+      "end": 118.534,
+      "dur": 7.708,
+      "file": "S02-C08_1796778946_3899613_v3_e7.7.mp4",
+      "lufs": -15.14,
+      "gain": -1.54,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Tiệc thứ Bảy anh đừng mặc bộ vest cũ. Hai trăm khách, có cả báo chí."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Anh biết rồi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 15,
+      "type": "clip",
+      "cid": "S02-C09",
+      "orig_cid": "S02-C09",
+      "scene": 2,
+      "start": 118.534,
+      "end": 126.576,
+      "dur": 8.042,
+      "file": "S02-C09_1796778946_3480600_v3.mp4",
+      "lufs": -26.43,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 16,
+      "type": "clip",
+      "cid": "S02-C10",
+      "orig_cid": "S02-C10",
+      "scene": 2,
+      "start": 126.576,
+      "end": 136.602,
+      "dur": 10.026,
+      "file": "S02-C10_1796778946_3300182_v3.mp4",
+      "lufs": -15.15,
+      "gain": -0.8499999999999996,
+      "dialogue": [
+        {
+          "speaker": "Ly",
+          "text": "Ba ơi, chiều nay ba tới sớm nha."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Ba ngồi hàng đầu luôn."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 17,
+      "type": "clip",
+      "cid": "S03-C01",
+      "orig_cid": "S03-C01",
+      "scene": 3,
+      "start": 136.602,
+      "end": 146.628,
+      "dur": 10.026,
+      "file": "S03-C01_1796778945_3963906_v3.mp4",
+      "lufs": -40.63,
+      "gain": 10.630000000000003,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 18,
+      "type": "clip",
+      "cid": "S03-C02",
+      "orig_cid": "S03-C02",
+      "scene": 3,
+      "start": 146.628,
+      "end": 154.67,
+      "dur": 8.042,
+      "file": "S03-C02_1796778946_2820391_v3.mp4",
+      "lufs": -47.42,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 19,
+      "type": "clip",
+      "cid": "S03-C03",
+      "orig_cid": "S03-C03",
+      "scene": 3,
+      "start": 154.67,
+      "end": 161.346,
+      "dur": 6.676,
+      "file": "S03-C03_1796778945_3724264_v3.mp4",
+      "lufs": -43.12,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 20,
+      "type": "clip",
+      "cid": "S03-C04",
+      "orig_cid": "S03-C04",
+      "scene": 3,
+      "start": 161.346,
+      "end": 171.372,
+      "dur": 10.026,
+      "file": "S03-C04_1796778946_2912867_v3.mp4",
+      "lufs": -24.97,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 21,
+      "type": "clip",
+      "cid": "S03-C05",
+      "orig_cid": "S03-C05",
+      "scene": 3,
+      "start": 171.372,
+      "end": 179.414,
+      "dur": 8.042,
+      "file": "S03-C05_1796778945_2688099_v3.mp4",
+      "lufs": -17.57,
+      "gain": 1.5700000000000003,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Hai chiếc?"
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 22,
+      "type": "clip",
+      "cid": "S03-C06",
+      "orig_cid": "S03-C06",
+      "scene": 3,
+      "start": 179.414,
+      "end": 189.44,
+      "dur": 10.026,
+      "file": "S03-C06_1796778945_3245752_v3.mp4",
+      "lufs": -41.76,
+      "gain": 6.66,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 23,
+      "type": "clip",
+      "cid": "S03-C07",
+      "orig_cid": "S03-C07",
+      "scene": 3,
+      "start": 189.44,
+      "end": 197.482,
+      "dur": 8.042,
+      "file": "S03-C07_1796778945_2570126_v3.mp4",
+      "lufs": -40.43,
+      "gain": 10.43,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 24,
+      "type": "clip",
+      "cid": "S03-C08",
+      "orig_cid": "S03-C08",
+      "scene": 3,
+      "start": 197.482,
+      "end": 205.524,
+      "dur": 8.042,
+      "file": "S03-C08_1796778945_2776546_v3.mp4",
+      "lufs": -36.48,
+      "gain": 6.479999999999997,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 25,
+      "type": "clip",
+      "cid": "S03-C09",
+      "orig_cid": "S03-C09",
+      "scene": 3,
+      "start": 205.524,
+      "end": 215.55,
+      "dur": 10.026,
+      "file": "S03-C09_1796778945_3872611_v3.mp4",
+      "lufs": -29.51,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 26,
+      "type": "card",
+      "cid": "card_97e99eaf28",
+      "orig_cid": null,
+      "scene": 3,
+      "start": 215.55,
+      "end": 217.967,
+      "dur": 2.417,
+      "file": "card_97e99eaf28.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 27,
+      "type": "clip",
+      "cid": "S04-C01",
+      "orig_cid": "S04-C01",
+      "scene": 4,
+      "start": 217.967,
+      "end": 227.993,
+      "dur": 10.026,
+      "file": "S04-C01_1796778945_4846097_v3.mp4",
+      "lufs": -16.14,
+      "gain": 0.14000000000000057,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Vy lại trễ."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Cô ấy bận ở phòng tranh, mẹ."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 28,
+      "type": "clip",
+      "cid": "S04-C02",
+      "orig_cid": "S04-C02",
+      "scene": 4,
+      "start": 227.993,
+      "end": 236.036,
+      "dur": 8.043,
+      "file": "S04-C02_1796883676_3822575_v3.mp4",
+      "lufs": -16.71,
+      "gain": 0.7100000000000009,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Con xin lỗi mẹ. Con có dẫn theo một người."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 29,
+      "type": "clip",
+      "cid": "S04-C03",
+      "orig_cid": "S04-C03",
+      "scene": 4,
+      "start": 236.036,
+      "end": 248.068,
+      "dur": 12.032,
+      "file": "S04-C03_1796883676_4679475_v3.mp4",
+      "lufs": -14.82,
+      "gain": -1.1799999999999997,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Mẹ còn nhớ Huy không? Bạn học cấp ba của con. Tụi con gặp lại ở buổi họp lớp."
+        },
+        {
+          "speaker": "Lan",
+          "text": "Mẹ nhớ."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 30,
+      "type": "clip",
+      "cid": "S04-C04",
+      "orig_cid": "S04-C04",
+      "scene": 4,
+      "start": 248.068,
+      "end": 256.11,
+      "dur": 8.042,
+      "file": "S04-C04_1796778945_2842647_v3.mp4",
+      "lufs": -46.03,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 31,
+      "type": "clip",
+      "cid": "S04-C05",
+      "orig_cid": "S04-C05",
+      "scene": 4,
+      "start": 256.11,
+      "end": 266.136,
+      "dur": 10.026,
+      "file": "S04-C05_1796778945_4382744_v3.mp4",
+      "lufs": -17.04,
+      "gain": 0.3899999999999999,
+      "dialogue": [
+        {
+          "speaker": "Huy",
+          "text": "Rất vui được gặp anh Minh. Vy kể về anh nhiều lắm."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Chào anh."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 32,
+      "type": "clip",
+      "cid": "S04-C06",
+      "orig_cid": "S04-C06",
+      "scene": 4,
+      "start": 266.136,
+      "end": 278.168,
+      "dur": 12.032,
+      "file": "S04-C06_1796883676_4735669_v3.mp4",
+      "lufs": -13.67,
+      "gain": -2.33,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Huy đang gọi vốn cho công ty mới. Em nghĩ anh nên đầu tư. Hai triệu đô thôi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 33,
+      "type": "clip",
+      "cid": "S04-C07",
+      "orig_cid": "S04-C07",
+      "scene": 4,
+      "start": 278.168,
+      "end": 286.21,
+      "dur": 8.042,
+      "file": "S04-C07_1796778944_2525229_v3.mp4",
+      "lufs": -43.64,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 34,
+      "type": "clip",
+      "cid": "S04-C08",
+      "orig_cid": "S04-C08",
+      "scene": 4,
+      "start": 286.21,
+      "end": 294.252,
+      "dur": 8.042,
+      "file": "S04-C08_1796778944_3885778_v3.mp4",
+      "lufs": -49.6,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 35,
+      "type": "clip",
+      "cid": "S04-C09",
+      "orig_cid": "S04-C09",
+      "scene": 4,
+      "start": 294.252,
+      "end": 302.294,
+      "dur": 8.042,
+      "file": "S04-C09_1796778944_2778502_v3.mp4",
+      "lufs": -48.35,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 36,
+      "type": "clip",
+      "cid": "S04-C10",
+      "orig_cid": "S04-C10",
+      "scene": 4,
+      "start": 302.294,
+      "end": 312.32,
+      "dur": 10.026,
+      "file": "S04-C10_1796778944_4067351_v3.mp4",
+      "lufs": -18.41,
+      "gain": -1.02,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Đồng hồ đẹp quá. Quà hả?"
+        },
+        {
+          "speaker": "Huy",
+          "text": "Một người bạn cũ tặng."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 37,
+      "type": "clip",
+      "cid": "S04-C11",
+      "orig_cid": "S04-C11",
+      "scene": 4,
+      "start": 312.32,
+      "end": 320.362,
+      "dur": 8.043,
+      "file": "S04-C11_1796883676_3153938_v3.mp4",
+      "lufs": -17.22,
+      "gain": 1.2199999999999989,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Người đó có mắt thẩm mỹ đó."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 38,
+      "type": "clip",
+      "cid": "S04-C12",
+      "orig_cid": "S04-C12",
+      "scene": 4,
+      "start": 320.362,
+      "end": 330.388,
+      "dur": 10.026,
+      "file": "S04-C12_1796778944_3274873_v3.mp4",
+      "lufs": -16.2,
+      "gain": 0.1999999999999993,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Người đó chắc quý anh lắm."
+        }
+      ],
+      "crop": "1266:718:8:0",
+      "has_bars": true
+    },
+    {
+      "idx": 39,
+      "type": "clip",
+      "cid": "S04-C13",
+      "orig_cid": "S04-C13",
+      "scene": 4,
+      "start": 330.388,
+      "end": 338.43,
+      "dur": 8.042,
+      "file": "S04-C13_1796778944_2612701_v3.mp4",
+      "lufs": -43.12,
+      "gain": 6.75,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 40,
+      "type": "clip",
+      "cid": "S04-C14",
+      "orig_cid": "S04-C14",
+      "scene": 4,
+      "start": 338.43,
+      "end": 346.472,
+      "dur": 8.042,
+      "file": "S04-C14_1796778944_2475827_v3.mp4",
+      "lufs": -51.69,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 41,
+      "type": "clip",
+      "cid": "S04-C15",
+      "orig_cid": "S04-C15",
+      "scene": 4,
+      "start": 346.472,
+      "end": 356.499,
+      "dur": 10.027,
+      "file": "S04-C15_1796883676_4354526_v3.mp4",
+      "lufs": -20.95,
+      "gain": -3.0500000000000007,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 42,
+      "type": "clip",
+      "cid": "S05-C01",
+      "orig_cid": "S05-C01",
+      "scene": 5,
+      "start": 356.499,
+      "end": 366.525,
+      "dur": 10.026,
+      "file": "S05-C01_1796778944_3381517_v3.mp4",
+      "lufs": -50.13,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 43,
+      "type": "clip",
+      "cid": "S05-C02",
+      "orig_cid": "S05-C02",
+      "scene": 5,
+      "start": 366.525,
+      "end": 374.567,
+      "dur": 8.042,
+      "file": "S05-C02_1796778943_2712703_v3.mp4",
+      "lufs": -26.54,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 44,
+      "type": "clip",
+      "cid": "S05-C03",
+      "orig_cid": "S05-C03",
+      "scene": 5,
+      "start": 374.567,
+      "end": 384.593,
+      "dur": 10.026,
+      "file": "S05-C03_1796778943_2572715_v3.mp4",
+      "lufs": -48.59,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 45,
+      "type": "clip",
+      "cid": "S05-C04",
+      "orig_cid": "S05-C04",
+      "scene": 5,
+      "start": 384.593,
+      "end": 392.635,
+      "dur": 8.042,
+      "file": "S05-C04_1796778943_3527465_v3.mp4",
+      "lufs": -50.82,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 46,
+      "type": "clip",
+      "cid": "S05-C05",
+      "orig_cid": "S05-C05",
+      "scene": 5,
+      "start": 392.635,
+      "end": 402.662,
+      "dur": 10.027,
+      "file": "S05-C05_1796883676_3630653_v3.mp4",
+      "lufs": -17.13,
+      "gain": 0.8500000000000001,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Anh sao vậy?"
+        },
+        {
+          "speaker": "Minh",
+          "text": "Anh hơi mệt."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 47,
+      "type": "clip",
+      "cid": "S05-C06",
+      "orig_cid": "S05-C06",
+      "scene": 5,
+      "start": 402.662,
+      "end": 412.688,
+      "dur": 10.027,
+      "file": "S05-C06_1796883676_3352282_v3.mp4",
+      "lufs": -13.93,
+      "gain": -2.0700000000000003,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Vậy nghĩ kỹ chuyện đầu tư cho Huy đi. Anh có bao giờ từ chối em đâu."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 48,
+      "type": "clip",
+      "cid": "S05-C07",
+      "orig_cid": "S05-C07",
+      "scene": 5,
+      "start": 412.688,
+      "end": 420.731,
+      "dur": 8.043,
+      "file": "S05-C07_1796883676_2979739_v3.mp4",
+      "lufs": -32.57,
+      "gain": 2.24,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 49,
+      "type": "clip",
+      "cid": "S05-C08",
+      "orig_cid": "S05-C08",
+      "scene": 5,
+      "start": 420.731,
+      "end": 430.757,
+      "dur": 10.026,
+      "file": "S05-C08_1796778943_3099393_v3.mp4",
+      "lufs": -47.14,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 50,
+      "type": "card",
+      "cid": "card_99a7f35e99",
+      "orig_cid": null,
+      "scene": 5,
+      "start": 430.757,
+      "end": 433.174,
+      "dur": 2.417,
+      "file": "card_99a7f35e99.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 51,
+      "type": "clip",
+      "cid": "S06-C01",
+      "orig_cid": "S06-C01",
+      "scene": 6,
+      "start": 433.174,
+      "end": 443.2,
+      "dur": 10.026,
+      "file": "S06-C01_1796814907_3984130_v3.mp4",
+      "lufs": -42.83,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 52,
+      "type": "clip",
+      "cid": "S06-C02",
+      "orig_cid": "S06-C02",
+      "scene": 6,
+      "start": 443.2,
+      "end": 453.226,
+      "dur": 10.026,
+      "file": "S06-C02_1796778943_3569445_v3.mp4",
+      "lufs": -51.42,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 53,
+      "type": "clip",
+      "cid": "S06-C03",
+      "orig_cid": "S06-C03",
+      "scene": 6,
+      "start": 453.226,
+      "end": 463.252,
+      "dur": 10.026,
+      "file": "S06-C03_1796814907_3235684_v3.mp4",
+      "lufs": -29.49,
+      "gain": -0.85,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 54,
+      "type": "clip",
+      "cid": "S06-C04",
+      "orig_cid": "S06-C04",
+      "scene": 6,
+      "start": 463.252,
+      "end": 471.294,
+      "dur": 8.042,
+      "file": "S06-C04_1796814907_2937794_v3.mp4",
+      "lufs": -37.32,
+      "gain": 7.32,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 55,
+      "type": "clip",
+      "cid": "S06-C05",
+      "orig_cid": "S06-C05",
+      "scene": 6,
+      "start": 471.294,
+      "end": 479.336,
+      "dur": 8.042,
+      "file": "S06-C05_1796814907_3701730_v3.mp4",
+      "lufs": -48.03,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 56,
+      "type": "clip",
+      "cid": "S06-C06",
+      "orig_cid": "S06-C06",
+      "scene": 6,
+      "start": 479.336,
+      "end": 489.362,
+      "dur": 10.026,
+      "file": "S06-C06_1796778943_3017020_v3.mp4",
+      "lufs": -16.73,
+      "gain": 0.7300000000000004,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Khang, tôi cần một luật sư. Không phải cho công ty."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 57,
+      "type": "clip",
+      "cid": "S06-C07",
+      "orig_cid": "S06-C07",
+      "scene": 6,
+      "start": 489.362,
+      "end": 497.404,
+      "dur": 8.042,
+      "file": "S06-C07_1796814907_2608476_v3.mp4",
+      "lufs": -22.65,
+      "gain": -1.3500000000000014,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 58,
+      "type": "clip",
+      "cid": "S07-C01",
+      "orig_cid": "S07-C01",
+      "scene": 7,
+      "start": 497.404,
+      "end": 505.446,
+      "dur": 8.042,
+      "file": "S07-C01_1796778942_5038384_v3.mp4",
+      "lufs": -36.03,
+      "gain": 3.5599999999999996,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 59,
+      "type": "clip",
+      "cid": "S07-C02",
+      "orig_cid": "S07-C02",
+      "scene": 7,
+      "start": 505.446,
+      "end": 515.472,
+      "dur": 10.026,
+      "file": "S07-C02_1796778942_4449172_v3.mp4",
+      "lufs": -16.42,
+      "gain": -0.52,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Tôi đã xem tài khoản chung của hai người. Cậu ngồi cho vững."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 60,
+      "type": "clip",
+      "cid": "S07-C03",
+      "orig_cid": "S07-C03",
+      "scene": 7,
+      "start": 515.472,
+      "end": 525.498,
+      "dur": 10.026,
+      "file": "S07-C03_1796778942_3579362_v3.mp4",
+      "lufs": -17.8,
+      "gain": -0.45999999999999996,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Sáu tháng qua Vy chuyển bốn trăm nghìn đô sang một công ty tên Gia Huy Capital."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 61,
+      "type": "clip",
+      "cid": "S07-C04",
+      "orig_cid": "S07-C04",
+      "scene": 7,
+      "start": 525.498,
+      "end": 533.54,
+      "dur": 8.043,
+      "file": "S07-C04_1796883676_2491282_v3.mp4",
+      "lufs": -17.59,
+      "gain": -0.1200000000000001,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Gia Huy. Lâm Gia Huy. Bạn học cũ của cô ấy."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 62,
+      "type": "clip",
+      "cid": "S07-C05",
+      "orig_cid": "S07-C05",
+      "scene": 7,
+      "start": 533.54,
+      "end": 543.566,
+      "dur": 10.026,
+      "file": "S07-C05_1796778942_3703065_v3.mp4",
+      "lufs": -15.2,
+      "gain": -0.8000000000000007,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Còn nữa. Cô ấy đã thuê luật sư ly hôn. Đơn sẽ nộp thứ Hai, ngay sau bữa tiệc."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 63,
+      "type": "clip",
+      "cid": "S07-C06",
+      "orig_cid": "S07-C06",
+      "scene": 7,
+      "start": 543.566,
+      "end": 553.592,
+      "dur": 10.026,
+      "file": "S07-C06_1796778942_4601364_v3.mp4",
+      "lufs": -16.06,
+      "gain": 0.05999999999999872,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Cô ấy đòi nửa công ty và căn nhà."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Căn nhà đó tôi vẽ từng nét."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 64,
+      "type": "clip",
+      "cid": "S07-C07",
+      "orig_cid": "S07-C07",
+      "scene": 7,
+      "start": 553.592,
+      "end": 557.834,
+      "dur": 4.242,
+      "file": "S07-C07_1796814907_3378028_v3.mp4",
+      "lufs": -38.31,
+      "gain": 8.310000000000002,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 65,
+      "type": "clip",
+      "cid": "S07-C08",
+      "orig_cid": "S07-C08",
+      "scene": 7,
+      "start": 557.834,
+      "end": 567.86,
+      "dur": 10.026,
+      "file": "S07-C08_1796778942_3397311_v3.mp4",
+      "lufs": -16.68,
+      "gain": -0.31000000000000005,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Tôi có đủ để cô ta trắng tay và mất mặt ngay tối thứ Bảy. Cậu muốn không?"
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 66,
+      "type": "clip",
+      "cid": "S07-C09",
+      "orig_cid": "S07-C09",
+      "scene": 7,
+      "start": 567.86,
+      "end": 577.886,
+      "dur": 10.026,
+      "file": "S07-C09_1796778942_4134479_v3.mp4",
+      "lufs": -18.16,
+      "gain": 2.16,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Ly mang họ của cả hai đứa tôi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 67,
+      "type": "clip",
+      "cid": "S07-C10",
+      "orig_cid": "S07-C10",
+      "scene": 7,
+      "start": 577.886,
+      "end": 585.928,
+      "dur": 8.042,
+      "file": "S07-C10_1796778941_2887531_v3.mp4",
+      "lufs": -41.21,
+      "gain": 2.37,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 68,
+      "type": "clip",
+      "cid": "S07-C11",
+      "orig_cid": "S07-C11",
+      "scene": 7,
+      "start": 585.928,
+      "end": 595.954,
+      "dur": 10.026,
+      "file": "S07-C11_1796778942_4879302_v3.mp4",
+      "lufs": -16.91,
+      "gain": 0.4099999999999999,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Vậy ai gửi cho cậu tờ hoá đơn?"
+        },
+        {
+          "speaker": "Minh",
+          "text": "Tôi không biết."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 69,
+      "type": "clip",
+      "cid": "S07-C12",
+      "orig_cid": "S07-C12",
+      "scene": 7,
+      "start": 595.954,
+      "end": 603.996,
+      "dur": 8.042,
+      "file": "S07-C12_1796778941_4265489_v3.mp4",
+      "lufs": -39.43,
+      "gain": 9.43,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 70,
+      "type": "card",
+      "cid": "card_bc0872bac2",
+      "orig_cid": null,
+      "scene": 7,
+      "start": 603.996,
+      "end": 606.413,
+      "dur": 2.417,
+      "file": "card_bc0872bac2.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 71,
+      "type": "clip",
+      "cid": "S08-C01",
+      "orig_cid": "S08-C01",
+      "scene": 8,
+      "start": 606.413,
+      "end": 616.439,
+      "dur": 10.026,
+      "file": "S08-C01_1796778941_7958587_v3.mp4",
+      "lufs": -42.93,
+      "gain": 11.61,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 72,
+      "type": "clip",
+      "cid": "S08-C02",
+      "orig_cid": "S08-C02",
+      "scene": 8,
+      "start": 616.439,
+      "end": 626.465,
+      "dur": 10.026,
+      "file": "S08-C02_1796778941_9382887_v3.mp4",
+      "lufs": -17.68,
+      "gain": 1.29,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Tháng nào cũng là con đưa mẹ đi khám."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Vy bận, mẹ."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 73,
+      "type": "clip",
+      "cid": "S08-C03",
+      "orig_cid": "S08-C03",
+      "scene": 8,
+      "start": 626.465,
+      "end": 634.507,
+      "dur": 8.042,
+      "file": "S08-C03_1796778941_3474684_v3.mp4",
+      "lufs": -17.55,
+      "gain": 1.5500000000000007,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Nó không bận. Con biết mà."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 74,
+      "type": "clip",
+      "cid": "S08-C04",
+      "orig_cid": "S08-C04",
+      "scene": 8,
+      "start": 634.507,
+      "end": 642.549,
+      "dur": 8.042,
+      "file": "S08-C04_1796778941_3285662_v3.mp4",
+      "lufs": -40.95,
+      "gain": 10.950000000000003,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 75,
+      "type": "clip",
+      "cid": "S08-C05",
+      "orig_cid": "S08-C05",
+      "scene": 8,
+      "start": 642.549,
+      "end": 652.575,
+      "dur": 10.026,
+      "file": "S08-C05_1796778941_5957284_v3.mp4",
+      "lufs": -45.81,
+      "gain": 9.03,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 76,
+      "type": "clip",
+      "cid": "S08-C06",
+      "orig_cid": "S08-C06",
+      "scene": 8,
+      "start": 652.575,
+      "end": 660.617,
+      "dur": 8.042,
+      "file": "S08-C06_1796778940_3826871_v3.mp4",
+      "lufs": -45.62,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 77,
+      "type": "clip",
+      "cid": "S08-C07",
+      "orig_cid": "S08-C07",
+      "scene": 8,
+      "start": 660.617,
+      "end": 670.643,
+      "dur": 10.026,
+      "file": "S08-C07_1796778940_3473791_v3.mp4",
+      "lufs": -17.37,
+      "gain": -0.21999999999999997,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Phong bì hôm trước là mẹ gửi. Mẹ thấy tờ hoá đơn trên bàn nó ở phòng tranh."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 78,
+      "type": "clip",
+      "cid": "S08-C08",
+      "orig_cid": "S08-C08",
+      "scene": 8,
+      "start": 670.643,
+      "end": 680.669,
+      "dur": 10.026,
+      "file": "S08-C08_1796778940_7322411_v3.mp4",
+      "lufs": -17.13,
+      "gain": 1.129999999999999,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Sao mẹ không nói thẳng với con?"
+        },
+        {
+          "speaker": "Lan",
+          "text": "Vì mẹ muốn con tự thấy trước."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 79,
+      "type": "clip",
+      "cid": "S08-C09",
+      "orig_cid": "S08-C09",
+      "scene": 8,
+      "start": 680.669,
+      "end": 692.701,
+      "dur": 12.032,
+      "file": "S08-C09_1796778940_5335199_v3.mp4",
+      "lufs": -15.49,
+      "gain": -1.24,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Ba mươi năm trước mẹ đã làm đúng chuyện này với ba của Vy. Ông ấy biết, và ông ấy im lặng tới ngày mất."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 80,
+      "type": "clip",
+      "cid": "S08-C10",
+      "orig_cid": "S08-C10",
+      "scene": 8,
+      "start": 692.701,
+      "end": 700.743,
+      "dur": 8.042,
+      "file": "S08-C10_1796778940_3603307_v3.mp4",
+      "lufs": -15.69,
+      "gain": -0.3100000000000005,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Mẹ không để con im lặng như ông ấy."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 81,
+      "type": "clip",
+      "cid": "S08-C11",
+      "orig_cid": "S08-C11",
+      "scene": 8,
+      "start": 700.743,
+      "end": 710.769,
+      "dur": 10.026,
+      "file": "S08-C11_1796778940_6146725_v3.mp4",
+      "lufs": -16.03,
+      "gain": 0.030000000000001137,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Mẹ đứng về phía con mà chống lại con gái mẹ sao?"
+        },
+        {
+          "speaker": "Lan",
+          "text": "Mẹ đứng về phía cháu ngoại mẹ."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 82,
+      "type": "clip",
+      "cid": "S08-C12",
+      "orig_cid": "S08-C12",
+      "scene": 8,
+      "start": 710.769,
+      "end": 720.795,
+      "dur": 10.026,
+      "file": "S08-C12_1796778940_6527982_v3.mp4",
+      "lufs": -16.3,
+      "gain": -0.1200000000000001,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Nhưng đừng làm nhục nó trước hai trăm người. Không phải vì nó. Vì Ly."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 83,
+      "type": "clip",
+      "cid": "S08-C13",
+      "orig_cid": "S08-C13",
+      "scene": 8,
+      "start": 720.795,
+      "end": 728.837,
+      "dur": 8.042,
+      "file": "S08-C13_1796778940_2517032_v3.mp4",
+      "lufs": -20.46,
+      "gain": 0.6000000000000001,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Con hiểu."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 84,
+      "type": "clip",
+      "cid": "S08-C14",
+      "orig_cid": "S08-C14",
+      "scene": 8,
+      "start": 728.837,
+      "end": 738.864,
+      "dur": 10.027,
+      "file": "S08-C14_1796883676_6561520_v3.mp4",
+      "lufs": -40.51,
+      "gain": 10.509999999999998,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 85,
+      "type": "clip",
+      "cid": "S09-C01",
+      "orig_cid": "S09-C01",
+      "scene": 9,
+      "start": 738.864,
+      "end": 748.89,
+      "dur": 10.026,
+      "file": "S09-C01_1796778940_3129546_v3.mp4",
+      "lufs": -15.2,
+      "gain": -0.8000000000000007,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Hôm nay con đàn hay lắm."
+        },
+        {
+          "speaker": "Ly",
+          "text": "Ba ngồi hàng đầu thiệt."
+        }
+      ],
+      "crop": "1278:720:0:0",
+      "has_bars": true
+    },
+    {
+      "idx": 86,
+      "type": "clip",
+      "cid": "S09-C02",
+      "orig_cid": "S09-C02",
+      "scene": 9,
+      "start": 748.89,
+      "end": 758.916,
+      "dur": 10.026,
+      "file": "S09-C02_1796797430_2554477_v3.mp4",
+      "lufs": -14.46,
+      "gain": -1.5399999999999991,
+      "dialogue": [
+        {
+          "speaker": "Ly",
+          "text": "Hôm nay mẹ không tới. Nhưng con thấy mẹ ngồi trong xe với chú Huy ở cổng trường."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 87,
+      "type": "clip",
+      "cid": "S09-C03",
+      "orig_cid": "S09-C03",
+      "scene": 9,
+      "start": 758.916,
+      "end": 766.958,
+      "dur": 8.042,
+      "file": "S09-C03_1796778940_2048997_v3.mp4",
+      "lufs": -51.09,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 88,
+      "type": "clip",
+      "cid": "S09-C04",
+      "orig_cid": "S09-C04",
+      "scene": 9,
+      "start": 766.958,
+      "end": 776.984,
+      "dur": 10.027,
+      "file": "S09-C04_1796884617_2503962_v3_crop.mp4",
+      "lufs": -16.31,
+      "gain": 0.3099999999999987,
+      "dialogue": [
+        {
+          "speaker": "Ly",
+          "text": "Mẹ dặn con đừng kể với ba. Con có phải giữ bí mật cho mẹ không ba?"
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 89,
+      "type": "clip",
+      "cid": "S09-C05",
+      "orig_cid": "S09-C05",
+      "scene": 9,
+      "start": 776.984,
+      "end": 787.011,
+      "dur": 10.027,
+      "file": "S09-C05_1796883676_2547931_v3.mp4",
+      "lufs": -17.53,
+      "gain": 0.26,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Không. Giữ bí mật của người lớn không phải việc của con. Con không có lỗi gì hết."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 90,
+      "type": "clip",
+      "cid": "S09-C06",
+      "orig_cid": "S09-C06",
+      "scene": 9,
+      "start": 787.011,
+      "end": 795.054,
+      "dur": 8.043,
+      "file": "S09-C06_1796883676_2962914_v3.mp4",
+      "lufs": -30.61,
+      "gain": 0.6099999999999994,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 91,
+      "type": "clip",
+      "cid": "S09-C07",
+      "orig_cid": "S09-C07",
+      "scene": 9,
+      "start": 795.054,
+      "end": 803.096,
+      "dur": 8.043,
+      "file": "S09-C07_1796883676_2730875_v3.mp4",
+      "lufs": -47.24,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 92,
+      "type": "clip",
+      "cid": "S09-C08",
+      "orig_cid": "S09-C08",
+      "scene": 9,
+      "start": 803.096,
+      "end": 813.123,
+      "dur": 10.027,
+      "file": "S09-C08_1796883676_3311955_v3.mp4",
+      "lufs": -48.2,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 93,
+      "type": "card",
+      "cid": "card_eb5ce76d3d",
+      "orig_cid": null,
+      "scene": 9,
+      "start": 813.123,
+      "end": 815.54,
+      "dur": 2.417,
+      "file": "card_eb5ce76d3d.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 94,
+      "type": "clip",
+      "cid": "S10-C01",
+      "orig_cid": "S10-C01",
+      "scene": 10,
+      "start": 815.54,
+      "end": 825.566,
+      "dur": 10.026,
+      "file": "S10-C01_1796814907_3811292_v3.mp4",
+      "lufs": -26.95,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 95,
+      "type": "clip",
+      "cid": "S10-C02",
+      "orig_cid": "S10-C02",
+      "scene": 10,
+      "start": 825.566,
+      "end": 835.592,
+      "dur": 10.026,
+      "file": "S10-C02_1796814907_2909052_v3.mp4",
+      "lufs": -13.41,
+      "gain": -2.59,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Mười năm rồi mà anh ta vẫn tin là em yêu anh ta."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 96,
+      "type": "clip",
+      "cid": "S10-C03",
+      "orig_cid": "S10-C03",
+      "scene": 10,
+      "start": 835.592,
+      "end": 845.618,
+      "dur": 10.026,
+      "file": "S10-C03_1796778939_3072695_v3.mp4",
+      "lufs": -16.51,
+      "gain": -0.3799999999999999,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Anh ta ký séc không hỏi một câu."
+        },
+        {
+          "speaker": "Huy",
+          "text": "Một người chồng lý tưởng."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 97,
+      "type": "clip",
+      "cid": "S10-C04",
+      "orig_cid": "S10-C04",
+      "scene": 10,
+      "start": 845.618,
+      "end": 855.644,
+      "dur": 10.026,
+      "file": "S10-C04_1796778939_3269226_v3.mp4",
+      "lufs": -14.01,
+      "gain": -1.9900000000000002,
+      "dialogue": [
+        {
+          "speaker": "Huy",
+          "text": "Sau tiệc là em tự do."
+        },
+        {
+          "speaker": "Vy",
+          "text": "Sau tiệc là em có nửa công ty. Rồi mình đi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 98,
+      "type": "clip",
+      "cid": "S10-C05",
+      "orig_cid": "S10-C05",
+      "scene": 10,
+      "start": 855.644,
+      "end": 863.686,
+      "dur": 8.042,
+      "file": "S10-C05_1796778939_2650670_v3.mp4",
+      "lufs": -17.94,
+      "gain": 1.1099999999999999,
+      "dialogue": [
+        {
+          "speaker": "Huy",
+          "text": "Còn con bé?"
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 99,
+      "type": "clip",
+      "cid": "S10-C06",
+      "orig_cid": "S10-C06",
+      "scene": 10,
+      "start": 863.686,
+      "end": 871.728,
+      "dur": 8.042,
+      "file": "S10-C06_1796778939_2958738_v3.mp4",
+      "lufs": -13.53,
+      "gain": -2.4700000000000006,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Ly quen ở với ba nó rồi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 100,
+      "type": "clip",
+      "cid": "S10-C07",
+      "orig_cid": "S10-C07",
+      "scene": 10,
+      "start": 871.728,
+      "end": 879.77,
+      "dur": 8.042,
+      "file": "S10-C07_1796778939_2211674_v3.mp4",
+      "lufs": -48.06,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 101,
+      "type": "clip",
+      "cid": "S10-C08",
+      "orig_cid": "S10-C08",
+      "scene": 10,
+      "start": 879.77,
+      "end": 889.796,
+      "dur": 10.027,
+      "file": "S10-C08_1796886996_3283485_v3.mp4",
+      "lufs": -14.84,
+      "gain": -1.57,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Sáng mai em hoàn tất phần còn lại cho dự án của anh."
+        },
+        {
+          "speaker": "Huy",
+          "text": "Em luôn là người hiểu anh nhất."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 102,
+      "type": "clip",
+      "cid": "S10-C09",
+      "orig_cid": "S10-C09",
+      "scene": 10,
+      "start": 889.796,
+      "end": 897.838,
+      "dur": 8.042,
+      "file": "S10-C09_1796778939_2917230_v3.mp4",
+      "lufs": -40.95,
+      "gain": 10.950000000000003,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 103,
+      "type": "clip",
+      "cid": "S10-C10",
+      "orig_cid": "S10-C10",
+      "scene": 10,
+      "start": 897.838,
+      "end": 905.881,
+      "dur": 8.043,
+      "file": "S10-C10_1796883676_2642486_v3.mp4",
+      "lufs": -46.41,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 104,
+      "type": "clip",
+      "cid": "S10-C11",
+      "orig_cid": "S10-C11",
+      "scene": 10,
+      "start": 905.881,
+      "end": 915.907,
+      "dur": 10.026,
+      "file": "S10-C11_1796778939_3106968_v3.mp4",
+      "lufs": -19.22,
+      "gain": 0.79,
+      "dialogue": [
+        {
+          "speaker": "Huy",
+          "text": "Thứ Hai là xong. Đặt vé đi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 105,
+      "type": "clip",
+      "cid": "S11-C01",
+      "orig_cid": "S11-C01",
+      "scene": 11,
+      "start": 915.907,
+      "end": 925.933,
+      "dur": 10.026,
+      "file": "S11-C01_1796778939_3028481_v3.mp4",
+      "lufs": -43.84,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1274:720:0:0",
+      "has_bars": true
+    },
+    {
+      "idx": 106,
+      "type": "clip",
+      "cid": "S11-C02",
+      "orig_cid": "S11-C02",
+      "scene": 11,
+      "start": 925.933,
+      "end": 935.959,
+      "dur": 10.026,
+      "file": "S11-C02_1796778939_3075067_v3.mp4",
+      "lufs": -15.47,
+      "gain": -0.5299999999999994,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Tôi cho người kiểm tra Lâm Gia Huy rồi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 107,
+      "type": "clip",
+      "cid": "S11-C03",
+      "orig_cid": "S11-C03",
+      "scene": 11,
+      "start": 935.959,
+      "end": 947.991,
+      "dur": 12.032,
+      "file": "S11-C03_1796778939_3134614_v3.mp4",
+      "lufs": -18.25,
+      "gain": -0.6,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Gia Huy Capital không tồn tại. Ba người phụ nữ trước cô ấy đều mất sạch. Vy là người thứ tư."
+        }
+      ],
+      "crop": "1278:642:0:78",
+      "has_bars": true
+    },
+    {
+      "idx": 108,
+      "type": "clip",
+      "cid": "S11-C04",
+      "orig_cid": "S11-C04",
+      "scene": 11,
+      "start": 947.991,
+      "end": 956.033,
+      "dur": 8.042,
+      "file": "S11-C04_1796778939_2370221_v3.mp4",
+      "lufs": -49.0,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 109,
+      "type": "clip",
+      "cid": "S11-C05",
+      "orig_cid": "S11-C05",
+      "scene": 11,
+      "start": 956.033,
+      "end": 966.059,
+      "dur": 10.026,
+      "file": "S11-C05_1796778939_3581900_v3.mp4",
+      "lufs": -16.45,
+      "gain": 0.29000000000000004,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Cứ để hắn lấy hết. Cô ta đáng bị vậy."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Đó là mẹ của Ly."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 110,
+      "type": "clip",
+      "cid": "S11-C06",
+      "orig_cid": "S11-C06",
+      "scene": 11,
+      "start": 966.059,
+      "end": 974.101,
+      "dur": 8.042,
+      "file": "S11-C06_1796778938_2538759_v3.mp4",
+      "lufs": -48.87,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 111,
+      "type": "clip",
+      "cid": "S11-C07",
+      "orig_cid": "S11-C07",
+      "scene": 11,
+      "start": 974.101,
+      "end": 984.127,
+      "dur": 10.026,
+      "file": "S11-C07_1796778939_3248496_v3.mp4",
+      "lufs": -33.87,
+      "gain": 2.09,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 112,
+      "type": "clip",
+      "cid": "S11-C08",
+      "orig_cid": "S11-C08",
+      "scene": 11,
+      "start": 984.127,
+      "end": 994.153,
+      "dur": 10.026,
+      "file": "S11-C08_1796778938_3143402_v3.mp4",
+      "lufs": -47.4,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 113,
+      "type": "clip",
+      "cid": "S11-C09",
+      "orig_cid": "S11-C09",
+      "scene": 11,
+      "start": 994.153,
+      "end": 1002.195,
+      "dur": 8.042,
+      "file": "S11-C09_1796778938_2825871_v3.mp4",
+      "lufs": -19.29,
+      "gain": 3.1100000000000003,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Cậu chắc chưa?"
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 114,
+      "type": "clip",
+      "cid": "S11-C10",
+      "orig_cid": "S11-C10",
+      "scene": 11,
+      "start": 1002.195,
+      "end": 1012.221,
+      "dur": 10.026,
+      "file": "S11-C10_1796778938_2623015_v3.mp4",
+      "lufs": -15.97,
+      "gain": -0.02999999999999936,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Trước bữa tiệc tôi sẽ nói với cô ấy về Huy. Cô ấy còn một cơ hội."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 115,
+      "type": "clip",
+      "cid": "S11-C11",
+      "orig_cid": "S11-C11",
+      "scene": 11,
+      "start": 1012.221,
+      "end": 1022.248,
+      "dur": 10.027,
+      "file": "S11-C11_1796886996_3093333_v3.mp4",
+      "lufs": -16.35,
+      "gain": 0.32000000000000006,
+      "dialogue": [
+        {
+          "speaker": "Khang",
+          "text": "Còn nếu cô ấy không nghe?"
+        },
+        {
+          "speaker": "Minh",
+          "text": "Thì đây sẽ là món quà tôi tặng cô ấy."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 116,
+      "type": "clip",
+      "cid": "S11-C12",
+      "orig_cid": "S11-C12",
+      "scene": 11,
+      "start": 1022.248,
+      "end": 1030.29,
+      "dur": 8.042,
+      "file": "S11-C12_1796778938_2253999_v3.mp4",
+      "lufs": -46.65,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1278:720:0:0",
+      "has_bars": true
+    },
+    {
+      "idx": 117,
+      "type": "clip",
+      "cid": "S11-C13",
+      "orig_cid": "S11-C13",
+      "scene": 11,
+      "start": 1030.29,
+      "end": 1038.332,
+      "dur": 8.042,
+      "file": "S11-C13_1796778938_2491332_v3.mp4",
+      "lufs": -45.98,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 118,
+      "type": "card",
+      "cid": "card_2046a1c3d5",
+      "orig_cid": null,
+      "scene": 11,
+      "start": 1038.332,
+      "end": 1040.748,
+      "dur": 2.417,
+      "file": "card_2046a1c3d5.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 119,
+      "type": "clip",
+      "cid": "S12-C01",
+      "orig_cid": "S12-C01",
+      "scene": 12,
+      "start": 1040.748,
+      "end": 1050.774,
+      "dur": 10.026,
+      "file": "S12-C01_1796778938_3313714_v3.mp4",
+      "lufs": -36.49,
+      "gain": 6.490000000000002,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 120,
+      "type": "clip",
+      "cid": "S12-C02",
+      "orig_cid": "S12-C02",
+      "scene": 12,
+      "start": 1050.774,
+      "end": 1060.8,
+      "dur": 10.026,
+      "file": "S12-C02_1796778938_2541344_v3.mp4",
+      "lufs": -17.66,
+      "gain": -1.1099999999999999,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Em có chắc về công ty của Huy không? Anh nghe vài chuyện không hay."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 121,
+      "type": "clip",
+      "cid": "S12-C03",
+      "orig_cid": "S12-C03",
+      "scene": 12,
+      "start": 1060.8,
+      "end": 1068.842,
+      "dur": 8.042,
+      "file": "S12-C03_1796778938_2723824_v3.mp4",
+      "lufs": -36.7,
+      "gain": 6.700000000000003,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 122,
+      "type": "clip",
+      "cid": "S12-C04",
+      "orig_cid": "S12-C04",
+      "scene": 12,
+      "start": 1068.842,
+      "end": 1078.868,
+      "dur": 10.026,
+      "file": "S12-C04_1796778938_2998467_v3.mp4",
+      "lufs": -15.42,
+      "gain": -0.5800000000000001,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Anh ghen với một người bạn học hả? Anh biết gì về kinh doanh ngoài mấy bản vẽ."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 123,
+      "type": "clip",
+      "cid": "S12-C05",
+      "orig_cid": "S12-C05",
+      "scene": 12,
+      "start": 1078.868,
+      "end": 1082.918,
+      "dur": 4.05,
+      "file": "S12-C05_1796778938_2479549_v3_e4.05.mp4",
+      "lufs": -20.06,
+      "gain": 0.24,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Anh chỉ không muốn em mất tiền."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 124,
+      "type": "clip",
+      "cid": "S12-C06",
+      "orig_cid": "S12-C06",
+      "scene": 12,
+      "start": 1082.918,
+      "end": 1092.945,
+      "dur": 10.027,
+      "file": "S12-C06_1796883676_3649030_v3.mp4",
+      "lufs": -15.06,
+      "gain": -0.9399999999999995,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Tiền của em, em tự lo. Mai em mặc đầm xanh. Anh nhớ cười cho đẹp."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 125,
+      "type": "clip",
+      "cid": "S12-C07",
+      "orig_cid": "S12-C07",
+      "scene": 12,
+      "start": 1092.945,
+      "end": 1100.987,
+      "dur": 8.042,
+      "file": "S12-C07_1796778938_2976650_v3.mp4",
+      "lufs": -43.64,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 126,
+      "type": "clip",
+      "cid": "S12-C08",
+      "orig_cid": "S12-C08",
+      "scene": 12,
+      "start": 1100.987,
+      "end": 1109.904,
+      "dur": 8.917,
+      "file": "S12-C08_1796778938_3501040_v3_e8.9.mp4",
+      "lufs": -46.06,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 127,
+      "type": "clip",
+      "cid": "S12-C09",
+      "orig_cid": "S12-C09",
+      "scene": 12,
+      "start": 1109.904,
+      "end": 1117.946,
+      "dur": 8.042,
+      "file": "S12-C09_1796778938_2492064_v3.mp4",
+      "lufs": -43.43,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 128,
+      "type": "card",
+      "cid": "card_36620b4280",
+      "orig_cid": null,
+      "scene": 12,
+      "start": 1117.946,
+      "end": 1120.362,
+      "dur": 2.417,
+      "file": "card_36620b4280.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 129,
+      "type": "clip",
+      "cid": "S13-C01",
+      "orig_cid": "S13-C01",
+      "scene": 13,
+      "start": 1120.362,
+      "end": 1130.389,
+      "dur": 10.027,
+      "file": "S13-C01_1796883676_6334919_v3.mp4",
+      "lufs": -33.33,
+      "gain": 3.3299999999999983,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 130,
+      "type": "clip",
+      "cid": "S13-C02",
+      "orig_cid": "S13-C02",
+      "scene": 13,
+      "start": 1130.389,
+      "end": 1140.416,
+      "dur": 10.027,
+      "file": "S13-C02_1796883676_3538690_v3.mp4",
+      "lufs": -31.91,
+      "gain": 1.9100000000000001,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 131,
+      "type": "clip",
+      "cid": "S13-C03",
+      "orig_cid": "S13-C03",
+      "scene": 13,
+      "start": 1140.416,
+      "end": 1148.458,
+      "dur": 8.043,
+      "file": "S13-C03_1796883676_2901380_v3.mp4",
+      "lufs": -13.13,
+      "gain": -2.869999999999999,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Cười lên. Tối nay là của em."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 132,
+      "type": "clip",
+      "cid": "S13-C04",
+      "orig_cid": "S13-C04",
+      "scene": 13,
+      "start": 1148.458,
+      "end": 1156.501,
+      "dur": 8.043,
+      "file": "S13-C04_1796883676_2760464_v3.mp4",
+      "lufs": -46.56,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 133,
+      "type": "clip",
+      "cid": "S13-C05",
+      "orig_cid": "S13-C05",
+      "scene": 13,
+      "start": 1156.501,
+      "end": 1166.528,
+      "dur": 10.027,
+      "file": "S13-C05_1796883676_4558996_v3.mp4",
+      "lufs": -21.37,
+      "gain": 2.3,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Mẹ."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 134,
+      "type": "clip",
+      "cid": "S13-C06",
+      "orig_cid": "S13-C06",
+      "scene": 13,
+      "start": 1166.528,
+      "end": 1176.554,
+      "dur": 10.027,
+      "file": "S13-C06_1796883676_3829619_v3.mp4",
+      "lufs": -15.13,
+      "gain": -0.8699999999999992,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Tối nay mẹ ngồi với con."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Dạ, mẹ."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 135,
+      "type": "clip",
+      "cid": "S13-C07",
+      "orig_cid": "S13-C07",
+      "scene": 13,
+      "start": 1176.554,
+      "end": 1184.597,
+      "dur": 8.043,
+      "file": "S13-C07_1796883676_2470796_v3.mp4",
+      "lufs": -45.15,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 136,
+      "type": "clip",
+      "cid": "S14-C01",
+      "orig_cid": "S14-C01",
+      "scene": 14,
+      "start": 1184.597,
+      "end": 1192.639,
+      "dur": 8.042,
+      "file": "S14-C01_1796779213_3164554_v3.mp4",
+      "lufs": -28.66,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 137,
+      "type": "clip",
+      "cid": "S14-C02",
+      "orig_cid": "S14-C02",
+      "scene": 14,
+      "start": 1192.639,
+      "end": 1202.666,
+      "dur": 10.027,
+      "file": "S14-C02_1796883676_3464329_v3.mp4",
+      "lufs": -13.2,
+      "gain": -2.8000000000000007,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Mười năm, và anh ấy vẫn là người đàn ông duy nhất của đời tôi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 138,
+      "type": "clip",
+      "cid": "S14-C03",
+      "orig_cid": "S14-C03",
+      "scene": 14,
+      "start": 1202.666,
+      "end": 1210.708,
+      "dur": 8.042,
+      "file": "S14-C03_1796797433_2887789_v3.mp4",
+      "lufs": -29.32,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 139,
+      "type": "clip",
+      "cid": "S14-C04",
+      "orig_cid": "S14-C04",
+      "scene": 14,
+      "start": 1210.708,
+      "end": 1218.75,
+      "dur": 8.042,
+      "file": "S14-C04_1796797425_2288201_v3.mp4",
+      "lufs": -50.86,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 140,
+      "type": "clip",
+      "cid": "S14-C05",
+      "orig_cid": "S14-C05",
+      "scene": 14,
+      "start": 1218.75,
+      "end": 1228.776,
+      "dur": 10.026,
+      "file": "S14-C05_1796814908_3930759_v3.mp4",
+      "lufs": -14.2,
+      "gain": -1.8000000000000007,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Tặng anh. Kỷ niệm mười năm."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 141,
+      "type": "clip",
+      "cid": "S14-C06",
+      "orig_cid": "S14-C06",
+      "scene": 14,
+      "start": 1228.776,
+      "end": 1238.802,
+      "dur": 10.026,
+      "file": "S14-C06_1796779213_4119514_v3.mp4",
+      "lufs": -35.14,
+      "gain": -1.45,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 142,
+      "type": "clip",
+      "cid": "S14-C07",
+      "orig_cid": "S14-C07",
+      "scene": 14,
+      "start": 1238.802,
+      "end": 1246.844,
+      "dur": 8.042,
+      "file": "S14-C07_1796797425_2775103_v3.mp4",
+      "lufs": -51.41,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 143,
+      "type": "clip",
+      "cid": "S14-C08",
+      "orig_cid": "S14-C08",
+      "scene": 14,
+      "start": 1246.844,
+      "end": 1254.886,
+      "dur": 8.043,
+      "file": "S14-C08_1796883676_2768468_v3.mp4",
+      "lufs": -46.62,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 144,
+      "type": "clip",
+      "cid": "S14-C09",
+      "orig_cid": "S14-C09",
+      "scene": 14,
+      "start": 1254.886,
+      "end": 1264.912,
+      "dur": 10.026,
+      "file": "S14-C09_1796814908_3280419_v3.mp4",
+      "lufs": -13.63,
+      "gain": -2.369999999999999,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Anh nói vài lời đi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 145,
+      "type": "clip",
+      "cid": "S01-C01_S15rep",
+      "orig_cid": "S01-C01",
+      "scene": 15,
+      "start": 1264.912,
+      "end": 1272.954,
+      "dur": 8.042,
+      "file": "S01-C01_1796778947_3546020_v3.mp4",
+      "lufs": -29.42,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 146,
+      "type": "clip",
+      "cid": "S01-C02_S15rep",
+      "orig_cid": "S01-C02",
+      "scene": 15,
+      "start": 1272.954,
+      "end": 1280.997,
+      "dur": 8.043,
+      "file": "S01-C02_1796883676_3305445_v3.mp4",
+      "lufs": -22.85,
+      "gain": -1.1499999999999986,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 147,
+      "type": "clip",
+      "cid": "S01-C03_S15rep",
+      "orig_cid": "S01-C03",
+      "scene": 15,
+      "start": 1280.997,
+      "end": 1289.039,
+      "dur": 8.042,
+      "file": "S01-C03_1796778947_2962245_v3.mp4",
+      "lufs": -27.92,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 148,
+      "type": "clip",
+      "cid": "S01-C04_S15rep",
+      "orig_cid": "S01-C04",
+      "scene": 15,
+      "start": 1289.039,
+      "end": 1297.081,
+      "dur": 8.042,
+      "file": "S01-C04_1796797420_2684798_v3.mp4",
+      "lufs": -52.9,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 149,
+      "type": "clip",
+      "cid": "S01-C05_S15rep",
+      "orig_cid": "S01-C05",
+      "scene": 15,
+      "start": 1297.081,
+      "end": 1307.108,
+      "dur": 10.027,
+      "file": "S01-C05_1796883676_3699312_v3.mp4",
+      "lufs": -16.51,
+      "gain": -0.24,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Mười năm trước, cô ấy tặng tôi một lời hứa. Hôm nay, tôi có một món quà cho vợ tôi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 150,
+      "type": "clip",
+      "cid": "S15-C01",
+      "orig_cid": "S15-C01",
+      "scene": 15,
+      "start": 1307.108,
+      "end": 1317.134,
+      "dur": 10.027,
+      "file": "S15-C01_1796883676_3837010_v3.mp4",
+      "lufs": -48.67,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 151,
+      "type": "clip",
+      "cid": "S15-C02",
+      "orig_cid": "S15-C02",
+      "scene": 15,
+      "start": 1317.134,
+      "end": 1325.177,
+      "dur": 8.043,
+      "file": "S15-C02_1796883676_2515715_v3.mp4",
+      "lufs": -16.91,
+      "gain": 0.43999999999999995,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Em mở sau, khi chỉ còn một mình."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 152,
+      "type": "clip",
+      "cid": "S15-C03",
+      "orig_cid": "S15-C03",
+      "scene": 15,
+      "start": 1325.177,
+      "end": 1333.22,
+      "dur": 8.043,
+      "file": "S15-C03_1796883676_2613089_v3.mp4",
+      "lufs": -14.61,
+      "gain": -1.3900000000000006,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Cái gì vậy anh?"
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 153,
+      "type": "clip",
+      "cid": "S15-C04",
+      "orig_cid": "S15-C04",
+      "scene": 15,
+      "start": 1333.22,
+      "end": 1345.252,
+      "dur": 12.032,
+      "file": "S15-C04_1796814908_3282707_v3.mp4",
+      "lufs": -16.28,
+      "gain": -1.48,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Cảm ơn mọi người đã tới. Đây là lần cuối tôi đứng ở đây với tư cách chồng của Vy."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 154,
+      "type": "clip",
+      "cid": "S15-C05",
+      "orig_cid": "S15-C05",
+      "scene": 15,
+      "start": 1345.252,
+      "end": 1353.294,
+      "dur": 8.042,
+      "file": "S15-C05_1796778937_2509340_v3.mp4",
+      "lufs": -29.3,
+      "gain": 0.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 155,
+      "type": "clip",
+      "cid": "S15-C06",
+      "orig_cid": "S15-C06",
+      "scene": 15,
+      "start": 1353.294,
+      "end": 1363.32,
+      "dur": 10.026,
+      "file": "S15-C06_1796814908_3104520_v3.mp4",
+      "lufs": -38.91,
+      "gain": 8.909999999999997,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 156,
+      "type": "clip",
+      "cid": "S15-C07",
+      "orig_cid": "S15-C07",
+      "scene": 15,
+      "start": 1363.32,
+      "end": 1371.346,
+      "dur": 8.027,
+      "file": "S15-C07_1796883676_4299136_v3_s2.0.mp4",
+      "lufs": -17.52,
+      "gain": 0.73,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Mình về thôi con."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 157,
+      "type": "clip",
+      "cid": "S15-C08",
+      "orig_cid": "S15-C08",
+      "scene": 15,
+      "start": 1371.346,
+      "end": 1377.846,
+      "dur": 6.5,
+      "file": "S15-C08_1796883676_3740537_v3_e6.5.mp4",
+      "lufs": -15.27,
+      "gain": -0.7300000000000004,
+      "dialogue": [
+        {
+          "speaker": "Lan",
+          "text": "Mẹ đã từng đứng đúng chỗ con đang đứng."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 158,
+      "type": "clip",
+      "cid": "S15-C09",
+      "orig_cid": "S15-C09",
+      "scene": 15,
+      "start": 1377.846,
+      "end": 1387.872,
+      "dur": 10.026,
+      "file": "S15-C09_1796778936_6491589_v3.mp4",
+      "lufs": -30.56,
+      "gain": 0.5599999999999987,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 159,
+      "type": "clip",
+      "cid": "S15-C10",
+      "orig_cid": "S15-C10",
+      "scene": 15,
+      "start": 1387.872,
+      "end": 1397.898,
+      "dur": 10.026,
+      "file": "S15-C10_1796778936_3244131_v3.mp4",
+      "lufs": -45.6,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1278:720:0:0",
+      "has_bars": true
+    },
+    {
+      "idx": 160,
+      "type": "clip",
+      "cid": "S16-C01",
+      "orig_cid": "S16-C01",
+      "scene": 16,
+      "start": 1397.898,
+      "end": 1405.94,
+      "dur": 8.042,
+      "file": "S16-C01_1796778936_3669415_v3.mp4",
+      "lufs": -45.27,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 161,
+      "type": "clip",
+      "cid": "S16-C02",
+      "orig_cid": "S16-C02",
+      "scene": 16,
+      "start": 1405.94,
+      "end": 1415.966,
+      "dur": 10.026,
+      "file": "S16-C02_1796778936_3114485_v3.mp4",
+      "lufs": -14.16,
+      "gain": -1.8399999999999999,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Anh điên rồi hả? Trước mặt hai trăm người!"
+        }
+      ],
+      "crop": "1278:720:0:0",
+      "has_bars": true
+    },
+    {
+      "idx": 162,
+      "type": "clip",
+      "cid": "S16-C03",
+      "orig_cid": "S16-C03",
+      "scene": 16,
+      "start": 1415.966,
+      "end": 1425.992,
+      "dur": 10.026,
+      "file": "S16-C03_1796778936_3670273_v3.mp4",
+      "lufs": -16.68,
+      "gain": -0.45999999999999996,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Anh không nói một lời nào về em. Món quà là ở chỗ đó."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 163,
+      "type": "clip",
+      "cid": "S16-C04",
+      "orig_cid": "S16-C04",
+      "scene": 16,
+      "start": 1425.992,
+      "end": 1436.018,
+      "dur": 10.026,
+      "file": "S16-C04_1796778936_3295394_v3.mp4",
+      "lufs": -41.71,
+      "gain": 11.71,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 164,
+      "type": "clip",
+      "cid": "S16-C05",
+      "orig_cid": "S16-C05",
+      "scene": 16,
+      "start": 1436.018,
+      "end": 1448.05,
+      "dur": 12.032,
+      "file": "S16-C05_1796778936_2974546_v3.mp4",
+      "lufs": -16.74,
+      "gain": -1.06,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Căn nhà và công ty nằm trong quỹ đứng tên Ly từ năm năm trước. Chính em bảo anh lập."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 165,
+      "type": "clip",
+      "cid": "S16-C06",
+      "orig_cid": "S16-C06",
+      "scene": 16,
+      "start": 1448.05,
+      "end": 1458.076,
+      "dur": 10.026,
+      "file": "S16-C06_1796778936_3029656_v3.mp4",
+      "lufs": -15.27,
+      "gain": -0.7300000000000004,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Tôi còn Huy."
+        },
+        {
+          "speaker": "Minh",
+          "text": "Công ty của Huy không tồn tại. Tối qua anh đã cố nói với em."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 166,
+      "type": "clip",
+      "cid": "S16-C07",
+      "orig_cid": "S16-C07",
+      "scene": 16,
+      "start": 1458.076,
+      "end": 1468.102,
+      "dur": 10.026,
+      "file": "S16-C07_1796778936_2941583_v3.mp4",
+      "lufs": -11.48,
+      "gain": -4.52,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Huy!"
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 167,
+      "type": "clip",
+      "cid": "S16-C08",
+      "orig_cid": "S16-C08",
+      "scene": 16,
+      "start": 1468.102,
+      "end": 1480.134,
+      "dur": 12.032,
+      "file": "S16-C08_1796778936_4072216_v3.mp4",
+      "lufs": -15.27,
+      "gain": -0.7300000000000004,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Ly, lại đây với mẹ."
+        },
+        {
+          "speaker": "Ly",
+          "text": "Con muốn về với ba."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 168,
+      "type": "clip",
+      "cid": "S16-C09",
+      "orig_cid": "S16-C09",
+      "scene": 16,
+      "start": 1480.134,
+      "end": 1490.16,
+      "dur": 10.026,
+      "file": "S16-C09_1796778936_3938633_v3.mp4",
+      "lufs": -44.0,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 169,
+      "type": "card",
+      "cid": "card_f6ec34d250",
+      "orig_cid": null,
+      "scene": 16,
+      "start": 1490.16,
+      "end": 1492.577,
+      "dur": 2.417,
+      "file": "card_f6ec34d250.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 170,
+      "type": "clip",
+      "cid": "S17-C01",
+      "orig_cid": "S17-C01",
+      "scene": 17,
+      "start": 1492.577,
+      "end": 1502.604,
+      "dur": 10.027,
+      "file": "S17-C01_1796883676_3534437_v3.mp4",
+      "lufs": -27.57,
+      "gain": -1.27,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 171,
+      "type": "clip",
+      "cid": "S17-C02",
+      "orig_cid": "S17-C02",
+      "scene": 17,
+      "start": 1502.604,
+      "end": 1512.63,
+      "dur": 10.026,
+      "file": "S17-C02_1796778936_3988750_v3.mp4",
+      "lufs": -14.49,
+      "gain": -1.5099999999999998,
+      "dialogue": [
+        {
+          "speaker": "Ly",
+          "text": "Bà ngoại ăn hết rồi kìa ba!"
+        },
+        {
+          "speaker": "Lan",
+          "text": "Tại ba con làm ngon."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 172,
+      "type": "clip",
+      "cid": "S17-C03",
+      "orig_cid": "S17-C03",
+      "scene": 17,
+      "start": 1512.63,
+      "end": 1520.672,
+      "dur": 8.042,
+      "file": "S17-C03_1796778936_2253423_v3.mp4",
+      "lufs": -48.18,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 173,
+      "type": "clip",
+      "cid": "S17-C04",
+      "orig_cid": "S17-C04",
+      "scene": 17,
+      "start": 1520.672,
+      "end": 1530.698,
+      "dur": 10.027,
+      "file": "S17-C04_1796883676_3566459_v3.mp4",
+      "lufs": -42.05,
+      "gain": 12.0,
+      "dialogue": [],
+      "crop": "1274:720:0:0",
+      "has_bars": true
+    },
+    {
+      "idx": 174,
+      "type": "clip",
+      "cid": "S17-C05",
+      "orig_cid": "S17-C05",
+      "scene": 17,
+      "start": 1530.698,
+      "end": 1540.725,
+      "dur": 10.027,
+      "file": "S17-C05_1796883676_3827576_v3.mp4",
+      "lufs": -20.58,
+      "gain": 0.9300000000000002,
+      "dialogue": [
+        {
+          "speaker": "Minh",
+          "text": "Ly, mẹ con tới."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 175,
+      "type": "clip",
+      "cid": "S17-C06",
+      "orig_cid": "S17-C06",
+      "scene": 17,
+      "start": 1540.725,
+      "end": 1550.751,
+      "dur": 10.026,
+      "file": "S17-C06_1796778936_3974083_v3.mp4",
+      "lufs": -39.3,
+      "gain": 9.299999999999997,
+      "dialogue": [],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 176,
+      "type": "clip",
+      "cid": "S17-C07",
+      "orig_cid": "S17-C07",
+      "scene": 17,
+      "start": 1550.751,
+      "end": 1562.783,
+      "dur": 12.032,
+      "file": "S17-C07_1796883676_4182416_v3.mp4",
+      "lufs": -15.6,
+      "gain": -0.40000000000000036,
+      "dialogue": [
+        {
+          "speaker": "Vy",
+          "text": "Em xin lỗi."
+        }
+      ],
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    },
+    {
+      "idx": 177,
+      "type": "card",
+      "cid": "card_41789c08d5",
+      "orig_cid": null,
+      "scene": 17,
+      "start": 1562.783,
+      "end": 1567.783,
+      "dur": 5.0,
+      "file": "card_41789c08d5.mp4",
+      "lufs": null,
+      "gain": 0.0,
+      "dialogue": "",
+      "crop": "1280:720:0:0",
+      "has_bars": false
+    }
+  ]
+}

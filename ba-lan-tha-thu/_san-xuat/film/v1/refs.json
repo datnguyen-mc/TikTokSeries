@@ -1,0 +1,503 @@
+{
+ "voices": {
+  "Thao": {
+   "name": "Thảo (giọng Bắc Hà Nội)",
+   "base": "Sulafat",
+   "desc": "Native Northern Vietnamese woman from Hanoi, 35 years old. Strictly authentic standard Hanoi Northern accent (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ, rõ dấu hỏi/ngã kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung). Soft warm alto, slow, quiet, restrained, never raises her voice.",
+   "note": "Thảo (35t, vợ, người nấu phở gốc Hà Nội). Nói giọng Bắc Hà Nội chuẩn, trầm ấm, chậm rãi, nhẫn nhịn."
+  },
+  "Phong": {
+   "name": "Phong (giọng Bắc Hà Nội)",
+   "base": "Algieba",
+   "desc": "Native Northern Vietnamese man from Hanoi, 38 years old. Strictly authentic standard Hanoi Northern accent (giọng Bắc Hà Nội chuẩn, nhanh nhạy, tròn chữ kiểu đàn ông Hà Nội, tuyệt đối không giọng Nam hay giọng Trung). Smooth bright baritone, charming, pleading when cornered.",
+   "note": "Phong (38t, chồng, đứng quầy quán phở Hà Nội). Nói giọng Bắc Hà Nội chuẩn, dẻo miệng, sáng giọng."
+  },
+  "Tra": {
+   "name": "Trà (giọng Bắc Hà Nội)",
+   "base": "Aoede",
+   "desc": "Native Northern Vietnamese woman from Hanoi, 26 years old. Strictly authentic standard Hanoi Northern accent (giọng Bắc Hà Nội chuẩn, phát âm chuẩn Hà Nội kiểu gái phố trẻ, tuyệt đối không giọng Nam hay giọng Trung). High sweet breathy voice when performing; flat, crisp and cold when alone.",
+   "note": "Thanh Trà (26t, food vlogger Hà Nội). Một giọng Bắc Hà Nội duy nhất: thảo mai ngọt ngào trước mặt người khác, lạnh nhạt sắc khi ở một mình."
+  },
+  "BeCom": {
+   "name": "Cốm (giọng Bắc Hà Nội)",
+   "base": "Leda",
+   "desc": "Native Northern Vietnamese girl from Hanoi, 10 years old. Strictly authentic standard Hanoi Northern accent (giọng Bắc Hà Nội chuẩn, giọng bé gái Hà Nội trong trẻo, tròn vành rõ chữ, tuyệt đối không giọng Nam hay giọng Trung). Clear small voice, observant and direct.",
+   "note": "Cốm (10t, con gái ở Hà Nội). Nói giọng Bắc Hà Nội chuẩn, trong trẻo, hỏi thẳng và tinh ý."
+  },
+  "BaLanh": {
+   "name": "Bà Lành (giọng Bắc Hà Nội)",
+   "base": "Gacrux",
+   "desc": "Native Northern Vietnamese elderly woman from old Hanoi, 62 years old. Strictly authentic traditional Hanoi Northern accent (giọng Bắc Hà Nội cổ chuẩn, nhẹ trầm, tuyệt đối không giọng Nam hay giọng Trung). Soft slightly hoarse voice, slow and resigned.",
+   "note": "Bà Lành (62t, mẹ Thảo, người Hà Nội gốc). Nói giọng Bắc Hà Nội cổ chuẩn, trầm nhẹ, cam chịu."
+  },
+  "CoXuyen": {
+   "name": "Cô Xuyến (giọng Bắc Hà Nội)",
+   "base": "Kore",
+   "desc": "Native Northern Vietnamese woman from Hanoi, 55 years old. Strictly authentic standard Hanoi Northern accent (giọng Bắc Hà Nội chuẩn, đanh gọn sắc nét kiểu phụ nữ Hà Nội trung niên, tuyệt đối không giọng Nam hay giọng Trung). Loud dry crisp voice, fast and blunt with sharp comic timing.",
+   "note": "Cô Xuyến (55t, phụ bếp lâu năm ở Hà Nội). Nói giọng Bắc Hà Nội chuẩn, đanh gọn, thẳng tính."
+  },
+  "BacKhach": {
+   "name": "Bác khách quen (giọng Bắc Hà Nội)",
+   "base": "Algenib",
+   "desc": "Native Northern Vietnamese man from old Hanoi, 60 years old. Strictly authentic traditional Hanoi Northern accent (giọng Bắc Hà Nội chuẩn, trầm ấm chậm rãi kiểu cụ ông Hà Nội, tuyệt đối không giọng Nam hay giọng Trung). Slow gravelly voice, few words.",
+   "note": "Bác khách quen (60t, khách ăn phở lâu năm ở Hà Nội). Nói giọng Bắc Hà Nội chuẩn, trầm khàn, ít lời."
+  },
+  "DauTu": {
+   "name": "Nhà đầu tư (giọng Bắc Hà Nội)",
+   "base": "Orus",
+   "desc": "Native Northern Vietnamese businessman from Hanoi, 50 years old. Strictly authentic standard Hanoi Northern accent (giọng Bắc Hà Nội chuẩn, sắc gọn dứt khoát, tuyệt đối không giọng Nam hay giọng Trung). Brisk confident voice.",
+   "note": "Nhà đầu tư (50t, doanh nhân Hà Nội). Nói giọng Bắc Hà Nội chuẩn, nhanh gọn, tự tin."
+  }
+ },
+ "looks": [
+  {
+   "code": "TH1",
+   "person": "Thao",
+   "name": "Thảo · Tạp dề bếp",
+   "star": true,
+   "voice": "sulafat",
+   "voice_profile": "Thảo (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a gentle, quietly pretty 35-year-old Vietnamese woman from Hanoi, slim, soft oval face without makeup, calm tired dark eyes, straight black hair in a low bun held by a plain wooden hairpin, a small old pale burn scar on the inside of her left wrist, capable working hands, wearing a plain grey short-sleeved T-shirt under a worn brown canvas bib apron, black trousers, rubber kitchen clogs, her hair in a low bun held by a plain wooden hairpin; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a plain grey short-sleeved T-shirt under a worn brown canvas bib apron, black trousers, rubber kitchen clogs, her hair in a low bun held by a plain wooden hairpin. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "TH2",
+   "person": "Thao",
+   "name": "Thảo · Đồ ở nhà",
+   "star": false,
+   "voice": "sulafat",
+   "voice_profile": "Thảo (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a gentle, quietly pretty 35-year-old Vietnamese woman from Hanoi, slim, soft oval face without makeup, calm tired dark eyes, straight black hair in a low bun held by a plain wooden hairpin, a small old pale burn scar on the inside of her left wrist, capable working hands, wearing a loose cream cotton blouse with three-quarter sleeves, dark-blue trousers, plain flat sandals, the same low bun with the wooden hairpin, no apron; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a loose cream cotton blouse with three-quarter sleeves, dark-blue trousers, plain flat sandals, the same low bun with the wooden hairpin, no apron. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "TH3",
+   "person": "Thao",
+   "name": "Thảo · Sơ mi trắng",
+   "star": false,
+   "voice": "sulafat",
+   "voice_profile": "Thảo (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a gentle, quietly pretty 35-year-old Vietnamese woman from Hanoi, slim, soft oval face without makeup, calm tired dark eyes, straight black hair in a low bun held by a plain wooden hairpin, a small old pale burn scar on the inside of her left wrist, capable working hands, wearing a crisp plain white long-sleeved shirt tucked into black trousers, flat black shoes, the same low bun with the wooden hairpin, no apron and no jewellery; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a crisp plain white long-sleeved shirt tucked into black trousers, flat black shoes, the same low bun with the wooden hairpin, no apron and no jewellery. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "TH4",
+   "person": "Thao",
+   "name": "Thảo · Áo bông gánh phở",
+   "star": false,
+   "voice": "sulafat",
+   "voice_profile": "Thảo (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a gentle, quietly pretty 35-year-old Vietnamese woman from Hanoi, slim, soft oval face without makeup, calm tired dark eyes, straight black hair in a low bun held by a plain wooden hairpin, a small old pale burn scar on the inside of her left wrist, capable working hands, wearing a padded dusty-rose winter jacket under a new dark-blue bib apron, a grey wool scarf, black trousers, the same low bun with the wooden hairpin; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a padded dusty-rose winter jacket under a new dark-blue bib apron, a grey wool scarf, black trousers, the same low bun with the wooden hairpin. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "PH1",
+   "person": "Phong",
+   "name": "Phong · Sơ mi trắng",
+   "star": true,
+   "voice": "algieba",
+   "voice_profile": "Phong (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a handsome, well-groomed 38-year-old Vietnamese man from Hanoi, tall, clean-shaven, neatly side-parted black hair, an easy charming smile with a dimple in the left cheek, a steel-bracelet wristwatch on his left wrist, wearing a white cotton shirt with the sleeves rolled to the elbows, charcoal trousers, brown leather shoes, a steel-bracelet wristwatch on his left wrist; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a white cotton shirt with the sleeves rolled to the elbows, charcoal trousers, brown leather shoes, a steel-bracelet wristwatch on his left wrist. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "PH6",
+   "person": "Phong",
+   "name": "Phong · Áo len",
+   "star": false,
+   "voice": "algieba",
+   "voice_profile": "Phong (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a handsome, well-groomed 38-year-old Vietnamese man from Hanoi, tall, clean-shaven, neatly side-parted black hair, an easy charming smile with a dimple in the left cheek, a steel-bracelet wristwatch on his left wrist, wearing a navy crew-neck wool sweater over a white collared shirt, charcoal trousers, brown leather shoes, clean-shaven, the same steel-bracelet wristwatch; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a navy crew-neck wool sweater over a white collared shirt, charcoal trousers, brown leather shoes, clean-shaven, the same steel-bracelet wristwatch. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "PH2",
+   "person": "Phong",
+   "name": "Phong · Áo vest anh chủ",
+   "star": false,
+   "voice": "algieba",
+   "voice_profile": "Phong (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a handsome, well-groomed 38-year-old Vietnamese man from Hanoi, tall, clean-shaven, neatly side-parted black hair, an easy charming smile with a dimple in the left cheek, a steel-bracelet wristwatch on his left wrist, wearing a fitted navy blazer over a white shirt with an open collar, slim grey trousers, polished black shoes, hair styled back with gel, the same steel-bracelet wristwatch; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a fitted navy blazer over a white shirt with an open collar, slim grey trousers, polished black shoes, hair styled back with gel, the same steel-bracelet wristwatch. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "PH3",
+   "person": "Phong",
+   "name": "Phong · Đồ ngủ",
+   "star": false,
+   "voice": "algieba",
+   "voice_profile": "Phong (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a handsome, well-groomed 38-year-old Vietnamese man from Hanoi, tall, clean-shaven, neatly side-parted black hair, an easy charming smile with a dimple in the left cheek, a steel-bracelet wristwatch on his left wrist, wearing a grey cotton T-shirt and dark-blue pyjama trousers, hair untidy, barefoot; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a grey cotton T-shirt and dark-blue pyjama trousers, hair untidy, barefoot. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "PH4",
+   "person": "Phong",
+   "name": "Phong · Áo bệnh nhân",
+   "star": false,
+   "voice": "algieba",
+   "voice_profile": "Phong (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a handsome, well-groomed 38-year-old Vietnamese man from Hanoi, tall, clean-shaven, neatly side-parted black hair, an easy charming smile with a dimple in the left cheek, a steel-bracelet wristwatch on his left wrist, wearing a pale-blue hospital patient pyjama set, unshaven, pale and drawn, an IV line taped to the back of his left hand, no wristwatch; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a pale-blue hospital patient pyjama set, unshaven, pale and drawn, an IV line taped to the back of his left hand, no wristwatch. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "PH5",
+   "person": "Phong",
+   "name": "Phong · Áo khoác nhàu",
+   "star": false,
+   "voice": "algieba",
+   "voice_profile": "Phong (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a handsome, well-groomed 38-year-old Vietnamese man from Hanoi, tall, clean-shaven, neatly side-parted black hair, an easy charming smile with a dimple in the left cheek, a steel-bracelet wristwatch on his left wrist, wearing a creased dark-grey zip jacket over a wrinkled white shirt, charcoal trousers, two days of stubble, thinner in the face, the same steel-bracelet wristwatch; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a creased dark-grey zip jacket over a wrinkled white shirt, charcoal trousers, two days of stubble, thinner in the face, the same steel-bracelet wristwatch. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "TR1",
+   "person": "Tra",
+   "name": "Trà · Váy trắng",
+   "star": true,
+   "voice": "aoede",
+   "voice_profile": "Trà (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a strikingly beautiful 26-year-old Vietnamese woman from Hanoi, slender, porcelain skin, large doe eyes, a small dark beauty mark under the outer corner of her eye (matching the attached character reference), long glossy dark-brown hair in soft waves, soft pink lips, wearing a simple white knee-length dress with short puff sleeves, a thin gold necklace, small pearl stud earrings, white low-heeled sandals, a small cream shoulder bag, light natural-looking makeup; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a simple white knee-length dress with short puff sleeves, a thin gold necklace, small pearl stud earrings, white low-heeled sandals, a small cream shoulder bag, light natural-looking makeup. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "TR2",
+   "person": "Tra",
+   "name": "Trà · Đồ ngủ lụa",
+   "star": false,
+   "voice": "aoede",
+   "voice_profile": "Trà (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a strikingly beautiful 26-year-old Vietnamese woman from Hanoi, slender, porcelain skin, large doe eyes, a small dark beauty mark under the outer corner of her eye (matching the attached character reference), long glossy dark-brown hair in soft waves, soft pink lips, wearing a pale-pink silk pyjama set with long sleeves, hair loose, bare face without makeup, the small pearl stud earrings; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a pale-pink silk pyjama set with long sleeves, hair loose, bare face without makeup, the small pearl stud earrings. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "TR3",
+   "person": "Tra",
+   "name": "Trà · Tạp dề của Thảo",
+   "star": false,
+   "voice": "aoede",
+   "voice_profile": "Trà (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a strikingly beautiful 26-year-old Vietnamese woman from Hanoi, slender, porcelain skin, large doe eyes, a small dark beauty mark under the outer corner of her eye (matching the attached character reference), long glossy dark-brown hair in soft waves, soft pink lips, wearing a pastel-pink blouse and white trousers under a worn brown canvas bib apron that is slightly too big for her, pearl stud earrings, perfect makeup, hair in a high ponytail; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a pastel-pink blouse and white trousers under a worn brown canvas bib apron that is slightly too big for her, pearl stud earrings, perfect makeup, hair in a high ponytail. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "TR4",
+   "person": "Tra",
+   "name": "Trà · Váy đỏ",
+   "star": false,
+   "voice": "aoede",
+   "voice_profile": "Trà (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a strikingly beautiful 26-year-old Vietnamese woman from Hanoi, slender, porcelain skin, large doe eyes, a small dark beauty mark under the outer corner of her eye (matching the attached character reference), long glossy dark-brown hair in soft waves, soft pink lips, wearing a fitted bright-red knee-length dress, red lipstick, hair in glossy waves, pearl stud earrings, red high-heeled shoes; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a fitted bright-red knee-length dress, red lipstick, hair in glossy waves, pearl stud earrings, red high-heeled shoes. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "TR5",
+   "person": "Tra",
+   "name": "Trà · Mặt mộc",
+   "star": false,
+   "voice": "aoede",
+   "voice_profile": "Trà (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a strikingly beautiful 26-year-old Vietnamese woman from Hanoi, slender, porcelain skin, large doe eyes, a small dark beauty mark under the outer corner of her eye (matching the attached character reference), long glossy dark-brown hair in soft waves, soft pink lips, wearing an oversized dark-grey hooded jacket over a plain T-shirt and jeans, hair tied back carelessly, no makeup, puffy eyes, no earrings; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing an oversized dark-grey hooded jacket over a plain T-shirt and jeans, hair tied back carelessly, no makeup, puffy eyes, no earrings. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "CO1",
+   "person": "BeCom",
+   "name": "Cốm · Đồng phục",
+   "star": true,
+   "voice": "leda",
+   "voice_profile": "Cốm (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a bright, observant 10-year-old Vietnamese girl from Hanoi, small and slim, round face, round thin-rimmed glasses, long black hair in two neat braids, wearing a white short-sleeved school shirt with a red neck scarf, a navy-blue pleated skirt, white socks and black shoes, a purple backpack, round glasses, two braids; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a white short-sleeved school shirt with a red neck scarf, a navy-blue pleated skirt, white socks and black shoes, a purple backpack, round glasses, two braids. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "CO2",
+   "person": "BeCom",
+   "name": "Cốm · Đồ ở nhà",
+   "star": false,
+   "voice": "leda",
+   "voice_profile": "Cốm (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a bright, observant 10-year-old Vietnamese girl from Hanoi, small and slim, round face, round thin-rimmed glasses, long black hair in two neat braids, wearing a yellow T-shirt with a small daisy print and grey leggings, plastic sandals, round glasses, two braids; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a yellow T-shirt with a small daisy print and grey leggings, plastic sandals, round glasses, two braids. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "CO3",
+   "person": "BeCom",
+   "name": "Cốm · Váy múa",
+   "star": false,
+   "voice": "leda",
+   "voice_profile": "Cốm (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a bright, observant 10-year-old Vietnamese girl from Hanoi, small and slim, round face, round thin-rimmed glasses, long black hair in two neat braids, wearing a pink satin dance dress with a full skirt, a pink ribbon tied at the end of each braid, round glasses; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a pink satin dance dress with a full skirt, a pink ribbon tied at the end of each braid, round glasses. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "CO4",
+   "person": "BeCom",
+   "name": "Cốm · Áo ấm",
+   "star": false,
+   "voice": "leda",
+   "voice_profile": "Cốm (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a bright, observant 10-year-old Vietnamese girl from Hanoi, small and slim, round face, round thin-rimmed glasses, long black hair in two neat braids, wearing a red puffer jacket over her school uniform, a knitted cream beanie, round glasses, two braids; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a red puffer jacket over her school uniform, a knitted cream beanie, round glasses, two braids. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "BL1",
+   "person": "BaLanh",
+   "name": "Bà Lành · Áo cánh mận",
+   "star": true,
+   "voice": "gacrux",
+   "voice_profile": "Bà Lành (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a gentle, worn 62-year-old Vietnamese woman from Hanoi, small and slightly stooped, soft lined face, grey-streaked hair in a neat low bun, patient downcast eyes, a thin jade-green bangle on her right wrist, wearing a dark plum traditional blouse with cloth buttons, loose black trousers, cloth slippers, a thin jade-green bangle on her right wrist; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a dark plum traditional blouse with cloth buttons, loose black trousers, cloth slippers, a thin jade-green bangle on her right wrist. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "BL2",
+   "person": "BaLanh",
+   "name": "Bà Lành · Áo bệnh nhân",
+   "star": false,
+   "voice": "gacrux",
+   "voice_profile": "Bà Lành (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a gentle, worn 62-year-old Vietnamese woman from Hanoi, small and slightly stooped, soft lined face, grey-streaked hair in a neat low bun, patient downcast eyes, a thin jade-green bangle on her right wrist, wearing a pale-blue hospital patient gown, an IV line taped to her left forearm, hair loosened from its bun, the jade-green bangle on her right wrist; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a pale-blue hospital patient gown, an IV line taped to her left forearm, hair loosened from its bun, the jade-green bangle on her right wrist. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "BL3",
+   "person": "BaLanh",
+   "name": "Bà Lành · Áo bông",
+   "star": false,
+   "voice": "gacrux",
+   "voice_profile": "Bà Lành (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a gentle, worn 62-year-old Vietnamese woman from Hanoi, small and slightly stooped, soft lined face, grey-streaked hair in a neat low bun, patient downcast eyes, a thin jade-green bangle on her right wrist, wearing a quilted dark-green winter jacket over the plum blouse, a brown wool headscarf, a dark apron, the jade-green bangle; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a quilted dark-green winter jacket over the plum blouse, a brown wool headscarf, a dark apron, the jade-green bangle. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "CX1",
+   "person": "CoXuyen",
+   "name": "Cô Xuyến · Áo hoa tạp dề",
+   "star": true,
+   "voice": "kore",
+   "voice_profile": "Cô Xuyến (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a sturdy, plain-spoken 55-year-old Vietnamese woman from Hanoi, round weathered face, short permed black hair, quick sharp eyes, a checked cotton towel always over her left shoulder, wearing a short-sleeved floral polyester blouse under a navy bib apron, black trousers, rubber boots, a checked cotton towel over her left shoulder; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a short-sleeved floral polyester blouse under a navy bib apron, black trousers, rubber boots, a checked cotton towel over her left shoulder. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "CX2",
+   "person": "CoXuyen",
+   "name": "Cô Xuyến · Áo bông",
+   "star": false,
+   "voice": "kore",
+   "voice_profile": "Cô Xuyến (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a sturdy, plain-spoken 55-year-old Vietnamese woman from Hanoi, round weathered face, short permed black hair, quick sharp eyes, a checked cotton towel always over her left shoulder, wearing a maroon padded vest over a long-sleeved floral blouse, a navy bib apron, the same checked cotton towel over her left shoulder; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a maroon padded vest over a long-sleeved floral blouse, a navy bib apron, the same checked cotton towel over her left shoulder. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "BK1",
+   "person": "BacKhach",
+   "name": "Bác khách quen · Áo nâu",
+   "star": true,
+   "voice": "algenib",
+   "voice_profile": "Bác khách quen (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a lean, dignified 60-year-old Vietnamese man from Hanoi, grey hair under a dark flat cap, deep smile lines, thoughtful narrow eyes, a thin grey moustache, wearing a faded brown cotton work jacket over a white collared shirt, grey trousers, a dark flat cap, plastic sandals; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a faded brown cotton work jacket over a white collared shirt, grey trousers, a dark flat cap, plastic sandals. Full body, plain light-grey studio background."
+  },
+  {
+   "code": "DT1",
+   "person": "DauTu",
+   "name": "Nhà đầu tư · Vest xám",
+   "star": true,
+   "voice": "orus",
+   "voice_profile": "Nhà đầu tư (giọng Bắc Hà Nội)",
+   "full": "Full-body photorealistic character reference of a stout, smooth 50-year-old Vietnamese businessman from Hanoi, round face, thinning hair combed over, rimless glasses, a practised salesman's smile, wearing a shiny grey business suit, a white shirt without a tie, rimless glasses, a leather folder under his arm; plain light-grey studio background, soft even daylight, natural skin texture with pores and fine wrinkles, realistic proportions, 8K. Not resembling any real person.",
+   "edit": "Same person, same face and hair, exactly. Now wearing a shiny grey business suit, a white shirt without a tie, rimless glasses, a leather folder under his arm. Full body, plain light-grey studio background."
+  }
+ ],
+ "props": [
+  {
+   "code": "P_COC",
+   "name": "Đạo cụ · Cốc nước ấm",
+   "prompt": "Photorealistic product-style reference photo of a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_NOI",
+   "name": "Đạo cụ · Nồi nước dùng",
+   "prompt": "Photorealistic product-style reference photo of a tall dented aluminium stockpot of clear simmering beef broth with marrow bones, charred ginger and onion, steam rising, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_MUOI",
+   "name": "Đạo cụ · Muôi cán gỗ",
+   "prompt": "Photorealistic product-style reference photo of an old long soup ladle with a dented aluminium bowl and a dark worn wooden handle ending in a loop of red string, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_TAPDE",
+   "name": "Đạo cụ · Tạp dề nâu",
+   "prompt": "Photorealistic product-style reference photo of a worn brown canvas bib apron with one front pocket and long cotton ties, without any print or lettering, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_CHANMAY",
+   "name": "Đạo cụ · Chân máy đèn tròn",
+   "prompt": "Photorealistic product-style reference photo of a slim black phone tripod with a glowing white ring light and a smartphone held in the clamp at its centre, the phone seen from behind or edge-on so its screen is never visible, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_CHANMAY_TRONG",
+   "name": "Đạo cụ · Chân máy trống",
+   "prompt": "Photorealistic product-style reference photo of the same slim black phone tripod with its ring light switched off and dark and its phone clamp empty, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_HOA",
+   "name": "Đạo cụ · Bó hồng đỏ",
+   "prompt": "Photorealistic product-style reference photo of a large bouquet of red roses wrapped in plain brown kraft paper with a cream ribbon and no card, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_CAPLONG",
+   "name": "Đạo cụ · Cặp lồng inox",
+   "prompt": "Photorealistic product-style reference photo of a three-tier stainless-steel stacked lunch carrier with a folding handle, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_LYTRA",
+   "name": "Đạo cụ · Ly trà của Trà",
+   "prompt": "Photorealistic product-style reference photo of two delicate double-walled glass teacups of pale golden jasmine tea on a small bamboo tray, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_PHONGBI",
+   "name": "Đạo cụ · Phong bì trắng",
+   "prompt": "Photorealistic product-style reference photo of a plain white paper envelope with nothing written on it, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  },
+  {
+   "code": "P_BUPBE",
+   "name": "Đạo cụ · Hai búp bê",
+   "prompt": "Photorealistic product-style reference photo of two small soft cloth dolls: a boy doll in a white shirt and grey trousers, and a girl doll in a brown dress with black yarn hair in a bun, on a plain light-grey background, soft even light, 16:9, 8K. No text, no logos."
+  }
+ ],
+ "locations": [
+  {
+   "name": "Bối cảnh · Quán phở",
+   "places": [
+    "QUAN_SANG",
+    "QUAN_TRUA",
+    "QUAN_VANG",
+    "QUAN_DEM"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway."
+  },
+  {
+   "name": "Bối cảnh · Quán phở khai trương",
+   "places": [
+    "QUAN_MOI"
+   ],
+   "edit_from": "Bối cảnh · Quán phở",
+   "prompt": "Edit from attached location image (Bối cảnh · Quán phở): keep the exact same phở shop layout, counter on the left, tables in the middle, curtained kitchen doorway on the right, cream tiled walls, completely empty with no people, 16:9, 8K, no readable text anywhere; now dressed for a launch party: a red ribbon across the doorway, gold and white balloons, flower stands with blank ribbons, hard white LED light, cold winter daylight outside."
+  },
+  {
+   "name": "Bối cảnh · Bếp quán",
+   "places": [
+    "BEPQUAN",
+    "BEPQUAN_3H"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air."
+  },
+  {
+   "name": "Bối cảnh · Trước cửa quán",
+   "places": [
+    "PHO_DEM"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: The pavement outside the phở shop late at night: closed metal shutters along the street, the shop's own shutter half raised with warm light spilling through a glass door panel, old trees, one streetlamp, a parked scooter without badges."
+  },
+  {
+   "name": "Bối cảnh · Phòng ngủ",
+   "places": [
+    "NGU_DEM",
+    "NGU_SANG"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp."
+  },
+  {
+   "name": "Bối cảnh · Phòng khách",
+   "places": [
+    "NHA",
+    "NHA_TOI"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: The small living room upstairs from the shop: a carved wooden sofa set with a low table, a glass-door cabinet with drawers against the wall, a staircase with an iron banister coming up at the back, a window to the street; soft afternoon daylight."
+  },
+  {
+   "name": "Bối cảnh · Nhà bà Lành",
+   "places": [
+    "NHAME",
+    "NHAME_DEM"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: The small old kitchen-living room of a ground-floor house deep in a narrow Hanoi alley: yellowed lime walls, a wooden altar shelf holding only an incense bowl, a vase of yellow chrysanthemums and one old teacup (no portrait), a small table with two low stools, a nail in the wall beside a charcoal stove where an old ladle hangs, a door open onto the alley; grey morning light."
+  },
+  {
+   "name": "Bối cảnh · Ngõ nhà bà Lành",
+   "places": [
+    "NGO_CHIEU",
+    "NGO_MUA"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: A narrow Hanoi alley outside the old house on a grey winter afternoon: mossy walls, tangled overhead wires, a tin awning over a wooden door, potted plants on the step, a low stool."
+  },
+  {
+   "name": "Bối cảnh · Đầu ngõ gánh phở",
+   "places": [
+    "DAUNGO"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: The mouth of the alley where it meets a tree-lined street on a cold misty winter morning: a small phở stall under a tin awning with a tall steaming stockpot on a charcoal stove and four low plastic tables with stools along the wall; across the street an old shop with its metal shutter pulled down and no readable sign."
+  },
+  {
+   "name": "Bối cảnh · Phòng Trà",
+   "places": [
+    "PHONGTRA",
+    "PHONGTRA_NGAY"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: A stylish small studio apartment at night: a bed with white linen, a white bedside shelf, a vanity table with a round lit mirror, a ring light on a tripod in the corner, pastel walls, a string of fairy lights; cool white and soft pink light."
+  },
+  {
+   "name": "Bối cảnh · Phòng bệnh",
+   "places": [
+    "BV",
+    "BV_DEM"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: A shared room in a public Hanoi hospital in daytime: metal-framed beds with pale-green sheets, an IV stand, a small steel bedside cabinet, a window with blinds, a doorway to a corridor; cold white light mixed with pale daylight."
+  },
+  {
+   "name": "Bối cảnh · Hiên nhà gỗ",
+   "places": [
+    "NHAGO"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: The wooden veranda of a small hillside lodge in the misty mountains north of Hanoi at dusk: pine trees fading into fog, a wooden bench and a small table, one warm lantern."
+  },
+  {
+   "name": "Bối cảnh · Cổng trường",
+   "places": [
+    "CONGTRUONG"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: The gate of a Hanoi primary school in the afternoon: yellow walls, old trees, a green iron gate, empty tree-lined pavement outside the gate, no readable school sign."
+  },
+  {
+   "name": "Bối cảnh · Hội trường",
+   "places": [
+    "HOITRUONG"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: A primary-school hall during an evening performance: a small stage with red curtains, paper flowers and paper star lanterns for the Mid-Autumn festival, but no banner or lettering, rows of empty red plastic chairs, warm stage light, the empty hall in half darkness."
+  },
+  {
+   "name": "Bối cảnh · Hành lang tòa án",
+   "places": [
+    "TOA"
+   ],
+   "edit_from": null,
+   "prompt": "Photorealistic completely empty location reference, zero people anywhere, 16:9, 8K, no readable text anywhere: A quiet corridor of a district courthouse: pale-yellow walls, a long wooden bench, tall windows with cold winter light, closed wooden doors with blank plates and no readable text."
+  }
+ ]
+}

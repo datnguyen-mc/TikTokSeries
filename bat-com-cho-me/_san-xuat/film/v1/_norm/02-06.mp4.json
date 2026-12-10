@@ -1,1 +1,1 @@
-{"key": [2, "c58bb005", {"cut": 3.0, "nosmart": true, "blur": [600, 100, 170, 110]}, null, null, ""], "cut": 3.0, "plan": 4, "crop": [0, 0], "gain": 3.2, "lufs_in": -30.2}
+{"key": [4, [4, "c58bb005", {"cut": 3.0, "nosmart": true, "blur": [600, 100, 170, 110]}, null, null], -1.8, {}], "cut": 3.0, "plan": 4, "crop": [0, 0], "gain": -1.8, "lufs_in": -30.2, "floor": -37.3, "tail": 0.3, "deco": {}}

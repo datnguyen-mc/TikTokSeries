@@ -13,6 +13,8 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] The two walk home through the rain under the banana leaf, BeNa carrying both schoolbags.
 
+[TIMING] 0–2.4s: the opening of the moment as described; 2.4–6.0s: its main beat as described; 6.0–8.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] rain, splashing footsteps. No music.

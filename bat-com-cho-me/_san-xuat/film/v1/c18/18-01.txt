@@ -14,6 +14,8 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] Red kapok flowers fall on the dike road; AnhThat pedals past on his daughter's old pink bicycle, knees too high.
 
+[TIMING] 0–1.8s: the opening of the moment as described; 1.8–4.5s: its main beat as described; 4.5–6.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] birds, a light breeze; a bicycle bell. No music.

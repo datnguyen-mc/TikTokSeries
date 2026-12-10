@@ -182,7 +182,7 @@ Dựng: Đầu cảnh: chữ "Còn 3 ngày".
 | S10-C05 | 8 | Huy | **Huy:** “Còn con bé?” | Huy asks casually. |
 | S10-C06 | 8 | Vy | **Vy:** “Ly quen ở với ba nó rồi.” | Vy shrugs one shoulder and answers without hesitation. |
 | S10-C07 | 8 | Huy | (không lời) | Huy is silent for a second, then his smile comes back. |
-| S10-C08 | 10 | Vy, Huy | **Vy:** “Sáng mai em chuyển nốt hai trăm nghìn đô cho anh.” / **Huy:** “Em là người duy nhất tin anh.” | Vy takes her handbag from the bench and speaks. Huy answers warmly. |
+| S10-C08 | 10 | Vy, Huy | **Vy:** “Sáng mai em hoàn tất phần còn lại cho dự án của anh.” / **Huy:** “Em luôn là người hiểu anh nhất.” | Vy stands on the left facing Huy on the right, holding her black leather handbag on her arm, and speaks warmly to him. Huy stands on the right facing her and replies with an easy smile. Neither looks toward the camera. |
 | S10-C09 | 8 | Vy, Huy | (không lời) | Vy walks away along the paintings and out of frame. Huy stands still and watches her go with a smile. |
 | S10-C10 | 8 | Huy | (không lời) | Huy's smile disappears completely. He glances at the WATCH on his wrist. |
 | S10-C11 | 10 | Huy | **Huy:** “Thứ Hai là xong. Đặt vé đi.” | Huy lifts a PHONE to his ear and speaks in a low voice. The screen faces away from the camera. |
@@ -203,7 +203,7 @@ Bối cảnh LOC-5-night · Night, a single warm desk lamp, the rest of the room
 | S11-C08 | 10 | Minh | (không lời) | Minh folds the sheets in three and slides them into a RED ENVELOPE. |
 | S11-C09 | 8 | Khang | **Khang:** “Cậu chắc chưa?” | Khang looks at the envelope off-screen and then at Minh. |
 | S11-C10 | 10 | Minh | **Minh:** “Trước bữa tiệc tôi sẽ nói với cô ấy về Huy. Cô ấy còn một cơ hội.” | Minh looks at the envelope in his hands and answers. |
-| S11-C11 | 10 | Minh, Khang | **Khang:** “Còn nếu cô ấy không nghe?” / **Minh:** “Thì phong bì này là của cô ấy.” | Khang asks. Minh lifts the envelope slightly as he answers. |
+| S11-C11 | 10 | Minh, Khang | **Khang:** “Còn nếu cô ấy không nghe?” / **Minh:** “Thì đây sẽ là món quà tôi tặng cô ấy.” | Khang asks gently across the drafting table. Minh lifts a plain deep-red paper envelope slightly as he answers calmly. |
 | S11-C12 | 8 | Minh | (không lời) | Minh holds the RED ENVELOPE and looks at the white model of the glass house on the table. |
 | S11-C13 | 8 | Minh, Khang | (không lời) | Khang stands, puts a hand on Minh's shoulder for a moment and walks out into the dark. Minh stays alone under the lamp. |
 

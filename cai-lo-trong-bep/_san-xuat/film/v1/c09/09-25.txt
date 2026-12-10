@@ -9,12 +9,12 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 - @Minh = Minh, her husband, the son of the house (a 33-year-old Vietnamese man with short slightly messy hair); wears a pale-blue short-sleeved button-up shirt worn untucked, dark-grey trousers, brown sandals. Attached character: Minh · Sơ mi xanh nhạt.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 50mm two-shot, locked off.
+[CAMERA] 50mm two-shot, Lien on the left, Minh on the right, locked off.
 
 [ACTION] Lien keeps her hands on the stack a second longer until he has it; he sits back down holding the boxes.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.2s, @Lien (woman of 29, soft clear mid-pitched voice, polite and measured; when hurt she speaks lower and slower, never shouting): Anh giữ chỗ này cho em.
+- 0.7s–2.4s, @Lien (woman of 29, soft clear mid-pitched voice, polite and measured; when hurt she speaks lower and slower, never shouting): Anh giữ chỗ này cho em.
 After the last word nobody speaks until 5.0s. Never read these directions aloud.
 
 [SOUND] a ceiling fan, sparrows outside the window, a tap dripping in the yard. No music.

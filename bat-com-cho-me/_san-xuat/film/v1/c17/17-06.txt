@@ -15,8 +15,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] AnhThat takes her hand, puts the redeemed gold wedding band in her palm and closes her fingers over it.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–2.5s: the action plays out in step with the spoken lines; 2.5–6.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.2s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Còn anh với em… để sau.
+- 0.5s–2.2s, @AnhThat says: "Còn anh với em… để sau." (no subtitles) — man of 38, soft low baritone, slow and plain, few words, never raises his voice
 After the last word nobody speaks until 6.0s. Never read these directions aloud.
 
 [SOUND] near silence, rain dripping from the eaves. No music.

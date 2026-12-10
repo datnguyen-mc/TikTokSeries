@@ -36,7 +36,7 @@
   "shot": "01-03",
   "scene": "01",
   "name": "Phần mẹ",
-  "duration_s": 4,
+  "duration_s": 3,
   "cut_s": 2.2,
   "place": "BEP",
   "refs": [
@@ -61,7 +61,7 @@
   "shot": "01-04",
   "scene": "01",
   "name": "Mẹ có về không",
-  "duration_s": 8,
+  "duration_s": 7,
   "cut_s": 6.3,
   "place": "BEP",
   "refs": [
@@ -181,7 +181,7 @@
   "shot": "01-09",
   "scene": "01",
   "name": "Theo một cửa",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "SOI",
   "refs": [
@@ -274,7 +274,7 @@
   "shot": "02-03",
   "scene": "02",
   "name": "Nhẫn cưới mà cũng cầm",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.6,
   "place": "TIEM",
   "refs": [
@@ -324,7 +324,7 @@
   "shot": "02-05",
   "scene": "02",
   "name": "Gấp ba",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 4.2,
   "place": "TIEM",
   "refs": [
@@ -477,7 +477,7 @@
   "shot": "03-04",
   "scene": "03",
   "name": "Con ký thay",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.6,
   "place": "SAN",
   "refs": [
@@ -561,7 +561,7 @@
   "shot": "03-08",
   "scene": "03",
   "name": "Kẹp tóc ngọc trai",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "SAN",
   "refs": [
@@ -586,8 +586,8 @@
  {
   "shot": "03-09",
   "scene": "03",
-  "name": "Tiền hụi",
-  "duration_s": 6,
+  "name": "Tiền điện",
+  "duration_s": 5,
   "cut_s": 3.6,
   "place": "SAN",
   "refs": [
@@ -598,7 +598,7 @@
   "lines": [
    {
     "speaker": "HU1",
-    "text": "Anh có lương chưa? Em đóng tiền hụi.",
+    "text": "Anh có lương chưa? Em đóng tiền điện.",
     "start": 0.5,
     "end": 2.7
    }
@@ -652,7 +652,7 @@
   "shot": "04-02",
   "scene": "04",
   "name": "Đêm nào cũng ngồi",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "RAO",
   "refs": [
@@ -722,7 +722,7 @@
   "shot": "04-05",
   "scene": "04",
   "name": "Gói xôi",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "RAO",
   "refs": [
@@ -963,7 +963,7 @@
   "shot": "05-07",
   "scene": "05",
   "name": "Vâng",
-  "duration_s": 4,
+  "duration_s": 3,
   "cut_s": 2.2,
   "place": "BEP_DEM",
   "refs": [
@@ -1063,7 +1063,7 @@
   "shot": "06-03",
   "scene": "06",
   "name": "Nấu nhiều thế",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.6,
   "place": "NHA_TOI",
   "refs": [
@@ -1088,7 +1088,7 @@
   "shot": "06-04",
   "scene": "06",
   "name": "Mười ba năm",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 4.2,
   "place": "NHA_TOI",
   "refs": [
@@ -1112,7 +1112,7 @@
   "shot": "06-05",
   "scene": "06",
   "name": "Tin nhắn",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.6,
   "place": "NHA_TOI",
   "refs": [
@@ -1356,7 +1356,7 @@
   "shot": "07-07",
   "scene": "07",
   "name": "Chưa ai hỏi",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "CONG_DEM",
   "refs": [
@@ -1733,7 +1733,7 @@
   "shot": "09-07",
   "scene": "09",
   "name": "Đất mặt đê",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "TIEM",
   "refs": [
@@ -1791,7 +1791,7 @@
   "shot": "10-03",
   "scene": "10",
   "name": "Cô giáo",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 4.2,
   "place": "TRUONG",
   "refs": [
@@ -1986,7 +1986,7 @@
   "shot": "11-03",
   "scene": "11",
   "name": "Rằm là hạn",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 4.5,
   "place": "TIEM",
   "refs": [
@@ -2076,7 +2076,7 @@
   "shot": "12-02",
   "scene": "12",
   "name": "Vay thêm ván nữa",
-  "duration_s": 8,
+  "duration_s": 7,
   "cut_s": 6.1,
   "place": "SOI",
   "refs": [
@@ -2124,7 +2124,7 @@
   "shot": "12-04",
   "scene": "12",
   "name": "Bà đút cơm",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.6,
   "place": "RAO",
   "refs": [
@@ -2267,7 +2267,7 @@
   "shot": "13-06",
   "scene": "13",
   "name": "Bố về ngay",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "CONGTRUONG",
   "refs": [
@@ -2291,7 +2291,7 @@
   "shot": "13-07",
   "scene": "13",
   "name": "Bà theo sau",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "RAO_DEM",
   "refs": [
@@ -2369,7 +2369,7 @@
   "shot": "14-01",
   "scene": "14",
   "name": "Hạ sốt rồi",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "TRAMYTE",
   "refs": [
@@ -2526,7 +2526,7 @@
   "shot": "14-09",
   "scene": "14",
   "name": "Ở đây có anh",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.6,
   "place": "TRAMYTE",
   "refs": [
@@ -2611,7 +2611,7 @@
   "shot": "15-02",
   "scene": "15",
   "name": "Khất đến sau Tết",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.6,
   "place": "TIEM",
   "refs": [
@@ -2799,7 +2799,7 @@
   "shot": "16-02",
   "scene": "16",
   "name": "Bà chắn cổng",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "CONG",
   "refs": [
@@ -2839,7 +2839,7 @@
   "shot": "16-04",
   "scene": "16",
   "name": "Giấy trắng mực đen",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "CONG",
   "refs": [
@@ -3076,11 +3076,12 @@
   "shot": "17-03",
   "scene": "17",
   "name": "Công ty may",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 4.2,
   "place": "NHA_DEM",
   "refs": [
-   "Chị Huệ · Áo khoác giản dị"
+   "Chị Huệ · Áo khoác giản dị",
+   "Anh Thật · Áo len xám"
   ],
   "lines": [
    {
@@ -3099,7 +3100,7 @@
   "shot": "17-04",
   "scene": "17",
   "name": "Em trả",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 3.9,
   "place": "NHA_DEM",
   "refs": [
@@ -3122,7 +3123,7 @@
   "shot": "17-05",
   "scene": "17",
   "name": "Bọn trẻ cần mẹ",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 4.2,
   "place": "NHA_DEM",
   "refs": [
@@ -3385,7 +3386,7 @@
   "shot": "18-07",
   "scene": "18",
   "name": "Tết vẫn để phần",
-  "duration_s": 6,
+  "duration_s": 5,
   "cut_s": 4.2,
   "place": "NHA_TOI",
   "refs": [

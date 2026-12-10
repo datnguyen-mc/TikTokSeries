@@ -15,8 +15,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] AnhThat wheels the motorbike in through the gate and smiles; BeNa quickly hides the paper behind her back.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–1.9s: the action plays out in step with the spoken lines; 1.9–4.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.6s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Bố về rồi đây.
+- 0.5s–1.6s, @AnhThat says: "Bố về rồi đây." (no subtitles) — man of 38, soft low baritone, slow and plain, few words, never raises his voice
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] sparrows, a neighbour's radio far off. No music.

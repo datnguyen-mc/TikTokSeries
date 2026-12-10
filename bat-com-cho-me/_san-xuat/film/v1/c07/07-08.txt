@@ -12,8 +12,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] AnhThat asks it simply, really wanting to know.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–1.9s: the action plays out in step with the spoken lines; 1.9–4.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.6s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Thế em muốn gì?
+- 0.5s–1.6s, @AnhThat says: "Thế em muốn gì?" (no subtitles) — man of 38, soft low baritone, slow and plain, few words, never raises his voice
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] crickets, a dog barking far off, wind in banana leaves. No music.

@@ -4,19 +4,25 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match the attached location image (Bối cảnh · Phòng ngủ): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a plain grey short-sleeved T-shirt under a worn brown canvas bib apron, black trousers, rubber kitchen clogs, her hair in a low bun held by a plain wooden hairpin. Attached character: Thảo · Tạp dề bếp.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a grey cotton T-shirt and dark-blue pyjama trousers, hair untidy, barefoot. Attached character: Phong · Đồ ngủ.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[PROPS] Use the attached object image exactly, same shape and colour: a plain clear straight-sided drinking glass three-quarters full of warm water with a faint wisp of steam, standing on a small plain white saucer (attached image: Đạo cụ · Cốc nước ấm).
+[PROPS] Use the attached object image exactly, same shape and colour: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (attached image: Đạo cụ · Cốc nước ấm).
 
 [CAMERA] 35mm medium-wide from the foot of the bed, locked off.
 
-[ACTION] Phong sleeps sprawled across the bed; Thao tiptoes in, sets the glass of warm water on the bedside table at the left without a sound, pulls the blanket over his shoulder and slips out.
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (01-03): Thao poured steaming warm water into the plain clear glass on its white saucer in the 3:00 AM kitchen. Carrying that exact single glass on its white saucer upstairs into the dim bedroom, she tiptoes in on the left while Phong sleeps sprawled across the bed on the right.
 
-[DIALOGUE] None. Every mouth stays closed; no voices at all.
+[ACTION] Phong sleeps sprawled across the bed on the right; Thao tiptoes to the wooden bedside table on the left, sets the glass of warm water on its white saucer firmly in the centre of the wooden bedside table beside the lamp (well away from the mattress) and leaves it standing there, then with both hands clearly empty pulls the blanket gently over Phong's shoulder and quietly steps back.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous 5s | 1.0s–5.0s: core silent action at feature-film pace | 5.0s–6.0s: quiet hold on final pose & fixed props.
+
+[NEXT 5s — CONTINUITY OUT] By 4.6s the single glass on its white saucer rests undisturbed in the centre of the wooden bedside table on the left beside the lamp; Thao's BOTH HANDS ARE CLEARLY EMPTY after tucking the blanket over Phong's shoulder as she steps quietly back and holds stillness for the final 1.2s, handing off into a 0.80s dip-to-black time jump (3:00 AM → 7:00 AM).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices at all.
 
 [SOUND] a wall clock ticking, a fan on low, the street far below; a glass touching wood. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

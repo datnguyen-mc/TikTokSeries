@@ -1,0 +1,7 @@
+file '/Users/iseul-a/Documents/METACREW/TikTokSeries/mon-qua-ky-niem/_lam_viec/_v3_qc/norm_v3/122_S13-C01.mp4'
+file '/Users/iseul-a/Documents/METACREW/TikTokSeries/mon-qua-ky-niem/_lam_viec/_v3_qc/norm_v3/123_S13-C02.mp4'
+file '/Users/iseul-a/Documents/METACREW/TikTokSeries/mon-qua-ky-niem/_lam_viec/_v3_qc/norm_v3/124_S13-C03.mp4'
+file '/Users/iseul-a/Documents/METACREW/TikTokSeries/mon-qua-ky-niem/_lam_viec/_v3_qc/norm_v3/125_S13-C04.mp4'
+file '/Users/iseul-a/Documents/METACREW/TikTokSeries/mon-qua-ky-niem/_lam_viec/_v3_qc/norm_v3/126_S13-C05.mp4'
+file '/Users/iseul-a/Documents/METACREW/TikTokSeries/mon-qua-ky-niem/_lam_viec/_v3_qc/norm_v3/127_S13-C06.mp4'
+file '/Users/iseul-a/Documents/METACREW/TikTokSeries/mon-qua-ky-niem/_lam_viec/_v3_qc/norm_v3/128_S13-C07.mp4'

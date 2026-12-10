@@ -1,21 +1,17 @@
-A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+A single continuous 4-second shot, 16:9, one camera angle, no cuts. Photoreal feature-film look, Vietnamese rural family drama: ARRI Alexa 35, 24 fps, fine 35mm grain, shallow depth of field, natural motivated light, restrained truthful acting. Grade: warm muted autumn tones at home; cold flat white in the hospital.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm muted autumn tones at home; cold flat white in the hospital.
+Setting: A crowded district hospital ward: three metal beds with thin mattresses, an IV stand, a small window, a fluorescent tube; cold flat white light. Other patients distant and blurred. Match the attached location image (Bối cảnh · Phòng bệnh viện huyện) for layout and walls.
+Characters (attached; keep face, outfit and voice exactly; each appears once):
+- @AnhTai = Tài, the eldest son, wearing a grey business suit with an open-collared white shirt and no tie, a car key fob spinning on one finger (no brand logo).
 
-[PLACE] A crowded district hospital ward: three metal beds with thin mattresses, an IV stand, a small window, a fluorescent tube; cold flat white light. Other patients distant and blurred. Match the attached location image (Bối cảnh · Phòng bệnh viện huyện): same layout, walls and furniture; time of day and light exactly as described here.
+Action: 0–4s: Tai glances at his gold watch, spinning the key fob.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @AnhTai = Tài, the eldest son (a pot-bellied 45-year-old Vietnamese businessman in a grey suit); wears a grey business suit with an open-collared white shirt and no tie, a gold wristwatch, polished black shoes, a car key fob spinning on one finger (no brand logo). Attached character: Tài · Vest xám.
-Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+Camera: 65mm close-up, locked off.
 
-[CAMERA] 65mm close-up, locked off.
+Dialogue (Vietnamese, Northern accent, exact lip-sync, each line once, only the on-screen speaker's lips move):
+- 0.5–2.2s: Tài says (man of 45, loud deep voice, commanding): Mười phút thôi, anh còn họp. (no subtitles)
+Silence after the last line until 4s.
 
-[ACTION] Tai glances at his gold watch, spinning the key fob.
+Audio: a cough far off, a trolley rattling, the tube buzzing. Music: none.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.2s, @AnhTai (man of 45, loud deep voice, commanding, talks down): Mười phút thôi, anh còn họp.
-After the last word nobody speaks until 4.0s. Never read these directions aloud.
-
-[SOUND] a cough far off, a trolley rattling, the tube buzzing. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, motorbikes, phones or bags, readable writing on paper, notebooks, maps, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging; face, hair, earrings or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+Negative: subtitles, captions, on-screen text, logos, watermarks, channel bugs, cuts, duplicate people, extra people in focus, deformed hands, face, earring or costume change, grey studio backdrop, narrator, background music, stuttered words, Southern accent.

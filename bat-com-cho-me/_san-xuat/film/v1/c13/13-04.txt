@@ -12,6 +12,8 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] ChiHue's phone lies face down on the karaoke table, vibrating unseen under purple light while she sways out of focus behind.
 
+[TIMING] 0–1.2s: the opening of the moment as described; 1.2–3.0s: its main beat as described; 3.0–4.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] a dull muffled bass thump through the walls; a phone buzzing under a loud muffled beat. No melody, no singing, no recognisable song.

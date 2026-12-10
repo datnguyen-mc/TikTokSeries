@@ -1,0 +1,26 @@
+A single continuous 9-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: soft warm winter-morning tones, gentle and hopeful.
+
+[PLACE] A quiet corridor of a district courthouse: pale-yellow walls, a long wooden bench, tall windows with cold winter light, closed wooden doors with blank plates and no readable text. Match attached 'Bối cảnh · Hành lang tòa án' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Sơ mi trắng'.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
+Each named person appears once. Background people stay distant and blurred.
+
+[CAMERA] Single unbroken 9-second continuous shot (65mm close-up on a folder resting on the wooden bench, Phong's hand from the left, Thao's hand from the right, the page seen at a flat angle, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] Opening step of Scene 30 (Mấy tuần sau · ba tháng sau, một sáng rét · Hành lang tòa án · đầu ngõ), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
+
+[ACTION] Two hands sign at the bottom of a sheet of paper, one after the other: first Thao's hand with the small pale burn scar on her wrist, then Phong's hand with the steel watch; only their hands and forearms are in frame; then Thao and Phong sit at opposite ends of the long wooden bench, a wide empty space between them.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 30-S02 (Phong stares straight ahead down the corridor as he asks it, his face and lips clearly visible).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] footsteps echoing far off, a door closing, a clock; a pen scratching twice. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

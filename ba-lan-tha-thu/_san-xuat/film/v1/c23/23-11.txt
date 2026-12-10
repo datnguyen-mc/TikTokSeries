@@ -4,20 +4,26 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] The small living room upstairs from the shop: a carved wooden sofa set with a low table, a glass-door cabinet with drawers against the wall, a staircase with an iron banister coming up at the back, a window to the street; soft afternoon daylight. Match the attached location image (Bối cảnh · Phòng khách): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @BeCom = Cốm, their 10-year-old daughter (a 10-year-old Vietnamese girl with two braids and round glasses); wears a white short-sleeved school shirt with a red neck scarf, a navy-blue pleated skirt, white socks and black shoes, a purple backpack, round glasses, two braids. Attached character: Cốm · Đồng phục.
 - @Phong = Phong, the husband, the front-of-house owner of the phở shop (a handsome 38-year-old Vietnamese man with a steel wristwatch); wears a creased dark-grey zip jacket over a wrinkled white shirt, charcoal trousers, two days of stubble, thinner in the face, the same steel-bracelet wristwatch. Attached character: Phong · Áo khoác nhàu.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 50mm two-shot across the low table, BeCom on the left with a small bowl, Phong on the right, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (23-10, adjacent space/beat): Phong's shoulders drop with relief; he presses his forehead against the door frame. This shot picks up the narrative beat immediately in the new location with matching emotional momentum from 0.0s.
+
 [ACTION] Morning: BeCom eats a small bowl of phở before school; her father sits opposite, watching her eat as if it were a miracle, and holds out his little finger.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.6s, @BeCom (girl of 10, clear small voice, matter-of-fact, asks direct questions): Bố về hẳn chưa?
-- 2.1s–3.2s, @Phong (man of 38, smooth bright baritone, quick and charming, pleading when cornered): Về hẳn. Bố hứa.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–3.6s: core action + Northern Hanoi Vietnamese dialogue on beat | 3.6s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (23-12: BeCom looks at the little finger he is holding out, then picks up her spoon again without hooking it).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–1.9s, @BeCom (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); girl of 10 from Hanoi, clear small voice, matter-of-fact, asks direct questions): Bố về hẳn chưa?
+- 2.4s–3.6s, @Phong (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Về hẳn. Bố hứa.
+Before 0.8s and after 3.6s until 6.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] a ceiling fan, street sounds from below. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

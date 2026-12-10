@@ -1,0 +1,198 @@
+Món Quà Kỷ Niệm – MON_QUA_KY_NIEM_full
+Cảnh: 1-17   Độ dài: 25 phút 43 giây
+Clip có: 165   Clip thiếu: 2 → S10-C08, S11-C11
+
+--- Cảnh 1 ---
+     0.0s  S01-C01  8.0s  -29.4 LUFS, chỉnh +0.0 dB
+     8.0s  S01-C02  8.0s  -29.2 LUFS, chỉnh +0.0 dB
+    16.1s  S01-C03  8.0s  -27.9 LUFS, chỉnh +0.0 dB
+    24.1s  S01-C04  8.0s  -52.9 LUFS, chỉnh +12.0 dB
+    32.2s  S01-C05  10.0s  -16.9 LUFS, chỉnh +0.3 dB
+    42.2s  [chữ] '7 ngày trước'
+--- Cảnh 2 ---
+    44.6s  S02-C01  10.0s  -17.5 LUFS, chỉnh -6.5 dB
+    54.6s  S02-C02  10.0s  -16.8 LUFS, chỉnh +0.8 dB
+    64.7s  S02-C03  8.0s  -39.9 LUFS, chỉnh +8.6 dB
+    72.7s  S02-C04  10.0s  -16.6 LUFS, chỉnh -1.4 dB
+    82.7s  S02-C05  10.0s  -16.3 LUFS, chỉnh +0.3 dB
+    92.8s  S02-C06  10.0s  -16.8 LUFS, chỉnh +0.8 dB
+   102.8s  S02-C07  8.0s  -46.2 LUFS, chỉnh +12.0 dB
+   110.8s  S02-C08  7.7s  -15.1 LUFS, chỉnh -1.5 dB
+   118.5s  S02-C09  8.0s  -26.4 LUFS, chỉnh +0.0 dB
+   126.6s  S02-C10  10.0s  -15.2 LUFS, chỉnh -0.8 dB
+--- Cảnh 3 ---
+   136.6s  S03-C01  10.0s  -40.6 LUFS, chỉnh +10.6 dB
+   146.6s  S03-C02  8.0s  -47.4 LUFS, chỉnh +12.0 dB
+   154.7s  S03-C03  6.7s  -43.1 LUFS, chỉnh +12.0 dB
+   161.3s  S03-C04  10.0s  -25.0 LUFS, chỉnh +0.0 dB
+   171.4s  S03-C05  8.0s  -17.6 LUFS, chỉnh +1.6 dB
+   179.4s  S03-C06  10.0s  -41.8 LUFS, chỉnh +6.7 dB
+   189.4s  S03-C07  8.0s  -40.4 LUFS, chỉnh +10.4 dB
+   197.5s  S03-C08  8.0s  -36.5 LUFS, chỉnh +6.5 dB
+   205.5s  S03-C09  10.0s  -29.5 LUFS, chỉnh +0.0 dB
+--- Cảnh 4 ---
+   215.5s  [chữ] 'Còn 6 ngày'
+   217.9s  S04-C01  10.0s  -16.1 LUFS, chỉnh +0.1 dB
+   228.0s  S04-C02  8.0s  -17.3 LUFS, chỉnh +1.3 dB
+   236.0s  S04-C03  12.0s  -14.3 LUFS, chỉnh -1.7 dB
+   248.0s  S04-C04  8.0s  -46.0 LUFS, chỉnh +12.0 dB
+   256.1s  S04-C05  10.0s  -17.0 LUFS, chỉnh +0.4 dB
+   266.1s  S04-C06  12.0s  -14.8 LUFS, chỉnh -1.2 dB
+   278.2s  S04-C07  8.0s  -43.6 LUFS, chỉnh +12.0 dB
+   286.2s  S04-C08  8.0s  -49.6 LUFS, chỉnh +12.0 dB
+   294.2s  S04-C09  8.0s  -48.4 LUFS, chỉnh +12.0 dB
+   302.3s  S04-C10  10.0s  -18.4 LUFS, chỉnh -1.0 dB
+   312.3s  S04-C11  8.0s  -17.4 LUFS, chỉnh +1.4 dB
+   320.3s  S04-C12  10.0s  -16.2 LUFS, chỉnh +0.2 dB
+   330.4s  S04-C13  8.0s  -43.1 LUFS, chỉnh +6.8 dB
+   338.4s  S04-C14  8.0s  -51.7 LUFS, chỉnh +12.0 dB
+   346.5s  S04-C15  10.0s  -21.2 LUFS, chỉnh -2.8 dB
+--- Cảnh 5 ---
+   356.5s  S05-C01  10.0s  -50.1 LUFS, chỉnh +12.0 dB
+   366.5s  S05-C02  8.0s  -26.5 LUFS, chỉnh +0.0 dB
+   374.6s  S05-C03  10.0s  -48.6 LUFS, chỉnh +12.0 dB
+   384.6s  S05-C04  8.0s  -50.8 LUFS, chỉnh +12.0 dB
+   392.6s  S05-C05  10.0s  -16.1 LUFS, chỉnh +0.1 dB
+   402.7s  S05-C06  10.0s  -13.8 LUFS, chỉnh -2.2 dB
+   412.7s  S05-C07  8.0s  -41.8 LUFS, chỉnh +10.2 dB
+   420.7s  S05-C08  10.0s  -47.1 LUFS, chỉnh +12.0 dB
+--- Cảnh 6 ---
+   430.8s  [chữ] 'Còn 5 ngày'
+   433.2s  S06-C01  10.0s  -42.8 LUFS, chỉnh +12.0 dB
+   443.2s  S06-C02  10.0s  -51.4 LUFS, chỉnh +12.0 dB
+   453.2s  S06-C03  10.0s  -29.5 LUFS, chỉnh -0.8 dB
+   463.2s  S06-C04  8.0s  -37.3 LUFS, chỉnh +7.3 dB
+   471.3s  S06-C05  8.0s  -48.0 LUFS, chỉnh +12.0 dB
+   479.3s  S06-C06  10.0s  -16.7 LUFS, chỉnh +0.7 dB
+   489.3s  S06-C07  8.0s  -22.6 LUFS, chỉnh -1.4 dB
+--- Cảnh 7 ---
+   497.4s  S07-C01  8.0s  -36.0 LUFS, chỉnh +3.6 dB
+   505.4s  S07-C02  10.0s  -16.4 LUFS, chỉnh -0.5 dB
+   515.5s  S07-C03  10.0s  -17.8 LUFS, chỉnh -0.5 dB
+   525.5s  S07-C04  8.0s  -17.4 LUFS, chỉnh +0.2 dB
+   533.5s  S07-C05  10.0s  -15.2 LUFS, chỉnh -0.8 dB
+   543.6s  S07-C06  10.0s  -16.1 LUFS, chỉnh +0.1 dB
+   553.6s  S07-C07  4.2s  -38.3 LUFS, chỉnh +8.3 dB
+   557.8s  S07-C08  10.0s  -16.7 LUFS, chỉnh -0.3 dB
+   567.9s  S07-C09  10.0s  -18.2 LUFS, chỉnh +2.2 dB
+   577.9s  S07-C10  8.0s  -41.2 LUFS, chỉnh +2.4 dB
+   585.9s  S07-C11  10.0s  -16.9 LUFS, chỉnh +0.4 dB
+   596.0s  S07-C12  8.0s  -39.4 LUFS, chỉnh +9.4 dB
+--- Cảnh 8 ---
+   604.0s  [chữ] 'Còn 4 ngày'
+   606.4s  S08-C01  10.0s  -42.9 LUFS, chỉnh +11.6 dB
+   616.4s  S08-C02  10.0s  -17.7 LUFS, chỉnh +1.3 dB
+   626.4s  S08-C03  8.0s  -17.6 LUFS, chỉnh +1.6 dB
+   634.5s  S08-C04  8.0s  -41.0 LUFS, chỉnh +11.0 dB
+   642.5s  S08-C05  10.0s  -45.8 LUFS, chỉnh +9.0 dB
+   652.6s  S08-C06  8.0s  -45.6 LUFS, chỉnh +12.0 dB
+   660.6s  S08-C07  10.0s  -17.4 LUFS, chỉnh -0.2 dB
+   670.6s  S08-C08  10.0s  -17.1 LUFS, chỉnh +1.1 dB
+   680.7s  S08-C09  12.0s  -15.5 LUFS, chỉnh -1.2 dB
+   692.7s  S08-C10  8.0s  -15.7 LUFS, chỉnh -0.3 dB
+   700.7s  S08-C11  10.0s  -16.0 LUFS, chỉnh +0.0 dB
+   710.8s  S08-C12  10.0s  -16.3 LUFS, chỉnh -0.1 dB
+   720.8s  S08-C13  8.0s  -20.5 LUFS, chỉnh +0.6 dB
+   728.8s  S08-C14  10.0s  -42.9 LUFS, chỉnh +12.0 dB
+--- Cảnh 9 ---
+   738.9s  S09-C01  10.0s  -15.2 LUFS, chỉnh -0.8 dB
+   748.9s  S09-C02  10.0s  -14.5 LUFS, chỉnh -1.5 dB
+   758.9s  S09-C03  8.0s  -51.1 LUFS, chỉnh +12.0 dB
+   767.0s  S09-C04  10.0s  -15.8 LUFS, chỉnh -0.2 dB
+   777.0s  S09-C05  10.0s  -17.1 LUFS, chỉnh -0.4 dB
+   787.0s  S09-C06  8.0s  -51.8 LUFS, chỉnh +12.0 dB
+   795.1s  S09-C07  8.0s  -50.0 LUFS, chỉnh +12.0 dB
+   803.1s  S09-C08  10.0s  -41.2 LUFS, chỉnh +11.2 dB
+--- Cảnh 10 ---
+   813.1s  [chữ] 'Còn 3 ngày'
+   815.5s  S10-C01  10.0s  -26.9 LUFS, chỉnh +0.0 dB
+   825.5s  S10-C02  10.0s  -13.4 LUFS, chỉnh -2.6 dB
+   835.6s  S10-C03  10.0s  -16.5 LUFS, chỉnh -0.4 dB
+   845.6s  S10-C04  10.0s  -14.0 LUFS, chỉnh -2.0 dB
+   855.6s  S10-C05  8.0s  -17.9 LUFS, chỉnh +1.1 dB
+   863.7s  S10-C06  8.0s  -13.5 LUFS, chỉnh -2.5 dB
+   871.7s  S10-C07  8.0s  -48.1 LUFS, chỉnh +12.0 dB
+   879.8s  S10-C08  THIẾU
+   879.8s  S10-C09  8.0s  -41.0 LUFS, chỉnh +11.0 dB
+   887.8s  S10-C10  8.0s  -48.2 LUFS, chỉnh +12.0 dB
+   895.8s  S10-C11  10.0s  -19.2 LUFS, chỉnh +0.8 dB
+--- Cảnh 11 ---
+   905.9s  S11-C01  10.0s  -43.8 LUFS, chỉnh +12.0 dB
+   915.9s  S11-C02  10.0s  -15.5 LUFS, chỉnh -0.5 dB
+   925.9s  S11-C03  12.0s  -18.2 LUFS, chỉnh -0.6 dB
+   938.0s  S11-C04  8.0s  -49.0 LUFS, chỉnh +12.0 dB
+   946.0s  S11-C05  10.0s  -16.4 LUFS, chỉnh +0.3 dB
+   956.0s  S11-C06  8.0s  -48.9 LUFS, chỉnh +12.0 dB
+   964.1s  S11-C07  10.0s  -33.9 LUFS, chỉnh +2.1 dB
+   974.1s  S11-C08  10.0s  -47.4 LUFS, chỉnh +12.0 dB
+   984.1s  S11-C09  8.0s  -19.3 LUFS, chỉnh +3.1 dB
+   992.2s  S11-C10  10.0s  -16.0 LUFS, chỉnh -0.0 dB
+  1002.2s  S11-C11  THIẾU
+  1002.2s  S11-C12  8.0s  -46.6 LUFS, chỉnh +12.0 dB
+  1010.2s  S11-C13  8.0s  -46.0 LUFS, chỉnh +12.0 dB
+--- Cảnh 12 ---
+  1018.3s  [chữ] 'Còn 1 ngày'
+  1020.7s  S12-C01  10.0s  -36.5 LUFS, chỉnh +6.5 dB
+  1030.7s  S12-C02  10.0s  -17.7 LUFS, chỉnh -1.1 dB
+  1040.7s  S12-C03  8.0s  -36.7 LUFS, chỉnh +6.7 dB
+  1048.8s  S12-C04  10.0s  -15.4 LUFS, chỉnh -0.6 dB
+  1058.8s  S12-C05  4.0s  -20.1 LUFS, chỉnh +0.2 dB
+  1062.9s  S12-C06  10.0s  -15.7 LUFS, chỉnh -0.3 dB
+  1072.9s  S12-C07  8.0s  -43.6 LUFS, chỉnh +12.0 dB
+  1080.9s  S12-C08  8.9s  -46.1 LUFS, chỉnh +12.0 dB
+  1089.8s  S12-C09  8.0s  -43.4 LUFS, chỉnh +12.0 dB
+--- Cảnh 13 ---
+  1097.9s  [chữ] 'Đêm tiệc'
+  1100.3s  S13-C01  10.0s  -34.4 LUFS, chỉnh +4.4 dB
+  1110.3s  S13-C02  10.0s  -29.8 LUFS, chỉnh +0.0 dB
+  1120.3s  S13-C03  8.0s  -13.7 LUFS, chỉnh -2.3 dB
+  1128.4s  S13-C04  8.0s  -19.8 LUFS, chỉnh -4.2 dB
+  1136.4s  S13-C05  10.0s  -20.4 LUFS, chỉnh +2.7 dB
+  1146.4s  S13-C06  10.0s  -16.3 LUFS, chỉnh -1.3 dB
+  1156.5s  S13-C07  8.0s  -42.5 LUFS, chỉnh +12.0 dB
+--- Cảnh 14 ---
+  1164.5s  S14-C01  8.0s  -28.7 LUFS, chỉnh +0.0 dB
+  1172.5s  S14-C02  10.0s  -15.8 LUFS, chỉnh -0.2 dB
+  1182.6s  S14-C03  8.0s  -29.3 LUFS, chỉnh +0.0 dB
+  1190.6s  S14-C04  8.0s  -50.9 LUFS, chỉnh +12.0 dB
+  1198.7s  S14-C05  10.0s  -14.2 LUFS, chỉnh -1.8 dB
+  1208.7s  S14-C06  10.0s  -35.1 LUFS, chỉnh -1.4 dB
+  1218.7s  S14-C07  8.0s  -51.4 LUFS, chỉnh +12.0 dB
+  1226.8s  S14-C08  8.0s  -52.3 LUFS, chỉnh +12.0 dB
+  1234.8s  S14-C09  10.0s  -13.6 LUFS, chỉnh -2.4 dB
+--- Cảnh 15 ---
+  1244.8s  S01-C01  8.0s  -29.4 LUFS, chỉnh +0.0 dB
+  1252.9s  S01-C02  8.0s  -29.2 LUFS, chỉnh +0.0 dB
+  1260.9s  S01-C03  8.0s  -27.9 LUFS, chỉnh +0.0 dB
+  1269.0s  S01-C04  8.0s  -52.9 LUFS, chỉnh +12.0 dB
+  1277.0s  S01-C05  10.0s  -16.9 LUFS, chỉnh +0.3 dB
+  1287.0s  S15-C01  10.0s  -48.9 LUFS, chỉnh +12.0 dB
+  1297.1s  S15-C02  8.0s  -17.5 LUFS, chỉnh -0.5 dB
+  1305.1s  S15-C03  8.0s  -14.9 LUFS, chỉnh -1.1 dB
+  1313.1s  S15-C04  12.0s  -16.3 LUFS, chỉnh -1.5 dB
+  1325.2s  S15-C05  8.0s  -29.3 LUFS, chỉnh +0.0 dB
+  1333.2s  S15-C06  10.0s  -38.9 LUFS, chỉnh +8.9 dB
+  1343.2s  S15-C07  10.0s  -15.3 LUFS, chỉnh -0.7 dB
+  1353.3s  S15-C08  10.0s  -16.4 LUFS, chỉnh +0.4 dB
+  1363.3s  S15-C09  10.0s  -30.6 LUFS, chỉnh +0.6 dB
+  1373.3s  S15-C10  10.0s  -45.6 LUFS, chỉnh +12.0 dB
+--- Cảnh 16 ---
+  1383.4s  S16-C01  8.0s  -45.3 LUFS, chỉnh +12.0 dB
+  1391.4s  S16-C02  10.0s  -14.2 LUFS, chỉnh -1.8 dB
+  1401.4s  S16-C03  10.0s  -16.7 LUFS, chỉnh -0.5 dB
+  1411.4s  S16-C04  10.0s  -41.7 LUFS, chỉnh +11.7 dB
+  1421.5s  S16-C05  12.0s  -16.7 LUFS, chỉnh -1.1 dB
+  1433.5s  S16-C06  10.0s  -15.3 LUFS, chỉnh -0.7 dB
+  1443.5s  S16-C07  10.0s  -11.5 LUFS, chỉnh -4.5 dB
+  1453.6s  S16-C08  12.0s  -15.3 LUFS, chỉnh -0.7 dB
+  1465.6s  S16-C09  10.0s  -44.0 LUFS, chỉnh +12.0 dB
+--- Cảnh 17 ---
+  1475.6s  [chữ] 'Một năm sau'
+  1478.0s  S17-C01  10.0s  -33.5 LUFS, chỉnh +3.1 dB
+  1488.0s  S17-C02  10.0s  -14.5 LUFS, chỉnh -1.5 dB
+  1498.1s  S17-C03  8.0s  -48.2 LUFS, chỉnh +12.0 dB
+  1506.1s  S17-C04  BỎ (chủ ý)
+  1506.1s  S17-C05  10.0s  -17.3 LUFS, chỉnh +0.0 dB
+  1516.1s  S17-C06  10.0s  -39.3 LUFS, chỉnh +9.3 dB
+  1526.2s  S17-C07  12.0s  -15.1 LUFS, chỉnh -0.9 dB
+  1538.2s  [chữ] 'Người bị phản bội mất một người. / Kẻ phản bội mất cả một mái nhà.'

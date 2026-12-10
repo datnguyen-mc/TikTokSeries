@@ -1,0 +1,61 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 8s, 12s; bright quiet mid-morning in Bà Hậu's red-brick courtyard as neighbor Bà Xoan drops by with eggs, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism, crisp natural autumn mid-morning daylight, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Clean flat mid-morning autumn sunlight illuminating the weathered red-brick courtyard, ochre house walls, fluttering cotton laundry on the clothesline and the open iron gate looking out onto the empty concrete village lane.
+
+[LOCATION]
+The red-brick courtyard of Bà Hậu's old three-bay village house: laundry line strung with clean white cloths, hand-pump well, clay potted plants, tall pomelo tree at the corner, and the open iron gate clearly showing the quiet empty concrete village lane outside. Match the attached location image (Bối cảnh · Sân gạch nhà bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; both characters are already in place in the very first frame.
+- @BaXoan = Bà Xoan, 60, lively outspoken village neighbor and tea-stall owner; round sunburnt face with deep laugh lines, short grey-streaked hair, sharp observant eyes; faded floral cotton blouse in the traditional bà ba style, loose black trousers, woven bamboo hand fan tucked in her waistband, carrying a small woven basket with ten fresh brown chicken eggs.
+- @Net = Nết, 30, gentle village daughter-in-law; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals; hanging clean white washcloths along the courtyard clothesline.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium two-shot in the red-brick courtyard — @BaXoan (faded floral bà ba blouse, black trousers) (left) sets her woven basket of ten eggs neatly onto the low brick step near @Net (faded navy-blue tiny-flower shirt, black trousers) (right) hanging towels on the clothesline and asks bluntly if any of the other three households have come to visit; locked off.
+- Shot 2, 5–8s: 65mm close-up of @Net (faded navy-blue tiny-flower shirt, black trousers) smoothing a damp cloth gently onto the clothesline, offering a small patient smile as she makes a polite excuse for her siblings-in-law; locked off.
+- Shot 3, 8–12s: 65mm medium close-up of @BaXoan (faded floral bà ba blouse, black trousers) holding her bamboo hand fan still as she turns her gaze out past the open iron gate toward the completely empty concrete village lane, speaking sharply with dry rural irony; locked off.
+- Shot 4, 12–15s: 85mm close-up of @BaXoan (faded floral bà ba blouse, black trousers) looking back at @Net (faded navy-blue tiny-flower shirt, black trousers) with a quiet knowing sigh, dropping her voice half a notch to deliver her quiet poignant closing truth; locked off.
+- Continuity: locks @BaXoan's unmistakable 60-year-old raspy folksy village voice and delivers the film's signature thematic punchline linking the four siblings' names (Tài, Lộc, Kim, Nghĩa).
+- Incoming handoff: Same bright mid-morning right inside that open iron gate in the red-brick courtyard, looking out onto the exact same quiet empty village lane.
+- Outgoing handoff: Settles on @BaXoan's poignant quiet exhale looking back at @Net in the sunny courtyard after delivering her viral closing truth.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaXoan on left facing right toward @Net (glancing out toward the empty lane in Shot 3); @Net on right facing left toward @BaXoan.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, blunt heartfelt village candor vs gentle loyal patience; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): In the sunlit red-brick courtyard, @BaXoan sets a small woven basket of ten fresh eggs gently onto the brick veranda step beside @Net and begins speaking briskly in her raspy folksy 60-year-old voice.
+- 1–2s (Second 2, Shot 1): @BaXoan straightens up, pulls the bamboo hand fan from her waistband and asks bluntly if any of the three wealthier households have bothered visiting yet.
+- 2–3s (Second 3, Shot 1): @BaXoan finishes her blunt question cleanly by 3.5s while @Net turns politely from the clothesline with mouth closed.
+- 3–4s (Second 4, Shot 1): @BaXoan waves her bamboo fan once slowly, eyeing @Net expectantly in silence.
+- 4–5s (Second 5, Shot 1): A brief honest village beat holds between the two women before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Close-up on @Net pinning a clean white washcloth neatly onto the laundry line, giving a quiet patient smile as she answers softly in her clear 30-year-old voice.
+- 6–7s (Second 7, Shot 2): @Net says gently that her older brother and sisters are probably just busy, finishing cleanly by 6.9s.
+- 7–8s (Second 8, Shot 2): @Net closes her mouth and lowers her eyes modestly to the laundry basket in silence before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Medium close-up on @BaXoan stopping her bamboo fan mid-air, looking past the open iron gate out onto the silent empty village lane and starting to speak in her sharp dry 60-year-old folksy voice.
+- 9–10s (Second 10, Shot 3): @BaXoan counts off the three gilded names — Tài, Lộc, and Kim — with wry crisp rural clarity.
+- 10–11s (Second 11, Shot 3): @BaXoan finishes naming all three cleanly by 11.1s and holds her gaze on the empty lane for a quiet beat.
+- 11–12s (Second 12, Shot 3): @BaXoan lowers her bamboo fan gently to her side in brief silence before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Tight close-up on @BaXoan turning her sympathetic sharp eyes back onto @Net and speaking slowly and softly with genuine rural ache.
+- 13–14s (Second 14, Shot 4): @BaXoan finishes saying that when illness hits, only Nghĩa is left, ending cleanly by 14.2s.
+- 14–15s (Second 15, Shot 4): @BaXoan closes her mouth and gives one quiet heavy exhale in the sunny courtyard stillness. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, four spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.5s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, quick sharp teasing rural Northern Hà Nội accent, speaking at a natural, even conversational pace, blunt and caring): "Biếu bà chục trứng. Ba nhà kia đã ai về chưa?"
+- Turn 2, 5.3–6.9s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, polite and loyal): "Chắc anh chị bận ạ."
+- Turn 3, 8.3–11.1s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, quick sharp teasing rural Northern Hà Nội accent, speaking at a natural, even conversational pace, dry and pointed): "Bà ấy đẻ được Tài, được Lộc, được cả Kim."
+- Turn 4, 12.2–14.2s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, speaking slowly and softly, unhurried, quiet rural poignancy): "Lúc ốm thì còn mỗi Nghĩa."
+- Pacing: @BaXoan's blunt visit question (0.4–3.5s, silent 3.5–5.3s), @Net's gentle defense (5.3–6.9s, silent 6.9–8.3s), @BaXoan's dry name-check (8.3–11.1s, silent 11.1–12.2s), then her poignant quiet punchline (12.2–14.2s, silent 14.2–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), vivid unmistakable contrast between 60yo raspy rural @BaXoan and 30yo soft gentle @Net.
+- All speech is over by 14.2s. From 14.2s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft woven bamboo basket set onto red brick, light flutter of drying cloth on line, gentle swish of bamboo hand fan, distant village rooster and quiet midday breeze. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), theatrical grimacing, exaggerated gossiping gestures or cartoonish anger, cars parked in the lane, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 8s, 12s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

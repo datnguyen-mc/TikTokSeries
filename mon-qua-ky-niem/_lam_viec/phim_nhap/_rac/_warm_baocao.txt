@@ -1,0 +1,54 @@
+Món Quà Kỷ Niệm – _warm
+Cảnh: 10,12,14-15   Độ dài: 6 phút 31 giây
+Clip có: 43   Clip thiếu: 1 → S10-C08
+
+--- Cảnh 10 ---
+     0.0s  [chữ] 'Còn 3 ngày'
+     2.4s  S10-C01  10.0s  -26.9 LUFS, chỉnh +0.0 dB
+    12.4s  S10-C02  10.0s  -13.4 LUFS, chỉnh -2.6 dB
+    22.5s  S10-C03  10.0s  -16.5 LUFS, chỉnh -0.4 dB
+    32.5s  S10-C04  10.0s  -14.0 LUFS, chỉnh -2.0 dB
+    42.5s  S10-C05  8.0s  -17.9 LUFS, chỉnh +1.1 dB
+    50.6s  S10-C06  8.0s  -13.5 LUFS, chỉnh -2.5 dB
+    58.6s  S10-C07  8.0s  -48.1 LUFS, chỉnh +12.0 dB
+    66.6s  S10-C08  THIẾU
+    66.6s  S10-C09  8.0s  -41.0 LUFS, chỉnh +11.0 dB
+    74.7s  S10-C10  8.0s  -48.2 LUFS, chỉnh +12.0 dB
+    82.7s  S10-C11  10.0s  -19.2 LUFS, chỉnh +0.8 dB
+--- Cảnh 12 ---
+    92.8s  [chữ] 'Còn 1 ngày'
+    95.2s  S12-C01  10.0s  -36.5 LUFS, chỉnh +6.5 dB
+   105.2s  S12-C02  10.0s  -17.7 LUFS, chỉnh -1.1 dB
+   115.2s  S12-C03  8.0s  -36.7 LUFS, chỉnh +6.7 dB
+   123.2s  S12-C04  10.0s  -15.4 LUFS, chỉnh -0.6 dB
+   133.3s  S12-C05  4.0s  -20.1 LUFS, chỉnh +0.2 dB
+   137.3s  S12-C06  10.0s  -15.7 LUFS, chỉnh -0.3 dB
+   147.4s  S12-C07  8.0s  -43.6 LUFS, chỉnh +12.0 dB
+   155.4s  S12-C08  8.9s  -46.1 LUFS, chỉnh +12.0 dB
+   164.3s  S12-C09  8.0s  -43.4 LUFS, chỉnh +12.0 dB
+--- Cảnh 14 ---
+   172.3s  S14-C01  8.0s  -28.7 LUFS, chỉnh +0.0 dB
+   180.4s  S14-C02  10.0s  -15.8 LUFS, chỉnh -0.2 dB
+   190.4s  S14-C03  8.0s  -29.3 LUFS, chỉnh +0.0 dB
+   198.5s  S14-C04  8.0s  -50.9 LUFS, chỉnh +12.0 dB
+   206.5s  S14-C05  10.0s  -14.2 LUFS, chỉnh -1.8 dB
+   216.5s  S14-C06  10.0s  -35.1 LUFS, chỉnh -1.4 dB
+   226.5s  S14-C07  8.0s  -51.4 LUFS, chỉnh +12.0 dB
+   234.6s  S14-C08  8.0s  -52.3 LUFS, chỉnh +12.0 dB
+   242.6s  S14-C09  10.0s  -13.6 LUFS, chỉnh -2.4 dB
+--- Cảnh 15 ---
+   252.7s  S01-C01  8.0s  -29.4 LUFS, chỉnh +0.0 dB
+   260.7s  S01-C02  8.0s  -29.2 LUFS, chỉnh +0.0 dB
+   268.7s  S01-C03  8.0s  -27.9 LUFS, chỉnh +0.0 dB
+   276.8s  S01-C04  8.0s  -52.9 LUFS, chỉnh +12.0 dB
+   284.8s  S01-C05  10.0s  -16.9 LUFS, chỉnh +0.3 dB
+   294.9s  S15-C01  10.0s  -48.9 LUFS, chỉnh +12.0 dB
+   304.9s  S15-C02  8.0s  -17.5 LUFS, chỉnh -0.5 dB
+   312.9s  S15-C03  8.0s  -14.9 LUFS, chỉnh -1.1 dB
+   321.0s  S15-C04  12.0s  -16.3 LUFS, chỉnh -1.5 dB
+   333.0s  S15-C05  8.0s  -29.3 LUFS, chỉnh +0.0 dB
+   341.0s  S15-C06  10.0s  -38.9 LUFS, chỉnh +8.9 dB
+   351.1s  S15-C07  10.0s  -15.3 LUFS, chỉnh -0.7 dB
+   361.1s  S15-C08  10.0s  -16.4 LUFS, chỉnh +0.4 dB
+   371.1s  S15-C09  10.0s  -30.6 LUFS, chỉnh +0.6 dB
+   381.2s  S15-C10  10.0s  -45.6 LUFS, chỉnh +12.0 dB

@@ -10,6 +10,8 @@ A single continuous 4-second shot, 16:9, one camera angle, no cuts.
 
 [ACTION] The aluminium lid jitters and steam curls up into the dim kitchen.
 
+[TIMING] 0–1.2s: the opening of the moment as described; 1.2–3.0s: its main beat as described; 3.0–4.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] rice pot bubbling, a gecko clicking, distant village dogs; the pot lid rattling. No music.

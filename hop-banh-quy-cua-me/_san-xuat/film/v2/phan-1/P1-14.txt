@@ -1,0 +1,62 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 9s, 13s; continuous discharge-day morning along the pale-green district hospital corridor, sound continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama set in a Red River Delta district hospital today; ARRI Alexa 35 look, unpolished lived-in clinical realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cold flat white overhead fluorescent tube lighting along a modest Vietnamese district hospital corridor, mixed with pale overcast morning daylight coming from the distant glass exit doors at the end of the hall.
+
+[LOCATION]
+The quiet corridor of the rural Vietnamese district hospital: pale peeling green walls, a row of scuffed blue plastic waiting chairs along one wall, scuffed grey tiled floor, overhead fluorescent tubes, bright glass hospital exit doors far down the hall to the right. Match the attached location image (Bối cảnh · Hành lang bệnh viện huyện).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place at the first frame of their shot.
+- Extra: a calm 50-year-old Vietnamese male doctor wearing a plain white medical coat over a collared shirt with a black stethoscope draped around his neck, handing a folded discharge paper to @Nghia.
+- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic; thin, dark tanned skin, short untidy black hair, shy honest face, all ten fingertips permanently stained black with engine grease; faded blue denim work jacket with a small mended patch on the left shoulder over a grey T-shirt, dark work trousers.
+- @Diem = Diễm, 42, eldest daughter-in-law; slim, elegant makeup, long straight chestnut hair, sunglasses pushed up on her head, glossy red manicured nails; fitted wine-red dress, cream handbag.
+- @ChiKim = Kim, 48, eldest daughter; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, black leather handbag, small thick black leatherette notebook tucked under her arm.
+No other people appear in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 50mm medium two-shot in the pale green hospital corridor — the 50yo male doctor in a white coat hands the folded discharge slip to @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) and advises calmly that mother needs full-day care at home; locked off.
+- Shot 2, 4–9s: 65mm medium close-up in the exact same corridor — @Diem in her wine-red dress crosses her arms lightly and jumps in immediately with her brisk excuse about living on the eighteenth floor; locked off.
+- Shot 3, 9–13s: 65mm medium close-up in the exact same corridor — @ChiKim in her purple silk blouse follows right behind with her crisp excuse about looking after her husband's parents; locked off.
+- Shot 4, 13–15s: 65mm close-up on @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) holding the folded discharge slip quietly with his grease-blackened fingers against the pale green wall, listening without interrupting; locked off, 100% SILENT of speech.
+- Continuity: master discharge-day corridor setup locking pale green walls, fluorescent light and blue plastic chairs.
+- Incoming handoff: Discharge-day morning in the pale-green district hospital corridor — establishes exact master discharge corridor layout (pale green walls, blue waiting chairs, distant bright glass exit doors).
+- Outgoing handoff: Settles on @Nghia holding the folded discharge slip quietly against the pale green wall, glancing right toward Ngoan and Lộc along the same wall.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — doctor and @Nghia toward left side of corridor; @Diem and @ChiKim standing right side facing left toward the group.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, swift practiced family excuses without cartoon villainy; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): In the pale green hospital corridor, the 50yo male doctor hands the folded white discharge slip to @Nghia and begins speaking evenly in a calm 50-year-old voice.
+- 1–2s (Second 2, Shot 1): @Nghia accepts the folded paper respectfully with both grease-stained hands while listening attentively with mouth closed.
+- 2–3s (Second 3, Shot 1): The doctor finishes reminding the family that mother needs full-time care cleanly by 3.0s and nods gently.
+- 3–4s (Second 4, Shot 1): The doctor steps quietly out of frame left while @Nghia looks down briefly at the discharge paper before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Along the exact same pale green corridor wall, @Diem shifts her cream handbag onto her forearm, raises one red-nailed hand slightly and jumps in fast in her sharp 42-year-old voice.
+- 5–6s (Second 6, Shot 2): @Diem declares briskly that her apartment is on the eighteenth floor so mother could never get around there.
+- 6–7s (Second 7, Shot 2): @Diem finishes her excuse cleanly by 7.2s and closes her mouth with a matter-of-fact dismissive glance.
+- 7–8s (Second 8, Shot 2): @Diem folds her arms lightly across her wine-red dress in cool silence.
+- 8–9s (Second 9, Shot 2): A brief defensive stillness hangs in the corridor before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Beside the same pale green corridor wall, @ChiKim hugs her small black notebook closer to her purple silk blouse and speaks right up in her crisp 48-year-old alto.
+- 10–11s (Second 11, Shot 3): @ChiKim states briskly that she still has her own parents-in-law to take care of at home.
+- 11–12s (Second 12, Shot 3): @ChiKim finishes cleanly by 11.9s and closes her mouth firmly with a pragmatic nod.
+- 12–13s (Second 13, Shot 3): @ChiKim glances briskly sideways toward the rest of the family in silence before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — close-up on @Nghia holding the folded discharge slip carefully between his grease-stained fingers, eyes quiet and lowered.
+- 14–15s (Second 15, Shot 4): @Nghia stays completely silent against the pale green corridor wall, his quiet eyes glancing slightly right toward the remaining siblings along the same wall. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.0s, spoken on camera by the 50-year-old male doctor (Vietnamese man of 50, calm steady clear mid-low clinical baritone, matter-of-fact and measured, speaking at a natural, even conversational pace, calm and professional): "Bà về nhà cần người chăm cả ngày nhé."
+- Turn 2, 4.4–7.2s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, speaking quickly in short lively phrases, every word still clear, defensive and impatient): "Nhà em tầng mười tám, bà đi lại sao được."
+- Turn 3, 9.3–11.9s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, speaking at a natural, even conversational pace, crisp and practical): "Chị còn phải lo cho bố mẹ chồng nữa."
+- Pacing: doctor's calm advice (0.4–3.0s, silent 3.0–4.4s), @Diem's quick deflection (4.4–7.2s, silent 7.2–9.3s), @ChiKim's crisp excuse (9.3–11.9s), then quiet silent beat on @Nghia (11.9–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), clear three-way distinction across 50yo calm male doctor, 42yo fast sharp @Diem, and 48yo crisp alto @ChiKim.
+- All speech is over by 11.9s. From 11.9s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: crisp fold of hospital discharge paper, quiet clink of gold bangles, faint corridor fluorescent tube hum, distant muffled hospital hallway footsteps. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable text on discharge paper or corridor signs, theatrical grimacing, exaggerated hand waving, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 9s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

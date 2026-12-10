@@ -1,0 +1,47 @@
+# Cổng kiểm tra tự động
+
+Lỗi: **0** · Cảnh báo: **43** · Shot có thoại dự phòng: **13**
+
+- ⚠️ 01-03: prompt 192 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 01-04: prompt 197 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 03-03: prompt 165 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 04-02: prompt 168 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 04-10: prompt 167 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 05-08: cùng cỡ cảnh MS và cùng người với shot liền trước
+- ⚠️ 06-03: prompt 166 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 06-04: prompt 165 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 07-05: prompt 180 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 08-02: cùng cỡ cảnh MS và cùng người với shot liền trước
+- ⚠️ 09-10: cùng cỡ cảnh CU và cùng người với shot liền trước
+- ⚠️ 10-02: cùng cỡ cảnh MS và cùng người với shot liền trước
+- ⚠️ 11-02: prompt 164 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 11-07: prompt 164 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 14-03: cùng cỡ cảnh CU và cùng người với shot liền trước
+- ⚠️ 14-09: prompt 169 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 15-04: cùng cỡ cảnh CU và cùng người với shot liền trước
+- ⚠️ 15-05: cùng cỡ cảnh CU và cùng người với shot liền trước
+- ⚠️ 16-04: prompt 166 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 16-08: prompt 164 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 17-03: prompt 170 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 19-01: prompt 187 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 19-04: prompt 175 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 20-05: prompt 163 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 20-08: prompt 170 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 21-01: cùng cỡ cảnh MS và cùng người với shot liền trước
+- ⚠️ 21-04: cùng cỡ cảnh ECU và cùng người với shot liền trước
+- ⚠️ 21-04: trùng cả máy lẫn người với shot trước
+- ⚠️ 21-12: cùng cỡ cảnh CU và cùng người với shot liền trước
+- ⚠️ 23-01: prompt 166 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 24-02: prompt 163 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 24-08: prompt 206 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 25-06: cùng cỡ cảnh CU và cùng người với shot liền trước
+- ⚠️ 26-07: prompt 163 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 26-16: prompt 181 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 27-07: prompt 168 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 28-02: prompt 192 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 28-06: prompt 161 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 28-10: prompt 164 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 30-06: prompt 161 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 30-11: prompt 165 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 30-12: prompt 179 từ (không tính Negative), chuẩn 100–150
+- ⚠️ 30-17: prompt 174 từ (không tính Negative), chuẩn 100–150

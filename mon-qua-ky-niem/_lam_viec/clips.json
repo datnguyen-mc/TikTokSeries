@@ -2005,11 +2005,11 @@
   "dialogue": [
    {
     "speaker": "Vy",
-    "text": "Sáng mai em chuyển nốt hai trăm nghìn đô cho anh."
+    "text": "Sáng mai em hoàn tất phần còn lại cho dự án của anh."
    },
    {
     "speaker": "Huy",
-    "text": "Em là người duy nhất tin anh."
+    "text": "Em luôn là người hiểu anh nhất."
    }
   ],
   "status": "todo"
@@ -2300,7 +2300,7 @@
    },
    {
     "speaker": "Minh",
-    "text": "Thì phong bì này là của cô ấy."
+    "text": "Thì đây sẽ là món quà tôi tặng cô ấy."
    }
   ],
   "status": "todo"

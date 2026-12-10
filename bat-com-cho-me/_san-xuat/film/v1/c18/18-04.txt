@@ -13,9 +13,11 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] ChiHue sits behind BeNa and slowly braids her long hair, neat and tight.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–4.1s: the action plays out in step with the spoken lines; 4.1–8.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.6s, @BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age): Mẹ tết chặt quá.
-- 2.1s–3.8s, @ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered): Mẹ tết bù cho mấy tháng.
+- 0.5s–1.6s, @BeNa says: "Mẹ tết chặt quá." (no subtitles) — girl of 12, quiet clear voice, calm and grown-up beyond her age
+- 2.1s–3.8s, @ChiHue says: "Mẹ tết bù cho mấy tháng." (no subtitles) — woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered
 After the last word nobody speaks until 8.0s. Never read these directions aloud.
 
 [SOUND] sparrows, a breeze. No music.

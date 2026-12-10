@@ -12,8 +12,10 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] AnhThat's eyes stop on her hand; he asks very softly.
 
+[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–2.2s: the action plays out in step with the spoken lines; 2.2–4.0s: the moment continues quietly, no new action starts and nobody speaks.
+
 [DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.9s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Nhẫn cưới của em đâu?
+- 0.5s–1.9s, @AnhThat says: "Nhẫn cưới của em đâu?" (no subtitles) — man of 38, soft low baritone, slow and plain, few words, never raises his voice
 After the last word nobody speaks until 4.0s. Never read these directions aloud.
 
 [SOUND] a ceiling fan turning slowly, chickens outside. No music.

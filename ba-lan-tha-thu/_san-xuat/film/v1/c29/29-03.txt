@@ -4,20 +4,26 @@ A single continuous 8-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] A narrow Hanoi alley outside the old house on a grey winter afternoon: mossy walls, tangled overhead wires, a tin awning over a wooden door, potted plants on the step, a low stool. Match the attached location image (Bối cảnh · Ngõ nhà bà Lành): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under her right eye); wears an oversized dark-grey hooded jacket over a plain T-shirt and jeans, hair tied back carelessly, no makeup, puffy eyes, no earrings. Attached character: Trà · Mặt mộc.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
+- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)); wears an oversized dark-grey hooded jacket over a plain T-shirt and jeans, hair tied back carelessly, no makeup, puffy eyes, no earrings. Attached character: Trà · Mặt mộc.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a padded dusty-rose winter jacket under a new dark-blue bib apron, a grey wool scarf, black trousers, the same low bun with the wooden hairpin. Attached character: Thảo · Áo bông gánh phở.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
 [CAMERA] 50mm two-shot, Tra on the left, Thao in the doorway on the right, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (29-02, same location & lighting): Thao opens the door in a padded jacket and a dark-blue apron, a dish towel in her hand; she is not surprised. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
+
 [ACTION] Tra clasps her hands in front of her chest; the words come out fast.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.4s, @Tra (woman of 26, high sweet breathy voice, slow and syrupy, stretching the polite word endings): Chị ơi, em xin lỗi chị ạ.
-- 2.9s–5.2s, @Tra (woman of 26, high sweet breathy voice, slow and syrupy, stretching the polite word endings): Chị nói giúp em một câu trên mạng…
-After the last word nobody speaks until 8.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–5.6s: core action + Northern Hanoi Vietnamese dialogue on beat | 5.6s–8.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (29-04: For once her face is blotchy and unlovely with real fear).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–2.8s, @Tra (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Chị ơi, em xin lỗi chị ạ.
+- 3.3s–5.6s, @Tra (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Chị nói giúp em một câu trên mạng…
+Before 0.8s and after 5.6s until 8.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] a distant street vendor's call, sparrows, a scooter far off. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

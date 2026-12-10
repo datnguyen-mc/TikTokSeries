@@ -1,0 +1,28 @@
+A single continuous 12-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
+
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; closed for the night, the metal shutter half down, only two warm bulbs on over the counter and stove corner, the rest in shadow. Match attached 'Bối cảnh · Quán phở' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Sơ mi trắng'.
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a worn brown canvas bib apron with one front pocket and long cotton ties, without any print or lettering (Đạo cụ · Tạp dề nâu); the same slim black phone tripod with its ring light switched off and dark and its phone clamp empty (Đạo cụ · Chân máy trống).
+
+[CAMERA] Single unbroken 12-second continuous shot (50mm two-shot, Phong on the left, Tra on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] 5 seconds earlier (04-S02, adjacent space): the cook off camera walks along the quiet night street under the trees with the lunch carrier swinging gently from her hand, a soft tired smile on.... Pick up the narrative momentum immediately in this space from 0.0s.
+
+[ACTION] Inside the closed shop Phong stands close behind Tra and ties a worn brown apron around her waist, slowly; Tra looks back at him over her shoulder, smiling; then Phong's hand with the steel watch closes over Tra's slender hand on the ladle handle and guides it in a slow circle; then the camera pans smoothly to the shadowed corner revealing the slim black tripod standing completely dark with its phone clamp empty — nothing is being filmed.
+
+[TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).
+
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 04-S04 (the cook off camera's face on the far side of the glass: the small smile fades; her eyes move from the couple to the empty...).
+
+[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
+
+[SOUND] a fridge humming, a gecko clicking, the street quiet outside. No music.
+
+[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

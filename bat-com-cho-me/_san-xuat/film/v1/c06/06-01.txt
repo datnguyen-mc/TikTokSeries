@@ -12,6 +12,8 @@ Each named person appears exactly once. Background people stay distant, blurred 
 
 [ACTION] AnhThat cooks crab soup with jute leaves and fries round eggplants, sleeves rolled, humming quietly.
 
+[TIMING] 0–1.8s: the opening of the moment as described; 1.8–4.5s: its main beat as described; 4.5–6.0s: it continues quietly to the end, no new action starts.
+
 [DIALOGUE] None. Every mouth stays closed; no voices at all.
 
 [SOUND] rice pot bubbling, a gecko clicking, distant village dogs; oil sizzling. No music.

@@ -4,22 +4,28 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [PLACE] A narrow Hanoi alley outside the old house on a grey winter afternoon: mossy walls, tangled overhead wires, a tin awning over a wooden door, potted plants on the step, a low stool. Match the attached location image (Bối cảnh · Ngõ nhà bà Lành): same layout, walls and furniture; time of day and light exactly as described here.
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same Northern Hanoi Vietnamese voice, exactly.
 - @Thao = Thảo, the wife, the cook of the family phở shop (a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin); wears a padded dusty-rose winter jacket under a new dark-blue bib apron, a grey wool scarf, black trousers, the same low bun with the wooden hairpin. Attached character: Thảo · Áo bông gánh phở.
-- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under her right eye); wears an oversized dark-grey hooded jacket over a plain T-shirt and jeans, hair tied back carelessly, no makeup, puffy eyes, no earrings. Attached character: Trà · Mặt mộc.
+- @Tra = Thanh Trà, the food-review vlogger, the other woman (a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)); wears an oversized dark-grey hooded jacket over a plain T-shirt and jeans, hair tied back carelessly, no makeup, puffy eyes, no earrings. Attached character: Trà · Mặt mộc.
 Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
 
-[PROPS] Use the attached object image exactly, same shape and colour: a plain clear straight-sided drinking glass three-quarters full of warm water with a faint wisp of steam, standing on a small plain white saucer (attached image: Đạo cụ · Cốc nước ấm).
+[PROPS] Use the attached object image exactly, same shape and colour: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (attached image: Đạo cụ · Cốc nước ấm).
 
 [CAMERA] 50mm over-the-shoulder from behind Tra, Thao sharp and facing the camera, locked off.
 
+[PREV 5s — CONTINUITY IN] 5 seconds earlier (29-05, same location & lighting): Thao goes inside for a moment and comes back with a plain glass of water on its small white saucer; she holds it out in both hands. This shot continues seamlessly in the exact same space, light and axis from 0.0s without resetting props or positions.
+
 [ACTION] Thao speaks gently, as to a tired child.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–1.6s, @Thao (woman of 35, soft warm alto, slow and quiet, never raises her voice): Em uống nước đi.
-- 2.1s–3.2s, @Thao (woman of 35, soft warm alto, slow and quiet, never raises her voice): Khóc nhiều khát lắm.
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[TIMED BEATS] 0.0s–0.8s: silent entry cushion matching previous 5s (lips closed) | 0.8s–3.6s: core action + Northern Hanoi Vietnamese dialogue on beat | 3.6s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT 5s — CONTINUITY OUT] Hold final posture, hand/prop state and eyeline steady for the last 1.0s (nothing resets or duplicates), handing off cleanly via hard cut + 0.25s audio bridge to the next 5s (29-07: Tra takes the glass without understanding; she looks down into the clear water; a tear comes that she did not order, and it mis...).
+
+[DIALOGUE] Spoken strictly in authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, phát âm tròn chữ kiểu Hà Nội, tuyệt đối không giọng Nam hay giọng Trung), with exact natural lip-sync; each line spoken exactly once, on camera, by the visible speaker; only the speaker moves their lips:
+- 0.8s–1.9s, @Thao (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Em uống nước đi.
+- 2.4s–3.6s, @Thao (strict Northern Hanoi Vietnamese accent (giọng Bắc Hà Nội chuẩn); woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Khóc nhiều khát lắm.
+Before 0.8s and after 3.6s until 6.0s nobody speaks (lips closed). Never read these directions aloud.
 
 [SOUND] a distant street vendor's call, sparrows, a scooter far off. No music.
 
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on scooters, cars or phones, legible shop signboards, menus or price boards, readable writing on paper, envelopes, phone screens or signs, chat bubbles or livestream comments; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus or walking across the foreground; props teleporting, duplicating or reappearing in hands after being set down; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; any Southern Vietnamese (giọng Nam) or Central Vietnamese (giọng Trung) accent, regional vowel drift or non-Hanoi intonation.

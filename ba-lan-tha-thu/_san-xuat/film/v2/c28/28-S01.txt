@@ -1,0 +1,31 @@
+A single continuous 9-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
+
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; dressed for a launch party: a red ribbon across the doorway, gold and white balloons, flower stands with blank ribbons, hard white LED light and a glowing ring light; cold winter daylight outside. Match attached 'Bối cảnh · Quán phở khai trương' layout; lighting as described.
+
+[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy đỏ'.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
+Each named person appears once. Background people stay distant and blurred.
+
+[PROPS] Match attached object(s) exactly: a slim black phone tripod with a glowing white ring light and a smartphone held in the clamp at its centre, the phone seen from behind or edge-on so its screen is never visible (Đạo cụ · Chân máy đèn tròn).
+
+[CAMERA] Single unbroken 9-second continuous shot (35mm medium-wide behind the red ribbon, Phong on the left, Tra on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+
+[PREV STEP] Opening step of Scene 28 (Trưa cùng ngày · Quán phở · ngõ nhà bà Lành), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
+
+[ACTION] Tra and Phong stand side by side behind the red ribbon facing the phone on its tripod, the ring light blazing; guests with raised phones crowd at the edges of the frame; then Tra beams into her phone, one hand on her heart; then Phong smiles for the camera with hollow, vacant eyes; his hand in his blazer pocket is closed around a folded paper.
+
+[TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–6.9s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 6.9s–9.0s: silent reaction & steady final hold (lips closed, props fixed).
+
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 28-S02 (Tra's hand and Phong's hand on one pair of scissors cut the red ribbon; hers guides, his follows; then Tra waves, blows a...).
+
+[DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
+- 1.6s–4.2s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Cả nhà ơi, hôm nay em với anh Phong
+- 4.6s–6.9s, @Tra (same Hanoi voice): sẽ cùng nhau mở chuỗi mười quán ạ!
+Silent (lips closed) before 1.6s and after 6.9s until 9.0s. Never repeat any phrase. Never read directions aloud.
+
+[SOUND] murmuring guests, a balloon squeaking, phone camera clicks. No music.
+
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

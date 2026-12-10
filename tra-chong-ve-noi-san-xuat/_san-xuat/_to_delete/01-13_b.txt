@@ -1,0 +1,21 @@
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese urban family comedy-drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Grounded, truthful acting with precise comic timing and micro-expressions; never CGI, never a sitcom set, never an advertisement. Grade: warm, sunny, lively comedy tones.
+
+[PLACE] A quiet street beside a low wall painted with big cheerful flowers and suns in a child's style, no words; soft morning light.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @Han = Hân, a kindergarten teacher, the client of order number one hundred (a tall, gentle 27-year-old Vietnamese woman with long straight hair); wears a cream-yellow knit cardigan over a white collared blouse, a long beige pleated skirt, white canvas shoes, a soft floral fabric headband, a plain canvas tote bag. Attached character: Hân · Áo len vàng kem.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm medium shot, locked off.
+
+[ACTION] On the other end of the call a tall young woman in a cream-yellow cardigan stands by a flower-painted wall, phone to her ear, speaking shyly.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–2.7s, @Han (woman of 27, soft sweet gentle voice, a little hesitant, polite): Chị ơi, em muốn thuê ra quân ạ.
+After the last word nobody speaks until 6.0s. Never read these directions aloud.
+
+[SOUND] birds, a distant motorbike. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on cars, phones or megaphones, readable writing on paper, folders, envelopes, phone screens, number plates or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; any slapping, pushing, grabbing, hair-pulling or physical contact in a confrontation; bodies merging; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

@@ -1591,11 +1591,11 @@ IN FRAME: Vy (VY3: blush-pink blazer, white trousers, hair loose); Huy (HU2: bla
 CHARACTER VY: Vietnamese woman, 35, tall, slim, long glossy black hair in soft waves to mid-back, dark-brown eyes, red lipstick. VOICE: higher, sharp, quick, cool.
 CHARACTER HUY: Vietnamese man, 36, medium height, wavy black hair to the ears, light stubble, tanned skin, easy smile. VOICE: light, smooth, quick.
 SHOT: 50 mm two-shot, static.
-ACTION: Vy takes her handbag from the bench and speaks. Huy answers warmly.
-PROPS: 1 handbag, 1 WATCH on Huy's left wrist. WATCH = men's dress watch, steel case, plain navy-blue dial with no text, brown leather strap.
-DIALOGUE: Vy: "Sáng mai em chuyển nốt hai trăm nghìn đô cho anh." / Huy: "Em là người duy nhất tin anh."
-EMOTION: Vy generous and proud. Huy flattering.
-END: Vy hangs the handbag on her arm.
+ACTION: Vy stands on the left facing Huy on the right, holding her black leather handbag on her arm, and speaks warmly to him. Huy stands on the right facing her and replies with an easy smile. Neither looks toward the camera.
+PROPS: 1 black leather handbag, 1 WATCH on Huy's left wrist. WATCH = men's dress watch, steel case, plain navy-blue dial with no text, brown leather strap.
+DIALOGUE: Vy: "Sáng mai em hoàn tất phần còn lại cho dự án của anh." / Huy: "Em luôn là người hiểu anh nhất."
+EMOTION: Vy warm and confident. Huy charming and appreciative.
+END: They exchange a quiet smile before Vy turns slightly away.
 ```
 
 ### MQ S10-C09
@@ -1822,11 +1822,11 @@ IN FRAME: Minh (MI2: white shirt with rolled sleeves, grey trousers); Khang (KH1
 CHARACTER MINH: Vietnamese man, 38, tall, lean athletic build, short neat black hair with a side parting, clean-shaven, warm dark-brown eyes. VOICE: deep, warm, slow.
 CHARACTER KHANG: Vietnamese man, 40, short cropped black hair, clean-shaven, thin metal-frame glasses. VOICE: low, calm, measured.
 SHOT: 50 mm two-shot across the drafting table, static.
-ACTION: Khang asks. Minh lifts the envelope slightly as he answers.
+ACTION: Khang asks gently across the drafting table. Minh lifts a plain deep-red paper envelope slightly as he answers calmly.
 PROPS: 1 RED ENVELOPE, 1 desk lamp. RED ENVELOPE = plain deep-red letter-size envelope, no writing.
-DIALOGUE: Khang: "Còn nếu cô ấy không nghe?" / Minh: "Thì phong bì này là của cô ấy."
-EMOTION: Khang doubtful. Minh resolved.
-END: Minh lowers the envelope to the table.
+DIALOGUE: Khang: "Còn nếu cô ấy không nghe?" / Minh: "Thì đây sẽ là món quà tôi tặng cô ấy."
+EMOTION: Khang thoughtful and concerned. Minh calm and steady.
+END: Minh sets the red envelope gently down on the drafting table.
 ```
 
 ### MQ S11-C12

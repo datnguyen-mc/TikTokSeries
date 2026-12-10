@@ -4,6 +4,9 @@ import glob, os, subprocess, sys, hashlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NORM = os.path.join(ROOT, 'build', 'norm'); OUT = os.path.join(os.path.dirname(ROOT), 'phim', 'shorts')
 FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+for _f in ('/System/Library/Fonts/Supplemental/Arial Bold.ttf', '/Library/Fonts/Arial Bold.ttf', '/System/Library/Fonts/Supplemental/Arial.ttf'):
+    if not os.path.exists(FONT) and os.path.exists(_f):
+        FONT = _f
 SHORTS = [
     ('01_hoa-don-hai-chiec-dong-ho', ['S03-C03', 'S03-C04', 'S03-C05', 'S05-C03', 'S05-C08'],
      'Hoá đơn 2 chiếc đồng hồ nam…\nnhưng anh chỉ có một người vợ'),
@@ -23,8 +26,27 @@ def run(cmd):
     return p.stderr
 
 def latest(cid):
-    fs = [f for f in glob.glob(os.path.join(NORM, f'{cid}_*_v3.mp4'))]
+    fs = [f for f in glob.glob(os.path.join(NORM, f'{cid}_*_v3*.mp4')) if not f.endswith('.json')]
     return max(fs, key=os.path.getmtime)
+
+
+def render_short_overlay(name, hook, footer='MÓN QUÀ KỶ NIỆM\nXem full phim trên kênh'):
+    from PIL import Image, ImageDraw, ImageFont
+    p = os.path.join(NORM, f'sh_ov_{name}.png')
+    im = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(im)
+    def draw_lines(text, y0, size, fill, step):
+        fnt = ImageFont.truetype(FONT, size)
+        for i, ln in enumerate(text.split('\n')):
+            bbox = dr.textbbox((0, 0), ln, font=fnt, stroke_width=4)
+            tw = bbox[2] - bbox[0]
+            x = (1080 - tw) // 2 - bbox[0]
+            y = y0 + i * step
+            dr.text((x, y), ln, font=fnt, fill=fill, stroke_width=4, stroke_fill=(0, 0, 0, 220))
+    draw_lines(hook, 330, 54, (255, 255, 255, 255), 78)
+    draw_lines(footer, 1480, 44, (0xF2, 0xD2, 0x7A, 255), 62)
+    im.save(p)
+    return p
 
 def tf(text):
     p = os.path.join(NORM, 'sh_' + hashlib.md5(text.encode()).hexdigest()[:10] + '.txt'); open(p, 'w').write(text); return p
@@ -35,22 +57,16 @@ def make(name, ids, hook):
     open(lst, 'w').write(''.join(f"file '{latest(c)}'\n" for c in ids))
     joined = os.path.join(NORM, f'short_{name}_16x9.mp4')
     run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', joined])
-    def lines(text, y0, size, color, step):
-        out = []
-        for i, ln in enumerate(text.split('\n')):
-            out.append(f"drawtext=fontfile={FONT}:textfile={tf(ln)}:fontsize={size}:fontcolor={color}:borderw=4:"
-                       f"bordercolor=black@0.85:x=(w-text_w)/2:y={y0 + i * step}")
-        return ','.join(out)
+    ov_png = render_short_overlay(name, hook)
     fc = ('[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,eq=brightness=-0.18[bg];'
-          '[b]scale=1080:-2:flags=lanczos[fg];[bg][fg]overlay=0:(H-h)/2,'
-          + lines(hook, 330, 54, 'white', 78) + ',' + lines('MÓN QUÀ KỶ NIỆM\nXem full phim trên kênh', 1480, 44, '0xF2D27A', 62)
-          + ',fade=t=in:d=0.3[v]')
+          '[b]scale=1080:-2:flags=lanczos[fg];[bg][fg]overlay=0:(H-h)/2[mid];'
+          '[mid][1:v]overlay=0:0,fade=t=in:d=0.3[v]')
     out = os.path.join(OUT, f'{name}.mp4')
-    e = run(['ffmpeg', '-hide_banner', '-nostats', '-i', joined, '-vn', '-af', 'ebur128', '-f', 'null', '-'])
+    e = run(['ffmpeg', '-hide_banner', '-nostats', '-i', joined, '-vn', '-af', 'acompressor=threshold=-26dB:ratio=3:attack=5:release=200:knee=4,ebur128', '-f', 'null', '-'])
     import re as _re
     gain = round(-14.0 - float(_re.findall(r'I:\s+(-?[\d.]+) LUFS', e)[-1]), 2)
-    run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', joined, '-filter_complex', fc, '-map', '[v]', '-map', '0:a',
-         '-af', f'volume={gain}dB,alimiter=limit=0.74:attack=1:release=60:level=false', '-ar', '48000', '-shortest', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
+    run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', joined, '-i', ov_png, '-filter_complex', fc, '-map', '[v]', '-map', '0:a',
+         '-af', f'acompressor=threshold=-26dB:ratio=3:attack=5:release=200:knee=4,volume={gain}dB,alimiter=limit=0.74:attack=1:release=60:level=false', '-ar', '48000', '-shortest', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
          '-pix_fmt', 'yuv420p', '-r', '24', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out])
     d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out], stdout=subprocess.PIPE, text=True).stdout)
     print(f'{name}.mp4  {d:.1f}s', flush=True)

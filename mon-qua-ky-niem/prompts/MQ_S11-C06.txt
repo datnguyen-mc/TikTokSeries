@@ -1,0 +1,11 @@
+MQ S11-C06 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-5: open-plan architecture studio. One large drafting table, white wooden house models, shelves of rolled drawings, steel-framed windows. Night, a single warm desk lamp, the rest of the room dark.
+IN FRAME: Marcus (MR1: light-grey suit, white shirt, no tie). References: Marcus-MR1, LOC-5-night.
+CHARACTER MARCUS: African American man, 40, shaved head, short neat beard, thin metal-frame glasses. VOICE: low, calm, measured.
+SHOT: 50 mm medium shot of Marcus, static.
+ACTION: Marcus breathes out and sits down on a stool opposite Daniel.
+PROPS: none.
+DIALOGUE: none
+EMOTION: Giving in, respectful.
+END: He is seated with his hands on his knees.

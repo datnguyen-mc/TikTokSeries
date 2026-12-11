@@ -1,0 +1,27 @@
+EXTEND the previous clip by 8 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CAMERA] No cut. Keep exactly the same camera setup, framing and focus as the previous clip: Medium two-shot of @Thinh and @Ngan on a 35mm lens, both framed from the waist up in the same frame; beside the old cargo tricycle in the far corner of the yard. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the side gate and yard; nothing in the place changes. Light: blue dusk: the sky still faintly light, one yard lamp just switched on, warm light spilling from the house door.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a crisp white long-sleeved shirt, dark dress trousers, a leather belt; right now: his left wrist is bare: the gold watch is gone. Attached image: "Ông Thịnh · Sơ mi trắng ngày giỗ".
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: no apron; her left sleeve pushed up, a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Thinh and @Ngan stand in the far back corner of the yard beside the old cargo tricycle: @Thinh on frame-left, @Ngan on frame-right. Screen sides: @Thinh on the frame-left side; @Ngan on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Thinh takes half a step toward her and begins to plead. She stops him with a look and sets him right, calm and exact.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–2.2s · @Thinh (man of 55, thick baritone that stammers when cornered): "Mình cho anh một lần…"
+- 2.8s–6.2s · @Ngan (woman of 52, quiet even alto, unhurried): "Em chưa nói tha. Em mới nói anh được ở lại."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

@@ -1,0 +1,13 @@
+MQ S17-C02 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1A: open living room and kitchen of a modern glass house on a hill. Floor-to-ceiling glass wall with a soft-focus view of a coastal city. Cream L-shaped sofa, white stone kitchen island with exactly 3 high stools, copper pendant lamps, light oak floor, one glass door to a terrace. Morning, soft early sunlight through the glass wall. Screen-left: Daniel. Centre: Lily. Screen-right: Margaret.
+IN FRAME: Daniel (DA1: navy fine-knit crew-neck sweater, beige chinos); Lily (L3: pale-blue pyjamas); Margaret (M2: cream cardigan, ivory blouse, grey trousers). References: Daniel-DA1, Lily-L3, Margaret-M2, LOC-1A-day.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER LILY: American girl, 8, light-brown hair in one long braid. VOICE: soft, clear child's voice.
+CHARACTER MARGARET: American woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+SHOT: 50 mm three-shot across the island, static.
+ACTION: Lily points at her grandmother's empty plate. Margaret answers with a smile.
+PROPS: 3 plates, one of them empty.
+DIALOGUE: Lily: "Bà ngoại ăn hết rồi kìa ba!" / Margaret: "Tại ba con làm ngon."
+EMOTION: Playful, loving.
+END: All three are smiling.

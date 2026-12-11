@@ -1,0 +1,12 @@
+MQ S08-C12 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2B: rose garden of the mansion. Gravel path, white rose bushes, white iron tea table with exactly 2 chairs. Afternoon, low golden sunlight. Screen-left: Daniel. Screen-right: Margaret.
+IN FRAME: Daniel (DA1: navy fine-knit crew-neck sweater, beige chinos); Margaret (M2: cream cardigan, ivory blouse, grey trousers). References: Daniel-DA1, Margaret-M2, LOC-2B.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER MARGARET: American woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+SHOT: 50 mm two-shot at the tea table, slow push-in.
+ACTION: Margaret lays her hand over Daniel's hand on the table and speaks.
+PROPS: 1 WHITE ENVELOPE. WHITE ENVELOPE = plain white letter envelope, no writing.
+DIALOGUE: Margaret: "Nhưng đừng làm nhục nó trước hai trăm người. Không phải vì nó. Vì Lily."
+EMOTION: Margaret pleading, dignified.
+END: Her hand stays on his.

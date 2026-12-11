@@ -1,0 +1,23 @@
+A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: soft warm spring tones, gentle and hopeful.
+
+[PLACE] The quiet study-and-sleeping corner of the modest village house at night: a simple wooden bed with a neatly tied-up pale pink mosquito net beside a small wooden table with a warm glowing bedside lamp, whitewashed brick wall; soft warm tungsten lamp light filling the room gently. Match the attached location image (Bối cảnh · Góc giường của Na): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BeNa = Na, their 12-year-old daughter (a 12-year-old Vietnamese girl with one uneven braid); wears an oversized faded yellow T-shirt (an adult's hand-me-down) over a thin grey long-sleeve top, black three-quarter trousers, plastic sandals. Attached character: Na · Đồ ở nhà.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: a small worn sky-blue school notebook with a plain blank white label on the cover and dog-eared pages, no readable writing (attached image: Đạo cụ · Sổ xanh của Na).
+
+[CAMERA] 50mm medium shot beside the warm bedside lamp, locked off.
+
+[ACTION] Later that night sitting upright beside the glowing lamp, BeNa opens her worn sky-blue school notebook with the page turned away from camera, touches her pen gently to the paper and speaks softly.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–3.8s, @BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age): Năm mới rồi. Mẹ mau về ăn cơm với chúng con nhé.
+After the last word nobody speaks until 8.0s. Never read these directions aloud.
+
+[SOUND] crickets, quiet night breeze outside; soft pen scratch. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

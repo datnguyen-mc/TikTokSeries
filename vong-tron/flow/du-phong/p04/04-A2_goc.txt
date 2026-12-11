@@ -1,0 +1,24 @@
+A single continuous 8-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] A small office room behind the shop counter: a waist-high grey steel safe with an electronic keypad, a wooden desk with a lamp and a hard-cover ledger, a small ancestral shelf with a red lamp high on the wall, a dark doorway to the bedroom. Light: deep night: the room is dark, lit only by the small red lamp of the ancestral shelf and the faint glow of the safe keypad. The attached image "Bối cảnh · Phòng két" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The safe is on frame-left, the desk in the centre, the doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears striped silk pyjamas. Attached image: "Ông Thịnh · Pyjama".
+Exactly 1 person in focus; each named person appears once.
+The attached image "Đạo cụ · Chiếc vòng vàng có vết móp" shows the bangle: plain smooth yellow gold, no stones, one small dent.
+
+[BLOCKING] @Thinh is alone at the safe on frame-left; the doorway to the bedroom on frame-right is dark.
+
+[CAMERA] Medium shot of @Thinh on a 40mm lens, framed from the waist up; side-on, the open safe glowing faintly on his face. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Thinh, in pyjamas, already crouching at the open safe, lifts out a small red velvet box, opens it, takes out a plain gold bangle, shuts the empty box and slides it back exactly where it was. His eyes flick up toward the red lamp of the ancestral shelf high on the wall and quickly away.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] the soft beeps of a keypad, a clock ticking, the house asleep. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

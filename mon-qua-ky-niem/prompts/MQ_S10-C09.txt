@@ -1,0 +1,12 @@
+MQ S10-C09 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-3: art gallery after closing. White walls, exactly 4 large abstract paintings, polished concrete floor, one black leather bench, spotlights on the paintings. Evening, only the spotlights on the paintings are on. Screen-left: Vanessa. Screen-right: Ryan.
+IN FRAME: Vanessa (VA3: blush-pink blazer, white trousers, hair loose); Ryan (R2: black shirt with open collar, black trousers). References: Vanessa-VA3, Ryan-R2, LOC-3.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER RYAN: American man, 36, medium height, wavy black hair to the ears, short trimmed beard, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 28 mm wide shot of the gallery, static.
+ACTION: Vanessa walks away along the paintings and out of frame. Ryan stands still and watches her go with a smile.
+PROPS: 1 handbag.
+DIALOGUE: none
+EMOTION: Vanessa satisfied.
+END: Ryan stands alone in the gallery.

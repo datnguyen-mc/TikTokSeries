@@ -1,0 +1,27 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CAMERA] No cut. Keep exactly the same camera setup, framing and focus as the previous clip: Medium two-shot of @Tu and @Bao on a 35mm lens, both framed from the waist up in the same frame; in the open back gateway. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the back yard; nothing in the place changes. Light: about 9 a.m.: clear morning sun, crisp shadows.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Tu = Tú, the man from the bar: a skinny 25-year-old Vietnamese man with dyed light-brown hair and a cheeky tactless grin; wears a black-and-white baseball jacket over a T-shirt, skinny jeans. Attached image: "Tú · Áo khoác bóng chày".
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a creased white T-shirt and blue jeans; right now: a backpack on one shoulder. Attached image: "Bảo · Áo phông trắng".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Bao stands inside the open back gate on frame-right; @Tu stands just outside it on frame-left, arms folded. Screen sides: @Tu on the frame-left side; @Bao on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Tu brightens at the idea and cranes his neck to look past him at the house. @Bao presses his palms together in front of his chest, begging in a whisper.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–3.0s · @Tu (man of 25, nasal quick cheerful voice): "Giỗ thì càng đủ người để em thưa chuyện."
+- 3.6s–5.5s · @Bao (man of 24, light easy tenor): "Tao lạy mày. Chiều tao mang ra."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a dripping tap, sparrows, a motorbike in the alley. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

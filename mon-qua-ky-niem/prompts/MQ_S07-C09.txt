@@ -1,0 +1,11 @@
+MQ S07-C09 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-6: rooftop cafe. Rattan chairs, round stone table, large potted plants, white fabric parasol, soft-focus city behind. Midday, bright soft daylight under the parasol.
+IN FRAME: Daniel (DA2: white shirt with rolled sleeves, grey trousers). References: Daniel-DA2, LOC-6.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Daniel, static.
+ACTION: Daniel is silent for a long moment, then turns back and answers.
+PROPS: none.
+DIALOGUE: Daniel: "Lily mang họ của cả hai đứa tôi."
+EMOTION: Tired, decent.
+END: He looks straight at Marcus off-screen.

@@ -1,0 +1,40 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3.5s, 7s, 11.5s; sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic live-action Vietnamese family drama with a tense thriller edge, shot on ARRI Alexa 35 with anamorphic lenses, 24 fps; moody teal-and-amber grade with deep shadows, motivated practical light, natural skin texture with pores, subtle 35mm film grain, shallow depth of field with creamy oval bokeh, gentle halation. Real actors, believable understated performances, a premium theatrical feature — never CGI, never an advertisement.
+
+[LOCATION]
+- The car at night: the interior of a small white car on a city road at night in the rain: wipers sweeping, red taillights blurring through the wet windshield, dashboard glow on the driver's face.
+- The quiet alley: a narrow quiet residential alley at night after rain: wet concrete, a pink bougainvillea spilling over a wall, a small two-storey house painted pale yellow with a green iron gate, one warm porch lamp.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their backgrounds, and never flash the studio reference portrait; the characters are already in place in the very first frame.
+- @Hanh = Hạnh, the wife: a beautiful 34-year-old Vietnamese woman, slender and composed, fair skin, a sleek chin-length straight black bob, sharp intelligent dark eyes under straight brows, a small beauty mark under her left eye, natural rose lips; wears a long black trench coat over a black turtleneck, black trousers, a thin gold wedding ring. Attached image: "Hạnh · Áo khoác đen".
+- @Thao = Thảo, the best friend: a 33-year-old Vietnamese woman with a warm approachable face, long wavy dark-brown hair with soft curtain bangs, a round face, large dark eyes, a gentle smile; wears a plain white cotton T-shirt and a long navy floral maxi skirt, white sandals. Attached image: "Thảo · Ở nhà".
+Nobody else appears in focus.
+
+[SHOT LIST — hard cuts only at the marked seconds]
+- Shot 1, 0–3.5s (in the car at night): 100mm macro insert shot, a static camera that holds perfectly still.
+- Shot 2, 3.5–7s (in the car at night): 85mm close-up on the wife, eyes in sharp focus, background melting into bokeh, a static camera that holds perfectly still.
+- Shot 3, 7–11.5s (in the quiet alley): 24mm wide shot of the quiet alley, a slow, steady push-in.
+- Shot 4, 11.5–15s (in the car at night): 85mm close-up on the wife, eyes in sharp focus, background melting into bokeh, a static camera that holds perfectly still.
+- Whoever is speaking has the face clearly on screen in that shot; the camera keeps one side of the line so eyelines match across the cuts.
+
+[TIMELINE — second by second]
+Emotion shows through physical cues (breathing, eyes, jaw, hands, posture); one clear action per beat.
+- 0–3.5s (Shot 1): Hanh's phone on the dark dashboard lights up with an outgoing call; no readable text. No one speaks.
+- 3.5–7s (CUT to Shot 2): Phone at her ear, Hanh watches the lit window of the yellow house; @Hanh speaks, face clearly on screen.
+- 7–11.5s (CUT to Shot 3): Through the lit window of the yellow house, Thao looks at her ringing phone, glances toward the kitchen, and declines the call. No one speaks.
+- 11.5–15s (CUT to Shot 4): The ringing dies in Hanh's ear; her face hardens. No one speaks. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 1 spoken turn in this order, each said exactly once (no subtitles):
+- Turn 1, 3.8–4.8s, spoken on camera by @Hanh (woman of 34, low clear alto, controlled and precise, quiet steel under the calm, crisp Hà Nội diction, speaking at a natural conversational pace, low, urgent): "Nghe máy đi, Thảo."
+- Throughout, only the person whose turn it is moves the lips while anyone else listens with the mouth closed; real breaths and tiny natural hesitations, recorded close on set with a little room tone — it sounds like real actors talking, never like a voice-over or text-to-speech.
+- Voices: every character speaks standard Hà Nội Northern Vietnamese (never Southern or Central accents), says each word once and clearly, and different characters sound clearly different in pitch, age and texture.
+- All speech is over by 4.8s; outside the turns above nobody says a word, and no line is ever repeated to fill the time.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: rain drumming on the roof, rhythmic wipers, tyres hissing on wet road; water dripping from the bougainvillea, a distant motorbike, a dog barking far away. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, titles, watermarks, logos), readable writing, blurry faces, distorted hands, background music, letterbox bars, cuts at any other moment, extra people in focus, film cameras, tripods, lights or any crew equipment visible in the scene, face, hair or costume changes, robotic or text-to-speech sounding voices, flat monotone delivery, slurred speech, repeated, stuttered or echoed words, the line spoken twice, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

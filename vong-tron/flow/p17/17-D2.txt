@@ -1,0 +1,24 @@
+EXTEND the previous clip by 8 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Ngan on a 50mm lens, framed from the chest up, at eye level; in profile at the safe, her face lit by the keypad glow. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the safe room, the same set as the previous clip. Light: late night: the desk lamp is the only light. The attached image "Bối cảnh · Phòng két" is this set: match it from the new camera angle; never show the image itself. Layout rule: The safe is on frame-left, the desk in the centre, the doorway on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a plain grey-blue cotton house blouse with matching trousers. Attached image: "Bà Ngân · Đồ bộ ở nhà".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Ngan sits alone at the desk, already seated.
+
+[ACTION] @Ngan, already crouching at the safe, presses the keys of the keypad one by one, slowly and deliberately; each key gives a soft beep in the silent house; the lock whirs. Then she slips the gold bangle onto her own left wrist and covers it with her other hand.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] the soft beeps of a keypad, a clock ticking, the house asleep; slow soft keypad beeps, a lock whirring. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

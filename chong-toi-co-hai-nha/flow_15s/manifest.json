@@ -1,0 +1,3448 @@
+[
+ {
+  "id": "01-1",
+  "part": 1,
+  "title": "Bức vẽ dưới ghế xe",
+  "dur": 15,
+  "shots": [
+   "01-01",
+   "01-02",
+   "01-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Nhà mình làm gì có con trai."
+  ],
+  "prompt_chars": 4494,
+  "flow_name": "P01-C1 · Bức vẽ dưới ghế xe"
+ },
+ {
+  "id": "01-2",
+  "part": 1,
+  "title": "Bức vẽ dưới ghế xe",
+  "dur": 15,
+  "shots": [
+   "01-04",
+   "01-05",
+   "01-06"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Sơ mi công trình",
+   "Na · Đồng phục",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Đức: Anh đi công trình ba ngày, em đưa con đi học nhé.",
+   "Hạnh: Lại ba ngày hả anh?",
+   "Đức: Ừ, chủ đầu tư giục lắm. Em thông cảm."
+  ],
+  "prompt_chars": 5467,
+  "flow_name": "P01-C2 · Bức vẽ dưới ghế xe"
+ },
+ {
+  "id": "01-3",
+  "part": 1,
+  "title": "Bức vẽ dưới ghế xe",
+  "dur": 15,
+  "shots": [
+   "01-07",
+   "01-08",
+   "01-09",
+   "01-10"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Na · Đồng phục",
+   "Hạnh · Ở nhà",
+   "Đức · Sơ mi công trình"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Na: Mẹ ơi, tất khủng long của ai thế?",
+   "Đức: Của con anh lái máy xúc. Anh nhặt hộ ấy mà."
+  ],
+  "prompt_chars": 5405,
+  "flow_name": "P01-C3 · Bức vẽ dưới ghế xe"
+ },
+ {
+  "id": "01-4",
+  "part": 1,
+  "title": "Bức vẽ dưới ghế xe",
+  "dur": 15,
+  "shots": [
+   "01-11",
+   "01-12",
+   "01-13",
+   "01-14"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   7.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Đức · Sơ mi công trình",
+   "Na · Đồng phục"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Hạnh: Thế à? Anh tốt bụng thật.",
+   "Na: Mẹ ơi, bố lại nói dối à?"
+  ],
+  "prompt_chars": 5529,
+  "flow_name": "P01-C4 · Bức vẽ dưới ghế xe"
+ },
+ {
+  "id": "02-1",
+  "part": 2,
+  "title": "Ba mươi triệu mỗi tháng",
+  "dur": 15,
+  "shots": [
+   "02-01",
+   "02-02",
+   "02-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Ba mươi triệu. Ngày mười lăm. Tháng nào cũng có."
+  ],
+  "prompt_chars": 4373,
+  "flow_name": "P02-C1 · Ba mươi triệu mỗi tháng"
+ },
+ {
+  "id": "02-2",
+  "part": 2,
+  "title": "Ba mươi triệu mỗi tháng",
+  "dur": 15,
+  "shots": [
+   "02-04",
+   "02-05",
+   "02-06",
+   "02-07"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   7.0,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Anh Toàn à, em Hạnh, vợ anh Đức đây ạ.",
+   "Hạnh: Công trình ấy xong từ năm ngoái rồi ạ?"
+  ],
+  "prompt_chars": 4785,
+  "flow_name": "P02-C2 · Ba mươi triệu mỗi tháng"
+ },
+ {
+  "id": "02-3",
+  "part": 2,
+  "title": "Ba mươi triệu mỗi tháng",
+  "dur": 15,
+  "shots": [
+   "02-08",
+   "02-09",
+   "02-10"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Na · Đồ ngủ"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Sáu năm. Bảy mươi hai tháng.",
+   "Na: Mẹ chưa ngủ ạ?",
+   "Hạnh: Mẹ làm nốt bài kiểm toán. Con ngủ đi."
+  ],
+  "prompt_chars": 4980,
+  "flow_name": "P02-C3 · Ba mươi triệu mỗi tháng"
+ },
+ {
+  "id": "02-4",
+  "part": 2,
+  "title": "Ba mươi triệu mỗi tháng",
+  "dur": 15,
+  "shots": [
+   "02-11",
+   "02-12",
+   "02-13",
+   "02-14"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   7.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Na · Đồ ngủ",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Na: Mẹ đang kiểm toán bố à?",
+   "Hạnh: Sáu năm… vừa đủ nuôi một đứa trẻ."
+  ],
+  "prompt_chars": 5081,
+  "flow_name": "P02-C4 · Ba mươi triệu mỗi tháng"
+ },
+ {
+  "id": "03-1",
+  "part": 3,
+  "title": "Đèn hậu trong mưa",
+  "dur": 15,
+  "shots": [
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   6.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Công trình của anh ở hướng này à?"
+  ],
+  "prompt_chars": 4633,
+  "flow_name": "P03-C1 · Đèn hậu trong mưa"
+ },
+ {
+  "id": "03-2",
+  "part": 3,
+  "title": "Đèn hậu trong mưa",
+  "dur": 15,
+  "shots": [
+   "03-05",
+   "03-06",
+   "03-07"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Sơ mi công trình",
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 2,
+  "lines": [],
+  "prompt_chars": 4065,
+  "flow_name": "P03-C2 · Đèn hậu trong mưa"
+ },
+ {
+  "id": "03-3",
+  "part": 3,
+  "title": "Đèn hậu trong mưa",
+  "dur": 15,
+  "shots": [
+   "03-08",
+   "03-09",
+   "03-10"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Bin · Áo khủng long",
+   "Đức · Sơ mi công trình",
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Bin: Bố ơi! Bố về rồi!",
+   "Đức: Bin của bố có ngoan không nào?"
+  ],
+  "prompt_chars": 5498,
+  "flow_name": "P03-C3 · Đèn hậu trong mưa"
+ },
+ {
+  "id": "03-4",
+  "part": 3,
+  "title": "Đèn hậu trong mưa",
+  "dur": 15,
+  "shots": [
+   "03-11",
+   "03-12",
+   "03-13",
+   "03-14"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   7.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Ở nhà",
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Anh vào đi, cơm nguội hết rồi đấy.",
+   "Hạnh: Thảo…?",
+   "Hạnh: Bạn thân của tôi."
+  ],
+  "prompt_chars": 5825,
+  "flow_name": "P03-C4 · Đèn hậu trong mưa"
+ },
+ {
+  "id": "04-1",
+  "part": 4,
+  "title": "Đang công tác trong Nam",
+  "dur": 15,
+  "shots": [
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04"
+  ],
+  "edges": [
+   0.0,
+   3.5,
+   7.0,
+   11.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo khoác đen",
+   "Thảo · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Nghe máy đi, Thảo."
+  ],
+  "prompt_chars": 5299,
+  "flow_name": "P04-C1 · Đang công tác trong Nam"
+ },
+ {
+  "id": "04-2",
+  "part": 4,
+  "title": "Đang công tác trong Nam",
+  "dur": 15,
+  "shots": [
+   "04-05",
+   "04-06",
+   "04-07"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Tớ đang công tác trong Nam, mai gọi lại nhé.",
+   "Hạnh: Trong Nam. Cách tớ có năm mươi mét."
+  ],
+  "prompt_chars": 4555,
+  "flow_name": "P04-C2 · Đang công tác trong Nam"
+ },
+ {
+  "id": "04-3",
+  "part": 4,
+  "title": "Đang công tác trong Nam",
+  "dur": 15,
+  "shots": [
+   "04-08",
+   "04-09",
+   "04-10",
+   "04-11"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   8.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Không. Chưa đến lúc."
+  ],
+  "prompt_chars": 4570,
+  "flow_name": "P04-C3 · Đang công tác trong Nam"
+ },
+ {
+  "id": "04-4",
+  "part": 4,
+  "title": "Đang công tác trong Nam",
+  "dur": 15,
+  "shots": [
+   "04-12",
+   "04-13",
+   "04-14"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Họ diễn được sáu năm…",
+   "Hạnh: thì tôi diễn cùng cho hết vở."
+  ],
+  "prompt_chars": 4548,
+  "flow_name": "P04-C4 · Đang công tác trong Nam"
+ },
+ {
+  "id": "05-1",
+  "part": 5,
+  "title": "Bữa sáng ngọt ngào",
+  "dur": 15,
+  "shots": [
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.5,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Ở nhà",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Ơ, hôm nay có dịp gì thế em?",
+   "Hạnh: Chồng đi công trình về, phải bồi dưỡng chứ."
+  ],
+  "prompt_chars": 5076,
+  "flow_name": "P05-C1 · Bữa sáng ngọt ngào"
+ },
+ {
+  "id": "05-2",
+  "part": 5,
+  "title": "Bữa sáng ngọt ngào",
+  "dur": 15,
+  "shots": [
+   "05-05",
+   "05-06",
+   "05-07"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Công trình lần này xây nhà mấy tầng hả anh?",
+   "Đức: Hai… à, năm tầng. Nhà dân thôi.",
+   "Hạnh: Nhà dân mà làm sáu năm chưa xong nhỉ."
+  ],
+  "prompt_chars": 5053,
+  "flow_name": "P05-C2 · Bữa sáng ngọt ngào"
+ },
+ {
+  "id": "05-3",
+  "part": 5,
+  "title": "Bữa sáng ngọt ngào",
+  "dur": 15,
+  "shots": [
+   "05-08",
+   "05-09",
+   "05-10",
+   "05-11"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   6.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Ở nhà",
+   "Na · Đồng phục",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Hạnh: Anh uống từ từ thôi. Vội gì.",
+   "Đức: Hôm nay em lạ thế."
+  ],
+  "prompt_chars": 5345,
+  "flow_name": "P05-C3 · Bữa sáng ngọt ngào"
+ },
+ {
+  "id": "05-4",
+  "part": 5,
+  "title": "Bữa sáng ngọt ngào",
+  "dur": 15,
+  "shots": [
+   "05-12",
+   "05-13",
+   "05-14"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Na · Đồng phục"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Em vẫn thế. Chỉ có người ta lạ thôi.",
+   "Na: Mẹ ơi… con biết bố có nhà khác."
+  ],
+  "prompt_chars": 4884,
+  "flow_name": "P05-C4 · Bữa sáng ngọt ngào"
+ },
+ {
+  "id": "06-1",
+  "part": 6,
+  "title": "Bí mật của Na",
+  "dur": 15,
+  "shots": [
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Na · Đồng phục",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Na: Con hứa với bà nội là không nói.",
+   "Hạnh: Na. Nhìn mẹ. Con không có lỗi gì cả."
+  ],
+  "prompt_chars": 5035,
+  "flow_name": "P06-C1 · Bí mật của Na"
+ },
+ {
+  "id": "06-2",
+  "part": 6,
+  "title": "Bí mật của Na",
+  "dur": 15,
+  "shots": [
+   "06-05",
+   "06-06",
+   "06-07",
+   "06-08"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   8.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Na · Đồng phục"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Bà nội…",
+   "Na: Bà gửi nhầm vào máy con. Bà bảo đấy là em Bin.",
+   "Hạnh: Con biết từ bao giờ?",
+   "Na: Từ sinh nhật em Bin năm ngoái ạ."
+  ],
+  "prompt_chars": 5278,
+  "flow_name": "P06-C2 · Bí mật của Na"
+ },
+ {
+  "id": "06-3",
+  "part": 6,
+  "title": "Bí mật của Na",
+  "dur": 15,
+  "shots": [
+   "06-09",
+   "06-10",
+   "06-11"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Na · Đồng phục",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Na: Con sợ nói ra thì bố mẹ bỏ nhau."
+  ],
+  "prompt_chars": 4584,
+  "flow_name": "P06-C3 · Bí mật của Na"
+ },
+ {
+  "id": "06-4",
+  "part": 6,
+  "title": "Bí mật của Na",
+  "dur": 15,
+  "shots": [
+   "06-12",
+   "06-13",
+   "06-14"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Na · Đồng phục"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Một năm nay con giữ một mình à?",
+   "Na: Bà bảo nhà mình cần cháu trai.",
+   "Hạnh: Chủ nhật này, mẹ con mình về ăn cơm với bà."
+  ],
+  "prompt_chars": 4954,
+  "flow_name": "P06-C4 · Bí mật của Na"
+ },
+ {
+  "id": "07-1",
+  "part": 7,
+  "title": "Mâm cơm nhà nội",
+  "dur": 15,
+  "shots": [
+   "07-01",
+   "07-02",
+   "07-03"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Nhà này ba đời đích tôn. Đến đời thằng Đức thì…"
+  ],
+  "prompt_chars": 4614,
+  "flow_name": "P07-C1 · Mâm cơm nhà nội"
+ },
+ {
+  "id": "07-2",
+  "part": 7,
+  "title": "Mâm cơm nhà nội",
+  "dur": 15,
+  "shots": [
+   "07-04",
+   "07-05",
+   "07-06"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Ở nhà",
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Bà Liên: Cô Hạnh, tám năm rồi, cô định thế nào?",
+   "Hạnh: Anh Đức, mẹ hỏi anh đấy.",
+   "Đức: Mẹ, ăn cơm đi mẹ, chuyện ấy để sau."
+  ],
+  "prompt_chars": 5376,
+  "flow_name": "P07-C2 · Mâm cơm nhà nội"
+ },
+ {
+  "id": "07-3",
+  "part": 7,
+  "title": "Mâm cơm nhà nội",
+  "dur": 15,
+  "shots": [
+   "07-07",
+   "07-08",
+   "07-09",
+   "07-10"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.5,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Bà Liên · Áo lụa nâu"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Mẹ mua vòng vàng cho cháu nào thế ạ?"
+  ],
+  "prompt_chars": 4866,
+  "flow_name": "P07-C3 · Mâm cơm nhà nội"
+ },
+ {
+  "id": "07-4",
+  "part": 7,
+  "title": "Mâm cơm nhà nội",
+  "dur": 15,
+  "shots": [
+   "07-11",
+   "07-12",
+   "07-13",
+   "07-14"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   8.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Bà Liên · Áo lụa nâu",
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Hạnh: Nhà mình làm gì có cháu trai đâu, mẹ nhỉ?",
+   "Bà Liên: Vòng của đứa cháu họ. Ăn đi!",
+   "Hạnh: Mẹ ăn đi ạ, kẻo nguội."
+  ],
+  "prompt_chars": 5641,
+  "flow_name": "P07-C4 · Mâm cơm nhà nội"
+ },
+ {
+  "id": "08-1",
+  "part": 8,
+  "title": "Cà phê với bạn thân",
+  "dur": 15,
+  "shots": [
+   "08-01",
+   "08-02",
+   "08-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Váy len xanh",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Hạnh ơi! Sáu năm rồi đấy, nhớ cậu chết mất!"
+  ],
+  "prompt_chars": 4546,
+  "flow_name": "P08-C1 · Cà phê với bạn thân"
+ },
+ {
+  "id": "08-2",
+  "part": 8,
+  "title": "Cà phê với bạn thân",
+  "dur": 15,
+  "shots": [
+   "08-04",
+   "08-05",
+   "08-06"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Váy len xanh",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Tớ mới chuyển ra Bắc tuần trước thôi.",
+   "Hạnh: Thế à? Chồng cậu không ra cùng à?",
+   "Thảo: Anh ấy làm bên nước ngoài, ít khi về lắm."
+  ],
+  "prompt_chars": 5030,
+  "flow_name": "P08-C2 · Cà phê với bạn thân"
+ },
+ {
+  "id": "08-3",
+  "part": 8,
+  "title": "Cà phê với bạn thân",
+  "dur": 15,
+  "shots": [
+   "08-07",
+   "08-08",
+   "08-09",
+   "08-10"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   6.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở",
+   "Thảo · Váy len xanh"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Cho tớ xem ảnh con cậu đi.",
+   "Hạnh: Thằng bé giống bố nó lắm nhỉ.",
+   "Thảo: Ừ… ai cũng bảo thế."
+  ],
+  "prompt_chars": 5213,
+  "flow_name": "P08-C3 · Cà phê với bạn thân"
+ },
+ {
+  "id": "08-4",
+  "part": 8,
+  "title": "Cà phê với bạn thân",
+  "dur": 15,
+  "shots": [
+   "08-11",
+   "08-12",
+   "08-13",
+   "08-14"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   8.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở",
+   "Thảo · Váy len xanh"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Thứ bảy này sinh nhật Na. Cậu đưa bé đến chơi nhé.",
+   "Thảo: Ờ… để tớ xem lịch đã.",
+   "Hạnh: Đến nhé. Anh Đức cũng mong gặp cậu lắm."
+  ],
+  "prompt_chars": 5287,
+  "flow_name": "P08-C4 · Cà phê với bạn thân"
+ },
+ {
+  "id": "09-1",
+  "part": 9,
+  "title": "Sinh nhật Na",
+  "dur": 15,
+  "shots": [
+   "09-01",
+   "09-02",
+   "09-03"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Na · Váy sinh nhật",
+   "Hạnh · Váy hồng"
+  ],
+  "chars_n": 2,
+  "lines": [],
+  "prompt_chars": 3532,
+  "flow_name": "P09-C1 · Sinh nhật Na"
+ },
+ {
+  "id": "09-2",
+  "part": 9,
+  "title": "Sinh nhật Na",
+  "dur": 15,
+  "shots": [
+   "09-04",
+   "09-05",
+   "09-06",
+   "09-07"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   8.5,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Váy hoa vàng",
+   "Bin · Áo khủng long",
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Thảo: Chúc mừng sinh nhật Na nhé! Bin, chào cô đi con.",
+   "Bin: Bố ơi!"
+  ],
+  "prompt_chars": 5293,
+  "flow_name": "P09-C2 · Sinh nhật Na"
+ },
+ {
+  "id": "09-3",
+  "part": 9,
+  "title": "Sinh nhật Na",
+  "dur": 15,
+  "shots": [
+   "09-08",
+   "09-09",
+   "09-10"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Váy hoa vàng",
+   "Hạnh · Váy hồng"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Thằng bé này, thấy chú nào cũng gọi là bố!",
+   "Hạnh: Thế à? Trẻ con lạ thật."
+  ],
+  "prompt_chars": 4782,
+  "flow_name": "P09-C3 · Sinh nhật Na"
+ },
+ {
+  "id": "09-4",
+  "part": 9,
+  "title": "Sinh nhật Na",
+  "dur": 15,
+  "shots": [
+   "09-11",
+   "09-12"
+  ],
+  "edges": [
+   0.0,
+   8.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Váy hồng"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Con khủng long đẹp quá.",
+   "Hạnh: Hôm trước anh Đức cũng mua một con y hệt."
+  ],
+  "prompt_chars": 4338,
+  "flow_name": "P09-C4 · Sinh nhật Na"
+ },
+ {
+  "id": "09-5",
+  "part": 9,
+  "title": "Sinh nhật Na",
+  "dur": 15,
+  "shots": [
+   "09-13",
+   "09-14"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Váy hoa vàng",
+   "Đức · Ở nhà",
+   "Na · Váy sinh nhật"
+  ],
+  "chars_n": 3,
+  "lines": [],
+  "prompt_chars": 3613,
+  "flow_name": "P09-C5 · Sinh nhật Na"
+ },
+ {
+  "id": "10-1",
+  "part": 10,
+  "title": "Bàn chải và chiếc lược",
+  "dur": 15,
+  "shots": [
+   "10-01",
+   "10-02",
+   "10-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Đức: Sao em dẫn con đến tận đây? Em điên à?",
+   "Đức: Anh đã bảo rồi, chờ anh thu xếp."
+  ],
+  "prompt_chars": 4364,
+  "flow_name": "P10-C1 · Bàn chải và chiếc lược"
+ },
+ {
+  "id": "10-2",
+  "part": 10,
+  "title": "Bàn chải và chiếc lược",
+  "dur": 15,
+  "shots": [
+   "10-04",
+   "10-05",
+   "10-06"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Đồ ngủ",
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Thôi được, tháng sau anh nói với cô ấy."
+  ],
+  "prompt_chars": 4480,
+  "flow_name": "P10-C2 · Bàn chải và chiếc lược"
+ },
+ {
+  "id": "10-3",
+  "part": 10,
+  "title": "Bàn chải và chiếc lược",
+  "dur": 15,
+  "shots": [
+   "10-07",
+   "10-08",
+   "10-09",
+   "10-10"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   8.5,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Đồ ngủ"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Cái cốc ở bữa tiệc chiều nay."
+  ],
+  "prompt_chars": 4440,
+  "flow_name": "P10-C3 · Bàn chải và chiếc lược"
+ },
+ {
+  "id": "10-4",
+  "part": 10,
+  "title": "Bàn chải và chiếc lược",
+  "dur": 15,
+  "shots": [
+   "10-11",
+   "10-12",
+   "10-13",
+   "10-14"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   8.0,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Đồ ngủ",
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Trước khi lật bàn, phải biết mình cầm quân gì.",
+   "Đức: Hạnh…? Em dậy à?"
+  ],
+  "prompt_chars": 4931,
+  "flow_name": "P10-C4 · Bàn chải và chiếc lược"
+ },
+ {
+  "id": "11-1",
+  "part": 11,
+  "title": "Căn nhà đứng tên ai",
+  "dur": 15,
+  "shots": [
+   "11-01",
+   "11-02",
+   "11-03"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Quyên · Vest đen",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Quyên: Em gom bằng chứng như đi kiểm toán ấy nhỉ.",
+   "Hạnh: Em chỉ cần biết em đang đứng ở đâu."
+  ],
+  "prompt_chars": 4779,
+  "flow_name": "P11-C1 · Căn nhà đứng tên ai"
+ },
+ {
+  "id": "11-2",
+  "part": 11,
+  "title": "Căn nhà đứng tên ai",
+  "dur": 15,
+  "shots": [
+   "11-04",
+   "11-05",
+   "11-06",
+   "11-07"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   8.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Quyên · Vest đen",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Quyên: Đừng làm ầm. Người làm ầm trước là người thua.",
+   "Hạnh: Nhà, tài sản, con. Em được giữ gì?",
+   "Quyên: Em đã xem sổ đỏ căn nhà chưa?"
+  ],
+  "prompt_chars": 5101,
+  "flow_name": "P11-C2 · Căn nhà đứng tên ai"
+ },
+ {
+  "id": "11-3",
+  "part": 11,
+  "title": "Căn nhà đứng tên ai",
+  "dur": 15,
+  "shots": [
+   "11-08",
+   "11-09",
+   "11-10"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở",
+   "Quyên · Vest đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Quyên: Căn nhà em đang ở… đứng tên mẹ chồng em."
+  ],
+  "prompt_chars": 4495,
+  "flow_name": "P11-C3 · Căn nhà đứng tên ai"
+ },
+ {
+  "id": "11-4",
+  "part": 11,
+  "title": "Căn nhà đứng tên ai",
+  "dur": 15,
+  "shots": [
+   "11-11",
+   "11-12",
+   "11-13"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở",
+   "Quyên · Vest đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Tiền đặt cọc là tiền bố em bán đất.",
+   "Quyên: Có giấy tờ không? Biên nhận, chuyển khoản?",
+   "Hạnh: Kiểm toán viên không bao giờ vứt giấy tờ, chị ạ."
+  ],
+  "prompt_chars": 4934,
+  "flow_name": "P11-C4 · Căn nhà đứng tên ai"
+ },
+ {
+  "id": "12-1",
+  "part": 12,
+  "title": "Tờ đơn trên bàn",
+  "dur": 15,
+  "shots": [
+   "12-01",
+   "12-02",
+   "12-03"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Ở nhà",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Anh xin lỗi. Anh không muốn giấu em nữa.",
+   "Hạnh: Anh nói đi. Em nghe."
+  ],
+  "prompt_chars": 4880,
+  "flow_name": "P12-C1 · Tờ đơn trên bàn"
+ },
+ {
+  "id": "12-2",
+  "part": 12,
+  "title": "Tờ đơn trên bàn",
+  "dur": 15,
+  "shots": [
+   "12-04",
+   "12-05",
+   "12-06"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Ở nhà",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Anh có một đứa con trai. Nó năm tuổi rồi.",
+   "Đức: Em không hỏi mẹ nó là ai à?"
+  ],
+  "prompt_chars": 4691,
+  "flow_name": "P12-C2 · Tờ đơn trên bàn"
+ },
+ {
+  "id": "12-3",
+  "part": 12,
+  "title": "Tờ đơn trên bàn",
+  "dur": 15,
+  "shots": [
+   "12-07",
+   "12-08",
+   "12-09",
+   "12-10"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   7.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Em biết rồi. Bạn thân của em mà.",
+   "Hạnh: Anh chắc nó là con anh chứ?",
+   "Đức: Ý em là gì? Em đừng có bịa chuyện!"
+  ],
+  "prompt_chars": 5291,
+  "flow_name": "P12-C3 · Tờ đơn trên bàn"
+ },
+ {
+  "id": "12-4",
+  "part": 12,
+  "title": "Tờ đơn trên bàn",
+  "dur": 15,
+  "shots": [
+   "12-11",
+   "12-12",
+   "12-13"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Ở nhà",
+   "Đức · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Đợi Na thi học kỳ xong đã. Một tháng."
+  ],
+  "prompt_chars": 4617,
+  "flow_name": "P12-C4 · Tờ đơn trên bàn"
+ },
+ {
+  "id": "13-1",
+  "part": 13,
+  "title": "Không phần trăm",
+  "dur": 15,
+  "shots": [
+   "13-01",
+   "13-02",
+   "13-03",
+   "13-04"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.5,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Bảy ngày. Đợi bảy ngày rồi đấy."
+  ],
+  "prompt_chars": 4486,
+  "flow_name": "P13-C1 · Không phần trăm"
+ },
+ {
+  "id": "13-2",
+  "part": 13,
+  "title": "Không phần trăm",
+  "dur": 15,
+  "shots": [
+   "13-05",
+   "13-06",
+   "13-07"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Xác suất quan hệ cha con… không phần trăm."
+  ],
+  "prompt_chars": 4341,
+  "flow_name": "P13-C2 · Không phần trăm"
+ },
+ {
+  "id": "13-3",
+  "part": 13,
+  "title": "Không phần trăm",
+  "dur": 15,
+  "shots": [
+   "13-08",
+   "13-09",
+   "13-10"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Không phải con anh ấy.",
+   "Hạnh: Sáu năm chuyển khoản đều đặn…"
+  ],
+  "prompt_chars": 4600,
+  "flow_name": "P13-C3 · Không phần trăm"
+ },
+ {
+  "id": "13-4",
+  "part": 13,
+  "title": "Không phần trăm",
+  "dur": 15,
+  "shots": [
+   "13-11",
+   "13-12",
+   "13-13"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Anh nuôi con người khác sáu năm, Đức ạ.",
+   "Hạnh: Vậy bố nó là ai?"
+  ],
+  "prompt_chars": 4623,
+  "flow_name": "P13-C4 · Không phần trăm"
+ },
+ {
+  "id": "14-1",
+  "part": 14,
+  "title": "Bình minh ở cổng vàng",
+  "dur": 15,
+  "shots": [
+   "14-01",
+   "14-02",
+   "14-03"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 1,
+  "lines": [],
+  "prompt_chars": 3654,
+  "flow_name": "P14-C1 · Bình minh ở cổng vàng"
+ },
+ {
+  "id": "14-2",
+  "part": 14,
+  "title": "Bình minh ở cổng vàng",
+  "dur": 15,
+  "shots": [
+   "14-04",
+   "14-05",
+   "14-06"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Polo đen",
+   "Thảo · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Anh đi cẩn thận. Tối Bin lại hỏi đấy.",
+   "Phong: Cứ bảo bố Phong bận. Sắp xong rồi."
+  ],
+  "prompt_chars": 4872,
+  "flow_name": "P14-C2 · Bình minh ở cổng vàng"
+ },
+ {
+  "id": "14-3",
+  "part": 14,
+  "title": "Bình minh ở cổng vàng",
+  "dur": 15,
+  "shots": [
+   "14-07",
+   "14-08",
+   "14-09"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Polo đen",
+   "Thảo · Ở nhà",
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Hạnh: Anh Phong…?",
+   "Hạnh: Đối tác của chồng tôi."
+  ],
+  "prompt_chars": 5465,
+  "flow_name": "P14-C3 · Bình minh ở cổng vàng"
+ },
+ {
+  "id": "14-4",
+  "part": 14,
+  "title": "Bình minh ở cổng vàng",
+  "dur": 15,
+  "shots": [
+   "14-10",
+   "14-11",
+   "14-12"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Polo đen",
+   "Hạnh · Áo khoác đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Không phần trăm. Giờ thì tôi hiểu rồi."
+  ],
+  "prompt_chars": 4928,
+  "flow_name": "P14-C4 · Bình minh ở cổng vàng"
+ },
+ {
+  "id": "15-1",
+  "part": 15,
+  "title": "Sổ sách công ty",
+  "dur": 15,
+  "shots": [
+   "15-01",
+   "15-02",
+   "15-03"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Sơ mi công trình",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Nhà đầu tư đòi kiểm toán trước khi rót tiền.",
+   "Hạnh: Anh nhờ vợ cũ kiểm toán à?"
+  ],
+  "prompt_chars": 4955,
+  "flow_name": "P15-C1 · Sổ sách công ty"
+ },
+ {
+  "id": "15-2",
+  "part": 15,
+  "title": "Sổ sách công ty",
+  "dur": 15,
+  "shots": [
+   "15-04",
+   "15-05",
+   "15-06",
+   "15-07"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   7.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Sơ mi công trình",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Anh chỉ tin mỗi em làm sổ sách.",
+   "Hạnh: Công ty vật liệu này… giá cao gấp đôi thị trường.",
+   "Đức: Bên anh Phong lo nhập vật liệu. Chắc có lý do."
+  ],
+  "prompt_chars": 5310,
+  "flow_name": "P15-C2 · Sổ sách công ty"
+ },
+ {
+  "id": "15-3",
+  "part": 15,
+  "title": "Sổ sách công ty",
+  "dur": 15,
+  "shots": [
+   "15-08",
+   "15-09",
+   "15-10"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Giám đốc công ty vật liệu… là Thảo."
+  ],
+  "prompt_chars": 4361,
+  "flow_name": "P15-C3 · Sổ sách công ty"
+ },
+ {
+  "id": "15-4",
+  "part": 15,
+  "title": "Sổ sách công ty",
+  "dur": 15,
+  "shots": [
+   "15-11",
+   "15-12",
+   "15-13"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Sơ mi công trình",
+   "Phong · Vest xám"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Em vừa nói gì cơ?",
+   "Phong: Chị Hạnh cũng ở đây à?"
+  ],
+  "prompt_chars": 4795,
+  "flow_name": "P15-C4 · Sổ sách công ty"
+ },
+ {
+  "id": "16-1",
+  "part": 16,
+  "title": "Kế hoạch của hai người",
+  "dur": 15,
+  "shots": [
+   "16-01",
+   "16-02",
+   "16-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Polo đen",
+   "Thảo · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Phong: Hôm nay vợ nó ngồi lật sổ sách công ty.",
+   "Thảo: Nó biết gì rồi? Anh nói đi!"
+  ],
+  "prompt_chars": 4731,
+  "flow_name": "P16-C1 · Kế hoạch của hai người"
+ },
+ {
+  "id": "16-2",
+  "part": 16,
+  "title": "Kế hoạch của hai người",
+  "dur": 15,
+  "shots": [
+   "16-04",
+   "16-05",
+   "16-06"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Polo đen",
+   "Thảo · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Phong: Biết thì sao. Đức tin anh hơn tin nó.",
+   "Thảo: Bao giờ anh ấy mới ký?",
+   "Phong: Ly hôn xong, cưới em, ba mươi phần trăm cổ phần sang tên em."
+  ],
+  "prompt_chars": 5028,
+  "flow_name": "P16-C2 · Kế hoạch của hai người"
+ },
+ {
+  "id": "16-3",
+  "part": 16,
+  "title": "Kế hoạch của hai người",
+  "dur": 15,
+  "shots": [
+   "16-07",
+   "16-08",
+   "16-09",
+   "16-10"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   8.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Ở nhà",
+   "Phong · Polo đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Anh Đức thương Bin thật đấy, anh ạ.",
+   "Phong: Thì thương. Sáu năm nay ai nuôi con anh?"
+  ],
+  "prompt_chars": 4933,
+  "flow_name": "P16-C3 · Kế hoạch của hai người"
+ },
+ {
+  "id": "16-4",
+  "part": 16,
+  "title": "Kế hoạch của hai người",
+  "dur": 15,
+  "shots": [
+   "16-11",
+   "16-12",
+   "16-13"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Polo đen",
+   "Thảo · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Phong: Bán công ty xong, rút tiền, đi nước ngoài.",
+   "Phong: Ký xong thì mình đi. Cả ba người."
+  ],
+  "prompt_chars": 4755,
+  "flow_name": "P16-C4 · Kế hoạch của hai người"
+ },
+ {
+  "id": "17-1",
+  "part": 17,
+  "title": "Mẹ chồng ra mặt",
+  "dur": 15,
+  "shots": [
+   "17-01",
+   "17-02",
+   "17-03"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Cô ký đi. Nhà này đứng tên tôi.",
+   "Hạnh: Con biết rồi, thưa mẹ."
+  ],
+  "prompt_chars": 4867,
+  "flow_name": "P17-C1 · Mẹ chồng ra mặt"
+ },
+ {
+  "id": "17-2",
+  "part": 17,
+  "title": "Mẹ chồng ra mặt",
+  "dur": 15,
+  "shots": [
+   "17-04",
+   "17-05",
+   "17-06"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Tám năm không đẻ được thằng cu nào. Cô còn đòi gì?",
+   "Hạnh: Mẹ thương cháu đích tôn lắm phải không ạ?"
+  ],
+  "prompt_chars": 4747,
+  "flow_name": "P17-C2 · Mẹ chồng ra mặt"
+ },
+ {
+  "id": "17-3",
+  "part": 17,
+  "title": "Mẹ chồng ra mặt",
+  "dur": 15,
+  "shots": [
+   "17-07",
+   "17-08",
+   "17-09"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Nó là máu mủ nhà này!",
+   "Hạnh: Thế mẹ đã bế cháu đi xét nghiệm bao giờ chưa?"
+  ],
+  "prompt_chars": 4840,
+  "flow_name": "P17-C3 · Mẹ chồng ra mặt"
+ },
+ {
+  "id": "17-4",
+  "part": 17,
+  "title": "Mẹ chồng ra mặt",
+  "dur": 15,
+  "shots": [
+   "17-10",
+   "17-11",
+   "17-12"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Cô dám bảo cháu tôi là con hoang à?",
+   "Hạnh: Con chưa nói. Mẹ vừa nói đấy ạ."
+  ],
+  "prompt_chars": 4903,
+  "flow_name": "P17-C4 · Mẹ chồng ra mặt"
+ },
+ {
+  "id": "18-1",
+  "part": 18,
+  "title": "Na bỏ đi trong mưa",
+  "dur": 15,
+  "shots": [
+   "18-01",
+   "18-02",
+   "18-03",
+   "18-04"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo khoác đen",
+   "Đức · Áo bomber"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Na ơi! Na!",
+   "Đức: Con đi đâu được giờ này?",
+   "Hạnh: Con nghe hết rồi. Chuyện nhà anh."
+  ],
+  "prompt_chars": 5337,
+  "flow_name": "P18-C1 · Na bỏ đi trong mưa"
+ },
+ {
+  "id": "18-2",
+  "part": 18,
+  "title": "Na bỏ đi trong mưa",
+  "dur": 15,
+  "shots": [
+   "18-05",
+   "18-06",
+   "18-07"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Áo bomber",
+   "Hạnh · Áo khoác đen",
+   "Na · Áo mưa vàng"
+  ],
+  "chars_n": 3,
+  "lines": [],
+  "prompt_chars": 3835,
+  "flow_name": "P18-C2 · Na bỏ đi trong mưa"
+ },
+ {
+  "id": "18-3",
+  "part": 18,
+  "title": "Na bỏ đi trong mưa",
+  "dur": 15,
+  "shots": [
+   "18-08",
+   "18-09",
+   "18-10"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo khoác đen",
+   "Na · Áo mưa vàng",
+   "Đức · Áo bomber"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Hạnh: Mẹ đây. Mẹ đây rồi.",
+   "Na: Con muốn đi tìm em Bin."
+  ],
+  "prompt_chars": 5071,
+  "flow_name": "P18-C3 · Na bỏ đi trong mưa"
+ },
+ {
+  "id": "18-4",
+  "part": 18,
+  "title": "Na bỏ đi trong mưa",
+  "dur": 15,
+  "shots": [
+   "18-11",
+   "18-12",
+   "18-13"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Na · Áo mưa vàng",
+   "Đức · Áo bomber"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Na: Bố có hai nhà, sao con chỉ có một bố…",
+   "Na: mà cũng không giữ được?"
+  ],
+  "prompt_chars": 4687,
+  "flow_name": "P18-C4 · Na bỏ đi trong mưa"
+ },
+ {
+  "id": "19-1",
+  "part": 19,
+  "title": "Lời thú nhận",
+  "dur": 15,
+  "shots": [
+   "19-01",
+   "19-02",
+   "19-03"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Áo bomber",
+   "Hạnh · Đồ ngủ"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Sáu năm trước, liên hoan công trình, anh say."
+  ],
+  "prompt_chars": 4594,
+  "flow_name": "P19-C1 · Lời thú nhận"
+ },
+ {
+  "id": "19-2",
+  "part": 19,
+  "title": "Lời thú nhận",
+  "dur": 15,
+  "shots": [
+   "19-04",
+   "19-05",
+   "19-06"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Áo bomber",
+   "Hạnh · Đồ ngủ"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Ba tháng sau Thảo bảo có thai. Anh không dám bỏ.",
+   "Hạnh: Nên anh chọn giấu em.",
+   "Đức: Anh tưởng nuôi nó là trách nhiệm của đàn ông."
+  ],
+  "prompt_chars": 5009,
+  "flow_name": "P19-C2 · Lời thú nhận"
+ },
+ {
+  "id": "19-3",
+  "part": 19,
+  "title": "Lời thú nhận",
+  "dur": 15,
+  "shots": [
+   "19-07",
+   "19-08",
+   "19-09"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Đồ ngủ",
+   "Đức · Áo bomber"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Trách nhiệm… với ai hả anh?",
+   "Đức: Em tha thứ cho anh được không?",
+   "Hạnh: Anh muốn em tha thứ, hay muốn em ký?"
+  ],
+  "prompt_chars": 5101,
+  "flow_name": "P19-C3 · Lời thú nhận"
+ },
+ {
+  "id": "19-4",
+  "part": 19,
+  "title": "Lời thú nhận",
+  "dur": 15,
+  "shots": [
+   "19-10",
+   "19-11",
+   "19-12",
+   "19-13"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Áo bomber",
+   "Hạnh · Đồ ngủ"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Sốt bao nhiêu độ? Anh qua ngay!",
+   "Hạnh: Đi đi. Lần cuối."
+  ],
+  "prompt_chars": 4995,
+  "flow_name": "P19-C4 · Lời thú nhận"
+ },
+ {
+  "id": "20-1",
+  "part": 20,
+  "title": "Phòng cấp cứu",
+  "dur": 15,
+  "shots": [
+   "20-01",
+   "20-02",
+   "20-03",
+   "20-04"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Áo bomber",
+   "Thảo · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Bin sốt cao quá, bác sĩ đang truyền nước.",
+   "Đức: Con có sao không? Anh vào được không?"
+  ],
+  "prompt_chars": 4978,
+  "flow_name": "P20-C1 · Phòng cấp cứu"
+ },
+ {
+  "id": "20-2",
+  "part": 20,
+  "title": "Phòng cấp cứu",
+  "dur": 15,
+  "shots": [
+   "20-05",
+   "20-06",
+   "20-07",
+   "20-08"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.5,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Polo đen",
+   "Thảo · Ở nhà",
+   "Đức · Áo bomber"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Phong: Con sao rồi em? Anh chạy từ nhà qua."
+  ],
+  "prompt_chars": 5072,
+  "flow_name": "P20-C2 · Phòng cấp cứu"
+ },
+ {
+  "id": "20-3",
+  "part": 20,
+  "title": "Phòng cấp cứu",
+  "dur": 15,
+  "shots": [
+   "20-09",
+   "20-10",
+   "20-11"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Phong · Polo đen",
+   "Đức · Áo bomber"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Phong: Anh Đức! Em qua thăm cháu, Thảo gọi em.",
+   "Đức: Thảo gọi chú lúc ba giờ sáng à?"
+  ],
+  "prompt_chars": 4739,
+  "flow_name": "P20-C3 · Phòng cấp cứu"
+ },
+ {
+  "id": "20-4",
+  "part": 20,
+  "title": "Phòng cấp cứu",
+  "dur": 15,
+  "shots": [
+   "20-12",
+   "20-13",
+   "20-14"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Ở nhà",
+   "Đức · Áo bomber",
+   "Phong · Polo đen"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Đức: Sao chú biết thằng bé nằm phòng nào?"
+  ],
+  "prompt_chars": 4799,
+  "flow_name": "P20-C4 · Phòng cấp cứu"
+ },
+ {
+  "id": "21-1",
+  "part": 21,
+  "title": "Chữ ký chuyển nhượng",
+  "dur": 15,
+  "shots": [
+   "21-01",
+   "21-02",
+   "21-03"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Sơ mi công trình",
+   "Phong · Vest xám"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Phong: Đêm qua anh nghĩ nhiều quá. Em là bố đỡ đầu của Bin mà."
+  ],
+  "prompt_chars": 4629,
+  "flow_name": "P21-C1 · Chữ ký chuyển nhượng"
+ },
+ {
+  "id": "21-2",
+  "part": 21,
+  "title": "Chữ ký chuyển nhượng",
+  "dur": 15,
+  "shots": [
+   "21-04",
+   "21-05",
+   "21-06"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Sơ mi công trình",
+   "Phong · Vest xám"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Bố đỡ đầu… mà Thảo gọi trước cả anh.",
+   "Phong: Vì chị Hạnh đang gây chuyện. Chị ấy muốn lấy hết của anh."
+  ],
+  "prompt_chars": 4762,
+  "flow_name": "P21-C2 · Chữ ký chuyển nhượng"
+ },
+ {
+  "id": "21-3",
+  "part": 21,
+  "title": "Chữ ký chuyển nhượng",
+  "dur": 15,
+  "shots": [
+   "21-07",
+   "21-08",
+   "21-09"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Vest xám",
+   "Đức · Sơ mi công trình"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Phong: Ba mươi phần trăm sang tên Thảo. Để Bin có tương lai.",
+   "Đức: Để Bin có tương lai…"
+  ],
+  "prompt_chars": 4750,
+  "flow_name": "P21-C3 · Chữ ký chuyển nhượng"
+ },
+ {
+  "id": "21-4",
+  "part": 21,
+  "title": "Chữ ký chuyển nhượng",
+  "dur": 15,
+  "shots": [
+   "21-10",
+   "21-11",
+   "21-12",
+   "21-13"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   7.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Vest xám",
+   "Đức · Sơ mi công trình"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Phong: Ký rồi. Tuần sau mình đi."
+  ],
+  "prompt_chars": 4811,
+  "flow_name": "P21-C4 · Chữ ký chuyển nhượng"
+ },
+ {
+  "id": "22-1",
+  "part": 22,
+  "title": "Quân bài cuối cùng",
+  "dur": 15,
+  "shots": [
+   "22-01",
+   "22-02",
+   "22-03"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Quyên · Vest đen",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Quyên: Hôm qua ký, hôm nay em đã có bản sao.",
+   "Hạnh: Kế toán công ty là học trò cũ của em."
+  ],
+  "prompt_chars": 4798,
+  "flow_name": "P22-C1 · Quân bài cuối cùng"
+ },
+ {
+  "id": "22-2",
+  "part": 22,
+  "title": "Quân bài cuối cùng",
+  "dur": 15,
+  "shots": [
+   "22-04",
+   "22-05",
+   "22-06"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Quyên · Vest đen",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Quyên: Rút ruột công ty qua công ty ma. Lừa ký chuyển nhượng.",
+   "Hạnh: Còn đây, tiền bố em đặt cọc căn nhà.",
+   "Quyên: Đủ để đòi lại nhà. Đủ để huỷ hợp đồng."
+  ],
+  "prompt_chars": 4987,
+  "flow_name": "P22-C2 · Quân bài cuối cùng"
+ },
+ {
+  "id": "22-3",
+  "part": 22,
+  "title": "Quân bài cuối cùng",
+  "dur": 15,
+  "shots": [
+   "22-07",
+   "22-08",
+   "22-09"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Hạnh: Mẹ chồng em gửi thiệp mời.",
+   "Hạnh: Lễ nhận cháu đích tôn. Chủ nhật tuần này."
+  ],
+  "prompt_chars": 4580,
+  "flow_name": "P22-C3 · Quân bài cuối cùng"
+ },
+ {
+  "id": "22-4",
+  "part": 22,
+  "title": "Quân bài cuối cùng",
+  "dur": 15,
+  "shots": [
+   "22-10",
+   "22-11",
+   "22-12"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Quyên · Vest đen",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Quyên: Em định làm gì?",
+   "Hạnh: Họ muốn làm lễ? Tôi sẽ đến dự.",
+   "Hạnh: Chị chuẩn bị giấy tờ. Mời cả bên điều tra kinh tế."
+  ],
+  "prompt_chars": 4963,
+  "flow_name": "P22-C4 · Quân bài cuối cùng"
+ },
+ {
+  "id": "23-1",
+  "part": 23,
+  "title": "Tấm thiệp đỏ",
+  "dur": 15,
+  "shots": [
+   "23-01",
+   "23-02",
+   "23-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Chủ nhật này làm lễ nhận cháu. Để cô biết mà tránh mặt.",
+   "Hạnh: Lễ to quá mẹ nhỉ. Có cả con dâu mới à?"
+  ],
+  "prompt_chars": 4874,
+  "flow_name": "P23-C1 · Tấm thiệp đỏ"
+ },
+ {
+  "id": "23-2",
+  "part": 23,
+  "title": "Tấm thiệp đỏ",
+  "dur": 15,
+  "shots": [
+   "23-04",
+   "23-05",
+   "23-06"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Con Thảo nó đẻ cho nhà này thằng cháu đích tôn.",
+   "Hạnh: Vâng. Mẹ nói đúng. Nó đẻ cho nhà mình."
+  ],
+  "prompt_chars": 4798,
+  "flow_name": "P23-C2 · Tấm thiệp đỏ"
+ },
+ {
+  "id": "23-3",
+  "part": 23,
+  "title": "Tấm thiệp đỏ",
+  "dur": 15,
+  "shots": [
+   "23-07",
+   "23-08",
+   "23-09"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Na · Đồng phục",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Bà Liên: Cô ký đơn trước hôm ấy đi. Đỡ mất mặt.",
+   "Na: Mẹ có đi không ạ?",
+   "Hạnh: Có chứ. Mẹ con mình cùng đi."
+  ],
+  "prompt_chars": 5255,
+  "flow_name": "P23-C3 · Tấm thiệp đỏ"
+ },
+ {
+  "id": "23-4",
+  "part": 23,
+  "title": "Tấm thiệp đỏ",
+  "dur": 15,
+  "shots": [
+   "23-10",
+   "23-11",
+   "23-12"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Na · Đồng phục",
+   "Hạnh · Ở nhà"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Na: Quà gì thế hả mẹ?",
+   "Hạnh: Quà cho bà nội. Món quà bà nợ mẹ con mình."
+  ],
+  "prompt_chars": 4814,
+  "flow_name": "P23-C4 · Tấm thiệp đỏ"
+ },
+ {
+  "id": "24-1",
+  "part": 24,
+  "title": "Thảo đến tìm",
+  "dur": 15,
+  "shots": [
+   "24-01",
+   "24-02",
+   "24-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Váy hoa vàng",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Cậu thua rồi, Hạnh ạ. Chủ nhật này tớ thành con dâu."
+  ],
+  "prompt_chars": 4489,
+  "flow_name": "P24-C1 · Thảo đến tìm"
+ },
+ {
+  "id": "24-2",
+  "part": 24,
+  "title": "Thảo đến tìm",
+  "dur": 15,
+  "shots": [
+   "24-04",
+   "24-05",
+   "24-06"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Váy hoa vàng",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Tám năm cậu không cho anh ấy được đứa con trai.",
+   "Hạnh: Cậu hẹn tớ ra chỉ để nói thế?",
+   "Thảo: Ký đi. Ra đi tử tế, tớ không làm khó."
+  ],
+  "prompt_chars": 5028,
+  "flow_name": "P24-C2 · Thảo đến tìm"
+ },
+ {
+  "id": "24-3",
+  "part": 24,
+  "title": "Thảo đến tìm",
+  "dur": 15,
+  "shots": [
+   "24-07",
+   "24-08",
+   "24-09",
+   "24-10"
+  ],
+  "edges": [
+   0.0,
+   3.0,
+   7.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Công sở",
+   "Thảo · Váy hoa vàng"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Tớ chỉ hỏi cậu một câu thôi.",
+   "Hạnh: Bin có biết bố nó là ai không?"
+  ],
+  "prompt_chars": 5041,
+  "flow_name": "P24-C3 · Thảo đến tìm"
+ },
+ {
+  "id": "24-4",
+  "part": 24,
+  "title": "Thảo đến tìm",
+  "dur": 15,
+  "shots": [
+   "24-11",
+   "24-12",
+   "24-13"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Váy hoa vàng",
+   "Hạnh · Công sở"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Thảo: Cậu… cậu biết gì?",
+   "Hạnh: Đủ."
+  ],
+  "prompt_chars": 4743,
+  "flow_name": "P24-C4 · Thảo đến tìm"
+ },
+ {
+  "id": "25-1",
+  "part": 25,
+  "title": "Lễ nhận cháu",
+  "dur": 15,
+  "shots": [
+   "25-01",
+   "25-02"
+  ],
+  "edges": [
+   0.0,
+   7.5,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo dài tím",
+   "Bin · Áo dài xanh"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Đây là cháu đích tôn nhà tôi!"
+  ],
+  "prompt_chars": 4337,
+  "flow_name": "P25-C1 · Lễ nhận cháu"
+ },
+ {
+  "id": "25-2",
+  "part": 25,
+  "title": "Lễ nhận cháu",
+  "dur": 15,
+  "shots": [
+   "25-03",
+   "25-04",
+   "25-05"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Áo dài đỏ",
+   "Đức · Vest đen",
+   "Phong · Vest xám"
+  ],
+  "chars_n": 3,
+  "lines": [],
+  "prompt_chars": 3914,
+  "flow_name": "P25-C2 · Lễ nhận cháu"
+ },
+ {
+  "id": "25-3",
+  "part": 25,
+  "title": "Lễ nhận cháu",
+  "dur": 15,
+  "shots": [
+   "25-06",
+   "25-07",
+   "25-08"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo dài đen",
+   "Na · Áo dài hồng",
+   "Bà Liên · Áo dài tím"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Bà Liên: Cô đến đây làm gì?",
+   "Hạnh: Nhà có hỷ, con dâu phải về chứ mẹ."
+  ],
+  "prompt_chars": 5123,
+  "flow_name": "P25-C3 · Lễ nhận cháu"
+ },
+ {
+  "id": "25-4",
+  "part": 25,
+  "title": "Lễ nhận cháu",
+  "dur": 15,
+  "shots": [
+   "25-09",
+   "25-10",
+   "25-11"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Thảo · Áo dài đỏ",
+   "Đức · Vest đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Hạnh…"
+  ],
+  "prompt_chars": 4569,
+  "flow_name": "P25-C4 · Lễ nhận cháu"
+ },
+ {
+  "id": "25-5",
+  "part": 25,
+  "title": "Lễ nhận cháu",
+  "dur": 15,
+  "shots": [
+   "25-12",
+   "25-13"
+  ],
+  "edges": [
+   0.0,
+   8.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo dài đen",
+   "Bà Liên · Áo dài tím"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Quà của con dâu cũ ạ. Mẹ mở ngay đi."
+  ],
+  "prompt_chars": 4532,
+  "flow_name": "P25-C5 · Lễ nhận cháu"
+ },
+ {
+  "id": "26-1",
+  "part": 26,
+  "title": "Hộp quà đỏ",
+  "dur": 15,
+  "shots": [
+   "26-01",
+   "26-02",
+   "26-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo dài tím"
+  ],
+  "chars_n": 1,
+  "lines": [
+   "Bà Liên: Xác suất quan hệ cha con… không phần trăm."
+  ],
+  "prompt_chars": 4260,
+  "flow_name": "P26-C1 · Hộp quà đỏ"
+ },
+ {
+  "id": "26-2",
+  "part": 26,
+  "title": "Hộp quà đỏ",
+  "dur": 15,
+  "shots": [
+   "26-04",
+   "26-05",
+   "26-06"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Vest đen",
+   "Thảo · Áo dài đỏ",
+   "Hạnh · Áo dài đen"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Thảo: Giả! Cô ta làm giả! Mẹ đừng tin!",
+   "Hạnh: Mẹ cứ đi xét nghiệm lại. Lần này mẹ tự bế cháu đi."
+  ],
+  "prompt_chars": 5204,
+  "flow_name": "P26-C2 · Hộp quà đỏ"
+ },
+ {
+  "id": "26-3",
+  "part": 26,
+  "title": "Hộp quà đỏ",
+  "dur": 15,
+  "shots": [
+   "26-07",
+   "26-08",
+   "26-09"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Vest đen",
+   "Thảo · Áo dài đỏ"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Thảo. Nhìn anh. Nói thật đi.",
+   "Đức: Nếu không phải con anh… thì con ai?"
+  ],
+  "prompt_chars": 4814,
+  "flow_name": "P26-C3 · Hộp quà đỏ"
+ },
+ {
+  "id": "26-4",
+  "part": 26,
+  "title": "Hộp quà đỏ",
+  "dur": 15,
+  "shots": [
+   "26-10",
+   "26-11",
+   "26-12"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo dài đen",
+   "Phong · Vest xám",
+   "Bà Liên · Áo dài tím"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Hạnh: Bố thật của thằng bé… đang đứng ngay đây."
+  ],
+  "prompt_chars": 4994,
+  "flow_name": "P26-C4 · Hộp quà đỏ"
+ },
+ {
+  "id": "27-1",
+  "part": 27,
+  "title": "Lật mặt",
+  "dur": 15,
+  "shots": [
+   "27-01",
+   "27-02",
+   "27-03"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Vest xám",
+   "Quyên · Vest đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Phong: Chị Hạnh đùa hơi quá rồi đấy.",
+   "Quyên: Anh Phong, công ty vật liệu ma đứng tên chị Thảo."
+  ],
+  "prompt_chars": 4792,
+  "flow_name": "P27-C1 · Lật mặt"
+ },
+ {
+  "id": "27-2",
+  "part": 27,
+  "title": "Lật mặt",
+  "dur": 15,
+  "shots": [
+   "27-04",
+   "27-05",
+   "27-06"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Quyên · Vest đen",
+   "Phong · Vest xám",
+   "Thảo · Áo dài đỏ"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Quyên: Mười hai tỷ rút ruột trong sáu năm.",
+   "Thảo: Anh Đức, em xin anh, em bị anh ta ép!"
+  ],
+  "prompt_chars": 5055,
+  "flow_name": "P27-C2 · Lật mặt"
+ },
+ {
+  "id": "27-3",
+  "part": 27,
+  "title": "Lật mặt",
+  "dur": 15,
+  "shots": [
+   "27-07",
+   "27-08",
+   "27-09"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Vest đen",
+   "Phong · Vest xám",
+   "Hạnh · Áo dài đen"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Đức: Sáu năm. Tôi nuôi con anh sáu năm.",
+   "Hạnh: Hợp đồng chuyển nhượng hôm qua cũng vô hiệu rồi."
+  ],
+  "prompt_chars": 5212,
+  "flow_name": "P27-C3 · Lật mặt"
+ },
+ {
+  "id": "27-4",
+  "part": 27,
+  "title": "Lật mặt",
+  "dur": 15,
+  "shots": [
+   "27-10",
+   "27-11",
+   "27-12",
+   "27-13"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   7.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Phong · Vest xám",
+   "Đức · Vest đen",
+   "Thảo · Áo dài đỏ"
+  ],
+  "chars_n": 3,
+  "lines": [],
+  "prompt_chars": 4116,
+  "flow_name": "P27-C4 · Lật mặt"
+ },
+ {
+  "id": "28-1",
+  "part": 28,
+  "title": "Người ở lại",
+  "dur": 15,
+  "shots": [
+   "28-01",
+   "28-02",
+   "28-03"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   9.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo dài tím",
+   "Hạnh · Áo dài đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bà Liên: Cô đến để cười tôi à?",
+   "Hạnh: Con không cần mẹ xin lỗi. Con chỉ cần Na có bà."
+  ],
+  "prompt_chars": 4927,
+  "flow_name": "P28-C1 · Người ở lại"
+ },
+ {
+  "id": "28-2",
+  "part": 28,
+  "title": "Người ở lại",
+  "dur": 15,
+  "shots": [
+   "28-04",
+   "28-05",
+   "28-06"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo dài tím",
+   "Bin · Áo dài xanh"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Bin: Mẹ đâu rồi? Bố đâu rồi?"
+  ],
+  "prompt_chars": 4467,
+  "flow_name": "P28-C2 · Người ở lại"
+ },
+ {
+  "id": "28-3",
+  "part": 28,
+  "title": "Người ở lại",
+  "dur": 15,
+  "shots": [
+   "28-07",
+   "28-08",
+   "28-09"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Áo dài đen",
+   "Bin · Áo dài xanh"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Không phải lỗi của con. Không bao giờ là lỗi của con."
+  ],
+  "prompt_chars": 4685,
+  "flow_name": "P28-C3 · Người ở lại"
+ },
+ {
+  "id": "28-4",
+  "part": 28,
+  "title": "Người ở lại",
+  "dur": 15,
+  "shots": [
+   "28-10",
+   "28-11",
+   "28-12"
+  ],
+  "edges": [
+   0.0,
+   4.5,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Đức · Vest đen",
+   "Hạnh · Áo dài đen"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Hạnh… cho anh về nhà.",
+   "Hạnh: Nhà nào hả anh? Anh có hai cái cơ mà."
+  ],
+  "prompt_chars": 4935,
+  "flow_name": "P28-C4 · Người ở lại"
+ },
+ {
+  "id": "29-1",
+  "part": 29,
+  "title": "Chữ ký cuối cùng",
+  "dur": 15,
+  "shots": [
+   "29-01",
+   "29-02",
+   "29-03"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Quyên · Vest đen",
+   "Đức · Sơ mi công trình"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Quyên: Căn nhà trả lại chị Hạnh. Na ở với mẹ.",
+   "Đức: Anh ký. Anh không đòi gì."
+  ],
+  "prompt_chars": 4636,
+  "flow_name": "P29-C1 · Chữ ký cuối cùng"
+ },
+ {
+  "id": "29-2",
+  "part": 29,
+  "title": "Chữ ký cuối cùng",
+  "dur": 15,
+  "shots": [
+   "29-04",
+   "29-05",
+   "29-06"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   9.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Sơ mi trắng",
+   "Đức · Sơ mi công trình"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Cuối tuần anh vẫn được đón Na."
+  ],
+  "prompt_chars": 4545,
+  "flow_name": "P29-C2 · Chữ ký cuối cùng"
+ },
+ {
+  "id": "29-3",
+  "part": 29,
+  "title": "Chữ ký cuối cùng",
+  "dur": 15,
+  "shots": [
+   "29-07",
+   "29-08",
+   "29-09"
+  ],
+  "edges": [
+   0.0,
+   5.5,
+   11.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Sơ mi công trình",
+   "Hạnh · Sơ mi trắng"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Đức: Tám năm… anh chưa từng thật sự hiểu em.",
+   "Hạnh: Anh bận hiểu một người khác mà."
+  ],
+  "prompt_chars": 4748,
+  "flow_name": "P29-C3 · Chữ ký cuối cùng"
+ },
+ {
+  "id": "29-4",
+  "part": 29,
+  "title": "Chữ ký cuối cùng",
+  "dur": 15,
+  "shots": [
+   "29-10",
+   "29-11",
+   "29-12"
+  ],
+  "edges": [
+   0.0,
+   6.0,
+   10.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Sơ mi trắng",
+   "Đức · Sơ mi công trình"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Trả anh. Em giữ nó đủ lâu rồi."
+  ],
+  "prompt_chars": 4596,
+  "flow_name": "P29-C4 · Chữ ký cuối cùng"
+ },
+ {
+  "id": "30-1",
+  "part": 30,
+  "title": "Một nhà",
+  "dur": 15,
+  "shots": [
+   "30-01",
+   "30-02",
+   "30-03"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Sơ mi trắng",
+   "Na · Đồng phục",
+   "Bà Liên · Áo lụa nâu"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Na: Mẹ ơi, bà nội đến rồi!"
+  ],
+  "prompt_chars": 4820,
+  "flow_name": "P30-C1 · Một nhà"
+ },
+ {
+  "id": "30-2",
+  "part": 30,
+  "title": "Một nhà",
+  "dur": 15,
+  "shots": [
+   "30-04",
+   "30-05",
+   "30-06"
+  ],
+  "edges": [
+   0.0,
+   5.0,
+   10.0,
+   15.0
+  ],
+  "chars": [
+   "Bà Liên · Áo lụa nâu",
+   "Hạnh · Sơ mi trắng",
+   "Na · Đồng phục"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Bà Liên: Mẹ mang ít quả. Mẹ vào được không?",
+   "Hạnh: Mẹ vào đi ạ. Na mong bà mãi."
+  ],
+  "prompt_chars": 5062,
+  "flow_name": "P30-C2 · Một nhà"
+ },
+ {
+  "id": "30-3",
+  "part": 30,
+  "title": "Một nhà",
+  "dur": 15,
+  "shots": [
+   "30-07",
+   "30-08",
+   "30-09",
+   "30-10"
+  ],
+  "edges": [
+   0.0,
+   4.0,
+   8.0,
+   12.0,
+   15.0
+  ],
+  "chars": [
+   "Đức · Ở nhà",
+   "Na · Đồng phục",
+   "Hạnh · Sơ mi trắng"
+  ],
+  "chars_n": 3,
+  "lines": [
+   "Na: Con xuống chào bố nhé mẹ?",
+   "Hạnh: Ừ. Bố vẫn là bố của con."
+  ],
+  "prompt_chars": 5560,
+  "flow_name": "P30-C3 · Một nhà"
+ },
+ {
+  "id": "30-4",
+  "part": 30,
+  "title": "Một nhà",
+  "dur": 15,
+  "shots": [
+   "30-11",
+   "30-12"
+  ],
+  "edges": [
+   0.0,
+   8.5,
+   15.0
+  ],
+  "chars": [
+   "Hạnh · Sơ mi trắng",
+   "Bà Liên · Áo lụa nâu"
+  ],
+  "chars_n": 2,
+  "lines": [
+   "Hạnh: Nhà không cần đủ người. Chỉ cần đủ thật lòng."
+  ],
+  "prompt_chars": 4428,
+  "flow_name": "P30-C4 · Một nhà"
+ }
+]

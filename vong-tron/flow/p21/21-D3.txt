@@ -1,0 +1,26 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium shot of @BaNoi on a 40mm lens, framed from the waist up; at the head of the table, the altar glowing behind her. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the feast table, the same set as the previous clip. Light: around noon: bright daylight bouncing in from the yard door, incense haze, the warm glow of the altar candles. The attached image "Bối cảnh · Bàn ăn ngày giỗ" is this set: match it from the new camera angle; never show the image itself. Layout rule: Seating never changes: Bà nội at the head of the table with her back to the altar; along her left-hand side, in order from her: Diễm, Bảo, Tú; along her right-hand side, in order from her: Thịnh, Ngân, Hà.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @BaNoi = Bà nội, Thịnh's mother, the grandmother: a tiny 78-year-old Vietnamese grandmother with a bent back, white hair, a deeply wrinkled face and bright sharp eyes; wears a dark purple velvet áo dài over black silk trousers, a black velvet headband wrapped around her hair, a bamboo cane. Attached image: "Bà nội · Áo dài nhung tím".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] all seven are seated at the feast table and nobody changes seat: @BaNoi at the head with her back to the altar; along the frame-left side from the head down: @Thinh, @Ngan, @Ha; along the frame-right side from the head down: @Diem, @Bao, @Tu.
+
+[ACTION] @BaNoi looks from face to face around the table, lost, and raps her knuckles on the tablecloth.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–3.9s · @BaNoi (woman of 78, thin bright elderly voice, slow and warm): "Mẹ chẳng hiểu gì cả. Vòng nào? Ai cầm?"
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] the ceiling fan, a clock ticking, chopsticks and bowls when touched. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

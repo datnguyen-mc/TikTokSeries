@@ -1,0 +1,1546 @@
+{
+  "checked": 89,
+  "issues": 7,
+  "sheets": {
+    "01": "_qc/sheet_c01.jpg",
+    "02": "_qc/sheet_c02.jpg",
+    "03": "_qc/sheet_c03.jpg",
+    "04": "_qc/sheet_c04.jpg",
+    "05": "_qc/sheet_c05.jpg",
+    "06": "_qc/sheet_c06.jpg",
+    "07": "_qc/sheet_c07.jpg",
+    "08": "_qc/sheet_c08.jpg",
+    "09": "_qc/sheet_c09.jpg"
+  },
+  "shots": [
+    {
+      "shot": "01-01",
+      "scene": "01",
+      "file": "TC1_01-01.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -27.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "01-02",
+      "scene": "01",
+      "file": "TC1_01-02.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -5.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "01-03",
+      "scene": "01",
+      "file": "TC1_01-03.mp4",
+      "dur_actual": 8.04,
+      "dur_plan": 8,
+      "cut_s": 7.2,
+      "res": "1280x720",
+      "lufs": -14.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "01-04",
+      "scene": "01",
+      "file": "TC1_01-04.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 4.5,
+      "res": "1280x720",
+      "lufs": -13.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "01-05",
+      "scene": "01",
+      "file": "TC1_01-05.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -17.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "01-06",
+      "scene": "01",
+      "file": "TC1_01-06.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 5.0,
+      "res": "1280x720",
+      "lufs": -15.9,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "01-07",
+      "scene": "01",
+      "file": "TC1_01-07.mp4",
+      "dur_actual": 3.03,
+      "dur_plan": 4,
+      "cut_s": 2.3,
+      "res": "1280x720",
+      "lufs": -24.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": [
+        "Lệch độ dài: thực tế 3.03s vs kế hoạch 4s"
+      ]
+    },
+    {
+      "shot": "01-08",
+      "scene": "01",
+      "file": "TC1_01-08.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -27.4,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "01-09",
+      "scene": "01",
+      "file": "TC1_01-09.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 3.3,
+      "res": "1280x720",
+      "lufs": -17.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "01-10",
+      "scene": "01",
+      "file": "TC1_01-10.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 3.3,
+      "res": "1280x720",
+      "lufs": -21.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "01-11",
+      "scene": "01",
+      "file": "TC1_01-11.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 5.2,
+      "res": "1280x720",
+      "lufs": -13.5,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "01-12",
+      "scene": "01",
+      "file": "TC1_01-12.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 2.5,
+      "res": "1280x720",
+      "lufs": -15.5,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "01-13",
+      "scene": "01",
+      "file": "TC1_01-13.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 2.8,
+      "res": "1280x720",
+      "lufs": -24.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "01-14",
+      "scene": "01",
+      "file": "TC1_01-14.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.6,
+      "res": "1280x720",
+      "lufs": -15.3,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "02-01",
+      "scene": "02",
+      "file": "TC1_02-01.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -23.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "02-02",
+      "scene": "02",
+      "file": "TC1_02-02.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 6.0,
+      "res": "1280x720",
+      "lufs": -24.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "02-03",
+      "scene": "02",
+      "file": "TC1_02-03.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -16.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "02-04",
+      "scene": "02",
+      "file": "TC1_02-04.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -32.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "02-05",
+      "scene": "02",
+      "file": "TC1_02-05.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 4.5,
+      "res": "1280x720",
+      "lufs": -16.5,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "02-06",
+      "scene": "02",
+      "file": "TC1_02-06.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 3.3,
+      "res": "1280x720",
+      "lufs": -17.4,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "02-07",
+      "scene": "02",
+      "file": "TC1_02-07.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 3.3,
+      "res": "1280x720",
+      "lufs": -16.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "02-08",
+      "scene": "02",
+      "file": "TC1_02-08.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 2.3,
+      "res": "1280x720",
+      "lufs": -19.9,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "02-09",
+      "scene": "02",
+      "file": "TC1_02-09.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -14.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "02-10",
+      "scene": "02",
+      "file": "TC1_02-10.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -46.4,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "02-11",
+      "scene": "02",
+      "file": "TC1_02-11.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -15.9,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "02-12",
+      "scene": "02",
+      "file": "TC1_02-12.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -16.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "02-13",
+      "scene": "02",
+      "file": "TC1_02-13.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 6.0,
+      "res": "1280x720",
+      "lufs": -47.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "03-01",
+      "scene": "03",
+      "file": "TC1_03-01.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -33.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "03-02",
+      "scene": "03",
+      "file": "TC1_03-02.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -16.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "03-03",
+      "scene": "03",
+      "file": "TC1_03-03.mp4",
+      "dur_actual": 8.04,
+      "dur_plan": 8,
+      "cut_s": 7.7,
+      "res": "1280x720",
+      "lufs": -15.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "03-04",
+      "scene": "03",
+      "file": "TC1_03-04.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -17.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "03-05",
+      "scene": "03",
+      "file": "TC1_03-05.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -16.4,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "03-06",
+      "scene": "03",
+      "file": "TC1_03-06.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 8,
+      "cut_s": 7.5,
+      "res": "1280x720",
+      "lufs": -15.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": [
+        "Lệch độ dài: thực tế 7.04s vs kế hoạch 8s",
+        "Ngắn hơn cut_s (7.04s < 7.5s)"
+      ]
+    },
+    {
+      "shot": "03-07",
+      "scene": "03",
+      "file": "TC1_03-07.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 6,
+      "cut_s": 4.7,
+      "res": "1280x720",
+      "lufs": -30.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": [
+        "Lệch độ dài: thực tế 4.03s vs kế hoạch 6s",
+        "Ngắn hơn cut_s (4.03s < 4.7s)"
+      ]
+    },
+    {
+      "shot": "03-08",
+      "scene": "03",
+      "file": "TC1_03-08.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -17.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": [
+        "Lệch độ dài: thực tế 6.04s vs kế hoạch 4s"
+      ]
+    },
+    {
+      "shot": "03-09",
+      "scene": "03",
+      "file": "TC1_03-09.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -29.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "03-10",
+      "scene": "03",
+      "file": "TC1_03-10.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 4.5,
+      "res": "1280x720",
+      "lufs": -14.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "03-11",
+      "scene": "03",
+      "file": "TC1_03-11.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 4.5,
+      "res": "1280x720",
+      "lufs": -16.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "03-12",
+      "scene": "03",
+      "file": "TC1_03-12.mp4",
+      "dur_actual": 3.03,
+      "dur_plan": 4,
+      "cut_s": 2.3,
+      "res": "1280x720",
+      "lufs": -21.4,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": [
+        "Lệch độ dài: thực tế 3.03s vs kế hoạch 4s"
+      ]
+    },
+    {
+      "shot": "03-13",
+      "scene": "03",
+      "file": "TC1_03-13.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -18.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "03-14",
+      "scene": "03",
+      "file": "TC1_03-14.mp4",
+      "dur_actual": 8.04,
+      "dur_plan": 6,
+      "cut_s": 4.7,
+      "res": "1280x720",
+      "lufs": -15.9,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": [
+        "Lệch độ dài: thực tế 8.04s vs kế hoạch 6s"
+      ]
+    },
+    {
+      "shot": "04-01",
+      "scene": "04",
+      "file": "TC1_04-01.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -15.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "04-02",
+      "scene": "04",
+      "file": "TC1_04-02.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.3,
+      "res": "1280x720",
+      "lufs": -14.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "04-03",
+      "scene": "04",
+      "file": "TC1_04-03.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 3.3,
+      "res": "1280x720",
+      "lufs": -16.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "04-04",
+      "scene": "04",
+      "file": "TC1_04-04.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.6,
+      "res": "1280x720",
+      "lufs": -14.5,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "04-05",
+      "scene": "04",
+      "file": "TC1_04-05.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -33.5,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "04-06",
+      "scene": "04",
+      "file": "TC1_04-06.mp4",
+      "dur_actual": 8.04,
+      "dur_plan": 8,
+      "cut_s": 6.9,
+      "res": "1280x720",
+      "lufs": -14.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "04-07",
+      "scene": "04",
+      "file": "TC1_04-07.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 4.7,
+      "res": "1280x720",
+      "lufs": -13.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "04-08",
+      "scene": "04",
+      "file": "TC1_04-08.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -35.4,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "04-09",
+      "scene": "04",
+      "file": "TC1_04-09.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 3.3,
+      "res": "1280x720",
+      "lufs": -13.5,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "04-10",
+      "scene": "04",
+      "file": "TC1_04-10.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 4.5,
+      "res": "1280x720",
+      "lufs": -16.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "05-01",
+      "scene": "05",
+      "file": "TC1_05-01.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -46.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "05-02",
+      "scene": "05",
+      "file": "TC1_05-02.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 4.2,
+      "res": "1280x720",
+      "lufs": -17.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "05-03",
+      "scene": "05",
+      "file": "TC1_05-03.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 5.5,
+      "res": "1280x720",
+      "lufs": -14.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "05-04",
+      "scene": "05",
+      "file": "TC1_05-04.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 4.2,
+      "res": "1280x720",
+      "lufs": -15.5,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "05-05",
+      "scene": "05",
+      "file": "TC1_05-05.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -23.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "05-06",
+      "scene": "05",
+      "file": "TC1_05-06.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 5.5,
+      "res": "1280x720",
+      "lufs": -14.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "05-07",
+      "scene": "05",
+      "file": "TC1_05-07.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 2.3,
+      "res": "1280x720",
+      "lufs": -47.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": [
+        "Shot có thoại nhưng âm lượng quá nhỏ (-47.6 LUFS)"
+      ]
+    },
+    {
+      "shot": "05-08",
+      "scene": "05",
+      "file": "TC1_05-08.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -18.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "05-09",
+      "scene": "05",
+      "file": "TC1_05-09.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 5.0,
+      "res": "1280x720",
+      "lufs": -30.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "05-10",
+      "scene": "05",
+      "file": "TC1_05-10.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 5.0,
+      "res": "1280x720",
+      "lufs": -49.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "05-11",
+      "scene": "05",
+      "file": "TC1_05-11.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 5.0,
+      "res": "1280x720",
+      "lufs": -13.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "06-01",
+      "scene": "06",
+      "file": "TC1_06-01.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -44.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "06-02",
+      "scene": "06",
+      "file": "TC1_06-02.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 6.9,
+      "res": "1280x720",
+      "lufs": -15.4,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "06-03",
+      "scene": "06",
+      "file": "TC1_06-03.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 5.0,
+      "res": "1280x720",
+      "lufs": -30.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "06-04",
+      "scene": "06",
+      "file": "TC1_06-04.mp4",
+      "dur_actual": 8.04,
+      "dur_plan": 8,
+      "cut_s": 7.7,
+      "res": "1280x720",
+      "lufs": -15.3,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "06-05",
+      "scene": "06",
+      "file": "TC1_06-05.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 6.3,
+      "res": "1280x720",
+      "lufs": -13.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "06-06",
+      "scene": "06",
+      "file": "TC1_06-06.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 6.1,
+      "res": "1280x720",
+      "lufs": -16.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "06-07",
+      "scene": "06",
+      "file": "TC1_06-07.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 2.3,
+      "res": "1280x720",
+      "lufs": -18.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "06-08",
+      "scene": "06",
+      "file": "TC1_06-08.mp4",
+      "dur_actual": 8.04,
+      "dur_plan": 8,
+      "cut_s": 7.5,
+      "res": "1280x720",
+      "lufs": -14.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "07-01",
+      "scene": "07",
+      "file": "TC1_07-01.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 5.0,
+      "res": "1280x720",
+      "lufs": -36.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "07-02",
+      "scene": "07",
+      "file": "TC1_07-02.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 6.9,
+      "res": "1280x720",
+      "lufs": -13.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "07-03",
+      "scene": "07",
+      "file": "TC1_07-03.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 5.2,
+      "res": "1280x720",
+      "lufs": -14.9,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "07-04",
+      "scene": "07",
+      "file": "TC1_07-04.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 5.8,
+      "res": "1280x720",
+      "lufs": -14.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "07-05",
+      "scene": "07",
+      "file": "TC1_07-05.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 6.1,
+      "res": "1280x720",
+      "lufs": -15.9,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "07-06",
+      "scene": "07",
+      "file": "TC1_07-06.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -17.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "07-07",
+      "scene": "07",
+      "file": "TC1_07-07.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 2.5,
+      "res": "1280x720",
+      "lufs": -20.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "07-08",
+      "scene": "07",
+      "file": "TC1_07-08.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 3.3,
+      "res": "1280x720",
+      "lufs": -16.7,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "08-01",
+      "scene": "08",
+      "file": "TC1_08-01.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 5.5,
+      "res": "1280x720",
+      "lufs": -15.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "08-02",
+      "scene": "08",
+      "file": "TC1_08-02.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 5.0,
+      "res": "1280x720",
+      "lufs": -12.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "08-03",
+      "scene": "08",
+      "file": "TC1_08-03.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 5.2,
+      "res": "1280x720",
+      "lufs": -15.4,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "08-04",
+      "scene": "08",
+      "file": "TC1_08-04.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -18.3,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "08-05",
+      "scene": "08",
+      "file": "TC1_08-05.mp4",
+      "dur_actual": 7.04,
+      "dur_plan": 7,
+      "cut_s": 4.5,
+      "res": "1280x720",
+      "lufs": -16.6,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "08-06",
+      "scene": "08",
+      "file": "TC1_08-06.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 3.9,
+      "res": "1280x720",
+      "lufs": -13.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "08-07",
+      "scene": "08",
+      "file": "TC1_08-07.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 4.5,
+      "res": "1280x720",
+      "lufs": -14.2,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    },
+    {
+      "shot": "09-01",
+      "scene": "09",
+      "file": "TC1_09-01.mp4",
+      "dur_actual": 5.03,
+      "dur_plan": 5,
+      "cut_s": 5.0,
+      "res": "1280x720",
+      "lufs": -30.3,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "09-02",
+      "scene": "09",
+      "file": "TC1_09-02.mp4",
+      "dur_actual": 4.03,
+      "dur_plan": 4,
+      "cut_s": 4.0,
+      "res": "1280x720",
+      "lufs": -35.1,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "09-03",
+      "scene": "09",
+      "file": "TC1_09-03.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 6.0,
+      "res": "1280x720",
+      "lufs": -26.8,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": false,
+      "issues": []
+    },
+    {
+      "shot": "09-04",
+      "scene": "09",
+      "file": "TC1_09-04.mp4",
+      "dur_actual": 6.04,
+      "dur_plan": 6,
+      "cut_s": 3.7,
+      "res": "1280x720",
+      "lufs": -12.0,
+      "bars": [
+        0,
+        0
+      ],
+      "logo_flag": [],
+      "has_dialogue": true,
+      "issues": []
+    }
+  ]
+}

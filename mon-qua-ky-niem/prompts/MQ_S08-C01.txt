@@ -1,0 +1,12 @@
+MQ S08-C01 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2B: rose garden of the mansion. Gravel path, white rose bushes, white iron tea table with exactly 2 chairs. Afternoon, low golden sunlight. Screen-left: Daniel. Screen-right: Margaret.
+IN FRAME: Daniel (DA1: navy fine-knit crew-neck sweater, beige chinos); Margaret (M2: cream cardigan, ivory blouse, grey trousers). References: Daniel-DA1, Margaret-M2, LOC-2B.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER MARGARET: American woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+SHOT: 28 mm wide shot of the gravel path, camera static.
+ACTION: Daniel walks slowly along the gravel path with Margaret, her hand resting on his arm. They reach the white iron tea table.
+PROPS: 1 white iron tea table, 2 chairs, 1 teapot, 2 teacups.
+DIALOGUE: none
+EMOTION: Gentle, respectful.
+END: They stand beside the table.

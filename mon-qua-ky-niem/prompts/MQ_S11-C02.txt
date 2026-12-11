@@ -1,0 +1,12 @@
+MQ S11-C02 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-5: open-plan architecture studio. One large drafting table, white wooden house models, shelves of rolled drawings, steel-framed windows. Night, a single warm desk lamp, the rest of the room dark. Screen-left: Daniel. Screen-right: Marcus.
+IN FRAME: Daniel (DA2: white shirt with rolled sleeves, grey trousers); Marcus (MR1: light-grey suit, white shirt, no tie). References: Daniel-DA2, Marcus-MR1, LOC-5-night.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER MARCUS: African American man, 40, shaved head, short neat beard, thin metal-frame glasses. VOICE: low, calm, measured.
+SHOT: 50 mm two-shot across the drafting table, static.
+ACTION: Marcus lays the FOLDER on the table in the lamp light.
+PROPS: 1 FOLDER, 1 desk lamp. FOLDER = black leather document folder.
+DIALOGUE: Marcus: "Tôi cho người kiểm tra Ryan Cole rồi."
+EMOTION: Marcus grim.
+END: His hand stays on the folder.

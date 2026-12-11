@@ -1,0 +1,13 @@
+MQ S04-C15 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of a classic mansion. Long wooden table with 8 chairs, crystal chandelier, stone fireplace, moss-green velvet curtains. Night, warm chandelier and candle light. Screen-left: Ryan. Screen-right: Vanessa.
+IN FRAME: Ryan (R1: beige blazer over a black T-shirt, dark trousers); Vanessa (VA2: white square-neck midi dress, hair loose); Daniel seen from behind or out of focus (DA3: charcoal suit, white shirt with open collar, no tie). References: Ryan-R1, Vanessa-VA2, Daniel-DA3, LOC-2A.
+CHARACTER RYAN: American man, 36, medium height, wavy black hair to the ears, short trimmed beard, tanned skin, easy smile. VOICE: light, smooth, quick.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 50 mm two-shot of Vanessa and Ryan, the back of Daniel's head soft-focus in the foreground.
+ACTION: Vanessa and Ryan laugh softly together over their wine glasses. Daniel's head stays still in the foreground.
+PROPS: 2 wine glasses.
+DIALOGUE: none
+EMOTION: Vanessa and Ryan carefree.
+END: They are still smiling at each other.

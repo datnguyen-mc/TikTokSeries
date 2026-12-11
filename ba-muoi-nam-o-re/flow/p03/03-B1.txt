@@ -1,0 +1,27 @@
+A single continuous 9-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[PLACE] A poor young carver's tiny workshop in a neighbouring village in 1996: a low tiled roof, an earthen floor, one small workbench, a half-carved bird panel, an oil lamp, a doorway of bamboo. Light: late afternoon in 1996: warm dusty light through the doorway. The attached image CanhXuongNhoKhiem1996 is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The workbench is on frame-left, the doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Khiem28 = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a lean 28-year-old Vietnamese man with short thick black hair, a gentle earnest face, quiet patient eyes, a small mole under his left eye, strong rough hands; wears a faded white sleeveless undershirt under a cloth apron, brown work trousers. Attached Flow character: Khiem28.
+- @Thuc25 = Bà Thục, his wife: a pretty 25-year-old Vietnamese woman with a soft oval face, long black hair, bright warm eyes, a small dimple on her right cheek; wears a small-floral 1990s blouse and dark trousers, hair in a long braid. Attached Flow character: Thuc25.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Khiem28 sits at the small workbench on frame-left; the bamboo doorway is on frame-right. Screen sides: @Khiem28 on the frame-left side; @Thuc25 on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Khiem28 and @Thuc25 on a 35mm lens, both framed from the waist up in the same frame; at the workbench. Locked-off static framing, perfectly still.
+
+[ACTION] @Khiem28 looks away, proud. @Thuc25 steps closer and defends her father.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–3.0s · @Khiem28 says (man of 28, warm soft Northern voice, a little shy): Thế là gọi anh sang khắc thuê.
+- 3.6s–7.7s · @Thuc25 says (woman of 25, bright warm Northern voice): Anh đừng nói thế. Cả đời bố em chưa phải gọi ai bao giờ.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a chisel tapping, chickens, wind in bamboo. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

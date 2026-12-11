@@ -1,0 +1,27 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The main hall of an old wood-carving family's house in a Vietnamese wood-carving village: a tall dark carved ancestral altar against the back wall with candles, an incense burner and a framed portrait of an old man kept soft and unreadable; a tall wooden stand to the left of the altar for a big carved panel; a polished wooden daybed (sập) on the left; a carved tea cabinet on the right; the kitchen doorway at the right end of the back wall; the front door to the yard; a tiled floor; red birthday decorations without any writing. Light: mid-morning: bright soft daylight through the doors, incense haze. The attached image CanhGianTho is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The altar is centred on the back wall with the big panel stand to its left; the daybed on frame-left; the tea cabinet and the kitchen doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Tuong = Ông Tường, Châu's father, a wood-art collector: a slim 62-year-old Vietnamese gentleman with gold-rimmed glasses, neat grey hair and a thoughtful scholarly face; wears a brown tweed jacket over a cream shirt. Attached Flow character: Tuong.
+- @Vuong = Ông Vượng, his brother-in-law, the eldest son: a heavy-set 60-year-old Vietnamese businessman with gelled-back dyed black hair, a round fleshy face and a self-important manner that hides nervousness; wears a grey business suit with a shiny tie; right now: a big gold watch on his left wrist. Attached Flow character: Vuong.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Tuong stands in front of the altar on frame-centre; @Vuong and @Dieu stand on frame-left; the kitchen doorway is on frame-right. Screen sides: @Tuong in the centre; @Vuong on the frame-left side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Tuong and @Vuong on a 35mm lens, both framed from the waist up in the same frame. Locked-off static framing, perfectly still.
+
+[ACTION] @Vuong answers proudly. @Tuong, still bent over the carving, whispers two words.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–3.0s · @Vuong says (man of 60, loud booming Northern voice that cracks when he is nervous): Năm chín bảy. Bức đầu tay của tôi.
+- 3.6s–4.2s · @Tuong says (man of 62, calm cultured Northern voice, measured; very quietly): Con cò.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a wall clock ticking, sparrows outside, a radio far away in the village. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

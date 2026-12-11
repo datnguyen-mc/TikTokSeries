@@ -1,0 +1,23 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue-grey winter night tones, deep shadows.
+
+[PLACE] The rusty iron gate of the village house opening onto a narrow concrete lane between low brick walls and banana trees; daylight. Match the attached location image (Bối cảnh · Cổng nhà Thật): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @ChiHue = Chị Huệ, the wife (a 34-year-old Vietnamese woman with a small mole above her lip); wears a plain dark-brown padded jacket over a cream sweater, faded jeans, flat shoes, hair tied back, no makeup at all. Attached character: Chị Huệ · Áo khoác giản dị.
+- @BaSau = Bà Sáu, the husband's mother, the next-door neighbour (a 66-year-old Vietnamese grandmother in a black velvet headband); wears a faded brown traditional blouse with cloth buttons, loose black satin trousers, a black velvet headband wrapped around her hair, wooden clogs. Attached character: Bà Sáu · Áo cánh nâu.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 35mm medium-wide two-shot on the concrete gateway, locked off.
+
+[ACTION] ChiHue steps forward onto the cold concrete directly in front of BaSau and drops cleanly onto both knees with her head bowed low; BaSau looks down, jaw trembling.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–4.1s, @ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered): Mẹ ơi, con lạy mẹ. Mọi tội lỗi một mình con chịu hết.
+- 4.6s–8.2s, @BaSau (woman of 66, rough nasal voice, blunt and fast, scolding): Mày đứng dậy đi. Tao không cần mày quỳ trước mặt hàng xóm.
+After the last word nobody speaks until 10.0s. Never read these directions aloud.
+
+[SOUND] a motorbike passing in the lane, chickens. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

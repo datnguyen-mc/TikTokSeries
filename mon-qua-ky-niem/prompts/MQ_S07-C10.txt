@@ -1,0 +1,11 @@
+MQ S07-C10 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-6: rooftop cafe. Rattan chairs, round stone table, large potted plants, white fabric parasol, soft-focus city behind. Midday, bright soft daylight under the parasol.
+IN FRAME: Marcus (MR1: light-grey suit, white shirt, no tie). References: Marcus-MR1, LOC-6.
+CHARACTER MARCUS: African American man, 40, shaved head, short neat beard, thin metal-frame glasses. VOICE: low, calm, measured.
+SHOT: 50 mm medium shot of Marcus, static.
+ACTION: Marcus slowly closes the FOLDER and nods once.
+PROPS: 1 FOLDER. FOLDER = black leather document folder.
+DIALOGUE: none
+EMOTION: Respectful.
+END: His hand rests on the closed folder.

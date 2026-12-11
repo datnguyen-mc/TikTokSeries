@@ -1,0 +1,27 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium shot of @Tu on a 40mm lens, framed from the waist up; leaning in at the iron grille door, @Thinh soft in the foreground at the counter. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the pawnshop, the same set as the previous clip. Light: dim interior: one desk lamp on the counter, daylight from the street door. The attached image "Bối cảnh · Tiệm cầm đồ" is this set: match it from the new camera angle; never show the image itself. Layout rule: Ông Lộc is always behind the counter on frame-right; customers stand in front of it on frame-left.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Tu = Tú, the man from the bar: a skinny 25-year-old Vietnamese man with dyed light-brown hair and a cheeky tactless grin; wears a black-and-white baseball jacket over a T-shirt, skinny jeans. Attached image: "Tú · Áo khoác bóng chày".
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a crisp white long-sleeved shirt, dark dress trousers, a leather belt; right now: his left wrist is bare: the gold watch is gone. Attached image: "Ông Thịnh · Sơ mi trắng ngày giỗ".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Thinh stands at the glass counter on frame-left with @Bao one step behind his shoulder; @Loc sits behind the counter on frame-right. Screen sides: @Tu on the frame-left side; @Thinh on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Tu leans in through the open grille door from the street, one hand on the frame, bright as a salesman. In the foreground @Thinh, without turning his head, slides the gold watch along the glass toward him with two fingers; @Tu's eyes go round.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–3.5s · @Tu (man of 25, nasal quick cheerful voice; leaning in, bright): "Thế còn phần của quán, bác tính luôn cho cháu nhé?"
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] an old fan, the street outside, a clock ticking. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

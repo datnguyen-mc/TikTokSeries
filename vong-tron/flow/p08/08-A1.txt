@@ -1,0 +1,25 @@
+A single continuous 7-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] A small stylish serviced apartment at night: a dressing table with a round mirror, a bed with a pale bedspread, a floor lamp, rain streaking the window. Light: a rainy night: one warm floor lamp, rain streaking the dark window. The attached image "Bối cảnh · Căn hộ của Diễm" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The dressing table is on frame-left, the bed in the centre, the entrance door on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears an ivory silk house dress under a thin cardigan, hair loosely pinned up; right now: a plain gold bangle on her left wrist. Attached image: "Diễm · Váy lụa ở nhà".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Diem is alone, already seated at the dressing table on frame-left. @Diem belongs on the frame-left side of this scene: when looking at the others, @Diem looks toward frame-right.
+
+[CAMERA] Medium close-up of @Diem on a 50mm lens, framed from the chest up, at eye level; at the dressing table, the round mirror soft behind her. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] A phone in a plain clear case buzzes and creeps across the dressing table. @Diem, already seated at the mirror, picks it up and holds it to her ear; a young man's panicked voice crackles from it; her face tightens as she listens.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 1.5s–5.2s · the small tinny voice of Bảo coming from the phone speaker (man of 24, light easy tenor; panicked); the person on screen only listens, lips closed: "Em ơi cứu anh. Hôm nay mà không có là anh mệt với quán."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] rain on the window, a phone vibrating, distant traffic. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

@@ -1,0 +1,26 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Ngan on a 50mm lens, framed from the chest up, at eye level; at the prep table. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the family kitchen, the same set as the previous clip. Light: mid-morning daylight coming in through the door and windows, soft and even, a little incense haze in the air. The attached image "Bối cảnh · Bếp" is this set: match it from the new camera angle; never show the image itself. Layout rule: The dish cupboard and its hidden corner are on frame-left, the prep table in the centre, the doorway on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: a plain cotton apron; both long sleeves buttoned down over her wrists, no jewellery visible. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Ngan stands at the prep table on frame-left; @Diem sits on a stool on the other side of it on frame-right, already seated, a mango and a small knife in her hands. @Ngan belongs on the frame-left side of this scene: when looking at the others, @Ngan looks toward frame-right.
+
+[ACTION] @Ngan keeps laying slices of pork roll in a neat fan, her face perfectly serene, and says it to the plate; on the last sentence she lifts her eyes to the young woman (off-screen, frame-right).
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 1.0s–5.4s · @Ngan (woman of 52, quiet even alto, unhurried): "Cháu đẹp thế này, chắc nhiều người theo. Cả người lớn tuổi nữa nhỉ."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] pots simmering, a knife on a board, voices from the next room. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

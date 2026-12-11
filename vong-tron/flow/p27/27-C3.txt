@@ -1,0 +1,28 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium two-shot of @Bao and @Ngan on a 35mm lens, both framed from the waist up in the same frame; in the yard near the porch. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the side gate and yard, the same set as the previous clip. Light: about 5 a.m.: pre-dawn blue half-light, one bare bulb burning under the lean-to, a breath of mist. The attached image "Bối cảnh · Cổng và sân kho" is this set: match it from the new camera angle; never show the image itself. Layout rule: The gate is on frame-left, the porch and front door on frame-right. A visitor outside the gate is always on frame-left; the family inside is always on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a dusty grey work T-shirt and work trousers, forearms and hair powdered with cement dust; leaner and tanned. Attached image: "Bảo · Áo bảo hộ bụi xi măng".
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a plain grey-blue cotton house blouse with matching trousers; right now: a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Đồ bộ ở nhà".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] the old cargo tricycle stands loaded in the middle of the yard; @Bao and @Thinh work at it; @Ha counts bags by the cement stacks; @Ngan stands near the porch on frame-right; @BaNoi sits on the porch with a cup of tea; the gate is on frame-left. Screen sides: @Bao on the frame-left side; @Ngan on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Bao, pale under the dust, turns to his mother. She does not move to help him; she says it quietly.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 1.5s–2.0s · @Bao (man of 24, light easy tenor): "Mẹ…"
+- 2.6s–5.7s · @Ngan (woman of 52, quiet even alto, unhurried): "Ra mà gặp. Việc mình làm thì tự mình trả."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

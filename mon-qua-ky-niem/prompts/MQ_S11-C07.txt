@@ -1,0 +1,11 @@
+MQ S11-C07 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-5: open-plan architecture studio. One large drafting table, white wooden house models, shelves of rolled drawings, steel-framed windows. Night, a single warm desk lamp, the rest of the room dark.
+IN FRAME: Daniel (DA2: white shirt with rolled sleeves, grey trousers). References: Daniel-DA2, LOC-5-night.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 50 mm medium shot across the drafting table, static.
+ACTION: Daniel pulls a few sheets of paper toward him and signs the last page with a pen. The pages are angled away from the camera.
+PROPS: a few sheets of paper, 1 pen, 1 desk lamp.
+DIALOGUE: none
+EMOTION: Steady hand, heavy heart.
+END: He lays the pen down.

@@ -1,0 +1,25 @@
+EXTEND the previous clip by 6 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium two-shot of @Thinh and @Diem on a 35mm lens, both framed from the waist up in the same frame; from across the little marble table. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the rooftop lounge, the same set as the previous clip. Light: dusk: a deep blue sky, candles and string lights, the city lights coming on below. The attached image "Bối cảnh · Quán tầng thượng" is this set: match it from the new camera angle; never show the image itself. Layout rule: Thịnh sits on frame-left, Diễm on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a navy polo shirt with a breast pocket, light trousers, a gold watch. Attached image: "Ông Thịnh · Áo polo đi tiếp khách".
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears an elegant black sleeveless evening dress, small gold earrings; right now: a plain gold bangle on her left wrist. Attached image: "Diễm · Váy đen quán tầng thượng".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Thinh and @Diem sit side by side on a low sofa behind a small marble table, both already seated: @Thinh on frame-left, @Diem on frame-right. Screen sides: @Thinh on the frame-left side; @Diem on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Diem smiles politely out at the city lights, pretending not to hear. @Thinh pockets the phone, squeezes her hand once, gets up and walks out of frame on the left.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] soft lounge chatter, glasses, wind, no melody. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

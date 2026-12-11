@@ -1,0 +1,24 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Thinh on a 50mm lens, framed from the chest up, at eye level; on his knees in front of the altar. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the living room with the ancestral altar, the same set as the previous clip. Light: about 1 p.m.: bright daylight from the yard door, incense haze, the altar candles burning low. The attached image "Bối cảnh · Phòng khách có bàn thờ" is this set: match it from the new camera angle; never show the image itself. Layout rule: The altar is centred on the back wall, the daybed on frame-left, the dining table on frame-right, the door to the yard on the far right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a crisp white long-sleeved shirt, dark dress trousers, a leather belt; right now: his left wrist is bare: the gold watch is gone. Attached image: "Ông Thịnh · Sơ mi trắng ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Ngan stands beside her chair at the table; @Thinh is still on his knees in front of the altar on frame-left; @BaNoi sits again at the head of the table; @Ha, @Bao, @Diem and @Tu are seated at the table. @Thinh belongs on the frame-left side of this scene: when looking at the others, @Thinh looks toward frame-right.
+
+[ACTION] @Thinh looks up over his shoulder toward her (frame-right), hope flooding his face.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] a wall clock ticking, a ceiling fan, sparrows outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

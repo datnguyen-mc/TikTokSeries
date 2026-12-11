@@ -1,0 +1,25 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[PLACE] A dim bedroom in 1996: a dark wooden bed with a mosquito net tied up, pillows, an oil lamp on a small table, a wooden door. Light: night in 1996: one oil lamp, deep shadows. The attached image CanhBuongCuChinh1996 is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The bed is on frame-left, the door on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Khiem28AoXanh = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a lean 28-year-old Vietnamese man with short thick black hair, a gentle earnest face, quiet patient eyes, a small mole under his left eye, strong rough hands; wears a clean but faded pale blue short-sleeved shirt tucked into brown trousers, his best shirt. Attached Flow character: Khiem28AoXanh.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Chinh lies propped against pillows on the bed on frame-left; @Khiem28AoXanh sits on a stool beside the bed on frame-right. @Khiem28AoXanh belongs on the frame-right side of this scene: when looking at the others, @Khiem28AoXanh looks toward frame-left.
+
+[CAMERA] Medium close-up of @Khiem28AoXanh on a 50mm lens, framed from the chest up, at eye level. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[ACTION] @Khiem28AoXanh explains with a small smile.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–4.5s · @Khiem28AoXanh says (man of 28, warm soft Northern voice, a little shy): Không ai để ý đâu. Nhưng con biết đấy là của con.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] an oil lamp hissing, crickets outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

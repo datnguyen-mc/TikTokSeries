@@ -1,0 +1,25 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The long dining table in the same living room, laid for a memorial feast: a boiled chicken, sticky rice, pork roll, spring rolls, bowls of soup, seven bowls and seven pairs of chopsticks; the altar glowing behind the head of the table. Light: around noon: bright daylight bouncing in from the yard door, incense haze, the warm glow of the altar candles. The attached image "Bối cảnh · Bàn ăn ngày giỗ" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: Seating never changes: Bà nội at the head of the table with her back to the altar; along her left-hand side, in order from her: Diễm, Bảo, Tú; along her right-hand side, in order from her: Thịnh, Ngân, Hà.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @BaNoi = Bà nội, Thịnh's mother, the grandmother: a tiny 78-year-old Vietnamese grandmother with a bent back, white hair, a deeply wrinkled face and bright sharp eyes; wears a dark purple velvet áo dài over black silk trousers, a black velvet headband wrapped around her hair, a bamboo cane. Attached image: "Bà nội · Áo dài nhung tím".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] all seven are seated at the feast table and nobody changes seat: @BaNoi at the head with her back to the altar; along the frame-left side from the head down: @Thinh, @Ngan, @Ha; along the frame-right side from the head down: @Diem, @Bao, @Tu.
+
+[CAMERA] Medium shot of @BaNoi on a 40mm lens, framed from the waist up; at the head of the table, the altar glowing behind her. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @BaNoi brings her pair of chopsticks down flat on the table with a sharp clack; the bowls jump. Then, into the silence, two words.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 2.0s–2.7s · @BaNoi (woman of 78, thin bright elderly voice, slow and warm; low, absolute): "Im hết."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] the ceiling fan, a clock ticking, chopsticks and bowls when touched. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

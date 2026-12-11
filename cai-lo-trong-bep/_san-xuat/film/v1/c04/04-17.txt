@@ -9,9 +9,9 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 - @Minh = Minh, her husband, the son of the house (a 33-year-old Vietnamese man with short slightly messy hair); wears a pale-blue short-sleeved button-up shirt worn untucked, dark-grey trousers, brown sandals. Attached character: Minh · Sơ mi xanh nhạt.
 Each named person appears exactly once. Nobody looks into the camera. Any other people stay distant, blurred and clearly different from them.
 
-[CAMERA] 50mm medium shot from the porch, locked off.
+[CAMERA] 50mm clean medium shot from the porch facing the doorway, no foreground person or shoulder at either frame edge, locked off.
 
-[ACTION] BaThu appears at her son's side, pushes the screen door half open herself and speaks to the buyer over the step; Minh stays a little behind her.
+[ACTION] BaThu appears at her son's side, pushes the screen door half open herself and speaks toward the off-screen buyer over the step; Minh stays a little behind her; only BaThu and Minh are in frame.
 
 [DIALOGUE] In Vietnamese with exact lip-sync, natural Southern Vietnamese (Saigon) accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
 - 0.5s–3.8s, @BaThu (woman of 58, dry firm slightly low voice, brisk and exact, never loud): Tấn, con cho cô tới chín giờ. Cô nói chuyện trong nhà.

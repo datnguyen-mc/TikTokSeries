@@ -1,0 +1,48 @@
+Tool: built-in ImageGen
+References:
+/Users/iseul-a/Documents/TikTokSeries/cuon-sach-trao-tay/thumbnail/references/t420.jpg
+/Users/iseul-a/Documents/TikTokSeries/cuon-sach-trao-tay/thumbnail/references/ref_colan_mayui_1242.jpg
+/Users/iseul-a/Documents/TikTokSeries/cuon-sach-trao-tay/thumbnail/references/ref_mai_0712.jpg
+
+Use case: identity-preserve / ads-marketing.
+Create a sophisticated, emotionally gripping 16:9 Vietnamese cinema YouTube thumbnail for the film "CUỐN SÁCH TRAO TAY". New cinematic key art, not a copy of the existing posters. It should make viewers want to discover a secret kept for twenty-five years. Grounded human drama, not horror or fantasy.
+
+STORY:
+Khang returns to his rural childhood bookstore. The bookseller Cô Lan opens an old drawer and brings out an ordinary cloth pouch she has secretly kept for 25 years, connected to his mother's sacrifice. An old turquoise programming book began his journey. Build the image around the instant BEFORE the hidden object is revealed. Do not reveal what is inside the pouch, do not add a new mystery unrelated to the film.
+
+IDENTITY REFERENCES:
+Image 1 is exact KHANG: Vietnamese man about 44, salt-and-pepper short side-parted hair, thick black rectangular glasses, slightly square face, natural light moustache and chin stubble, white casual linen shirt open at collar. Preserve the actual actor's face, eye shape, nose, jaw, hairline and glasses.
+Image 2 is CÔ LAN identity and clothing reference: the older Vietnamese BOOKSELLER seated at the door, curly short silver-grey bob, rounded face, brown reading glasses on a beaded chain, pale blue blouse and soft grey cardigan with checked fabric sleeve protectors. Preserve her actress identity. Ignore the machinery and people in that reference.
+Image 3: CÔ LAN is the woman on the RIGHT. Use this closer profile to reinforce her exact face, glasses and hair. Use the turquoise programming-book color and sage-green wood bookstore shelves as prop/setting references. Do NOT add the young woman from this reference.
+Exactly TWO people in the final: Khang and Cô Lan. No mother portrait, younger version, child, extra crowd or inset imagery.
+
+COMPOSITION AND EMOTION:
+A visually distinctive close, low three-quarter camera angle looking across a vintage glass-topped wooden bookstore counter toward the two characters, so the half-open drawer creates a strong diagonal leading into the story. Not two static portraits posing next to each other.
+KHANG fills the RIGHT foreground from upper chest up, large face with both eyes visible above his black glasses. Leaning slightly forward, stopped mid-breath, stunned recognition and regret, moist eyes, subtly parted lips. His gaze goes down to the concealed pouch. Strong but nuanced real acting, no exaggerated open-mouth shock.
+CÔ LAN fills the LEFT upper/middle foreground, her face about 80 percent of Khang's size. She looks across toward him, kind but serious, carrying the weight of a long-kept promise. Do not make her sinister, smiling triumphantly or angry.
+Both faces large, detailed and clearly recognizable, upper two thirds. Eye-lines connect the hidden object and the man. Keep the image intimate, tactile and easy to understand on a phone.
+
+THE SINGLE MYSTERY:
+At LOWER CENTER/RIGHT the shallow old wooden drawer is partly pulled out below the counter, consistent believable perspective, worn corners and a small old brass handle. Inside lies a small faded dark-brown fabric pouch, its loose folded flap still covering its contents. One tiny warm metallic glint can catch at the opening, but NO visible complete jewellery, no identifiable earrings, no treasure or readable note. We should want to see what she has kept.
+On the counter immediately above/next to the drawer sits a worn faded-turquoise paperback, slightly open, yellowed page edges and frayed spine. Ordinary book, no magical symbols or beams. The book is the clear second storytelling anchor, not a huge artificial prop. A corner of old folded paper may just peek from its first pages, without readable writing.
+Only the drawer, pouch and book are emphasized; all other counter surfaces are quiet.
+Cô Lan has ONE anatomically natural visible hand resting lightly flat on the counter beside the book, fingers relaxed and separated naturally. Khang's hands stay below frame or hidden by the counter. No grabbing, tangled fingers, levitating objects, impossible drawer or duplicate limbs.
+
+SETTING AND CINEMATOGRAPHY:
+An intimate rural northern-Vietnam bookstore at dusk, aged muted jade-green wooden shelving, softly out-of-focus old books, a quiet warm desk lamp casting a believable patch of light on the counter, a narrow muted daylight spill through old wooden shutters. Restrained deep green shadows, natural warm ivory paper, a turquoise book accent and gentle amber highlights. Natural Vietnamese skin color, realistic pores, grey hairs, cloth and wood grain.
+Make the faces luminous enough to read while the background recedes. Rich controlled film contrast and fine grain, sophisticated feature-film still, not uniformly sepia, not dark horror, not over-saturated teal/orange, not an artificial glossy AI image. No sparkles, neon, supernatural light from drawer, floating dust storm, poster collage edges or overly busy background.
+
+CUSTOM TYPOGRAPHY — exact Vietnamese accents:
+Small film title at TOP LEFT with breathing room above Cô Lan, two compact lines:
+"CUỐN SÁCH"
+"TRAO TAY"
+Elegant literary serif in aged ivory, subtle single open-page flourish beneath, understated about 22–25 percent frame width.
+
+The PRIMARY CURIOSITY HOOK at LOWER LEFT over dark counter/cardigan negative space, in exactly two lines:
+"25 NĂM"
+"GIẤU ĐIỀU GÌ?"
+First line substantial warm antique-gold numerals and letters; second line warm ivory. Beautiful custom cinematic book-cover serif, thick enough to read at phone size, precise accents, generous spacing, one refined curved underline suggesting a turning page. No excessive calligraphy or hair-thin lettering. No bevel, glitter, heavy black outline or cheap meme font.
+Hook occupies roughly 47–50 percent image width and bottom 24 percent height; it must NOT cover faces, the drawer opening or the turquoise book. Safe outer margins around 4 percent.
+No other text: no duration, episode, 4K, actor names, watermark, arrows, circles or question-mark stickers.
+Finished result should feel expensive, human, mysterious and cinematic: the beauty of an old book, a face that recognizes something impossible to forget, and an object we are not yet allowed to see.
+

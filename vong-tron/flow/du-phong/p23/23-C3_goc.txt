@@ -1,0 +1,24 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The first-floor living room of a well-off Northern Vietnamese family: a tall dark-wood ancestral altar against the back wall with a brass incense burner, candles, fruit and a framed portrait kept soft and unreadable; a carved dark-wood daybed on the left; a long dining table with seven chairs on the right, its head toward the altar; the kitchen doorway at the left end of the back wall, the door to the yard on the far right; cream walls, a tiled floor. Light: around noon: bright daylight bouncing in from the yard door, incense haze, the warm glow of the altar candles. The attached image "Bối cảnh · Phòng khách có bàn thờ" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The altar is centred on the back wall, the daybed on frame-left, the dining table on frame-right, the door to the yard on the far right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: a plain cotton apron; her left sleeve pushed up, a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+The attached image "Đạo cụ · Chiếc vòng vàng có vết móp" shows the bangle: plain smooth yellow gold, no stones, one small dent.
+
+[BLOCKING] @Thinh kneels on the tiled floor in front of the altar on frame-left; @BaNoi stands over him, leaning on her cane; @Ngan and the others are still seated at the table on frame-right. @Ngan belongs on the frame-right side of this scene: when looking at the others, @Ngan looks toward frame-left.
+
+[CAMERA] Medium close-up of @Ngan on a 50mm lens, framed from the chest up, at eye level; seated at the table, the hard-cover ledger in front of her. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Ngan closes the hard-cover ledger with both hands; the cover falls shut with a soft clap. Her left hand, the gold bangle on its wrist, comes to rest on it.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] a wall clock ticking, a ceiling fan, sparrows outside; a hard book cover clapping shut. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

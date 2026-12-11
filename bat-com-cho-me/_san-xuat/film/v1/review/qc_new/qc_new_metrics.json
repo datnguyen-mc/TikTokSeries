@@ -1,0 +1,4232 @@
+[
+  {
+    "shot": "05b-01",
+    "hash": "79439dbf",
+    "file": "BCM_05b-01_79439dbf.mp4",
+    "label": "Construction worker wiping sweat",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 2.3,
+    "v_end": 7.5,
+    "v_peak_db": -23.6,
+    "luma": [
+      73.8,
+      76.2,
+      73.0
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-01_79439dbf_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-01_79439dbf_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-01_79439dbf_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-02",
+    "hash": "2d3cf5ce",
+    "file": "BCM_05b-02_2d3cf5ce.mp4",
+    "label": "Man eating lunch in bunkhouse",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": false,
+    "v_start": 1.7,
+    "v_end": 4.0,
+    "v_peak_db": -21.5,
+    "luma": [
+      54.2,
+      57.2,
+      59.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-02_2d3cf5ce_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-02_2d3cf5ce_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-02_2d3cf5ce_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-03",
+    "hash": "d7583721",
+    "file": "BCM_05b-03_d7583721.mp4",
+    "label": "Worker eating rice in bunkhouse",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.3,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 7.6,
+    "v_peak_db": -15.0,
+    "luma": [
+      54.1,
+      54.4,
+      53.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-03_d7583721_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-03_d7583721_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-03_d7583721_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-04",
+    "hash": "4cfcfeee",
+    "file": "BCM_05b-04_4cfcfeee.mp4",
+    "label": "Man calling on phone",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.2,
+    "has_dlg": true,
+    "v_start": 1.2,
+    "v_end": 4.3,
+    "v_peak_db": -16.3,
+    "luma": [
+      54.6,
+      54.6,
+      55.4
+    ],
+    "flags": [
+      "DLG_OVER:4.3>4.2"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-04_4cfcfeee_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-04_4cfcfeee_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-04_4cfcfeee_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-05",
+    "hash": "e5fc395c",
+    "file": "BCM_05b-05_e5fc395c.mp4",
+    "label": "Children talking in kitchen",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.0,
+    "has_dlg": true,
+    "v_start": 0.6,
+    "v_end": 7.2,
+    "v_peak_db": -13.0,
+    "luma": [
+      56.2,
+      57.2,
+      57.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-05_e5fc395c_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-05_e5fc395c_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-05_e5fc395c_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-06",
+    "hash": "47771dda",
+    "file": "BCM_05b-06_47771dda.mp4",
+    "label": "Man speaking into phone",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.0,
+    "has_dlg": true,
+    "v_start": 1.3,
+    "v_end": 4.6,
+    "v_peak_db": -13.2,
+    "luma": [
+      54.0,
+      56.7,
+      57.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-06_47771dda_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-06_47771dda_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-06_47771dda_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-07",
+    "hash": "f9fede33",
+    "file": "BCM_05b-07_f9fede33.mp4",
+    "label": "Girl sitting at kitchen table",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.7,
+    "has_dlg": true,
+    "v_start": 1.0,
+    "v_end": 4.9,
+    "v_peak_db": -15.7,
+    "luma": [
+      63.8,
+      64.3,
+      64.2
+    ],
+    "flags": [
+      "DLG_OVER:4.9>4.7"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-07_f9fede33_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-07_f9fede33_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-07_f9fede33_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-08",
+    "hash": "03fee180",
+    "file": "BCM_05b-08_03fee180.mp4",
+    "label": "Man hiding envelope in bunkhouse",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -33.1,
+    "luma": [
+      55.8,
+      59.6,
+      60.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-08_03fee180_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-08_03fee180_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-08_03fee180_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-09",
+    "hash": "fa7f268d",
+    "file": "BCM_05b-09_fa7f268d.mp4",
+    "label": "Man and woman in karaoke",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.0,
+    "has_dlg": true,
+    "v_start": 1.4,
+    "v_end": 7.3,
+    "v_peak_db": -13.0,
+    "luma": [
+      74.9,
+      74.4,
+      75.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-09_fa7f268d_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-09_fa7f268d_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-09_fa7f268d_2.jpg"
+    ]
+  },
+  {
+    "shot": "05b-10",
+    "hash": "5015fbcc",
+    "file": "BCM_05b-10_5015fbcc.mp4",
+    "label": "Construction worker lying awake",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -41.3,
+    "luma": [
+      60.7,
+      56.9,
+      56.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-10_5015fbcc_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-10_5015fbcc_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_05b-10_5015fbcc_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-01",
+    "hash": "79163f71",
+    "file": "BCM_07b-01_79163f71.mp4",
+    "label": "Woman hurries down lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 6.4,
+    "v_end": 7.5,
+    "v_peak_db": -26.6,
+    "luma": [
+      105.5,
+      103.4,
+      102.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-01_79163f71_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-01_79163f71_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-01_79163f71_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-02",
+    "hash": "f04f81e6",
+    "file": "BCM_07b-02_f04f81e6.mp4",
+    "label": "Two women arguing in lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.8,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 8.0,
+    "v_peak_db": -15.7,
+    "luma": [
+      102.6,
+      92.4,
+      92.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-02_f04f81e6_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-02_f04f81e6_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-02_f04f81e6_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-03",
+    "hash": "b349db69",
+    "file": "BCM_07b-03_b349db69.mp4",
+    "label": "Woman speaking in village lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.0,
+    "has_dlg": true,
+    "v_start": 1.4,
+    "v_end": 4.8,
+    "v_peak_db": -10.4,
+    "luma": [
+      110.9,
+      105.5,
+      108.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-03_b349db69_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-03_b349db69_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-03_b349db69_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-04",
+    "hash": "891845c3",
+    "file": "BCM_07b-04_891845c3.mp4",
+    "label": "Woman pleading with card host",
+    "w": 1280,
+    "h": 720,
+    "dur": 13.03,
+    "cut_s": 8.3,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 6.9,
+    "v_peak_db": -10.9,
+    "luma": [
+      112.8,
+      101.5,
+      100.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-04_891845c3_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-04_891845c3_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-04_891845c3_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-05",
+    "hash": "fe0e8709",
+    "file": "BCM_07b-05_fe0e8709.mp4",
+    "label": "Woman leaning against brick wall",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -37.7,
+    "luma": [
+      99.2,
+      97.1,
+      97.0
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-05_fe0e8709_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-05_fe0e8709_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-05_fe0e8709_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-06",
+    "hash": "c8e289a0",
+    "file": "BCM_07b-06_c8e289a0.mp4",
+    "label": "Long and ChiHue talking in lane…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.6,
+    "has_dlg": true,
+    "v_start": 1.0,
+    "v_end": 7.4,
+    "v_peak_db": -12.1,
+    "luma": [
+      106.2,
+      103.6,
+      103.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-06_c8e289a0_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-06_c8e289a0_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-06_c8e289a0_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-07",
+    "hash": "c64bda25",
+    "file": "BCM_07b-07_c64bda25.mp4",
+    "label": "Man speaking in village lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.6,
+    "has_dlg": true,
+    "v_start": 1.7,
+    "v_end": 5.2,
+    "v_peak_db": -17.2,
+    "luma": [
+      98.2,
+      92.1,
+      92.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-07_c64bda25_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-07_c64bda25_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-07_c64bda25_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-08",
+    "hash": "35878852",
+    "file": "BCM_07b-08_35878852.mp4",
+    "label": "Woman and man talking in village…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.6,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 7.8,
+    "v_peak_db": -14.0,
+    "luma": [
+      116.5,
+      112.0,
+      108.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-08_35878852_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-08_35878852_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-08_35878852_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-09",
+    "hash": "562e3534",
+    "file": "BCM_07b-09_562e3534.mp4",
+    "label": "Woman standing in village lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -31.7,
+    "luma": [
+      104.0,
+      91.6,
+      91.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-09_562e3534_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-09_562e3534_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-09_562e3534_2.jpg"
+    ]
+  },
+  {
+    "shot": "07b-10",
+    "hash": "8e559fd8",
+    "file": "BCM_07b-10_8e559fd8.mp4",
+    "label": "Woman stopping at village gate",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": false,
+    "v_start": 2.5,
+    "v_end": 7.0,
+    "v_peak_db": -29.6,
+    "luma": [
+      79.7,
+      77.2,
+      77.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-10_8e559fd8_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-10_8e559fd8_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_07b-10_8e559fd8_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-01",
+    "hash": "f55e4372",
+    "file": "BCM_11b-01_f55e4372.mp4",
+    "label": "Man in pawnshop talking",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.0,
+    "has_dlg": true,
+    "v_start": 0.7,
+    "v_end": 6.7,
+    "v_peak_db": -13.9,
+    "luma": [
+      84.3,
+      84.1,
+      84.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-01_f55e4372_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-01_f55e4372_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-01_f55e4372_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-02",
+    "hash": "40e898eb",
+    "file": "BCM_11b-02_40e898eb.mp4",
+    "label": "Man looking into eyes",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.0,
+    "has_dlg": true,
+    "v_start": 0.7,
+    "v_end": 5.2,
+    "v_peak_db": -16.0,
+    "luma": [
+      86.2,
+      85.9,
+      85.6
+    ],
+    "flags": [
+      "DLG_OVER:5.2>5.0"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-02_40e898eb_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-02_40e898eb_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-02_40e898eb_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-03",
+    "hash": "1ca2dc97",
+    "file": "BCM_11b-03_1ca2dc97.mp4",
+    "label": "Man tapping watch on counter",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.7,
+    "has_dlg": true,
+    "v_start": 1.6,
+    "v_end": 5.8,
+    "v_peak_db": -18.1,
+    "luma": [
+      81.7,
+      83.1,
+      82.5
+    ],
+    "flags": [
+      "DLG_OVER:5.8>4.7"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-03_1ca2dc97_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-03_1ca2dc97_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-03_1ca2dc97_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-04",
+    "hash": "efab1ebc",
+    "file": "BCM_11b-04_efab1ebc.mp4",
+    "label": "Man placing envelope in pawnshop",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.6,
+    "has_dlg": true,
+    "v_start": 0.0,
+    "v_end": 7.7,
+    "v_peak_db": -14.4,
+    "luma": [
+      94.6,
+      94.8,
+      95.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-04_efab1ebc_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-04_efab1ebc_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-04_efab1ebc_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-05",
+    "hash": "b2d6e121",
+    "file": "BCM_11b-05_b2d6e121.mp4",
+    "label": "Man sitting on motorbike",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -32.5,
+    "luma": [
+      61.4,
+      60.9,
+      62.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-05_b2d6e121_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-05_b2d6e121_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-05_b2d6e121_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-06",
+    "hash": "701b786f",
+    "file": "BCM_11b-06_701b786f.mp4",
+    "label": "Construction worker hauling reba…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -28.4,
+    "luma": [
+      77.5,
+      74.6,
+      74.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-06_701b786f_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-06_701b786f_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-06_701b786f_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-07",
+    "hash": "d80c2ac9",
+    "file": "BCM_11b-07_d80c2ac9.mp4",
+    "label": "Construction workers talking at …",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.6,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 9.4,
+    "v_peak_db": -13.5,
+    "luma": [
+      61.0,
+      62.7,
+      62.7
+    ],
+    "flags": [
+      "DLG_OVER:9.4>8.6"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-07_d80c2ac9_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-07_d80c2ac9_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-07_d80c2ac9_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-07",
+    "hash": "de5c31fc",
+    "file": "BCM_11b-07_de5c31fc.mp4",
+    "label": "Construction workers talking at …",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.6,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 7.9,
+    "v_peak_db": -14.2,
+    "luma": [
+      68.5,
+      66.9,
+      67.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-07_de5c31fc_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-07_de5c31fc_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-07_de5c31fc_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-08",
+    "hash": "7da0feac",
+    "file": "BCM_11b-08_7da0feac.mp4",
+    "label": "Man rubbing shoulder in bunkhouse",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": false,
+    "v_start": 2.9,
+    "v_end": 3.7,
+    "v_peak_db": -16.1,
+    "luma": [
+      61.2,
+      61.8,
+      57.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-08_7da0feac_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-08_7da0feac_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-08_7da0feac_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-09",
+    "hash": "a0528302",
+    "file": "BCM_11b-09_a0528302.mp4",
+    "label": "Man glances at family snapshot",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 6.5,
+    "v_end": 6.6,
+    "v_peak_db": -28.1,
+    "luma": [
+      62.1,
+      63.3,
+      61.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-09_a0528302_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-09_a0528302_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-09_a0528302_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-10",
+    "hash": "152f046f",
+    "file": "BCM_11b-10_152f046f.mp4",
+    "label": "Man placing envelope on counter",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.0,
+    "has_dlg": true,
+    "v_start": 1.2,
+    "v_end": 7.5,
+    "v_peak_db": -15.4,
+    "luma": [
+      79.2,
+      79.9,
+      79.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-10_152f046f_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-10_152f046f_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-10_152f046f_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-10",
+    "hash": "26988d28",
+    "file": "BCM_11b-10_26988d28.mp4",
+    "label": "Man placing envelope on counter",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.0,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 8.0,
+    "v_peak_db": -15.1,
+    "luma": [
+      94.4,
+      94.9,
+      93.7
+    ],
+    "flags": [
+      "DLG_OVER:8.0>8.0"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-10_26988d28_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-10_26988d28_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-10_26988d28_2.jpg"
+    ]
+  },
+  {
+    "shot": "11b-11",
+    "hash": "d1c2c373",
+    "file": "BCM_11b-11_d1c2c373.mp4",
+    "label": "Man walking down street",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 2.7,
+    "v_end": 2.9,
+    "v_peak_db": -26.2,
+    "luma": [
+      65.1,
+      65.2,
+      42.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-11_d1c2c373_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-11_d1c2c373_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_11b-11_d1c2c373_2.jpg"
+    ]
+  },
+  {
+    "shot": "13-02",
+    "hash": "ee8159fb",
+    "file": "BCM_13-02_ee8159fb.mp4",
+    "label": "Girl patting brother shoulder",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 3.9,
+    "has_dlg": true,
+    "v_start": 1.9,
+    "v_end": 3.9,
+    "v_peak_db": -13.5,
+    "luma": [
+      74.5,
+      74.5,
+      74.7
+    ],
+    "flags": [
+      "DLG_OVER:3.9>3.9"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-02_ee8159fb_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-02_ee8159fb_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-02_ee8159fb_2.jpg"
+    ]
+  },
+  {
+    "shot": "13-03",
+    "hash": "145a49ee",
+    "file": "BCM_13-03_145a49ee.mp4",
+    "label": "Girl speaking softly in room",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.6,
+    "has_dlg": true,
+    "v_start": 1.6,
+    "v_end": 3.9,
+    "v_peak_db": -17.4,
+    "luma": [
+      69.3,
+      71.0,
+      70.7
+    ],
+    "flags": [
+      "DLG_OVER:3.9>3.6"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-03_145a49ee_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-03_145a49ee_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-03_145a49ee_2.jpg"
+    ]
+  },
+  {
+    "shot": "13-05",
+    "hash": "ada98cb6",
+    "file": "BCM_13-05_ada98cb6.mp4",
+    "label": "Girl speaking by bedside lamp",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.9,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 3.6,
+    "v_peak_db": -16.4,
+    "luma": [
+      63.9,
+      65.0,
+      64.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-05_ada98cb6_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-05_ada98cb6_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_13-05_ada98cb6_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-02",
+    "hash": "d24b3b9b",
+    "file": "BCM_14-02_d24b3b9b.mp4",
+    "label": "Man bursting into room",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": 0.9,
+    "v_end": 2.0,
+    "v_peak_db": -16.1,
+    "luma": [
+      69.1,
+      55.8,
+      54.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-02_d24b3b9b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-02_d24b3b9b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-02_d24b3b9b_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-03",
+    "hash": "e7c05a3e",
+    "file": "BCM_14-03_e7c05a3e.mp4",
+    "label": "Father and daughter in clinic",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -37.3,
+    "luma": [
+      70.9,
+      73.3,
+      72.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-03_e7c05a3e_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-03_e7c05a3e_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-03_e7c05a3e_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-03",
+    "hash": "ed6b9ce7",
+    "file": "BCM_14-03_ed6b9ce7.mp4",
+    "label": "Father and daughter in clinic",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -38.7,
+    "luma": [
+      62.2,
+      64.4,
+      68.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-03_ed6b9ce7_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-03_ed6b9ce7_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-03_ed6b9ce7_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-04",
+    "hash": "b0201c35",
+    "file": "BCM_14-04_b0201c35.mp4",
+    "label": "Girl speaking to father in clini…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.2,
+    "has_dlg": true,
+    "v_start": 1.4,
+    "v_end": 3.9,
+    "v_peak_db": -12.1,
+    "luma": [
+      90.0,
+      89.6,
+      89.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-04_b0201c35_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-04_b0201c35_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-04_b0201c35_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-04",
+    "hash": "cb2eaa62",
+    "file": "BCM_14-04_cb2eaa62.mp4",
+    "label": "Girl speaking to father in clini…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.2,
+    "has_dlg": true,
+    "v_start": 1.3,
+    "v_end": 4.1,
+    "v_peak_db": -12.4,
+    "luma": [
+      75.6,
+      75.3,
+      75.3
+    ],
+    "flags": [
+      "DLG_OVER:4.1>4.2"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-04_cb2eaa62_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-04_cb2eaa62_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-04_cb2eaa62_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-05",
+    "hash": "76e81503",
+    "file": "BCM_14-05_76e81503.mp4",
+    "label": "Man closes eyes in clinic",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -39.0,
+    "luma": [
+      67.6,
+      68.7,
+      65.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-05_76e81503_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-05_76e81503_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-05_76e81503_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-06",
+    "hash": "40bcbb76",
+    "file": "BCM_14-06_40bcbb76.mp4",
+    "label": "Woman appearing in doorway",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": 0.5,
+    "v_end": 2.8,
+    "v_peak_db": -26.5,
+    "luma": [
+      87.9,
+      88.1,
+      88.0
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-06_40bcbb76_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-06_40bcbb76_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-06_40bcbb76_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-07",
+    "hash": "6ed4e342",
+    "file": "BCM_14-07_6ed4e342.mp4",
+    "label": "Girl speaking in health station",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.6,
+    "has_dlg": true,
+    "v_start": 1.2,
+    "v_end": 3.7,
+    "v_peak_db": -16.5,
+    "luma": [
+      90.1,
+      90.1,
+      90.4
+    ],
+    "flags": [
+      "DLG_OVER:3.7>3.6"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-07_6ed4e342_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-07_6ed4e342_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-07_6ed4e342_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-08",
+    "hash": "95f1327b",
+    "file": "BCM_14-08_95f1327b.mp4",
+    "label": "Woman reacting in health station",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -41.3,
+    "luma": [
+      85.6,
+      83.6,
+      83.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-08_95f1327b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-08_95f1327b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-08_95f1327b_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-09",
+    "hash": "e076f7dd",
+    "file": "BCM_14-09_e076f7dd.mp4",
+    "label": "Husband speaking in health station",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.6,
+    "has_dlg": true,
+    "v_start": 1.7,
+    "v_end": 4.5,
+    "v_peak_db": -17.3,
+    "luma": [
+      88.4,
+      88.2,
+      88.5
+    ],
+    "flags": [
+      "DLG_OVER:4.5>3.6"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-09_e076f7dd_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-09_e076f7dd_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-09_e076f7dd_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-10",
+    "hash": "5d4df590",
+    "file": "BCM_14-10_5d4df590.mp4",
+    "label": "Woman picks up blue notebook",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -36.4,
+    "luma": [
+      91.1,
+      90.2,
+      83.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-10_5d4df590_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-10_5d4df590_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-10_5d4df590_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-11",
+    "hash": "7db720eb",
+    "file": "BCM_14-11_7db720eb.mp4",
+    "label": "Woman reading notebook in clinic",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.5,
+    "has_dlg": true,
+    "v_start": 1.2,
+    "v_end": 7.4,
+    "v_peak_db": -14.7,
+    "luma": [
+      81.6,
+      86.2,
+      85.7
+    ],
+    "flags": [
+      "DLG_OVER:7.4>4.5"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-11_7db720eb_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-11_7db720eb_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-11_7db720eb_2.jpg"
+    ]
+  },
+  {
+    "shot": "14-11",
+    "hash": "dedb826b",
+    "file": "BCM_14-11_dedb826b.mp4",
+    "label": "Woman reading notebook in clinic",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.5,
+    "has_dlg": true,
+    "v_start": 1.3,
+    "v_end": 6.3,
+    "v_peak_db": -14.9,
+    "luma": [
+      90.5,
+      90.8,
+      85.2
+    ],
+    "flags": [
+      "DLG_OVER:6.3>4.5"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-11_dedb826b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-11_dedb826b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14-11_dedb826b_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-01",
+    "hash": "a32a383e",
+    "file": "BCM_14b-01_a32a383e.mp4",
+    "label": "Elderly woman walking in clinic",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -30.8,
+    "luma": [
+      86.6,
+      84.7,
+      83.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-01_a32a383e_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-01_a32a383e_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-01_a32a383e_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-02",
+    "hash": "168605f4",
+    "file": "BCM_14b-02_168605f4.mp4",
+    "label": "Two women arguing in corridor",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.5,
+    "has_dlg": true,
+    "v_start": 2.0,
+    "v_end": 7.6,
+    "v_peak_db": -12.8,
+    "luma": [
+      108.8,
+      98.3,
+      99.9
+    ],
+    "flags": [
+      "DLG_OVER:7.6>7.5"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-02_168605f4_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-02_168605f4_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-02_168605f4_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-02",
+    "hash": "17f2e66d",
+    "file": "BCM_14b-02_17f2e66d.mp4",
+    "label": "Two women arguing in corridor",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.5,
+    "has_dlg": true,
+    "v_start": 1.6,
+    "v_end": 8.4,
+    "v_peak_db": -13.6,
+    "luma": [
+      108.1,
+      100.4,
+      100.9
+    ],
+    "flags": [
+      "DLG_OVER:8.4>7.5"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-02_17f2e66d_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-02_17f2e66d_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-02_17f2e66d_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-03",
+    "hash": "06f53f99",
+    "file": "BCM_14b-03_06f53f99.mp4",
+    "label": "Woman striking tile with cane",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.8,
+    "has_dlg": true,
+    "v_start": 1.4,
+    "v_end": 5.4,
+    "v_peak_db": -12.4,
+    "luma": [
+      78.8,
+      80.5,
+      81.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-03_06f53f99_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-03_06f53f99_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-03_06f53f99_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-04",
+    "hash": "ced9a57b",
+    "file": "BCM_14b-04_ced9a57b.mp4",
+    "label": "Woman holding notebook in rain",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.3,
+    "has_dlg": true,
+    "v_start": 0.6,
+    "v_end": 4.8,
+    "v_peak_db": -14.0,
+    "luma": [
+      94.9,
+      98.7,
+      94.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-04_ced9a57b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-04_ced9a57b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-04_ced9a57b_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-05",
+    "hash": "979be4eb",
+    "file": "BCM_14b-05_979be4eb.mp4",
+    "label": "Women arguing in hospital corridor",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 9.4,
+    "has_dlg": true,
+    "v_start": 1.0,
+    "v_end": 8.7,
+    "v_peak_db": -13.8,
+    "luma": [
+      99.7,
+      102.3,
+      95.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-05_979be4eb_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-05_979be4eb_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-05_979be4eb_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-05",
+    "hash": "bfd198f0",
+    "file": "BCM_14b-05_bfd198f0.mp4",
+    "label": "Women arguing in hospital corridor",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 9.4,
+    "has_dlg": true,
+    "v_start": 1.2,
+    "v_end": 8.3,
+    "v_peak_db": -13.0,
+    "luma": [
+      94.4,
+      94.4,
+      93.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-05_bfd198f0_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-05_bfd198f0_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-05_bfd198f0_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-06",
+    "hash": "b0a7bff5",
+    "file": "BCM_14b-06_b0a7bff5.mp4",
+    "label": "Man sitting in clinic",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -37.0,
+    "luma": [
+      70.6,
+      73.9,
+      77.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-06_b0a7bff5_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-06_b0a7bff5_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-06_b0a7bff5_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-07",
+    "hash": "61eca670",
+    "file": "BCM_14b-07_61eca670.mp4",
+    "label": "Man and woman talking in corrido…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.5,
+    "has_dlg": true,
+    "v_start": 1.8,
+    "v_end": 6.9,
+    "v_peak_db": -15.4,
+    "luma": [
+      84.2,
+      81.0,
+      79.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-07_61eca670_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-07_61eca670_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-07_61eca670_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-07",
+    "hash": "80ac7d84",
+    "file": "BCM_14b-07_80ac7d84.mp4",
+    "label": "Man and woman talking in corrido…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.5,
+    "has_dlg": true,
+    "v_start": 1.6,
+    "v_end": 6.2,
+    "v_peak_db": -15.3,
+    "luma": [
+      91.5,
+      89.8,
+      89.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-07_80ac7d84_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-07_80ac7d84_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-07_80ac7d84_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-08",
+    "hash": "64434b80",
+    "file": "BCM_14b-08_64434b80.mp4",
+    "label": "Man looking with resolve",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.6,
+    "has_dlg": true,
+    "v_start": 0.6,
+    "v_end": 5.8,
+    "v_peak_db": -15.3,
+    "luma": [
+      85.4,
+      85.3,
+      85.2
+    ],
+    "flags": [
+      "DLG_OVER:5.8>5.6"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-08_64434b80_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-08_64434b80_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-08_64434b80_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-09",
+    "hash": "07da62c4",
+    "file": "BCM_14b-09_07da62c4.mp4",
+    "label": "Elder woman confronting wife in …",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 3.6,
+    "v_end": 8.0,
+    "v_peak_db": -24.2,
+    "luma": [
+      95.4,
+      95.5,
+      104.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-09_07da62c4_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-09_07da62c4_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-09_07da62c4_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-09",
+    "hash": "89d4c1e3",
+    "file": "BCM_14b-09_89d4c1e3.mp4",
+    "label": "Elder woman confronting wife in …",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 4.6,
+    "v_end": 4.7,
+    "v_peak_db": -25.1,
+    "luma": [
+      108.9,
+      111.4,
+      108.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-09_89d4c1e3_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-09_89d4c1e3_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-09_89d4c1e3_2.jpg"
+    ]
+  },
+  {
+    "shot": "14b-10",
+    "hash": "a0aec8b9",
+    "file": "BCM_14b-10_a0aec8b9.mp4",
+    "label": "Woman wiping lipstick in rain",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": false,
+    "v_start": 8.0,
+    "v_end": 9.9,
+    "v_peak_db": -28.1,
+    "luma": [
+      97.1,
+      86.9,
+      93.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-10_a0aec8b9_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-10_a0aec8b9_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_14b-10_a0aec8b9_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-01",
+    "hash": "dad4226b",
+    "file": "BCM_15-01_dad4226b.mp4",
+    "label": "Woman enters pawnshop",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -31.3,
+    "luma": [
+      75.7,
+      75.4,
+      77.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-01_dad4226b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-01_dad4226b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-01_dad4226b_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-02",
+    "hash": "1ad64a89",
+    "file": "BCM_15-02_1ad64a89.mp4",
+    "label": "Woman grips counter in pawnshop",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.6,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 3.8,
+    "v_peak_db": -13.8,
+    "luma": [
+      63.3,
+      63.7,
+      63.5
+    ],
+    "flags": [
+      "DLG_OVER:3.8>3.6"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-02_1ad64a89_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-02_1ad64a89_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-02_1ad64a89_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-02",
+    "hash": "863508b5",
+    "file": "BCM_15-02_863508b5.mp4",
+    "label": "Woman grips counter in pawnshop",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.6,
+    "has_dlg": true,
+    "v_start": 1.4,
+    "v_end": 3.8,
+    "v_peak_db": -13.5,
+    "luma": [
+      68.1,
+      67.1,
+      68.2
+    ],
+    "flags": [
+      "DLG_OVER:3.8>3.6"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-02_863508b5_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-02_863508b5_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-02_863508b5_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-03",
+    "hash": "1fd2cabc",
+    "file": "BCM_15-03_1fd2cabc.mp4",
+    "label": "Pawnshop owner looking at phone",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 3.1,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 4.0,
+    "v_peak_db": -18.3,
+    "luma": [
+      74.9,
+      75.6,
+      75.3
+    ],
+    "flags": [
+      "DLG_OVER:4.0>3.1"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-03_1fd2cabc_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-03_1fd2cabc_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-03_1fd2cabc_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-04",
+    "hash": "e8937dc0",
+    "file": "BCM_15-04_e8937dc0.mp4",
+    "label": "Woman speaking in pawnshop",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 3.3,
+    "has_dlg": true,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -42.5,
+    "luma": [
+      64.3,
+      64.8,
+      64.0
+    ],
+    "flags": [
+      "SILENT_DLG"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-04_e8937dc0_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-04_e8937dc0_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-04_e8937dc0_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-05",
+    "hash": "227c0363",
+    "file": "BCM_15-05_227c0363.mp4",
+    "label": "Pawnshop owner laughs in winter",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.5,
+    "has_dlg": true,
+    "v_start": 0.4,
+    "v_end": 6.7,
+    "v_peak_db": -13.4,
+    "luma": [
+      71.8,
+      67.3,
+      66.3
+    ],
+    "flags": [
+      "DLG_OVER:6.7>4.5"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-05_227c0363_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-05_227c0363_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-05_227c0363_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-05",
+    "hash": "b3cb46a4",
+    "file": "BCM_15-05_b3cb46a4.mp4",
+    "label": "Pawnshop owner laughs in winter",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.5,
+    "has_dlg": true,
+    "v_start": 0.2,
+    "v_end": 6.5,
+    "v_peak_db": -14.3,
+    "luma": [
+      74.9,
+      74.0,
+      74.2
+    ],
+    "flags": [
+      "DLG_OVER:6.5>4.5"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-05_b3cb46a4_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-05_b3cb46a4_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-05_b3cb46a4_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-06",
+    "hash": "b6f6a586",
+    "file": "BCM_15-06_b6f6a586.mp4",
+    "label": "Woman stops breathing in pawnshop",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -36.3,
+    "luma": [
+      81.4,
+      82.0,
+      81.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-06_b6f6a586_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-06_b6f6a586_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-06_b6f6a586_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-07",
+    "hash": "b5c8ef40",
+    "file": "BCM_15-07_b5c8ef40.mp4",
+    "label": "Man shrugs in pawnshop",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.5,
+    "has_dlg": true,
+    "v_start": 0.8,
+    "v_end": 5.0,
+    "v_peak_db": -12.7,
+    "luma": [
+      71.8,
+      72.0,
+      72.6
+    ],
+    "flags": [
+      "DLG_OVER:5.0>4.5"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-07_b5c8ef40_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-07_b5c8ef40_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-07_b5c8ef40_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-08",
+    "hash": "f49dc4fc",
+    "file": "BCM_15-08_f49dc4fc.mp4",
+    "label": "Woman stumbles onto street",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -30.2,
+    "luma": [
+      71.7,
+      72.2,
+      73.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-08_f49dc4fc_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-08_f49dc4fc_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-08_f49dc4fc_2.jpg"
+    ]
+  },
+  {
+    "shot": "15-09",
+    "hash": "0d59396e",
+    "file": "BCM_15-09_0d59396e.mp4",
+    "label": "Woman sitting and sobbing on dik…",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 6.0,
+    "has_dlg": false,
+    "v_start": 2.7,
+    "v_end": 3.4,
+    "v_peak_db": -18.8,
+    "luma": [
+      95.6,
+      99.8,
+      99.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-09_0d59396e_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-09_0d59396e_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15-09_0d59396e_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-01",
+    "hash": "a5760dbe",
+    "file": "BCM_15b-01_a5760dbe.mp4",
+    "label": "Man wiping old motorbike seat",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -34.7,
+    "luma": [
+      74.5,
+      71.1,
+      72.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-01_a5760dbe_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-01_a5760dbe_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-01_a5760dbe_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-02",
+    "hash": "330bd8b1",
+    "file": "BCM_15b-02_330bd8b1.mp4",
+    "label": "Man selling old motorbike",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.8,
+    "has_dlg": true,
+    "v_start": 1.2,
+    "v_end": 8.2,
+    "v_peak_db": -16.0,
+    "luma": [
+      76.3,
+      74.2,
+      74.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-02_330bd8b1_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-02_330bd8b1_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-02_330bd8b1_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-02",
+    "hash": "619bc9c9",
+    "file": "BCM_15b-02_619bc9c9.mp4",
+    "label": "Man selling old motorbike",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.8,
+    "has_dlg": true,
+    "v_start": 1.5,
+    "v_end": 7.4,
+    "v_peak_db": -17.7,
+    "luma": [
+      70.0,
+      71.7,
+      71.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-02_619bc9c9_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-02_619bc9c9_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-02_619bc9c9_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-03",
+    "hash": "172ad9a7",
+    "file": "BCM_15b-03_172ad9a7.mp4",
+    "label": "Man selling motorcycle for cash",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.7,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 7.0,
+    "v_peak_db": -16.5,
+    "luma": [
+      83.3,
+      84.1,
+      84.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-03_172ad9a7_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-03_172ad9a7_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-03_172ad9a7_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-04",
+    "hash": "0379cf68",
+    "file": "BCM_15b-04_0379cf68.mp4",
+    "label": "Woman staring in silent shock",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -35.0,
+    "luma": [
+      79.9,
+      75.6,
+      75.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-04_0379cf68_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-04_0379cf68_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-04_0379cf68_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-05",
+    "hash": "d1e4a98e",
+    "file": "BCM_15b-05_d1e4a98e.mp4",
+    "label": "Man walks away from motorbike",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -29.2,
+    "luma": [
+      92.4,
+      82.0,
+      99.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-05_d1e4a98e_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-05_d1e4a98e_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-05_d1e4a98e_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-06",
+    "hash": "bf833d13",
+    "file": "BCM_15b-06_bf833d13.mp4",
+    "label": "Worker giving envelope to coworker",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 9.7,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 7.8,
+    "v_peak_db": -18.8,
+    "luma": [
+      65.4,
+      66.2,
+      63.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-06_bf833d13_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-06_bf833d13_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-06_bf833d13_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-07",
+    "hash": "b4808cc0",
+    "file": "BCM_15b-07_b4808cc0.mp4",
+    "label": "Man receiving envelope on constr…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 9.4,
+    "has_dlg": true,
+    "v_start": 1.0,
+    "v_end": 9.2,
+    "v_peak_db": -13.4,
+    "luma": [
+      65.6,
+      64.0,
+      61.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-07_b4808cc0_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-07_b4808cc0_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-07_b4808cc0_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-08",
+    "hash": "e74d1da6",
+    "file": "BCM_15b-08_e74d1da6.mp4",
+    "label": "Woman watching husband outside gate",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -30.5,
+    "luma": [
+      72.3,
+      72.6,
+      69.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-08_e74d1da6_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-08_e74d1da6_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-08_e74d1da6_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-09",
+    "hash": "42b58bf5",
+    "file": "BCM_15b-09_42b58bf5.mp4",
+    "label": "Man walking along winter dike",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -37.7,
+    "luma": [
+      111.9,
+      112.8,
+      112.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-09_42b58bf5_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-09_42b58bf5_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-09_42b58bf5_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-10",
+    "hash": "b47623fa",
+    "file": "BCM_15b-10_b47623fa.mp4",
+    "label": "Woman following silently on dike",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -36.7,
+    "luma": [
+      114.2,
+      116.5,
+      114.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-10_b47623fa_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-10_b47623fa_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-10_b47623fa_2.jpg"
+    ]
+  },
+  {
+    "shot": "15b-11",
+    "hash": "512a8044",
+    "file": "BCM_15b-11_512a8044.mp4",
+    "label": "Husband and wife at gate",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 4.8,
+    "v_end": 5.1,
+    "v_peak_db": -17.8,
+    "luma": [
+      49.6,
+      47.9,
+      48.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-11_512a8044_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-11_512a8044_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_15b-11_512a8044_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-01",
+    "hash": "ee0c5fb6",
+    "file": "BCM_16-01_ee0c5fb6.mp4",
+    "label": "Man stopping at gate",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 6.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -34.7,
+    "luma": [
+      82.1,
+      81.5,
+      81.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-01_ee0c5fb6_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-01_ee0c5fb6_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-01_ee0c5fb6_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-02",
+    "hash": "13eac455",
+    "file": "BCM_16-02_13eac455.mp4",
+    "label": "Woman blocking gateway in village",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.9,
+    "has_dlg": true,
+    "v_start": 1.4,
+    "v_end": 3.3,
+    "v_peak_db": -12.3,
+    "luma": [
+      86.3,
+      85.7,
+      85.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-02_13eac455_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-02_13eac455_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-02_13eac455_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-03",
+    "hash": "bc97eda1",
+    "file": "BCM_16-03_bc97eda1.mp4",
+    "label": "Neighbours crowd narrow lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -30.7,
+    "luma": [
+      91.1,
+      90.9,
+      88.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-03_bc97eda1_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-03_bc97eda1_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-03_bc97eda1_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-04",
+    "hash": "9758754b",
+    "file": "BCM_16-04_9758754b.mp4",
+    "label": "Man waving paper in lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.9,
+    "has_dlg": true,
+    "v_start": 1.3,
+    "v_end": 4.3,
+    "v_peak_db": -15.7,
+    "luma": [
+      83.0,
+      82.2,
+      81.3
+    ],
+    "flags": [
+      "DLG_OVER:4.3>3.9"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-04_9758754b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-04_9758754b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-04_9758754b_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-05",
+    "hash": "faceb2d7",
+    "file": "BCM_16-05_faceb2d7.mp4",
+    "label": "Man walking to gate",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -36.6,
+    "luma": [
+      85.4,
+      85.0,
+      85.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-05_faceb2d7_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-05_faceb2d7_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-05_faceb2d7_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-06",
+    "hash": "095bdad1",
+    "file": "BCM_16-06_095bdad1.mp4",
+    "label": "Man speaking in village lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 3.3,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 3.6,
+    "v_peak_db": -17.1,
+    "luma": [
+      75.9,
+      76.1,
+      76.1
+    ],
+    "flags": [
+      "DLG_OVER:3.6>3.3"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-06_095bdad1_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-06_095bdad1_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-06_095bdad1_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-07",
+    "hash": "e7df6982",
+    "file": "BCM_16-07_e7df6982.mp4",
+    "label": "Man handing bag to another",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.1,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 2.4,
+    "v_peak_db": -17.3,
+    "luma": [
+      81.9,
+      81.0,
+      81.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-07_e7df6982_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-07_e7df6982_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-07_e7df6982_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-08",
+    "hash": "38dea3e2",
+    "file": "BCM_16-08_38dea3e2.mp4",
+    "label": "Boy tugs father sleeve",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.3,
+    "has_dlg": true,
+    "v_start": 0.6,
+    "v_end": 3.5,
+    "v_peak_db": -11.1,
+    "luma": [
+      83.7,
+      85.5,
+      88.2
+    ],
+    "flags": [
+      "DLG_OVER:3.5>3.3"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-08_38dea3e2_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-08_38dea3e2_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-08_38dea3e2_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-09",
+    "hash": "07332c58",
+    "file": "BCM_16-09_07332c58.mp4",
+    "label": "Woman holding out gold earrings",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.5,
+    "has_dlg": true,
+    "v_start": 0.7,
+    "v_end": 3.7,
+    "v_peak_db": -16.4,
+    "luma": [
+      55.5,
+      55.6,
+      55.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-09_07332c58_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-09_07332c58_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-09_07332c58_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-10",
+    "hash": "11328ea3",
+    "file": "BCM_16-10_11328ea3.mp4",
+    "label": "Long tosses booklet to AnhThat",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 2.8,
+    "has_dlg": true,
+    "v_start": 0.8,
+    "v_end": 1.8,
+    "v_peak_db": -18.8,
+    "luma": [
+      87.3,
+      88.8,
+      86.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-10_11328ea3_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-10_11328ea3_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-10_11328ea3_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-11",
+    "hash": "cb8ddad0",
+    "file": "BCM_16-11_cb8ddad0.mp4",
+    "label": "Woman speaking in village lane",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 2.5,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 1.5,
+    "v_peak_db": -25.7,
+    "luma": [
+      68.4,
+      68.5,
+      69.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-11_cb8ddad0_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-11_cb8ddad0_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-11_cb8ddad0_2.jpg"
+    ]
+  },
+  {
+    "shot": "16-12",
+    "hash": "7a254155",
+    "file": "BCM_16-12_7a254155.mp4",
+    "label": "Man looking at children",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -34.9,
+    "luma": [
+      43.8,
+      45.3,
+      45.0
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-12_7a254155_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-12_7a254155_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16-12_7a254155_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-01",
+    "hash": "3062a585",
+    "file": "BCM_16b-01_3062a585.mp4",
+    "label": "Man returning booklet to woman",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.7,
+    "has_dlg": true,
+    "v_start": 0.6,
+    "v_end": 7.8,
+    "v_peak_db": -20.7,
+    "luma": [
+      64.2,
+      60.1,
+      60.4
+    ],
+    "flags": [
+      "DLG_OVER:7.8>7.7"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-01_3062a585_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-01_3062a585_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-01_3062a585_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-02",
+    "hash": "40e8fb3b",
+    "file": "BCM_16b-02_40e8fb3b.mp4",
+    "label": "Woman kneeling before elderly ne…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 9.1,
+    "has_dlg": true,
+    "v_start": 0.5,
+    "v_end": 8.5,
+    "v_peak_db": -11.0,
+    "luma": [
+      105.7,
+      103.1,
+      103.0
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-02_40e8fb3b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-02_40e8fb3b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-02_40e8fb3b_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-03",
+    "hash": "ef3e93f2",
+    "file": "BCM_16b-03_ef3e93f2.mp4",
+    "label": "Older woman holding booklet",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.5,
+    "has_dlg": true,
+    "v_start": 0.7,
+    "v_end": 7.6,
+    "v_peak_db": -17.3,
+    "luma": [
+      91.4,
+      91.5,
+      91.5
+    ],
+    "flags": [
+      "DLG_OVER:7.6>4.5"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-03_ef3e93f2_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-03_ef3e93f2_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-03_ef3e93f2_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-04",
+    "hash": "09f877ce",
+    "file": "BCM_16b-04_09f877ce.mp4",
+    "label": "Children standing in village cou…",
+    "w": 1280,
+    "h": 720,
+    "dur": 11.03,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -30.3,
+    "luma": [
+      85.6,
+      85.9,
+      85.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-04_09f877ce_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-04_09f877ce_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-04_09f877ce_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-05",
+    "hash": "efc2fabd",
+    "file": "BCM_16b-05_efc2fabd.mp4",
+    "label": "Woman speaking to BaSau on knees…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.3,
+    "has_dlg": true,
+    "v_start": 1.6,
+    "v_end": 5.9,
+    "v_peak_db": -14.9,
+    "luma": [
+      60.0,
+      63.0,
+      61.7
+    ],
+    "flags": [
+      "DLG_OVER:5.9>5.3"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-05_efc2fabd_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-05_efc2fabd_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-05_efc2fabd_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-06",
+    "hash": "1a193212",
+    "file": "BCM_16b-06_1a193212.mp4",
+    "label": "Grandmother and man walking near…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 9.4,
+    "has_dlg": true,
+    "v_start": 0.6,
+    "v_end": 8.4,
+    "v_peak_db": -14.5,
+    "luma": [
+      87.6,
+      90.8,
+      94.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-06_1a193212_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-06_1a193212_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-06_1a193212_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-07",
+    "hash": "b4e8ebb5",
+    "file": "BCM_16b-07_b4e8ebb5.mp4",
+    "label": "Woman and girl in courtyard",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 6.9,
+    "has_dlg": true,
+    "v_start": 2.0,
+    "v_end": 7.0,
+    "v_peak_db": -14.3,
+    "luma": [
+      96.0,
+      95.0,
+      95.5
+    ],
+    "flags": [
+      "DLG_OVER:7.0>6.9"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-07_b4e8ebb5_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-07_b4e8ebb5_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-07_b4e8ebb5_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-08",
+    "hash": "d6c94410",
+    "file": "BCM_16b-08_d6c94410.mp4",
+    "label": "Woman pressing hands to face",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -38.3,
+    "luma": [
+      94.4,
+      92.2,
+      87.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-08_d6c94410_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-08_d6c94410_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-08_d6c94410_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-09",
+    "hash": "345d012e",
+    "file": "BCM_16b-09_345d012e.mp4",
+    "label": "Father and son in courtyard",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.7,
+    "has_dlg": true,
+    "v_start": 0.1,
+    "v_end": 7.4,
+    "v_peak_db": -16.4,
+    "luma": [
+      88.2,
+      90.3,
+      97.0
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-09_345d012e_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-09_345d012e_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-09_345d012e_2.jpg"
+    ]
+  },
+  {
+    "shot": "16b-10",
+    "hash": "dd6aceb1",
+    "file": "BCM_16b-10_dd6aceb1.mp4",
+    "label": "Man touching boy's head",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -34.5,
+    "luma": [
+      93.5,
+      95.8,
+      97.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-10_dd6aceb1_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-10_dd6aceb1_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_16b-10_dd6aceb1_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-01",
+    "hash": "888a21c6",
+    "file": "BCM_17-01_888a21c6.mp4",
+    "label": "Woman folding clothes on bed",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -38.9,
+    "luma": [
+      66.9,
+      67.5,
+      68.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-01_888a21c6_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-01_888a21c6_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-01_888a21c6_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-02",
+    "hash": "ee72dc5f",
+    "file": "BCM_17-02_ee72dc5f.mp4",
+    "label": "Man standing in doorway",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -50.4,
+    "luma": [
+      63.0,
+      63.2,
+      63.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-02_ee72dc5f_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-02_ee72dc5f_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-02_ee72dc5f_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-03",
+    "hash": "18ba83f6",
+    "file": "BCM_17-03_18ba83f6.mp4",
+    "label": "Woman folding clothes speaking V…",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 4.2,
+    "has_dlg": true,
+    "v_start": 1.4,
+    "v_end": 3.4,
+    "v_peak_db": -15.1,
+    "luma": [
+      60.6,
+      60.5,
+      62.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-03_18ba83f6_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-03_18ba83f6_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-03_18ba83f6_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-04",
+    "hash": "51db4378",
+    "file": "BCM_17-04_51db4378.mp4",
+    "label": "Woman looking at husband",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 4.2,
+    "has_dlg": true,
+    "v_start": 1.5,
+    "v_end": 3.9,
+    "v_peak_db": -13.2,
+    "luma": [
+      75.0,
+      75.2,
+      75.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-04_51db4378_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-04_51db4378_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-04_51db4378_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-05",
+    "hash": "5b7d2490",
+    "file": "BCM_17-05_5b7d2490.mp4",
+    "label": "Man speaking in bedroom",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 4.2,
+    "has_dlg": true,
+    "v_start": 0.7,
+    "v_end": 3.8,
+    "v_peak_db": -15.0,
+    "luma": [
+      61.1,
+      62.3,
+      61.0
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-05_5b7d2490_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-05_5b7d2490_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-05_5b7d2490_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-06",
+    "hash": "57a9c478",
+    "file": "BCM_17-06_57a9c478.mp4",
+    "label": "Man puts ring in woman palm…",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.1,
+    "has_dlg": true,
+    "v_start": 0.7,
+    "v_end": 2.3,
+    "v_peak_db": -17.6,
+    "luma": [
+      58.4,
+      58.9,
+      59.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-06_57a9c478_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-06_57a9c478_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-06_57a9c478_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-07",
+    "hash": "1cf1db1c",
+    "file": "BCM_17-07_1cf1db1c.mp4",
+    "label": "Girl sitting on bed",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -50.5,
+    "luma": [
+      70.7,
+      71.8,
+      73.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-07_1cf1db1c_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-07_1cf1db1c_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-07_1cf1db1c_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-08",
+    "hash": "969dd369",
+    "file": "BCM_17-08_969dd369.mp4",
+    "label": "Woman waiting at bus stop",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -38.8,
+    "luma": [
+      101.1,
+      101.3,
+      100.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-08_969dd369_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-08_969dd369_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-08_969dd369_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-09",
+    "hash": "ef80316a",
+    "file": "BCM_17-09_ef80316a.mp4",
+    "label": "Boy and woman at bus stop…",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 2.8,
+    "has_dlg": true,
+    "v_start": 0.6,
+    "v_end": 2.3,
+    "v_peak_db": -13.5,
+    "luma": [
+      81.1,
+      99.9,
+      100.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-09_ef80316a_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-09_ef80316a_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-09_ef80316a_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-10",
+    "hash": "c7122635",
+    "file": "BCM_17-10_c7122635.mp4",
+    "label": "Woman smiling through tears",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.3,
+    "has_dlg": true,
+    "v_start": 0.8,
+    "v_end": 3.3,
+    "v_peak_db": -13.9,
+    "luma": [
+      98.3,
+      97.8,
+      98.0
+    ],
+    "flags": [
+      "DLG_OVER:3.3>3.3"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-10_c7122635_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-10_c7122635_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-10_c7122635_2.jpg"
+    ]
+  },
+  {
+    "shot": "17-11",
+    "hash": "944e6075",
+    "file": "BCM_17-11_944e6075.mp4",
+    "label": "Children at rural bus stop",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 6.0,
+    "has_dlg": false,
+    "v_start": 0.1,
+    "v_end": 0.2,
+    "v_peak_db": -30.0,
+    "luma": [
+      85.5,
+      93.2,
+      93.0
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-11_944e6075_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-11_944e6075_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17-11_944e6075_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-01",
+    "hash": "f2a6cb82",
+    "file": "BCM_17b-01_f2a6cb82.mp4",
+    "label": "Woman stitching at factory bench",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -38.1,
+    "luma": [
+      27.9,
+      33.1,
+      39.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-01_f2a6cb82_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-01_f2a6cb82_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-01_f2a6cb82_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-02",
+    "hash": "ac0facf3",
+    "file": "BCM_17b-02_ac0facf3.mp4",
+    "label": "Woman receiving pay envelope in …",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 9.4,
+    "has_dlg": true,
+    "v_start": 1.2,
+    "v_end": 8.6,
+    "v_peak_db": -15.9,
+    "luma": [
+      62.1,
+      62.5,
+      64.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-02_ac0facf3_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-02_ac0facf3_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-02_ac0facf3_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-03",
+    "hash": "f909a483",
+    "file": "BCM_17b-03_f909a483.mp4",
+    "label": "Woman stacking fabric in factory",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -33.3,
+    "luma": [
+      64.5,
+      62.7,
+      44.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-03_f909a483_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-03_f909a483_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-03_f909a483_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-04",
+    "hash": "09a26888",
+    "file": "BCM_17b-04_09a26888.mp4",
+    "label": "Woman sitting outside industrial…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 0.3,
+    "v_end": 7.4,
+    "v_peak_db": -23.0,
+    "luma": [
+      51.4,
+      51.5,
+      51.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-04_09a26888_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-04_09a26888_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-04_09a26888_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-05",
+    "hash": "6ae15a15",
+    "file": "BCM_17b-05_6ae15a15.mp4",
+    "label": "Woman eating rice watching firew…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 0.6,
+    "v_end": 7.5,
+    "v_peak_db": -20.8,
+    "luma": [
+      53.5,
+      58.3,
+      54.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-05_6ae15a15_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-05_6ae15a15_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-05_6ae15a15_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-06",
+    "hash": "c3142db3",
+    "file": "BCM_17b-06_c3142db3.mp4",
+    "label": "Woman calling home at night",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.3,
+    "has_dlg": true,
+    "v_start": 0.2,
+    "v_end": 6.2,
+    "v_peak_db": -13.5,
+    "luma": [
+      49.7,
+      50.9,
+      49.7
+    ],
+    "flags": [
+      "DLG_OVER:6.2>5.3"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-06_c3142db3_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-06_c3142db3_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-06_c3142db3_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-07",
+    "hash": "c9e0882f",
+    "file": "BCM_17b-07_c9e0882f.mp4",
+    "label": "Man talking on phone indoors",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.3,
+    "has_dlg": true,
+    "v_start": 0.2,
+    "v_end": 7.4,
+    "v_peak_db": -13.8,
+    "luma": [
+      71.2,
+      71.4,
+      72.1
+    ],
+    "flags": [
+      "DLG_OVER:7.4>5.3"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-07_c9e0882f_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-07_c9e0882f_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-07_c9e0882f_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-08",
+    "hash": "3ef86657",
+    "file": "BCM_17b-08_3ef86657.mp4",
+    "label": "Woman smiling into phone",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.8,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 5.2,
+    "v_peak_db": -12.4,
+    "luma": [
+      52.6,
+      52.2,
+      52.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-08_3ef86657_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-08_3ef86657_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-08_3ef86657_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-09",
+    "hash": "65c3ef8a",
+    "file": "BCM_17b-09_65c3ef8a.mp4",
+    "label": "Father and son celebrating Tet",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.7,
+    "has_dlg": true,
+    "v_start": 1.9,
+    "v_end": 7.3,
+    "v_peak_db": -13.4,
+    "luma": [
+      65.7,
+      73.4,
+      74.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-09_65c3ef8a_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-09_65c3ef8a_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-09_65c3ef8a_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-09",
+    "hash": "70ebcd71",
+    "file": "BCM_17b-09_70ebcd71.mp4",
+    "label": "Father and son celebrating Tet",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 7.7,
+    "has_dlg": true,
+    "v_start": 0.1,
+    "v_end": 7.3,
+    "v_peak_db": -13.4,
+    "luma": [
+      80.1,
+      77.8,
+      77.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-09_70ebcd71_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-09_70ebcd71_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-09_70ebcd71_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-10",
+    "hash": "a61ea519",
+    "file": "BCM_17b-10_a61ea519.mp4",
+    "label": "Woman touching necklace on winte…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.3,
+    "has_dlg": true,
+    "v_start": 1.0,
+    "v_end": 6.0,
+    "v_peak_db": -14.5,
+    "luma": [
+      54.9,
+      55.8,
+      58.5
+    ],
+    "flags": [
+      "DLG_OVER:6.0>5.3"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-10_a61ea519_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-10_a61ea519_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-10_a61ea519_2.jpg"
+    ]
+  },
+  {
+    "shot": "17b-11",
+    "hash": "ab82f99b",
+    "file": "BCM_17b-11_ab82f99b.mp4",
+    "label": "Woman walking through industrial…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 1.2,
+    "v_end": 8.0,
+    "v_peak_db": -21.6,
+    "luma": [
+      54.0,
+      56.7,
+      53.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-11_ab82f99b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-11_ab82f99b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17b-11_ab82f99b_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-01",
+    "hash": "64b4e4ad",
+    "file": "BCM_17c-01_64b4e4ad.mp4",
+    "label": "Family gathering on New Year's E…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 1.4,
+    "v_end": 6.7,
+    "v_peak_db": -26.9,
+    "luma": [
+      72.3,
+      72.0,
+      72.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-01_64b4e4ad_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-01_64b4e4ad_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-01_64b4e4ad_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-02",
+    "hash": "94905e68",
+    "file": "BCM_17c-02_94905e68.mp4",
+    "label": "Girl scooping rice into bowl",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 1.2,
+    "v_end": 6.6,
+    "v_peak_db": -24.2,
+    "luma": [
+      90.4,
+      91.3,
+      90.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-02_94905e68_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-02_94905e68_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-02_94905e68_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-02",
+    "hash": "a503653b",
+    "file": "BCM_17c-02_a503653b.mp4",
+    "label": "Girl scooping rice into bowl",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 0.6,
+    "v_end": 7.0,
+    "v_peak_db": -24.1,
+    "luma": [
+      91.0,
+      89.9,
+      90.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-02_a503653b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-02_a503653b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-02_a503653b_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-03",
+    "hash": "8599c602",
+    "file": "BCM_17c-03_8599c602.mp4",
+    "label": "Elder and girl talking indoors",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.6,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 8.0,
+    "v_peak_db": -13.3,
+    "luma": [
+      81.0,
+      88.4,
+      91.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-03_8599c602_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-03_8599c602_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-03_8599c602_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-04",
+    "hash": "57d1c065",
+    "file": "BCM_17c-04_57d1c065.mp4",
+    "label": "Elderly woman placing bamboo cho…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 0.2,
+    "v_end": 6.3,
+    "v_peak_db": -23.3,
+    "luma": [
+      76.9,
+      75.0,
+      76.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-04_57d1c065_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-04_57d1c065_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-04_57d1c065_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-05",
+    "hash": "89e9164f",
+    "file": "BCM_17c-05_89e9164f.mp4",
+    "label": "Man and woman talking indoors",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.6,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 7.8,
+    "v_peak_db": -14.3,
+    "luma": [
+      82.6,
+      81.9,
+      81.9
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-05_89e9164f_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-05_89e9164f_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-05_89e9164f_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-06",
+    "hash": "c807f51b",
+    "file": "BCM_17c-06_c807f51b.mp4",
+    "label": "Children sharing meal indoors",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.3,
+    "has_dlg": true,
+    "v_start": 1.2,
+    "v_end": 7.4,
+    "v_peak_db": -13.0,
+    "luma": [
+      72.9,
+      73.0,
+      72.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-06_c807f51b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-06_c807f51b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-06_c807f51b_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-07",
+    "hash": "7682df62",
+    "file": "BCM_17c-07_7682df62.mp4",
+    "label": "Man serving food to family",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.0,
+    "has_dlg": true,
+    "v_start": 1.0,
+    "v_end": 6.5,
+    "v_peak_db": -17.6,
+    "luma": [
+      88.4,
+      88.3,
+      88.1
+    ],
+    "flags": [
+      "DLG_OVER:6.5>5.0"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-07_7682df62_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-07_7682df62_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-07_7682df62_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-08",
+    "hash": "b67c309e",
+    "file": "BCM_17c-08_b67c309e.mp4",
+    "label": "Family watching fireworks in rain",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 1.3,
+    "v_end": 5.5,
+    "v_peak_db": -22.5,
+    "luma": [
+      29.0,
+      32.3,
+      29.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-08_b67c309e_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-08_b67c309e_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-08_b67c309e_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-09",
+    "hash": "f3276ab8",
+    "file": "BCM_17c-09_f3276ab8.mp4",
+    "label": "Girl writing in notebook indoors",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.7,
+    "has_dlg": true,
+    "v_start": 1.8,
+    "v_end": 4.7,
+    "v_peak_db": -15.9,
+    "luma": [
+      92.8,
+      93.0,
+      92.8
+    ],
+    "flags": [
+      "DLG_OVER:4.7>4.7"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-09_f3276ab8_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-09_f3276ab8_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-09_f3276ab8_2.jpg"
+    ]
+  },
+  {
+    "shot": "17c-10",
+    "hash": "fadac504",
+    "file": "BCM_17c-10_fadac504.mp4",
+    "label": "Green food cover in room",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 0.8,
+    "v_end": 6.3,
+    "v_peak_db": -23.8,
+    "luma": [
+      81.9,
+      85.1,
+      70.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-10_fadac504_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-10_fadac504_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17c-10_fadac504_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-01",
+    "hash": "84ffa6f5",
+    "file": "BCM_17d-01_84ffa6f5.mp4",
+    "label": "Woman giving gift at gate",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 8.3,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 8.2,
+    "v_peak_db": -15.2,
+    "luma": [
+      71.7,
+      69.7,
+      70.2
+    ],
+    "flags": [
+      "DLG_OVER:8.2>8.3"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-01_84ffa6f5_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-01_84ffa6f5_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-01_84ffa6f5_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-02",
+    "hash": "0e2daaa0",
+    "file": "BCM_17d-02_0e2daaa0.mp4",
+    "label": "Woman bowing at construction site",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.8,
+    "has_dlg": true,
+    "v_start": 1.3,
+    "v_end": 5.1,
+    "v_peak_db": -13.6,
+    "luma": [
+      73.5,
+      75.7,
+      75.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-02_0e2daaa0_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-02_0e2daaa0_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-02_0e2daaa0_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-03",
+    "hash": "3ce032e1",
+    "file": "BCM_17d-03_3ce032e1.mp4",
+    "label": "Grandmother sweeping leaves in c…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -39.3,
+    "luma": [
+      83.7,
+      83.2,
+      83.2
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-03_3ce032e1_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-03_3ce032e1_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-03_3ce032e1_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-04",
+    "hash": "d7855a69",
+    "file": "BCM_17d-04_d7855a69.mp4",
+    "label": "Woman and grandmother talking in…",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 10.0,
+    "has_dlg": true,
+    "v_start": 1.4,
+    "v_end": 9.3,
+    "v_peak_db": -13.1,
+    "luma": [
+      97.7,
+      98.9,
+      99.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-04_d7855a69_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-04_d7855a69_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-04_d7855a69_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-05",
+    "hash": "454c45db",
+    "file": "BCM_17d-05_454c45db.mp4",
+    "label": "Woman reacting to mother in law…",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 5.0,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 5.1,
+    "v_peak_db": -14.5,
+    "luma": [
+      91.5,
+      89.2,
+      88.9
+    ],
+    "flags": [
+      "DLG_OVER:5.1>5.0"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-05_454c45db_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-05_454c45db_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-05_454c45db_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-06",
+    "hash": "df804ef6",
+    "file": "BCM_17d-06_df804ef6.mp4",
+    "label": "Elderly woman picking up tiffin",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": 2.7,
+    "v_end": 7.7,
+    "v_peak_db": -20.6,
+    "luma": [
+      86.4,
+      83.2,
+      83.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-06_df804ef6_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-06_df804ef6_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-06_df804ef6_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-07",
+    "hash": "31f998a3",
+    "file": "BCM_17d-07_31f998a3.mp4",
+    "label": "Grandmother and wife sharing meal",
+    "w": 1280,
+    "h": 720,
+    "dur": 10.03,
+    "cut_s": 9.1,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 9.0,
+    "v_peak_db": -10.8,
+    "luma": [
+      89.1,
+      89.0,
+      89.6
+    ],
+    "flags": [
+      "DLG_OVER:9.0>9.1"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-07_31f998a3_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-07_31f998a3_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-07_31f998a3_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-08",
+    "hash": "810a7d8d",
+    "file": "BCM_17d-08_810a7d8d.mp4",
+    "label": "Elderly woman watches departing …",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -46.0,
+    "luma": [
+      87.4,
+      85.3,
+      88.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-08_810a7d8d_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-08_810a7d8d_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-08_810a7d8d_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-09",
+    "hash": "00e924bf",
+    "file": "BCM_17d-09_00e924bf.mp4",
+    "label": "Woman walking along bamboo fence",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -39.5,
+    "luma": [
+      102.1,
+      106.9,
+      111.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-09_00e924bf_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-09_00e924bf_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-09_00e924bf_2.jpg"
+    ]
+  },
+  {
+    "shot": "17d-10",
+    "hash": "16f2efca",
+    "file": "BCM_17d-10_16f2efca.mp4",
+    "label": "Woman opening rusty gate",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -34.6,
+    "luma": [
+      89.2,
+      90.3,
+      92.1
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-10_16f2efca_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-10_16f2efca_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_17d-10_16f2efca_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-01",
+    "hash": "ce1e777c",
+    "file": "BCM_18-01_ce1e777c.mp4",
+    "label": "Man riding bicycle on road",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 6.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -30.4,
+    "luma": [
+      117.4,
+      111.5,
+      114.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-01_ce1e777c_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-01_ce1e777c_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-01_ce1e777c_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-02",
+    "hash": "9d33330d",
+    "file": "BCM_18-02_9d33330d.mp4",
+    "label": "Woman signs book in classroom",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 6.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -30.3,
+    "luma": [
+      103.7,
+      103.5,
+      104.3
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-02_9d33330d_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-02_9d33330d_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-02_9d33330d_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-03",
+    "hash": "63e6b496",
+    "file": "BCM_18-03_63e6b496.mp4",
+    "label": "Girl watching mother through window",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -41.1,
+    "luma": [
+      125.6,
+      123.3,
+      121.4
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-03_63e6b496_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-03_63e6b496_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-03_63e6b496_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-04",
+    "hash": "ee03747e",
+    "file": "BCM_18-04_ee03747e.mp4",
+    "label": "Woman braiding girl's hair",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 4.7,
+    "has_dlg": true,
+    "v_start": 0.5,
+    "v_end": 5.2,
+    "v_peak_db": -12.7,
+    "luma": [
+      99.2,
+      99.1,
+      99.3
+    ],
+    "flags": [
+      "DLG_OVER:5.2>4.7"
+    ],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-04_ee03747e_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-04_ee03747e_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-04_ee03747e_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-05",
+    "hash": "c25a171b",
+    "file": "BCM_18-05_c25a171b.mp4",
+    "label": "Woman sets pink piggy bank",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": 1.8,
+    "v_end": 1.9,
+    "v_peak_db": -24.1,
+    "luma": [
+      60.9,
+      57.6,
+      60.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-05_c25a171b_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-05_c25a171b_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-05_c25a171b_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-06",
+    "hash": "0159e7a3",
+    "file": "BCM_18-06_0159e7a3.mp4",
+    "label": "Family eating meal at table",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 6.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -32.1,
+    "luma": [
+      47.8,
+      47.7,
+      47.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-06_0159e7a3_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-06_0159e7a3_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-06_0159e7a3_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-06",
+    "hash": "3520e010",
+    "file": "BCM_18-06_3520e010.mp4",
+    "label": "Family eating meal at table",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 6.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -33.4,
+    "luma": [
+      47.9,
+      47.8,
+      47.6
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-06_3520e010_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-06_3520e010_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-06_3520e010_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-07",
+    "hash": "b7b5451c",
+    "file": "BCM_18-07_b7b5451c.mp4",
+    "label": "Boy announcing to mother",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 4.2,
+    "has_dlg": true,
+    "v_start": 1.0,
+    "v_end": 3.7,
+    "v_peak_db": -15.0,
+    "luma": [
+      56.8,
+      57.6,
+      58.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-07_b7b5451c_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-07_b7b5451c_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-07_b7b5451c_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-08",
+    "hash": "1fa2886c",
+    "file": "BCM_18-08_1fa2886c.mp4",
+    "label": "Girl serving rice to mother",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.1,
+    "has_dlg": true,
+    "v_start": 0.9,
+    "v_end": 2.2,
+    "v_peak_db": -14.1,
+    "luma": [
+      57.9,
+      58.5,
+      58.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-08_1fa2886c_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-08_1fa2886c_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-08_1fa2886c_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-09",
+    "hash": "77aeaca4",
+    "file": "BCM_18-09_77aeaca4.mp4",
+    "label": "Boy leans across table",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.3,
+    "has_dlg": true,
+    "v_start": 1.1,
+    "v_end": 2.6,
+    "v_peak_db": -15.8,
+    "luma": [
+      54.4,
+      52.5,
+      71.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-09_77aeaca4_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-09_77aeaca4_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-09_77aeaca4_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-10",
+    "hash": "fc11bdb9",
+    "file": "BCM_18-10_fc11bdb9.mp4",
+    "label": "Woman waiting at family table",
+    "w": 1280,
+    "h": 720,
+    "dur": 4.03,
+    "cut_s": 4.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -45.0,
+    "luma": [
+      59.3,
+      59.7,
+      60.8
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-10_fc11bdb9_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-10_fc11bdb9_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-10_fc11bdb9_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-11",
+    "hash": "53026f66",
+    "file": "BCM_18-11_53026f66.mp4",
+    "label": "Husband serving fish to wife",
+    "w": 1280,
+    "h": 720,
+    "dur": 6.04,
+    "cut_s": 3.1,
+    "has_dlg": true,
+    "v_start": 0.7,
+    "v_end": 2.6,
+    "v_peak_db": -14.6,
+    "luma": [
+      46.4,
+      45.7,
+      45.5
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-11_53026f66_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-11_53026f66_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-11_53026f66_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-12",
+    "hash": "4b4da03f",
+    "file": "BCM_18-12_4b4da03f.mp4",
+    "label": "Family eating together at home",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -35.0,
+    "luma": [
+      49.8,
+      36.9,
+      27.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-12_4b4da03f_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-12_4b4da03f_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-12_4b4da03f_2.jpg"
+    ]
+  },
+  {
+    "shot": "18-12",
+    "hash": "c53800b9",
+    "file": "BCM_18-12_c53800b9.mp4",
+    "label": "Family eating together at home",
+    "w": 1280,
+    "h": 720,
+    "dur": 8.04,
+    "cut_s": 8.0,
+    "has_dlg": false,
+    "v_start": null,
+    "v_end": null,
+    "v_peak_db": -44.2,
+    "luma": [
+      50.2,
+      37.0,
+      29.7
+    ],
+    "flags": [],
+    "thumbs": [
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-12_c53800b9_0.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-12_c53800b9_1.jpg",
+      "/Users/iseul-a/Documents/TikTokSeries/bat-com-cho-me/_san-xuat/film/v1/review/qc_new/t_18-12_c53800b9_2.jpg"
+    ]
+  }
+]

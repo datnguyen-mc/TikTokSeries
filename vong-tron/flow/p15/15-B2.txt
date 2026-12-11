@@ -1,0 +1,25 @@
+EXTEND the previous clip by 6 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Tight insert close-up on a 100mm macro lens, very shallow focus; on her left forearm, the altar candles soft behind. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the living room with the ancestral altar, the same set as the previous clip. Light: late morning: daylight from the yard door on the right, incense haze, the altar candles lit. The attached image "Bối cảnh · Phòng khách có bàn thờ" is this set: match it from the new camera angle; never show the image itself. Layout rule: The altar is centred on the back wall, the daybed on frame-left, the dining table on frame-right, the door to the yard on the far right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: a plain cotton apron; both long sleeves buttoned down over her wrists, no jewellery visible. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+The attached image "Đạo cụ · Chiếc vòng vàng có vết móp" shows the bangle: plain smooth yellow gold, no stones, one small dent.
+
+[BLOCKING] @BaNoi stands in front of the altar in the centre, leaning on her cane; @Ngan stands beside her on the frame-left side; @Diem stands further left by the kitchen doorway holding a loaded round tray; @Thinh and @Bao stand just inside the yard door on the far frame-right. @Ngan belongs on the frame-left side of this scene: when looking at the others, @Ngan looks toward frame-right.
+
+[ACTION] @Ngan's right hand unbuttons her left cuff and pushes the brown silk sleeve up her forearm: a plain gold bangle with one small dent gleams on her left wrist in the candlelight. Forearms and hands only; no face.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] a wall clock ticking, a ceiling fan, sparrows outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

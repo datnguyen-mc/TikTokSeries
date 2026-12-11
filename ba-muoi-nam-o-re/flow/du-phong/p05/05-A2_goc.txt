@@ -1,0 +1,27 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The front gate of the house: a low green iron gate between two plastered pillars, a narrow village lane outside, a red birthday awning over the front yard, potted ornamental plants. Light: mid-morning: bright soft daylight through the doors, incense haze. Layout rule: The lane is on frame-left outside the gate; the yard and the house on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Tuong = Ông Tường, Châu's father, a wood-art collector: a slim 62-year-old Vietnamese gentleman with gold-rimmed glasses, neat grey hair and a thoughtful scholarly face; wears a brown tweed jacket over a cream shirt. Attached Flow character: Tuong.
+- @Chau = Châu, Bách's girlfriend: a gentle 25-year-old Vietnamese woman with long straight black hair and a calm, kind face; wears a pale pink áo dài. Attached Flow character: Chau.
+- @Bach = Bách, Khiêm and Thục's son: a tall 27-year-old Vietnamese man with neat short black hair, a clean-cut face, his mother's small dimple on the right cheek; wears a crisp white shirt and dark slacks. Attached Flow character: Bach.
+Exactly 3 people in focus; each named person appears once.
+
+[BLOCKING] @Khiem holds the open gate from inside the yard on frame-right; the lane with a black car is on frame-left. Screen sides: @Tuong on the frame-left side; @Chau on the frame-left side; @Bach on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium-wide shot of @Tuong, @Chau and @Bach on a 32mm lens, figures framed from the knees up; at the open gate. Locked-off static framing, perfectly still.
+
+[ACTION] @Tuong and @Chau walk in through the gate. @Bach hurries to greet them, all smiles, and introduces his uncle (off-screen, frame-right).
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 1.5s–4.5s · @Bach says (man of 27, clear tense Northern voice): Cháu chào bác. Đây là bác cả cháu, nghệ nhân Vượng.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a car engine idling, sparrows, a radio. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

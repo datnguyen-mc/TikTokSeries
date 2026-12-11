@@ -1,0 +1,27 @@
+EXTEND the previous clip by 6 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium two-shot of @Diem and @Ha on a 35mm lens, both framed from the waist up in the same frame; across the prep table. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the family kitchen, the same set as the previous clip. Light: mid-morning daylight coming in through the door and windows, soft and even, a little incense haze in the air. The attached image "Bối cảnh · Bếp" is this set: match it from the new camera angle; never show the image itself. Layout rule: The dish cupboard and its hidden corner are on frame-left, the prep table in the centre, the doorway on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: no sunglasses; a small cream leather bag on her right shoulder. Attached image: "Diễm · Váy đỏ rượu".
+- @Ha = Hà, their daughter: a tall 29-year-old Vietnamese woman, hair tied back in a tight ponytail, a sharp no-nonsense face, quick eyes; wears a light-blue office shirt with rolled sleeves, dark trousers. Attached image: "Hà · Sơ mi xanh".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Thinh and @Diem stand close together in the narrow corner behind the tall dish cupboard on the frame-left side of the kitchen: @Thinh on the left, @Diem on the right; the doorway to the living room is on frame-right. Screen sides: @Diem on the frame-left side; @Ha on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Thinh has left the kitchen and is not in frame. @Ha sets the basket down on the prep table without taking her eyes off @Diem; a long silent look; then she asks, flat.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 3.0s–4.3s · @Ha (woman of 29, crisp quick blunt voice; flat, suspicious): "Cô quen bố tôi à?"
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] pots simmering, a knife on a board, voices from the next room. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

@@ -1,0 +1,25 @@
+A single continuous 9-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The side yard of a three-storey Northern Vietnamese shop-house selling building materials: a blue-grey iron side gate between two brick pillars (sheet iron to chest height, open vertical bars above, so both sides see each other), a concrete yard, cement bags stacked under a tin lean-to at the back, an old three-wheeled cargo cycle under a dusty tarpaulin in the far corner, a tiled porch with three steps up to the front door; no signs, no writing anywhere. Light: about 2 p.m.: hard white early-afternoon sun, short shadows. The attached image "Bối cảnh · Cổng và sân kho" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The gate is on frame-left, the porch and front door on frame-right. A visitor outside the gate is always on frame-left; the family inside is always on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: no apron; her left sleeve pushed up, a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] the gate stands open; @Diem stands just outside it on frame-left, her bag on her shoulder; @Ngan stands just inside it on frame-right; they are exactly where they stood this morning. @Ngan belongs on the frame-right side of this scene: when looking at the others, @Ngan looks toward frame-left.
+
+[CAMERA] Medium close-up of @Ngan on a 50mm lens, framed from the chest up, at eye level; at the open gate. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[ACTION] @Ngan shakes her head once and says it firmly and kindly, tipping her head back toward the house on the second sentence.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–7.4s · @Ngan (woman of 52, quiet even alto, unhurried): "Cháu không thiếu cô cái gì. Người thiếu cô là hai người đàn ông trong kia. Cháu về với mẹ đi."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

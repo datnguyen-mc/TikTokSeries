@@ -1,0 +1,41 @@
+Tool: built-in image_gen
+Reference paths:
+/Users/iseul-a/Documents/TikTokSeries/cai-ket-cho-tieu-tam/exported_frames/canh_18_clip_03_last.jpg
+/Users/iseul-a/Documents/TikTokSeries/cai-ket-cho-tieu-tam/thumbnail/references-ensemble/s03.jpg
+/Users/iseul-a/Documents/TikTokSeries/cai-ket-cho-tieu-tam/exported_frames/canh_18_clip_01_last.jpg
+/Users/iseul-a/Documents/TikTokSeries/cai-ket-cho-tieu-tam/thumbnail/final/so-do-thu-chinh-mat-youtube.jpg
+/Users/iseul-a/Documents/TikTokSeries/cai-ket-cho-tieu-tam/exported_frames/canh_17_clip_01_last.jpg
+
+Use case: identity-preserve / ads-marketing.
+Create a NEW high-end cinematic Vietnamese family-drama YouTube thumbnail, 16:9 edge to edge, for the film "CHÍNH THẤT CAO TAY, TIỂU TAM TRẮNG TAY". This is a promotional composite grounded in its wedding-reveal scene. Fresh art direction, not a re-layout of the old poster.
+
+REFERENCE ROLES:
+Image 1 = THU face identity and natural skin texture, PRIMARY. Woman with grey blouse, dark green apron, yellow measuring tape, long narrow oval face, slightly high forehead, slender cheeks/jaw, small natural lips, quietly observant eyes, black low bun. She must remain exactly recognizably this Vietnamese woman. Open her eyes naturally, not looking down. No rejuvenation, cosmetics, plump lips or model replacement.
+Image 2 = second frontal THU identity reference, same woman on the RIGHT; ignore the older woman's foreground back.
+Image 3 = VY primary face identity: same Vietnamese young woman, long side-parted chestnut waves, red lipstick, gold necklace, red headband and red phoenix-embroidered wedding ao dai. Match her actual eyes, brow, nose, lip shape and cheekbones.
+Image 4 = identity guide ONLY for supporting four people: TUNG grey suit white shirt, KHAI dark suit dark shirt with neat moustache/goatee, BA NHAN elderly silver hair brown cardigan, NA schoolgirl with two braids white shirt red scarf. DO NOT COPY this poster's layout or its Thu/Vy faces. 
+Image 5 = the actual wedding banquet scene and the gift's white photo-frame edge, reference for credible story props and place. Do not reveal the image inside the gift.
+
+CREATIVE CONCEPT: "The wedding gift she never expected."
+One coherent intimate cinematic confrontation across a banquet table at a Vietnamese engagement reception, captured the split second a wife opens her gift for the husband's new bride. 
+THU very large LEFT foreground, face at upper-left third, shoulders-to-upper-waist view. She turns slightly toward Vy with composed, quietly confident expression, eyes open and a subtle restrained knowing look, no large grin, no anger. Grey natural linen blouse, forest green working apron, yellow tailor tape visibly around neck. Exact identity above.
+VY equally large RIGHT foreground, face at upper-right third. She leans slightly back, staring down toward the gift, her earlier arrogance collapsing into real shock: tight brow, widened alert eyes, lips just parted, not a screaming meme face. Red brocade wedding ao dai with carefully detailed gold phoenix, gold neck ring, red padded headband. Exact identity above.
+Dominant faces and their eyelines drive the image; two principal women occupy around three quarters of visual attention.
+
+Between them in LOWER CENTER/RIGHT, a single shallow deep-burgundy rectangular gift box sits firmly on the table, with loosened elegant red silk ribbon. Thu is naturally lifting one lightweight lid with ONE clearly attached, anatomically correct hand; her other hand stays occluded behind box/table. Inside, just a narrow white carved edge and dark back of a framed wedding photograph face the VIEWER; the photograph itself faces Vy, hidden from us. No readable faces inside photo. The hidden gift should feel intriguing, ordinary and credible, NOT supernatural. No glowing box, no smoke, no light rays, no cash, no oversized red document book, no keys or clutter.
+Vy has one relaxed natural hand resting near her collarbone, other hand below frame. Normal joints and finger anatomy; no crossing or intertwined fingers.
+
+Four SUPPORTING characters are much smaller, integrated in one softly focused group in the distant central reception background: Tung alarmed, Khai tense, Ba Nhan quietly observing with Na beside her. Each supporting face only about one quarter to one third the height of either foreground woman's face. Exactly SIX physical people total. Keep them recognizable but low contrast; they are not cutout floating heads, not another row of equally sized protagonists. Enough breathing room between large women's heads. No additional crowds.
+Setting: softly blurred cream drapes, a few red-white wedding flowers and warm chandelier bokeh. Distinct sense of real Vietnamese cinema, real fabric and skin. Frame feels like a tense movie scene, not a stock ad.
+Lighting: soft warm practical sidelight on skin, rich deep green shadows, deep wine-red fabric, controlled warm gold accents; balanced natural contrast. No orange skin, neon teal/orange grade, plastic smoothing, HDR halos, faux-gold glitter or busy collage.
+
+TYPOGRAPHY, EXACT VIETNAMESE:
+At TOP LEFT, a restrained small elegant serif film identifier, unobtrusive: "CHÍNH THẤT CAO TAY". Keep it above Thu's head and away from faces.
+At LOWER LEFT, beneath Thu's face on the darker apron/table negative space, the main curiosity hook in exactly TWO lines:
+"VỢ CẢ"
+"TẶNG GÌ?"
+Make this hook instantly readable at phone thumbnail size, around 38–42 percent of frame width, occupying no more than bottom 27 percent of height. Elegant substantial cinematic serif with just ONE graceful calligraphic flourish on the initial V and a delicate sewing-thread underline, thick enough stems to remain readable. First line warm ivory, second line muted champagne gold, highly legible with subtle shadow; absolutely correct accents. Tasteful custom lettering, not generic heavy block meme type and not overly ornate thin cursive.
+Main text must NOT hide either face, the gift box opening, or the natural hand anatomy.
+Only these three lines of text in the entire image. No extra slogans, channel watermark, episode number, duration, arrows, circles, question-mark icons, cracked glass or divider border.
+High photographic realism, believable camera perspective, expressive nuanced acting, uncluttered premium finished thumbnail.
+

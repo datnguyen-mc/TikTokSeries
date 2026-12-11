@@ -1,0 +1,12 @@
+MQ S04-C05 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of a classic mansion. Long wooden table with 8 chairs, crystal chandelier, stone fireplace, moss-green velvet curtains. Night, warm chandelier and candle light. Screen-left: Daniel. Screen-right: Ryan.
+IN FRAME: Daniel (DA3: charcoal suit, white shirt with open collar, no tie); Ryan (R1: beige blazer over a black T-shirt, dark trousers). References: Daniel-DA3, Ryan-R1, LOC-2A.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER RYAN: American man, 36, medium height, wavy black hair to the ears, short trimmed beard, tanned skin, easy smile. VOICE: light, smooth, quick.
+SHOT: 50 mm two-shot across the table, eye level, static.
+ACTION: Ryan sits down on the screen-right side and nods to Daniel across the table. Daniel nods back.
+PROPS: 2 wine glasses, 2 dinner plates.
+DIALOGUE: Ryan: "Rất vui được gặp anh, Daniel. Vanessa kể về anh nhiều lắm." / Daniel: "Chào anh."
+EMOTION: Ryan charming. Daniel polite.
+END: Both men hold a polite smile.

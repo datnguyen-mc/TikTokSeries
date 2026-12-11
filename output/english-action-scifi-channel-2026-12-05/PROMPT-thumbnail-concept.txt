@@ -1,0 +1,14 @@
+Tool: built-in image_gen
+
+Use case: ads-marketing.
+Create an original cinematic YouTube THUMBNAIL STYLE DEMO for FARSTRIKE CINEMA, a proposed English-language Chinese action and sci-fi channel. This is fictional concept art, not a poster for any real movie. 16:9 edge-to-edge.
+Central high-concept scene: inside a damaged orbital evacuation shuttle, an adult East Asian female pilot in a dark practical flight suit at right foreground, one hand out of frame and the other resting naturally low on the cockpit sill. Large believable terrified-but-determined face, subtle sweat and real skin texture, black short tied-back hair, no famous actor likeness. She is staring toward the vast Earth through the LEFT cockpit window. The night-side Earth below has gone completely dark; only a narrow burnt-orange atmospheric rim and a gigantic faint circular shadow above the clouds suggest a disturbing event. A few tiny broken satellites drift outside. One strong readable event, not a crowded battle.
+Photorealistic grounded Asian science-fiction cinema, deep slate and charcoal, warm ivory cockpit light on her face, controlled burnt orange emergency light. Natural convincing anatomy, no weapons pointing at viewer, no extra hands, no neon cybernetic face, no anime, no excessive lens flare. Framing makes face and dark Earth immediately readable on a phone.
+At LOWER LEFT in large elegant custom condensed bold cinematic type, exact English hook on two lines:
+“EARTH”
+“WENT DARK”
+Warm ivory, a single burnt-orange underline, max 47 percent width, clear negative space, balanced layout, no text covering face.
+Small brand wordmark at TOP LEFT: “FARSTRIKE CINEMA”.
+Small but readable plain label at TOP RIGHT: “CONCEPT ART”.
+These are the only texts. Do not invent a movie title, actor credit, 'official trailer', 'full movie' or licensing claim. Do not show copyrighted characters or recognizable existing film scenes. A distinctive useful thumbnail direction that the channel can later adapt to licensed film frames.
+

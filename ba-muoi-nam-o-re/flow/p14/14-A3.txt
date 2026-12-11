@@ -1,0 +1,26 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Bach on a 50mm lens, framed from the chest up, at eye level. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the carpentry workshop, the same set as the previous clip. Light: daytime: daylight through the small window and the open door, sawdust glowing in the beam. The attached image CanhXuongMoc is this set: match it from the new camera angle; never show the image itself. Layout rule: The workbench runs along the back wall; the door on frame-right; the small window on frame-left.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bach = Bách, Khiêm and Thục's son: a tall 27-year-old Vietnamese man with neat short black hair, a clean-cut face, his mother's small dimple on the right cheek; wears a crisp white shirt and dark slacks. Attached Flow character: Bach.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Khiem stands behind the workbench on frame-left; @Bach faces him across the bench on frame-right; the door is on frame-right. @Bach belongs on the frame-right side of this scene: when looking at the others, @Bach looks toward frame-left.
+
+[ACTION] @Bach's voice shakes.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–5.7s · @Bach says (man of 27, clear tense Northern voice): Hai mươi năm con xấu hổ vì bố. Hai mươi năm con tin bố chẳng làm được gì.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] chisels tapping, a mallet, sawdust settling, a rooster far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

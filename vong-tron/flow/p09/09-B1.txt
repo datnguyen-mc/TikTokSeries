@@ -1,0 +1,24 @@
+A single continuous 8-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The small back yard of the same shop-house: a pile of building sand under a second-floor balcony, an outdoor washing corner with a tap and basins, a clothesline, a narrow iron back gate onto an alley. Light: about 9 a.m.: clear morning sun, crisp shadows. The attached image "Bối cảnh · Sân sau" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The back gate is on frame-left; the house wall and balcony on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a creased white T-shirt and blue jeans; right now: a backpack on one shoulder. Attached image: "Bảo · Áo phông trắng".
+- @Tu = Tú, the man from the bar: a skinny 25-year-old Vietnamese man with dyed light-brown hair and a cheeky tactless grin; wears a black-and-white baseball jacket over a T-shirt, skinny jeans. Attached image: "Tú · Áo khoác bóng chày".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] the back yard is empty; the narrow iron back gate on frame-left is shut. Screen sides: @Bao on the frame-right side; @Tu on the frame-left side. Nobody swaps sides.
+
+[CAMERA] Medium shot of @Bao on a 40mm lens, framed from the waist up; from the house side, following him to the back gate. The camera tracks slowly and steadily with the subject.
+
+[ACTION] @Bao, already down in the yard, brushes sand off his hands, swings the backpack onto one shoulder and tiptoes to the narrow iron back gate on frame-left. He eases the bolt and pulls the gate open, and stops: @Tu is standing right outside, arms folded, grinning.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] a dripping tap, sparrows, a motorbike in the alley. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

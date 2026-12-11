@@ -1,0 +1,11 @@
+MQ S09-C02 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1B: a child's bedroom. Single bed with white bedding, moon-shaped night lamp, sheer curtains, low bookshelf. Night, only the moon-shaped lamp is on.
+IN FRAME: Lily (L3: pale-blue pyjamas). References: Lily-L3, LOC-1B.
+CHARACTER LILY: American girl, 8, light-brown hair in one long braid. VOICE: soft, clear child's voice.
+SHOT: 85 mm close-up of Lily on the pillow, static.
+ACTION: Lily looks at the ceiling, hesitates, then speaks in a small voice.
+PROPS: none.
+DIALOGUE: Lily: "Hôm nay mẹ không tới. Nhưng con thấy mẹ ngồi trong xe với chú Ryan ở cổng trường."
+EMOTION: Hesitant, troubled.
+END: She glances at her father off-screen.

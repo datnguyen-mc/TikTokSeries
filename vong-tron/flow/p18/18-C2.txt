@@ -1,0 +1,27 @@
+EXTEND the previous clip by 9 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium two-shot of @BaNoi and @Diem on a 35mm lens, both framed from the waist up in the same frame; in front of the altar. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the living room with the ancestral altar, the same set as the previous clip. Light: around noon: bright daylight bouncing in from the yard door, incense haze, the warm glow of the altar candles. The attached image "Bối cảnh · Phòng khách có bàn thờ" is this set: match it from the new camera angle; never show the image itself. Layout rule: In this scene the camera stands beside the altar and looks back at the family, who all face the altar. Front row from frame-left to frame-right: Thịnh, Bà nội, Ngân. Back row from frame-left to frame-right: Hà, Bảo, Diễm. The door to the yard is far in the background.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @BaNoi = Bà nội, Thịnh's mother, the grandmother: a tiny 78-year-old Vietnamese grandmother with a bent back, white hair, a deeply wrinkled face and bright sharp eyes; wears a dark purple velvet áo dài over black silk trousers, a black velvet headband wrapped around her hair, a bamboo cane. Attached image: "Bà nội · Áo dài nhung tím".
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: no sunglasses; no bag. Attached image: "Diễm · Váy đỏ rượu".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] the whole family stands facing the altar: @BaNoi in the centre of the front row with @Thinh on her frame-left and @Ngan on her frame-right; behind them, in a row, @Ha, @Bao and @Diem; @Tu hovers in the yard doorway far behind. Screen sides: @BaNoi on the frame-left side; @Diem on the frame-right side. Nobody swaps sides.
+
+[ACTION] @BaNoi has turned away from the altar to @Diem behind her. She takes @Diem's left wrist in one hand and pats it fondly with the other while she speaks, beaming up at her.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 1.5s–7.0s · @BaNoi (woman of 78, thin bright elderly voice, slow and warm): "Nhà này có cái vòng, mẹ chồng trao cho con dâu. Sau này đến lượt cháu."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a wall clock ticking, a ceiling fan, sparrows outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

@@ -1,0 +1,27 @@
+A single continuous 10-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] The same long dining table on an ordinary morning five weeks earlier: bowls of rice porridge, a teapot and cups, a hard-cover ledger beside one bowl; the altar behind the head of the table. Light: early morning: soft daylight from the door on the right, steam rising from the bowls. The attached image "Bối cảnh · Phòng khách có bàn thờ" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: Bà nội sits at the head of the table; Thịnh on her right-hand side; Ngân and then Hà on her left-hand side.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @BaNoi = Bà nội, Thịnh's mother, the grandmother: a tiny 78-year-old Vietnamese grandmother with a bent back, white hair, a deeply wrinkled face and bright sharp eyes; wears a brown traditional blouse, black trousers, a knitted vest, a bamboo cane. Attached image: "Bà nội · Áo cánh nâu".
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a plain grey-blue cotton house blouse with matching trousers. Attached image: "Bà Ngân · Đồ bộ ở nhà".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] breakfast, everyone already seated: @BaNoi at the head of the table; @Thinh at her right hand on the frame-left side; @Ngan and then @Ha along the frame-right side. Screen sides: @BaNoi in the centre; @Ngan on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @BaNoi and @Ngan on a 35mm lens, both framed from the waist up in the same frame; from across the table. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @BaNoi blows on a spoonful of rice porridge, then speaks, pointing the spoon at her daughter-in-law. @Ngan, pouring tea, answers with a small dutiful smile.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–6.3s · @BaNoi (woman of 78, thin bright elderly voice, slow and warm): "Tháng sau giỗ ông rồi đấy. Hôm ấy con Ngân nhớ đeo cái vòng mẹ trao."
+- 6.9s–8.8s · @Ngan (woman of 52, quiet even alto, unhurried): "Vâng. Năm nào con chả đeo."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] spoons on bowls, a kettle, sparrows. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

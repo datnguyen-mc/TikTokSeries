@@ -1,0 +1,8 @@
+{
+  "name": "farstrike-local-editor",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@makemyclip/editor": "^0.6.2"
+  }
+}

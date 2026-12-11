@@ -1,0 +1,23 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm but muted autumn tones.
+
+[PLACE] A cramped corrugated-iron workers' bunkhouse beside a Hà Nội construction site at night: narrow iron bunk beds with folded thin blankets, plastic stools, a red thermos flask, dusty work jackets hanging on nails, one bare hanging tungsten bulb casting harsh tired shadows. Match the attached location image (Bối cảnh · Lán trại công trình Hà Nội): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @AnhThat = Anh Thật, the husband, a construction worker (a 38-year-old Vietnamese construction worker); wears a faded grey cotton T-shirt slightly dusty, worn dark work trousers, plastic flip-flops, a thin damp cotton towel draped around his neck. Attached character: Anh Thật · Áo phông lán trại.
+- Also in frame: an unnamed weathered 45-year-old Vietnamese construction worker in a faded grey work shirt, standing or sitting beside AnhThat, face clearly visible. Not one of the attached people.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot between the iron bunks, locked off.
+
+[ACTION] The older coworker sits on the opposite bunk watching him eat cold rice and speaks warmly; AnhThat smiles shyly while holding his bowl.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–3.8s, an unnamed person (weathered 45-year-old Vietnamese construction worker in a faded grey work shirt) (man of 45, rough warm friendly voice): Lại ăn cơm nguội à Thật? Ra quán làm bát phở đi.
+- 4.3s–7.4s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Em ăn quen rồi. Để dành gửi về cho vợ con.
+After the last word nobody speaks until 10.0s. Never read these directions aloud.
+
+[SOUND] distant city traffic, a fan humming, crickets outside. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

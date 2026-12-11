@@ -1,0 +1,26 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Thinh on a 50mm lens, framed from the chest up, at eye level; between the cement stacks. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the cement storeroom, the same set as the previous clip. Light: a shaft of dusty daylight from the high barred window; the rest in cool shadow. The attached image "Bối cảnh · Kho xi măng" is this set: match it from the new camera angle; never show the image itself. Layout rule: Thịnh is always on frame-left of the aisle, Bảo on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a crisp white long-sleeved shirt, dark dress trousers, a leather belt; right now: a heavy gold watch on his left wrist. Attached image: "Ông Thịnh · Sơ mi trắng ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Thinh and @Bao stand face to face in the narrow aisle between two tall stacks of cement bags: @Thinh on frame-left, @Bao on frame-right. @Thinh belongs on the frame-left side of this scene: when looking at the others, @Thinh looks toward frame-right.
+
+[ACTION] @Thinh's open hand rises, trembling with temper, hangs in the air for a moment, and drops to his side. He speaks instead, bitter, pointing toward the house.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 1.5s–5.7s · @Thinh (man of 55, thick baritone that stammers when cornered): "Tao cắt tiền để mày biết quý đồng tiền. Mày đi sống bám đàn bà."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] muffled voices from the yard, dust settling, a far-off truck. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

@@ -1,0 +1,1375 @@
+{
+  "01-01": {
+    "clip": "CL_01-01_v2.mp4",
+    "status": "PASS",
+    "note": "Nén gọn mở đầu sau Cold Open (2.8s + chữ 6 giờ 40 sáng)",
+    "trim_end": 2.8
+  },
+  "01-02": {
+    "clip": "CL_01-02_v2.mp4",
+    "status": "PASS",
+    "note": "Nén gọn đúng động tác vặn núm + bật đèn đỏ (2.8s)",
+    "trim_start": 1.4,
+    "trim_end": 4.2
+  },
+  "01-03": {
+    "clip": "CL_01-03_v2.mp4",
+    "status": "PASS",
+    "note": "Nén gọn đúng động tác chạm băng keo xanh (2.3s)",
+    "trim_start": 1.2,
+    "trim_end": 3.5
+  },
+  "01-04": {
+    "clip": "CL_01-04_v1.mp4",
+    "status": "PASS",
+    "note": "Nén gọn bánh nở vàng trong lò (2.2s)",
+    "trim_start": 0.5,
+    "trim_end": 2.7
+  },
+  "01-05": {
+    "clip": "CL_01-05_v4.mp4",
+    "status": "PASS",
+    "note": "V7: thay bằng bản CL_01-05_v4.mp4 đặt khay bột phẳng chắc trên bàn gỗ (4.00s–7.25s = 3.25s: san bột → ngoái nhìn lò bạc sáng đèn nối mượt sang 01-06)",
+    "trim_start": 4.0,
+    "trim_end": 7.25
+  },
+  "01-06": {
+    "clip": "CL_01-06_v1.mp4",
+    "status": "PASS",
+    "note": "Nén gọn đúng giọt nước rơi vào thau nhôm (2.2s)",
+    "trim_start": 1.4,
+    "trim_end": 3.6
+  },
+  "01-07": {
+    "clip": "CL_01-07_v3.mp4",
+    "status": "PASS",
+    "note": "Hình: cả v1 & v2 thiếu điện thoại áp tai khi nói chuyện khách"
+  },
+  "01-08": {
+    "clip": "CL_01-08_v2.mp4",
+    "status": "PASS",
+    "note": "Nén gọn đúng tay gạt 3 hộp dây vàng (2.5s)",
+    "trim_start": 0.9,
+    "trim_end": 3.4
+  },
+  "01-09": {
+    "clip": "CL_01-09_v3.mp4",
+    "status": "PASS",
+    "note": "Nén gọn hạ máy + nghe tiếng gõ cửa quay sang (2.8s)",
+    "trim_start": 1.2,
+    "trim_end": 4.0
+  },
+  "01-10": {
+    "clip": "CL_01-10_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-11": {
+    "clip": "CL_01-11_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-12": {
+    "clip": "CL_01-12_v4_local.mp4",
+    "status": "PASS",
+    "trim_end": 2.8,
+    "note": "V5 VFX cục bộ: thay nền trắng TMĐT trên màn hình điện thoại bằng ảnh chụp thật chiếc lò bạc có băng keo xanh trong bếp bà Thu, bám chuyển động từng khung hình"
+  },
+  "01-13": {
+    "clip": "CL_01-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-14": {
+    "clip": "CL_01-14_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-15": {
+    "clip": "CL_01-15_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-16": {
+    "clip": "CL_01-16_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-17": {
+    "clip": "CL_01-17_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-18": {
+    "clip": "CL_01-18_v1.mp4",
+    "status": "PASS",
+    "note": "Crop gọn 86% lệch trái loại bỏ hoàn toàn người áo trắng lạ mép phải (sạch cả Cold Open lẫn Cảnh 01)",
+    "custom_crop": "crop=iw*0.86:ih*0.86:0:ih*0.05"
+  },
+  "01-19": {
+    "clip": "CL_01-19_v1.mp4",
+    "status": "PASS",
+    "note": "V5: crop gọn 80% lệch phải loại hoàn toàn chiếc thau nhôm thứ 2 thừa ở góc trái dưới (chỉ còn đúng 1 thau bà Thu nhấc lên)",
+    "custom_crop": "crop=iw*0.80:ih*0.80:iw*0.20:ih*0.04"
+  },
+  "01-20": {
+    "clip": "CL_01-20_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-21": {
+    "clip": "CL_01-21_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "01-22": {
+    "clip": "CL_01-22_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-01": {
+    "clip": "CL_02-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-02": {
+    "clip": "CL_02-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-03": {
+    "clip": "CL_02-03_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-04": {
+    "clip": "CL_02-04_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Bốn hai. Người ta gửi trước một phần rồi."
+  },
+  "02-05": {
+    "clip": "CL_02-05_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Mẹ gửi lại người ta giùm con. / Con còn hai mẻ. Tuần sau con có đơn tiếp."
+  },
+  "02-06": {
+    "clip": "CL_02-06_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-07": {
+    "clip": "CL_02-07_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-08": {
+    "clip": "CL_02-08_v3.mp4",
+    "status": "PASS",
+    "note": "Crop gọn 88% lệch trái loại bỏ hoàn toàn vai người lạ mép phải",
+    "custom_crop": "crop=iw*0.88:ih*0.88:0:ih*0.05"
+  },
+  "02-09": {
+    "clip": "CL_02-09_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-10": {
+    "clip": "CL_02-10_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-11": {
+    "clip": "CL_02-11_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-12": {
+    "clip": "CL_02-12_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-13": {
+    "clip": "CL_02-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-14": {
+    "clip": "CL_02-14_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-15": {
+    "clip": "CL_02-15_v3.mp4",
+    "status": "PASS",
+    "note": "Hình: mặt người đàn ông áo xanh nhạt lọt mép phải (Minh chưa về)"
+  },
+  "02-16": {
+    "clip": "CL_02-16_v1.mp4",
+    "status": "PASS",
+    "note": "V6: crop 73% lệch phải loại hoàn toàn lò nướng nâu tự hiện ra bên mép trái ở khung 5094 (03:32.25) và mặt mờ mép trái cuối cảnh",
+    "custom_crop": "crop=iw*0.73:ih*0.73:iw*0.27:ih*0.04"
+  },
+  "02-17": {
+    "clip": "CL_02-17_v1.mp4",
+    "status": "PASS",
+    "note": "Đổi về v1 (bỏ v2 bị lỗi ghép đôi split-screen)"
+  },
+  "02-18": {
+    "clip": "CL_02-18_v1.mp4",
+    "status": "PASS",
+    "note": "Crop gọn 88% lệch trái loại bỏ hoàn toàn mặt người lạ mép phải",
+    "custom_crop": "crop=iw*0.88:ih*0.88:0:ih*0.05"
+  },
+  "02-19": {
+    "clip": "CL_02-19_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-20": {
+    "clip": "CL_02-20_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-21": {
+    "clip": "CL_02-21_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "02-22": {
+    "clip": "CL_02-22_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-01": {
+    "clip": "CL_03-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-02": {
+    "clip": "CL_03-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-03": {
+    "clip": "CL_03-03_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-04": {
+    "clip": "CL_03-04_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-05": {
+    "clip": "CL_03-05_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-06": {
+    "clip": "CL_03-06_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-07": {
+    "clip": "CL_03-07_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-08": {
+    "clip": "CL_03-08_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-09": {
+    "clip": "CL_03-09_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-10": {
+    "clip": "CL_03-10_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-11": {
+    "clip": "CL_03-11_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-12": {
+    "clip": "CL_03-12_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-13": {
+    "clip": "CL_03-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-14": {
+    "clip": "CL_03-14_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-15": {
+    "clip": "CL_03-15_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-16": {
+    "clip": "CL_03-16_v3.mp4",
+    "status": "PASS",
+    "note": "Bối cảnh: sai căn bếp (bếp tường xanh khác Bếp nhà bà Thu)"
+  },
+  "03-17": {
+    "clip": "CL_03-17_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-18": {
+    "clip": "CL_03-18_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-19": {
+    "clip": "CL_03-19_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-20": {
+    "clip": "CL_03-20_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-21": {
+    "clip": "CL_03-21_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-22": {
+    "clip": "CL_03-22_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "03-23": {
+    "clip": "CL_03-23_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-01": {
+    "clip": "CL_04-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-02": {
+    "clip": "CL_04-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-03": {
+    "clip": "CL_04-03_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Anh cho em xin hủy. Lò em đang dùng. / Phần anh gửi trước em hỏi nhà gửi lại anh ngay."
+  },
+  "04-04": {
+    "clip": "CL_04-04_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-05": {
+    "clip": "CL_04-05_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-06": {
+    "clip": "CL_04-06_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-07": {
+    "clip": "CL_04-07_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-08": {
+    "clip": "CL_04-08_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-09": {
+    "clip": "CL_04-09_v1.mp4",
+    "status": "PASS",
+    "note": "Tắt tiếng gốc của clip khi dựng vì lồng tiếng điện thoại từ 04-A1"
+  },
+  "04-10": {
+    "clip": "CL_04-10_v1.mp4",
+    "status": "PASS",
+    "note": "Crop gọn 82% lệch phải loại bỏ tay áo kem sai ở mép trái (giữ bàn tay cầm điện thoại + mặt Liên sắc nét cho cả Cold Open và Cảnh 04)",
+    "custom_crop": "crop=iw*0.82:ih*0.82:iw*0.18:ih*0.04"
+  },
+  "04-11": {
+    "clip": "CL_04-11_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-A1": {
+    "clip": "CL_04-A1_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Dạ, anh cứ gửi trước cho mẹ em. / Vợ em đồng ý rồi. / Sáng anh tới em nói cô ấy dọn khay ra trước."
+  },
+  "04-12": {
+    "clip": "CL_04-12_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-13": {
+    "clip": "CL_04-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-14": {
+    "clip": "CL_04-14_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-15": {
+    "clip": "CL_04-15_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-16": {
+    "clip": "CL_04-16_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-17": {
+    "clip": "CL_04-17_v3.mp4",
+    "status": "PASS",
+    "note": "Hình: người đàn ông áo xanh nhạt lọt mép trái (lệch với Anh Tấn áo xanh rêu)"
+  },
+  "04-18": {
+    "clip": "CL_04-18_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-19": {
+    "clip": "CL_04-19_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Nếu hủy em xin lại phần hôm qua với công chuyến xe này. / Em gửi chị tin nhắn của anh tài xế nha."
+  },
+  "04-20": {
+    "clip": "CL_04-20_v1.mp4",
+    "status": "PASS",
+    "note": "Kiểm tra crop viền nhẹ khi dựng"
+  },
+  "04-21": {
+    "clip": "CL_04-21_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-22": {
+    "clip": "CL_04-22_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "04-23": {
+    "clip": "CL_04-23_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-01": {
+    "clip": "CL_05-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-02": {
+    "clip": "CL_05-02_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-03": {
+    "clip": "CL_05-03_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Anh gửi lại phần hôm qua cho người ta trước đi."
+  },
+  "05-04": {
+    "clip": "CL_05-04_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-05": {
+    "clip": "CL_05-05_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-06": {
+    "clip": "CL_05-06_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-07": {
+    "clip": "CL_05-07_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-08": {
+    "clip": "CL_05-08_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Anh làm giùm tối qua. Mẹ bấm máy hay nhầm."
+  },
+  "05-09": {
+    "clip": "CL_05-09_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-10": {
+    "clip": "CL_05-10_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-11": {
+    "clip": "CL_05-11_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-12": {
+    "clip": "CL_05-12_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-13": {
+    "clip": "CL_05-13_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-14": {
+    "clip": "CL_05-14_v1.mp4",
+    "status": "PASS",
+    "note": "Tắt tiếng gốc của clip khi dựng vì lồng tiếng điện thoại từ 05-A1"
+  },
+  "05-A1": {
+    "clip": "CL_05-A1_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-15": {
+    "clip": "CL_05-15_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-16": {
+    "clip": "CL_05-16_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-17": {
+    "clip": "CL_05-17_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "05-18": {
+    "clip": "CL_05-18_v2.mp4",
+    "status": "PASS",
+    "note": "Kiểm tra crop viền nhẹ khi dựng"
+  },
+  "05-19": {
+    "clip": "CL_05-19_v1.mp4",
+    "status": "PASS",
+    "note": "Cắt bỏ đoạn nhảy khung 1.46s ở đầu (giữ 5.45s mượt)",
+    "trim_start": 1.55
+  },
+  "05-20": {
+    "clip": "CL_05-20_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-01": {
+    "clip": "CL_06-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-02": {
+    "clip": "CL_06-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-03": {
+    "clip": "CL_06-03_v3.mp4",
+    "status": "PASS",
+    "note": "Thoại/Hình: v2 lặp 'từ từ cũng được, về cũng được'; v1 thiếu tạp dề & sai bếp"
+  },
+  "06-04": {
+    "clip": "CL_06-04_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-05": {
+    "clip": "CL_06-05_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-06": {
+    "clip": "CL_06-06_v3.mp4",
+    "status": "PASS",
+    "note": "V6: cắt cứng tại 5.20s đúng rãnh lặng -44dB sau 'hả?', loại sạch 100% đuôi lặp 'Cả hai...' ở 5.275s–5.75s",
+    "trim_end": 5.20
+  },
+  "06-07": {
+    "clip": "CL_06-07_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-08": {
+    "clip": "CL_06-08_v1.mp4",
+    "status": "PASS",
+    "note": "V6: nới đuôi lên 9.80s lấy thêm 0.55s nhịp thở phòng im tự nhiên (-55..-60dB) sau chữ 'không?'",
+    "trim_end": 9.80
+  },
+  "06-09": {
+    "clip": "CL_06-09_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-10": {
+    "clip": "CL_06-10_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-11": {
+    "clip": "CL_06-11_v1.mp4",
+    "status": "PASS",
+    "note": "V5: cắt đầu 0.96s loại hoàn toàn lỗi nhảy cắt góc máy ở 0.875s (giữ nguyên 100% thoại 'Ba mất...' bắt đầu ở 1.60s)",
+    "trim_start": 0.96
+  },
+  "06-12": {
+    "clip": "CL_06-12_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-13": {
+    "clip": "CL_06-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-14": {
+    "clip": "CL_06-14_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-15": {
+    "clip": "CL_06-15_v2.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-16": {
+    "clip": "CL_06-16_v3.mp4",
+    "status": "PASS",
+    "note": "Thoại: lặp 'cũng phải chờ, cũng phải chờ'"
+  },
+  "06-17": {
+    "clip": "CL_06-17_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-18": {
+    "clip": "CL_06-18_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-19": {
+    "clip": "CL_06-19_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-20": {
+    "clip": "CL_06-20_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-21": {
+    "clip": "CL_06-21_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Anh nói với mẹ để anh lo chuyện với người mua đi."
+  },
+  "06-22": {
+    "clip": "CL_06-22_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-23": {
+    "clip": "CL_06-23_v2.mp4",
+    "status": "PASS",
+    "note": "Kiểm tra crop viền nhẹ khi dựng"
+  },
+  "06-24": {
+    "clip": "CL_06-24_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-25": {
+    "clip": "CL_06-25_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-26": {
+    "clip": "CL_06-26_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-27": {
+    "clip": "CL_06-27_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-28": {
+    "clip": "CL_06-28_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-29": {
+    "clip": "CL_06-29_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-30": {
+    "clip": "CL_06-30_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "06-31": {
+    "clip": "CL_06-31_v1.mp4",
+    "status": "PASS",
+    "note": "Crop gọn 78% lệch trái loại bỏ hoàn toàn chiếc lò nhỏ thừa bên bàn phải (chỉ giữ lò bạc + bà Thu + hộp xôi + chìa khóa)",
+    "custom_crop": "crop=iw*0.78:ih*0.78:0:ih*0.10"
+  },
+  "07-01": {
+    "clip": "CL_07-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-02": {
+    "clip": "CL_07-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-03": {
+    "clip": "CL_07-03_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-04": {
+    "clip": "CL_07-04_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-05": {
+    "clip": "CL_07-05_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-06": {
+    "clip": "CL_07-06_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-07": {
+    "clip": "CL_07-07_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-08": {
+    "clip": "CL_07-08_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-09": {
+    "clip": "CL_07-09_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-10": {
+    "clip": "CL_07-10_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-11": {
+    "clip": "CL_07-11_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-12": {
+    "clip": "CL_07-12_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-13": {
+    "clip": "CL_07-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-14": {
+    "clip": "CL_07-14_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-15": {
+    "clip": "CL_07-15_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-16": {
+    "clip": "CL_07-16_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-17": {
+    "clip": "CL_07-17_v1.mp4",
+    "status": "PASS",
+    "note": "Cắt bỏ đoạn nhảy khung 6.12s ở cuối (giữ 6.00s mượt)",
+    "trim_end": 6.0
+  },
+  "07-18": {
+    "clip": "CL_07-18_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "07-19": {
+    "clip": "CL_07-19_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-01": {
+    "clip": "CL_08-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-02": {
+    "clip": "CL_08-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-03": {
+    "clip": "CL_08-03_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-04": {
+    "clip": "CL_08-04_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-05": {
+    "clip": "CL_08-05_v3.mp4",
+    "status": "PASS",
+    "note": "CRITICAL Logo: dính logo kênh truyền hình 'VTV' ở góc phải trên"
+  },
+  "08-06": {
+    "clip": "CL_08-06_v1.mp4",
+    "status": "PASS_SOFTENED",
+    "note": "Chưa có trên Flow (khả năng bị lọc từ khóa tiền/cọc)",
+    "dialogue_used": "Em ra đầu hẻm gặp anh bây giờ luôn. / Anh chờ em năm phút nha."
+  },
+  "08-07": {
+    "clip": "CL_08-07_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-08": {
+    "clip": "CL_08-08_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-09": {
+    "clip": "CL_08-09_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-10": {
+    "clip": "CL_08-10_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-11": {
+    "clip": "CL_08-11_v3.mp4",
+    "status": "PASS",
+    "note": "Thoại: lặp 'tốn bao nhiêu? Tốn bao nhiêu?'"
+  },
+  "08-12": {
+    "clip": "CL_08-12_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-13": {
+    "clip": "CL_08-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-14": {
+    "clip": "CL_08-14_v3.mp4",
+    "status": "PASS",
+    "note": "Thoại: lặp 'xong vô phòng. Xong vô phòng'"
+  },
+  "08-15": {
+    "clip": "CL_08-15_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-16": {
+    "clip": "CL_08-16_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-17": {
+    "clip": "CL_08-17_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-18": {
+    "clip": "CL_08-18_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-19": {
+    "clip": "CL_08-19_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-20": {
+    "clip": "CL_08-20_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-21": {
+    "clip": "CL_08-21_v4_local.mp4",
+    "status": "PASS",
+    "note": "V5 VFX cục bộ: xoá hoàn toàn tờ lịch đỏ chữ 福 bằng mảng tường vữa sạch đồng màu ánh sáng tự nhiên"
+  },
+  "08-22": {
+    "clip": "CL_08-22_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "08-23": {
+    "clip": "CL_08-23_v1.mp4",
+    "status": "PASS",
+    "note": "Cắt bỏ đoạn bàn/hộp xôi nhảy vị trí ở 2.12s (giữ 5.75s mượt)",
+    "trim_start": 2.25
+  },
+  "08-24": {
+    "clip": "CL_08-24_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-01": {
+    "clip": "CL_09-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-02": {
+    "clip": "CL_09-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-03": {
+    "clip": "CL_09-03_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-04": {
+    "clip": "CL_09-04_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-05": {
+    "clip": "CL_09-05_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-06": {
+    "clip": "CL_09-06_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-07": {
+    "clip": "CL_09-07_v3.mp4",
+    "status": "PASS",
+    "note": "Thoại: lặp 'Anh nói dối. Anh nói dối' ngay câu cao trào"
+  },
+  "09-08": {
+    "clip": "CL_09-08_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-09": {
+    "clip": "CL_09-09_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-10": {
+    "clip": "CL_09-10_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-11": {
+    "clip": "CL_09-11_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-12": {
+    "clip": "CL_09-12_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-13": {
+    "clip": "CL_09-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-14": {
+    "clip": "CL_09-14_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-15": {
+    "clip": "CL_09-15_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-16": {
+    "clip": "CL_09-16_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-17": {
+    "clip": "CL_09-17_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-18": {
+    "clip": "CL_09-18_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-19": {
+    "clip": "CL_09-19_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-20": {
+    "clip": "CL_09-20_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-21": {
+    "clip": "CL_09-21_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-22": {
+    "clip": "CL_09-22_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-23": {
+    "clip": "CL_09-23_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-24": {
+    "clip": "CL_09-24_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-25": {
+    "clip": "CL_09-25_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-26": {
+    "clip": "CL_09-26_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "09-27": {
+    "clip": "CL_09-27_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-01": {
+    "clip": "CL_10-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-02": {
+    "clip": "CL_10-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-03": {
+    "clip": "CL_10-03_v3.mp4",
+    "status": "PASS",
+    "note": "V5: crop gọn 80% bám mép trên loại sạch mấy ổ bánh dưới kệ xe đẩy, giữ gọn Liên (LI2) & Hương (HU2) đẩy xe",
+    "custom_crop": "crop=iw*0.80:ih*0.80:iw*0.10:0"
+  },
+  "10-04": {
+    "clip": "CL_10-04_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-05": {
+    "clip": "CL_10-05_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-06": {
+    "clip": "CL_10-06_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-07": {
+    "clip": "CL_10-07_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-08": {
+    "clip": "CL_10-08_v1.mp4",
+    "status": "PASS",
+    "note": "Kiểm tra crop viền nhẹ khi dựng"
+  },
+  "10-09": {
+    "clip": "CL_10-09_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-10": {
+    "clip": "CL_10-10_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Hương sang HU2 (Hương · Áo thun nâu đất) cho ngày 2"
+  },
+  "10-11": {
+    "clip": "CL_10-11_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-12": {
+    "clip": "CL_10-12_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-13": {
+    "clip": "CL_10-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-14": {
+    "clip": "CL_10-14_v1.mp4",
+    "status": "PASS",
+    "note": "Cắt bỏ đoạn nhảy khung 3.71s sau câu 'Mẹ xin lỗi con' (kết sạch ở 2.08s)",
+    "trim_end": 3.55
+  },
+  "10-15": {
+    "clip": "CL_10-15_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-16": {
+    "clip": "CL_10-16_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-17": {
+    "clip": "CL_10-17_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-18": {
+    "clip": "CL_10-18_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-19": {
+    "clip": "CL_10-19_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-20": {
+    "clip": "CL_10-20_v1.mp4",
+    "status": "PASS",
+    "note": "Kiểm tra crop viền nhẹ khi dựng"
+  },
+  "10-21": {
+    "clip": "CL_10-21_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-22": {
+    "clip": "CL_10-22_v1.mp4",
+    "status": "PASS",
+    "note": "Kiểm tra crop viền nhẹ khi dựng"
+  },
+  "10-23": {
+    "clip": "CL_10-23_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-24": {
+    "clip": "CL_10-24_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-25": {
+    "clip": "CL_10-26_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-26": {
+    "clip": "CL_10-27_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "10-27": {
+    "clip": "CL_10-27_v3.mp4",
+    "status": "PASS",
+    "note": "CRITICAL Đạo cụ (CL 10-28 trên Flow): xe đẩy biến thành bánh ngọt, mất chiếc lò bạc"
+  },
+  "11-01": {
+    "clip": "CL_11-01_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-02": {
+    "clip": "CL_11-02_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-03": {
+    "clip": "CL_11-03_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-04": {
+    "clip": "CL_11-04_v3.mp4",
+    "status": "PASS",
+    "note": "Cắt bỏ đoạn nhảy máy 4.33s (giữ 5.55s đủ cả 2 lò bạc + đen, lồng VO 11-A1@1.0s)",
+    "trim_start": 4.45
+  },
+  "11-05": {
+    "clip": "CL_11-05_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 cho Cảnh 11 (ba tuần sau)"
+  },
+  "11-A1": {
+    "clip": "CL_11-A1_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-06": {
+    "clip": "CL_11-06_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 cho Cảnh 11"
+  },
+  "11-07": {
+    "clip": "CL_11-07_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 + khóa 2 lò"
+  },
+  "11-08": {
+    "clip": "CL_11-08_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-09": {
+    "clip": "CL_11-09_v1.mp4",
+    "status": "PASS",
+    "note": "Crop gọn 78% lệch trái loại bỏ hoàn toàn vai áo hoa sai trang phục mép phải",
+    "custom_crop": "crop=iw*0.78:ih*0.78:0:ih*0.06"
+  },
+  "11-10": {
+    "clip": "CL_11-10_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 + khóa 2 lò"
+  },
+  "11-11": {
+    "clip": "CL_11-11_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 + khóa 2 lò"
+  },
+  "11-12": {
+    "clip": "CL_11-12_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-13": {
+    "clip": "CL_11-13_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-14": {
+    "clip": "CL_11-14_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 + khóa 2 lò + sửa lỗi lặp chữ 'còn lại còn lại'"
+  },
+  "11-15": {
+    "clip": "CL_11-15_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 cho Cảnh 11"
+  },
+  "11-16": {
+    "clip": "CL_11-16_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-17": {
+    "clip": "CL_11-17_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 cho Cảnh 11"
+  },
+  "11-18": {
+    "clip": "CL_11-18_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 + sửa lỗi mất chiếc lò bạc trên kệ sau"
+  },
+  "11-19": {
+    "clip": "CL_11-19_v1.mp4",
+    "status": "PASS",
+    "note": ""
+  },
+  "11-20": {
+    "clip": "CL_11-20_v1.mp4",
+    "status": "PASS",
+    "note": "Cắt bỏ đoạn lật bếp 3.25s (giữ 4.65s gọt cam + lau bàn mượt)",
+    "trim_start": 3.35
+  },
+  "11-21": {
+    "clip": "CL_11-21_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 + khóa 2 lò & bối cảnh đồng nhất"
+  },
+  "11-22": {
+    "clip": "CL_11-22_v3.mp4",
+    "status": "PASS",
+    "note": "Đạo cụ: có thêm 1 chiếc lò bạc thừa ở hậu cảnh, thiếu băng keo xanh"
+  },
+  "11-23": {
+    "clip": "CL_11-23_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 + khóa 2 lò"
+  },
+  "11-24": {
+    "clip": "CL_11-24_v3.mp4",
+    "status": "PASS",
+    "note": "Đổi trang phục Liên sang LI3 + sửa lỗi mất chiếc lò bạc ở cảnh kết 15s"
+  },
+  "_EXTRA_10_24B": {
+    "clip": "CL_10-25_v1.mp4",
+    "status": "BONUS_PASS",
+    "note": "Clip chuyển nhịp đẹp (Minh + Liên khiêng lò lên xe đẩy giữa 10-24 và 10-25)"
+  }
+}

@@ -1,0 +1,25 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium two-shot of @Khiem and @Thuc on a 35mm lens, both framed from the waist up in the same frame; at the lower tray on the floor. Locked-off static framing, perfectly still.
+
+[PLACE] Still the main hall at lunch, the same set as the previous clip. Light: around noon: bright daylight bouncing in from the yard, warm. The attached image CanhGianTho is this set: match it from the new camera angle; never show the image itself. Layout rule: The upper tray is in the centre: cụ Đoan sits at its head with her back to the altar, the guests around it. The lower tray is on frame-right on the floor by the kitchen doorway.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Khiem = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a thin, slightly stooped 58-year-old Vietnamese village carpenter with short salt-and-pepper hair, a lean weathered face with deep kind lines, quiet patient eyes, a small mole under his left eye, rough hands with a thick callus on the right thumb; wears a worn ivory long-sleeved shirt with a frayed collar, sleeves rolled to the forearm, old grey trousers. Attached Flow character: Khiem.
+- @Thuc = Bà Thục, his wife: a gentle 55-year-old Vietnamese woman with a soft oval face, hair in a low bun with grey strands, warm sad eyes, a small dimple on her right cheek; wears a muted blue áo dài over white trousers. Attached Flow character: Thuc.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] lunch: @Doan sits at the head of the upper tray in the middle of the hall with @Vuong, @Dieu, @Tuong, @Chau and @Bach around it; the small lower tray is on a mat on the floor by the kitchen doorway on frame-right, where @Khiem sits. Within this framing @Khiem is on the left, @Thuc is on the right. Nobody swaps places.
+
+[ACTION] @Khiem and @Thuc sit side by side on the mat. @Thuc's chopsticks stop halfway; @Khiem keeps eating, steady, without looking up.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] bowls and chopsticks, a wall clock, voices in the yard. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

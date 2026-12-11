@@ -1,0 +1,26 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The main hall of an old wood-carving family's house in a Vietnamese wood-carving village: a tall dark carved ancestral altar against the back wall with candles, an incense burner and a framed portrait of an old man kept soft and unreadable; a tall wooden stand to the left of the altar for a big carved panel; a polished wooden daybed (sập) on the left; a carved tea cabinet on the right; the kitchen doorway at the right end of the back wall; the front door to the yard; a tiled floor; red birthday decorations without any writing. Light: 7 a.m.: soft morning daylight through the front door, incense haze, warm candlelight on the altar. The attached image CanhGianTho is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The altar is centred on the back wall with the big panel stand to its left; the daybed on frame-left; the tea cabinet and the kitchen doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bach = Bách, Khiêm and Thục's son: a tall 27-year-old Vietnamese man with neat short black hair, a clean-cut face, his mother's small dimple on the right cheek; wears a crisp white shirt and dark slacks. Attached Flow character: Bach.
+- @Khiem = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a thin, slightly stooped 58-year-old Vietnamese village carpenter with short salt-and-pepper hair, a lean weathered face with deep kind lines, quiet patient eyes, a small mole under his left eye, rough hands with a thick callus on the right thumb; wears a worn ivory long-sleeved shirt with a frayed collar, sleeves rolled to the forearm, old grey trousers. Attached Flow character: Khiem.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] the family stands in one row in front of the altar for a birthday photo, already in place: from frame-left Diệu, Vượng, cụ Đoan in the centre, Bách, Thục, and Khiêm at the far right end; the photographer stands in front of them with his camera; the big panel beside the altar is covered with a red cloth. Within this framing @Bach is on the left, @Khiem is on the right. Nobody swaps places.
+
+[CAMERA] Medium two-shot of @Bach and @Khiem on a 35mm lens, both framed from the waist up in the same frame; by the side door of the hall. Locked-off static framing, perfectly still.
+
+[ACTION] The photo is over. @Bach takes his father by the elbow and steers him to the side door, glancing back at the guests' empty chairs.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 1.5s–4.7s · @Bach says (man of 27, clear tense Northern voice; hurried, lowering his voice): Bố ơi, trưa nay nhà Châu đến. Con xin bố một việc.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a wall clock ticking, sparrows outside, a radio far away in the village. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

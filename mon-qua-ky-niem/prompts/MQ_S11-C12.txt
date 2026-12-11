@@ -1,0 +1,11 @@
+MQ S11-C12 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-5: open-plan architecture studio. One large drafting table, white wooden house models, shelves of rolled drawings, steel-framed windows. Night, a single warm desk lamp, the rest of the room dark.
+IN FRAME: Daniel (DA2: white shirt with rolled sleeves, grey trousers). References: Daniel-DA2, LOC-5-night.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 50 mm medium shot, static.
+ACTION: Daniel holds the RED ENVELOPE and looks at the white model of the glass house on the table.
+PROPS: 1 RED ENVELOPE, 1 white wooden model of a glass house. RED ENVELOPE = plain deep-red letter-size envelope, no writing.
+DIALOGUE: none
+EMOTION: Mourning the home.
+END: He keeps looking at the model.

@@ -1,0 +1,28 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The side yard of a three-storey Northern Vietnamese shop-house selling building materials: a blue-grey iron side gate between two brick pillars (sheet iron to chest height, open vertical bars above, so both sides see each other), a concrete yard, cement bags stacked under a tin lean-to at the back, an old three-wheeled cargo cycle under a dusty tarpaulin in the far corner, a tiled porch with three steps up to the front door; no signs, no writing anywhere. Light: about 8 a.m.: soft low morning sun from frame-left, long cool shadows, a slight haze. The attached image "Bối cảnh · Cổng và sân kho" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The gate is on frame-left, the porch and front door on frame-right. A visitor outside the gate is always on frame-left; the family inside is always on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: dark sunglasses on; a small cream leather bag on her right shoulder. Attached image: "Diễm · Váy đỏ rượu".
+- @Ha = Hà, their daughter: a tall 29-year-old Vietnamese woman, hair tied back in a tight ponytail, a sharp no-nonsense face, quick eyes; wears a light-blue office shirt with rolled sleeves, dark trousers. Attached image: "Hà · Sơ mi xanh".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Diem stands outside the closed gate on frame-left; @Ha is inside the yard on frame-right, a few steps from the gate, holding a brass tray of five fruits; they see each other through the bars. Screen sides: @Diem on the frame-left side; @Ha on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Diem and @Ha on a 35mm lens, both framed from the waist up in the same frame; seen from inside the yard at a slight angle to the gate, the gate bars standing between the two women. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] The cat keychain still hangs from @Diem's fingers. @Ha frowns and takes one step closer to the gate; @Diem answers flatly; @Ha repeats the two words, startled.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–2.1s · @Ha (woman of 29, crisp quick blunt voice): "Cô đưa nó cái gì?"
+- 2.7s–3.8s · @Diem (woman of 27, low velvety voice, cool and controlled): "Một cái vòng vàng."
+- 4.4s–4.9s · @Ha (woman of 29, crisp quick blunt voice): "Vòng vàng?"
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

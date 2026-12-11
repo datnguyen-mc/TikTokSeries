@@ -1,0 +1,27 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CAMERA] No cut. Keep exactly the same camera setup, framing and focus as the previous clip: Medium two-shot of @Thinh and @Ha on a 35mm lens, both framed from the waist up in the same frame; at the foot of the porch steps. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the side gate and yard; nothing in the place changes. Light: about 8 a.m.: soft low morning sun from frame-left, long cool shadows, a slight haze.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a crisp white long-sleeved shirt, dark dress trousers, a leather belt; right now: a heavy gold watch on his left wrist. Attached image: "Ông Thịnh · Sơ mi trắng ngày giỗ".
+- @Ha = Hà, their daughter: a tall 29-year-old Vietnamese woman, hair tied back in a tight ponytail, a sharp no-nonsense face, quick eyes; wears a light-blue office shirt with rolled sleeves, dark trousers. Attached image: "Hà · Sơ mi xanh".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Diem is outside the gate on frame-left, out of frame; @Ha has come to the foot of the porch steps and stands beside @Thinh; @Ngan stands on the porch one step behind them. Screen sides: @Thinh on the frame-left side; @Ha on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Thinh waves a hand toward the gate without looking at it, sweating. @Ha stares at him, baffled, and points up at the second floor.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–3.0s · @Thinh (man of 55, thick baritone that stammers when cornered): "Nó… nó đi vắng rồi. Cô về đi."
+- 3.6s–5.4s · @Ha (woman of 29, crisp quick blunt voice): "Bố! Nó đang ngủ trên gác mà."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

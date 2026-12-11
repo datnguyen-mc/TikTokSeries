@@ -1,0 +1,24 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[PLACE] The family's carpentry workshop behind the house: a long scarred workbench with chisels and mallets laid out in rows, half-carved wooden panels and planks leaning on the walls, sawdust on the floor and floating in the air, one hanging bulb, a small window on the left wall, a wooden door. Light: a rainy night in 2009: the hanging bulb glowing over the workbench inside, darkness and falling rain outside the window, the small flame of the oil lamp in Đoan's hand. The attached image CanhXuongMoc is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: Seen from outside through the small rain-streaked window: the workbench and Khiêm inside on frame-left, the window frame and Đoan in the dark on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Doan62 = Cụ Đoan, his mother-in-law, the head of the house: a stern 62-year-old Vietnamese woman with greying hair in a tight bun, thin pressed lips, sharp proud eyes and the first deep lines on her face; wears a dark navy-purple traditional blouse and black trousers. Attached Flow character: Doan62.
+- @Khiem40 = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a lean 40-year-old Vietnamese man with short black hair greying at the temples, a gentle tired face, a small mole under his left eye, rough hands; wears a grey sleeveless undershirt under a dark canvas apron. Attached Flow character: Khiem40.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Doan62 stands outside the small window of the workshop in the rain, holding an oil lamp; inside, @Khiem40 bends over the workbench. Screen sides: @Doan62 on the frame-right side; @Khiem40 on the frame-left side. Nobody swaps sides.
+
+[CAMERA] Medium-wide shot of @Khiem40 and @Doan62 on a 32mm lens, figures framed from the knees up; through the rain-streaked window from outside, Đoan's shoulder and lamp soft in the foreground. Locked-off static framing, perfectly still.
+
+[ACTION] In the rain, @Doan62 stands at the small workshop window with an oil lamp. Through the glass, @Khiem40 bends over the workbench in the middle of the night, sawdust floating in the light.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] heavy rain on leaves and the tin roof, a chisel tapping softly inside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

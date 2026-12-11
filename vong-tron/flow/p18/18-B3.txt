@@ -1,0 +1,26 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium-wide three-shot of @Ha, @Bao and @Diem on a 32mm lens, all three framed from the hips up in the same frame; the back row seen from beside the altar, past the soft shoulders of the front row. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the living room with the ancestral altar, the same set as the previous clip. Light: around noon: bright daylight bouncing in from the yard door, incense haze, the warm glow of the altar candles. Layout rule: In this scene the camera stands beside the altar and looks back at the family, who all face the altar. Front row from frame-left to frame-right: Thịnh, Bà nội, Ngân. Back row from frame-left to frame-right: Hà, Bảo, Diễm. The door to the yard is far in the background.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ha = Hà, their daughter: a tall 29-year-old Vietnamese woman, hair tied back in a tight ponytail, a sharp no-nonsense face, quick eyes; wears a light-blue office shirt with rolled sleeves, dark trousers. Attached image: "Hà · Sơ mi xanh".
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a creased white T-shirt and blue jeans. Attached image: "Bảo · Áo phông trắng".
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: no sunglasses; no bag. Attached image: "Diễm · Váy đỏ rượu".
+Exactly 3 people in focus; each named person appears once.
+
+[BLOCKING] the whole family stands facing the altar: @BaNoi in the centre of the front row with @Thinh on her frame-left and @Ngan on her frame-right; behind them, in a row, @Ha, @Bao and @Diem; @Tu hovers in the yard doorway far behind. Screen sides: @Ha on the frame-left side; @Bao in the centre; @Diem on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Bao squeezes his eyes shut. @Diem bows her head so low that her hair hides her face. @Ha, hands pressed together, glances sideways at both of them.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] a wall clock ticking, a ceiling fan, sparrows outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

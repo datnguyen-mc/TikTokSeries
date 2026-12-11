@@ -1,0 +1,12 @@
+MQ S16-C06 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4B: empty hotel corridor behind the ballroom. Wood-panelled walls, navy carpet, warm wall lamps. Night, warm wall lamps. Screen-left: Vanessa. Screen-right: Daniel.
+IN FRAME: Vanessa (VA4: emerald-green floor-length evening gown, hair in a high bun); Daniel (DA4: black tuxedo, black bow tie). References: Vanessa-VA4, Daniel-DA4, LOC-4B.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 50 mm two-shot in the corridor, static.
+ACTION: Vanessa lifts her chin. Daniel answers.
+PROPS: folded pages in Vanessa's hand.
+DIALOGUE: Vanessa: "Tôi còn Ryan." / Daniel: "Công ty của Ryan không tồn tại. Tối qua anh đã cố nói với em."
+EMOTION: Vanessa defiant, then shaken. Daniel sad.
+END: Vanessa's mouth opens without a word.

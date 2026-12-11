@@ -1,0 +1,33 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5.5s, 9.5s; sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic live-action Vietnamese family drama with a tense thriller edge, shot on ARRI Alexa 35 with anamorphic lenses, 24 fps; moody teal-and-amber grade with deep shadows, motivated practical light, natural skin texture with pores, subtle 35mm film grain, shallow depth of field with creamy oval bokeh, gentle halation. Real actors, believable understated performances, a premium theatrical feature — never CGI, never an advertisement.
+
+[LOCATION]
+- The quiet alley: a narrow quiet residential alley at night after rain: wet concrete, a pink bougainvillea spilling over a wall, a small two-storey house painted pale yellow with a green iron gate, one warm porch lamp.
+- The car at night: the interior of a small white car on a city road at night in the rain: wipers sweeping, red taillights blurring through the wet windshield, dashboard glow on the driver's face.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their backgrounds, and never flash the studio reference portrait; the characters are already in place in the very first frame.
+- @Duc = Đức, the husband: a handsome 38-year-old Vietnamese man, tall and broad-shouldered, short cropped black hair, a square jaw, thick dark brows, a small mole on his right cheek, a warm easy smile; wears a light-blue work shirt with rolled sleeves, dark-grey trousers, a steel wristwatch, a gold wedding ring. Attached image: "Đức · Sơ mi công trình".
+- @Hanh = Hạnh, the wife: a beautiful 34-year-old Vietnamese woman, slender and composed, fair skin, a sleek chin-length straight black bob, sharp intelligent dark eyes under straight brows, a small beauty mark under her left eye, natural rose lips; wears a long black trench coat over a black turtleneck, black trousers, a thin gold wedding ring. Attached image: "Hạnh · Áo khoác đen".
+Nobody else appears in focus.
+
+[SHOT LIST — hard cuts only at the marked seconds]
+- Shot 1, 0–5.5s (in the quiet alley): 24mm wide shot of the quiet alley, a static camera that holds perfectly still.
+- Shot 2, 5.5–9.5s (in the quiet alley): 100mm macro insert shot, a slow, steady push-in.
+- Shot 3, 9.5–15s (in the car at night): 85mm close-up on the wife, eyes in sharp focus, background melting into bokeh, a slow, steady push-in.
+- Whoever is speaking has the face clearly on screen in that shot; the camera keeps one side of the line so eyelines match across the cuts.
+
+[TIMELINE — second by second]
+Emotion shows through physical cues (breathing, eyes, jaw, hands, posture); one clear action per beat.
+- 0–5.5s (Shot 1): In the alley Duc climbs out of the SUV with a boxed toy dinosaur under his arm and walks toward the green gate of a small pale-yellow house. No one speaks.
+- 5.5–9.5s (CUT to Shot 2): Macro under the porch lamp: a man's hand slides a gold wedding ring off his finger and drops it into his shirt pocket. No one speaks.
+- 9.5–15s (CUT to Shot 3): Through the rain-streaked side window Hanh watches, refusing to blink, a tear standing in one eye. No one speaks. The sequence settles on this as its final frame.
+
+[AUDIO]
+- No dialogue: every mouth stays closed, no voices at all.
+- SFX: water dripping from the bougainvillea, a distant motorbike, a dog barking far away; rain drumming on the roof, rhythmic wipers, tyres hissing on wet road. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, titles, watermarks, logos), readable writing, blurry faces, distorted hands, background music, letterbox bars, cuts at any other moment, extra people in focus, film cameras, tripods, lights or any crew equipment visible in the scene, face, hair or costume changes, robotic or text-to-speech sounding voices, flat monotone delivery, slurred speech, repeated, stuttered or echoed words, the line spoken twice, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -1,0 +1,26 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] A loud small-town bar at night: a long table crowded with glasses and fruit plates, coloured LED light, young men seen only as soft silhouettes. Light: night: coloured LED light, haze. The attached image "Bối cảnh · Quán bar" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: Bảo stands on frame-left, Tú sits on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a loud open-collar patterned shirt, a thin silver chain, ripped jeans. Attached image: "Bảo · Sơ mi hoa đi chơi".
+- @Tu = Tú, the man from the bar: a skinny 25-year-old Vietnamese man with dyed light-brown hair and a cheeky tactless grin; wears a black-and-white baseball jacket over a T-shirt, skinny jeans. Attached image: "Tú · Áo khoác bóng chày".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Bao stands at the head of a crowded table on frame-left; @Tu sits at it on frame-right; everyone else is a soft silhouette. Screen sides: @Bao on the frame-left side; @Tu on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Bao and @Tu on a 35mm lens, both framed from the waist up in the same frame; across the crowded table. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Bao drops a thick white envelope on the table in front of @Tu with a flourish; the silhouettes round the table raise their glasses and cheer. @Tu snatches up the envelope and whoops.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 2.0s–3.5s · @Tu (man of 25, nasal quick cheerful voice): "Anh Bảo hôm nay chơi đẹp!"
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a muffled beat with no melody, cheering, glasses. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

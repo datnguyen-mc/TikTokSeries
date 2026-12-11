@@ -1,0 +1,24 @@
+{
+  "channel_name_proposal": "FARSTRIKE CINEMA",
+  "source_language": "zh",
+  "target_language": "en",
+  "mode": "per-character-dialogue-dubbing",
+  "pilot_duration_seconds": [
+    60,
+    90
+  ],
+  "preserve_original_video_timing": true,
+  "voice_policy": "Use a stable authorized saved/designed profile for each character; no automatic original-actor cloning.",
+  "tts_model": "pending-user-selection",
+  "source_media": "not-provided",
+  "music_and_effects": "Prefer licensed M&E; review separation artifacts if absent",
+  "paths": {
+    "input": "input",
+    "references": "references",
+    "projects": "projects",
+    "exports": "exports",
+    "qa": "qa"
+  },
+  "publish": false
+}
+

@@ -1,0 +1,26 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Ngan on a 50mm lens, framed from the chest up, at eye level; in front of the altar. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the living room with the ancestral altar, the same set as the previous clip. Light: late morning: daylight from the yard door on the right, incense haze, the altar candles lit. The attached image "Bối cảnh · Phòng khách có bàn thờ" is this set: match it from the new camera angle; never show the image itself. Layout rule: The altar is centred on the back wall, the daybed on frame-left, the dining table on frame-right, the door to the yard on the far right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: a plain cotton apron; her left sleeve pushed up, a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @BaNoi stands in front of the altar in the centre, leaning on her cane; @Ngan stands beside her on the frame-left side; @Diem stands further left by the kitchen doorway holding a loaded round tray; @Thinh and @Bao stand just inside the yard door on the far frame-right. @Ngan belongs on the frame-left side of this scene: when looking at the others, @Ngan looks toward frame-right.
+
+[ACTION] @Ngan turns her head and looks straight at her husband (off-screen, frame-right), still faintly smiling.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 1.0s–5.1s · @Ngan (woman of 52, quiet even alto, unhurried; quiet, even, a promise): "Còn đường nó đi thì lát nữa cả nhà ngồi xuống, em kể."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a wall clock ticking, a ceiling fan, sparrows outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

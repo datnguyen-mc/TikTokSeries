@@ -1,0 +1,23 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue-grey winter night tones, deep shadows.
+
+[PLACE] The small bare-earth-and-brick courtyard of the village house: a clothesline with children's clothes, a hand-pump well, potted chilli plants, a low brick wall with an iron gate; soft hazy morning sunlight of late autumn. Match the attached location image (Bối cảnh · Sân nhà Thật): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @AnhThat = Anh Thật, the husband, a construction worker (a 38-year-old Vietnamese construction worker); wears an old grey hand-knitted wool sweater with a darned left elbow over a collared shirt, dark trousers, rubber sandals. Attached character: Anh Thật · Áo len xám.
+- @BeBin = Bin, their 6-year-old son (a chubby 6-year-old Vietnamese boy with a missing front tooth); wears a green dinosaur-print long-sleeve T-shirt and matching trousers, plastic sandals. Attached character: Bin · Áo khủng long.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm medium two-shot at child height by the doorstep, locked off.
+
+[ACTION] Returning to the courtyard, AnhThat straightens a small plastic stool beside the doorway; BeBin looks up softly gripping his father's sweater sleeve.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–3.6s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Vào nhà ăn cơm đi các con. Chuyện xong cả rồi.
+- 4.1s–6.8s, @BeBin (boy of 6, high small voice, slightly lisping, full of questions): Bố ơi, tối nay mẹ có đi nữa không bố?
+After the last word nobody speaks until 10.0s. Never read these directions aloud.
+
+[SOUND] sparrows, a neighbour's radio far off. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

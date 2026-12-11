@@ -1,0 +1,11 @@
+MQ S10-C02 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-3: art gallery after closing. White walls, exactly 4 large abstract paintings, polished concrete floor, one black leather bench, spotlights on the paintings. Evening, only the spotlights on the paintings are on.
+IN FRAME: Vanessa (VA3: blush-pink blazer, white trousers, hair loose). References: Vanessa-VA3, LOC-3.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 85 mm close-up of Vanessa under a spotlight, static.
+ACTION: Vanessa smiles with contempt and speaks.
+PROPS: none.
+DIALOGUE: Vanessa: "Mười năm rồi mà anh ta vẫn tin là em yêu anh ta."
+EMOTION: Scornful, amused.
+END: She shakes her head lightly.

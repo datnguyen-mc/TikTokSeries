@@ -1,0 +1,11 @@
+MQ S10-C06 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-3: art gallery after closing. White walls, exactly 4 large abstract paintings, polished concrete floor, one black leather bench, spotlights on the paintings. Evening, only the spotlights on the paintings are on.
+IN FRAME: Vanessa (VA3: blush-pink blazer, white trousers, hair loose). References: Vanessa-VA3, LOC-3.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 85 mm close-up of Vanessa, static.
+ACTION: Vanessa shrugs one shoulder and answers without hesitation.
+PROPS: none.
+DIALOGUE: Vanessa: "Lily quen ở với ba nó rồi."
+EMOTION: Cold, careless.
+END: She looks away at a painting.

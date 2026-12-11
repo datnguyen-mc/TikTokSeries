@@ -1,0 +1,25 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The main hall of an old wood-carving family's house in a Vietnamese wood-carving village: a tall dark carved ancestral altar against the back wall with candles, an incense burner and a framed portrait of an old man kept soft and unreadable; a tall wooden stand to the left of the altar for a big carved panel; a polished wooden daybed (sập) on the left; a carved tea cabinet on the right; the kitchen doorway at the right end of the back wall; the front door to the yard; a tiled floor; red birthday decorations without any writing. Light: mid-afternoon: warm low sun slanting across the tiled floor. The attached image CanhGianTho is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The altar is centred on the back wall with the big panel stand to its left; the daybed on frame-left; the tea cabinet and the kitchen doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bach = Bách, Khiêm and Thục's son: a tall 27-year-old Vietnamese man with neat short black hair, a clean-cut face, his mother's small dimple on the right cheek; wears a crisp white shirt and dark slacks. Attached Flow character: Bach.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Bach kneels on the tiled floor in the middle of the hall facing his father; @Khiem stands before him on frame-left; @Doan on the daybed behind on frame-left; @Thuc and @Chau on frame-right; @Tuong by the tea cabinet. @Bach belongs on the frame-right side of this scene: when looking at the others, @Bach looks toward frame-left.
+
+[CAMERA] Medium close-up of @Bach on a 50mm lens, framed from the chest up, at eye level; over his father's shoulder. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[ACTION] @Bach asks through his tears.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–3.2s · @Bach says (man of 27, clear tense Northern voice): Năm con tám tuổi, sao bố không nói thật?
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a wall clock ticking, sparrows outside, a radio far away in the village. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

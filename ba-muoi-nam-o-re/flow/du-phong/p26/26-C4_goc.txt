@@ -1,0 +1,23 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The family's carpentry workshop behind the house: a long scarred workbench with chisels and mallets laid out in rows, half-carved wooden panels and planks leaning on the walls, sawdust on the floor and floating in the air, one hanging bulb, a small window on the left wall, a wooden door. Light: night: one hanging bulb over the workbench, the rest of the room in shadow. The attached image CanhXuongMoc is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The workbench runs along the back wall; the door on frame-right; the small window on frame-left.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @KhiemTapDe = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a thin, slightly stooped 58-year-old Vietnamese village carpenter with short salt-and-pepper hair, a lean weathered face with deep kind lines, quiet patient eyes, a small mole under his left eye, rough hands with a thick callus on the right thumb; wears the same worn ivory long-sleeved shirt with sleeves rolled up, now under a brown canvas carpenter's apron dusted with sawdust, old grey trousers. Attached Flow character: KhiemTapDe.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @KhiemTapDe sits at the workbench on frame-left; @ThucNha is near him on frame-right. @KhiemTapDe belongs on the frame-left side of this scene: when looking at the others, @KhiemTapDe looks toward frame-right.
+
+[CAMERA] Tight insert close-up on a 100mm macro lens, very shallow focus; the new piece of wood. Locked-off static framing, perfectly still.
+
+[ACTION] Under the chisel, two storks slowly appear in the wood, standing close together under one small roof. Hands only.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] crickets outside, the bulb humming faintly, a chisel tapping, no birds. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

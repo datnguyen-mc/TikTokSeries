@@ -1,0 +1,27 @@
+A single continuous 7-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The same main hall laid for the birthday lunch: the upper tray of dishes on a low round table in the middle of the hall; the lower tray on a straw mat on the floor right beside the kitchen doorway; the altar glowing behind. Light: around noon: bright daylight bouncing in from the yard, warm. The attached image CanhGianTho is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The upper tray is in the centre: cụ Đoan sits at its head with her back to the altar, the guests around it. The lower tray is on frame-right on the floor by the kitchen doorway.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Dieu = Bà Diệu, Vượng's wife: a plump 57-year-old Vietnamese woman with permed shoulder-length hair, heavy make-up and a sharp, sarcastic face; wears a loud bright floral áo dài, a jade bangle and gold earrings. Attached Flow character: Dieu.
+- @Thuc = Bà Thục, his wife: a gentle 55-year-old Vietnamese woman with a soft oval face, hair in a low bun with grey strands, warm sad eyes, a small dimple on her right cheek; wears a muted blue áo dài over white trousers. Attached Flow character: Thuc.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] lunch: @Doan sits at the head of the upper tray in the middle of the hall with @Vuong, @Dieu, @Tuong, @Chau and @Bach around it; the small lower tray is on a mat on the floor by the kitchen doorway on frame-right, where @Khiem sits. Screen sides: @Dieu on the frame-left side; @Thuc on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Dieu and @Thuc on a 35mm lens, both framed from the waist up in the same frame; at the upper tray. Locked-off static framing, perfectly still.
+
+[ACTION] @Thuc stands by the upper tray with her rice bowl. @Dieu points to an empty place; @Thuc answers and walks off toward frame-right with her bowl.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–2.6s · @Dieu says (woman of 57, shrill quick Northern voice, sarcastic): Thục, lên mâm trên ngồi với khách.
+- 3.2s–4.7s · @Thuc says (woman of 55, warm soft Northern voice, steady): Em ngồi với chồng em.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] bowls and chopsticks, a wall clock, voices in the yard. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

@@ -1,0 +1,203 @@
+[
+  {
+    "code": "01-08",
+    "type": "JUMP_CANDIDATE",
+    "t": 1.0,
+    "mad": 7.35,
+    "med": 2.79,
+    "ratio": 2.6,
+    "clip": "CL_01-08_v2.mp4"
+  },
+  {
+    "code": "01-10",
+    "type": "JUMP_CANDIDATE",
+    "t": 0.25,
+    "mad": 6.15,
+    "med": 0.79,
+    "ratio": 7.8,
+    "clip": "CL_01-10_v1.mp4"
+  },
+  {
+    "code": "02-11",
+    "type": "JUMP_CANDIDATE",
+    "t": 1.33,
+    "mad": 7.93,
+    "med": 0.84,
+    "ratio": 9.4,
+    "clip": "CL_02-11_v1.mp4"
+  },
+  {
+    "code": "02-16",
+    "type": "JUMP_CANDIDATE",
+    "t": 1.17,
+    "mad": 7.74,
+    "med": 1.42,
+    "ratio": 5.4,
+    "clip": "CL_02-16_v1.mp4"
+  },
+  {
+    "code": "03-10",
+    "type": "JUMP_CANDIDATE",
+    "t": 3.25,
+    "mad": 8.24,
+    "med": 3.13,
+    "ratio": 2.6,
+    "clip": "CL_03-10_v2.mp4"
+  },
+  {
+    "code": "04-01",
+    "type": "JUMP_CANDIDATE",
+    "t": 2.92,
+    "mad": 8.28,
+    "med": 2.62,
+    "ratio": 3.2,
+    "clip": "CL_04-01_v1.mp4"
+  },
+  {
+    "code": "05-09",
+    "type": "JUMP_CANDIDATE",
+    "t": 2.17,
+    "mad": 9.74,
+    "med": 6.29,
+    "ratio": 1.5,
+    "clip": "CL_05-09_v1.mp4"
+  },
+  {
+    "code": "05-15",
+    "type": "AUDIO_TAIL_LOUD",
+    "tail_db": -24.7,
+    "p90_db": -18.1,
+    "clip": "CL_05-15_v2.mp4"
+  },
+  {
+    "code": "06-03",
+    "type": "JUMP_CANDIDATE",
+    "t": 1.92,
+    "mad": 11.47,
+    "med": 2.73,
+    "ratio": 4.2,
+    "clip": "CL_06-03_v3.mp4"
+  },
+  {
+    "code": "06-06",
+    "type": "AUDIO_TAIL_LOUD",
+    "tail_db": -21.8,
+    "p90_db": -18.8,
+    "clip": "CL_06-06_v3.mp4"
+  },
+  {
+    "code": "06-08",
+    "type": "AUDIO_TAIL_LOUD",
+    "tail_db": -24.8,
+    "p90_db": -18.3,
+    "clip": "CL_06-08_v1.mp4"
+  },
+  {
+    "code": "06-11",
+    "type": "JUMP_CANDIDATE",
+    "t": 0.92,
+    "mad": 22.68,
+    "med": 1.25,
+    "ratio": 18.2,
+    "clip": "CL_06-11_v1.mp4"
+  },
+  {
+    "code": "06-15",
+    "type": "JUMP_CANDIDATE",
+    "t": 1.17,
+    "mad": 11.15,
+    "med": 5.16,
+    "ratio": 2.2,
+    "clip": "CL_06-15_v2.mp4"
+  },
+  {
+    "code": "06-25",
+    "type": "JUMP_CANDIDATE",
+    "t": 2.67,
+    "mad": 9.37,
+    "med": 5.2,
+    "ratio": 1.8,
+    "clip": "CL_06-25_v1.mp4"
+  },
+  {
+    "code": "07-07",
+    "type": "JUMP_CANDIDATE",
+    "t": 2.08,
+    "mad": 9.18,
+    "med": 2.26,
+    "ratio": 4.1,
+    "clip": "CL_07-07_v1.mp4"
+  },
+  {
+    "code": "07-09",
+    "type": "JUMP_CANDIDATE",
+    "t": 4.83,
+    "mad": 8.71,
+    "med": 5.51,
+    "ratio": 1.6,
+    "clip": "CL_07-09_v1.mp4"
+  },
+  {
+    "code": "07-19",
+    "type": "JUMP_CANDIDATE",
+    "t": 2.67,
+    "mad": 7.24,
+    "med": 2.27,
+    "ratio": 3.2,
+    "clip": "CL_07-19_v1.mp4"
+  },
+  {
+    "code": "09-18",
+    "type": "JUMP_CANDIDATE",
+    "t": 1.17,
+    "mad": 6.6,
+    "med": 0.91,
+    "ratio": 7.3,
+    "clip": "CL_09-18_v1.mp4"
+  },
+  {
+    "code": "09-19",
+    "type": "JUMP_CANDIDATE",
+    "t": 1.0,
+    "mad": 8.86,
+    "med": 2.95,
+    "ratio": 3.0,
+    "clip": "CL_09-19_v1.mp4"
+  },
+  {
+    "code": "09-20",
+    "type": "JUMP_CANDIDATE",
+    "t": 5.5,
+    "mad": 7.24,
+    "med": 3.49,
+    "ratio": 2.1,
+    "clip": "CL_09-20_v1.mp4"
+  },
+  {
+    "code": "10-22",
+    "type": "JUMP_CANDIDATE",
+    "t": 0.92,
+    "mad": 7.56,
+    "med": 0.9,
+    "ratio": 8.4,
+    "clip": "CL_10-22_v1.mp4"
+  },
+  {
+    "code": "11-12",
+    "type": "JUMP_CANDIDATE",
+    "t": 1.42,
+    "mad": 7.03,
+    "med": 1.76,
+    "ratio": 4.0,
+    "clip": "CL_11-12_v1.mp4"
+  },
+  {
+    "code": "11-22",
+    "type": "JUMP_CANDIDATE",
+    "t": 2.58,
+    "mad": 6.87,
+    "med": 0.9,
+    "ratio": 7.6,
+    "clip": "CL_11-22_v3.mp4"
+  }
+]

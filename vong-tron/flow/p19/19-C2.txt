@@ -1,0 +1,27 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium two-shot of @Bao and @Tu on a 35mm lens, both framed from the waist up in the same frame; from across the table. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the feast table, the same set as the previous clip. Light: around noon: bright daylight bouncing in from the yard door, incense haze, the warm glow of the altar candles. The attached image "Bối cảnh · Bàn ăn ngày giỗ" is this set: match it from the new camera angle; never show the image itself. Layout rule: Seating never changes: Bà nội at the head of the table with her back to the altar; along her left-hand side, in order from her: Diễm, Bảo, Tú; along her right-hand side, in order from her: Thịnh, Ngân, Hà.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a creased white T-shirt and blue jeans. Attached image: "Bảo · Áo phông trắng".
+- @Tu = Tú, the man from the bar: a skinny 25-year-old Vietnamese man with dyed light-brown hair and a cheeky tactless grin; wears a black-and-white baseball jacket over a T-shirt, skinny jeans; right now: an oversized gold watch hanging loose on his thin left wrist. Attached image: "Tú · Áo khoác bóng chày".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] all seven are seated at the feast table and nobody changes seat: @BaNoi at the head with her back to the altar; along the frame-left side from the head down: @Thinh, @Ngan, @Ha; along the frame-right side from the head down: @Diem, @Bao, @Tu. Screen sides: @Bao on the frame-right side; @Tu on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Tu counts it off on his chopsticks, unaware of any danger. @Bao stares into his bowl.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–2.8s · @Tu (man of 25, nasal quick cheerful voice): "Thì… ăn uống, bàn ghế. Ba tháng nay."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] the ceiling fan, a clock ticking, chopsticks and bowls when touched. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

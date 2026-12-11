@@ -1,0 +1,27 @@
+A single continuous 9-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] A clean tiled family kitchen: a tall old wooden dish cupboard, a gas stove with steaming pots, a wooden prep table loaded with trays of feast food, a framed family photograph on the wall with faces kept soft, a doorway to the living room. Light: mid-morning daylight coming in through the door and windows, soft and even, a little incense haze in the air. The attached image "Bối cảnh · Bếp" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The dish cupboard and its hidden corner are on frame-left, the prep table in the centre, the doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a crisp white long-sleeved shirt, dark dress trousers, a leather belt; right now: a heavy gold watch on his left wrist. Attached image: "Ông Thịnh · Sơ mi trắng ngày giỗ".
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: no sunglasses; a small cream leather bag on her right shoulder. Attached image: "Diễm · Váy đỏ rượu".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Thinh and @Diem stand close together in the narrow corner behind the tall dish cupboard on the frame-left side of the kitchen: @Thinh on the left, @Diem on the right; the doorway to the living room is on frame-right. Screen sides: @Thinh on the frame-left side; @Diem on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Thinh and @Diem on a 35mm lens, both framed from the waist up in the same frame; tight in the corner behind the tall dish cupboard. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Thinh steers @Diem by the elbow into the corner behind the tall dish cupboard, glancing back over his shoulder toward the doorway. He hisses at her in a whisper; she pulls her elbow free and answers under her breath, cool.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 1.5s–4.3s · @Thinh (man of 55, thick baritone that stammers when cornered; in an urgent whisper): "Em điên à? Sao em dám đến tận nhà anh?"
+- 4.9s–7.1s · @Diem (woman of 27, low velvety voice, cool and controlled): "Em có biết đây là nhà anh đâu."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] pots simmering, a knife on a board, voices from the next room. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

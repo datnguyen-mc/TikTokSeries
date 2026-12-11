@@ -1,0 +1,11 @@
+MQ S04-C12 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of a classic mansion. Long wooden table with 8 chairs, crystal chandelier, stone fireplace, moss-green velvet curtains. Night, warm chandelier and candle light.
+IN FRAME: Daniel (DA3: charcoal suit, white shirt with open collar, no tie). References: Daniel-DA3, LOC-2A.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Daniel sitting back down, static.
+ACTION: Daniel sits back down, keeps a polite smile and speaks toward Ryan off-screen.
+PROPS: none.
+DIALOGUE: Daniel: "Người đó chắc quý anh lắm."
+EMOTION: Polite on the surface, hurt underneath.
+END: His smile holds, his eyes do not.

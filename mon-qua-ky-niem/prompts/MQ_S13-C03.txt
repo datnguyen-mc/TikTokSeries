@@ -1,0 +1,12 @@
+MQ S13-C03 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4A: hotel ballroom. High ceiling, 3 crystal chandeliers, round tables with white cloths, white flowers, a low stage with one lectern, plain navy velvet backdrop with no text. Night, warm chandelier light. Screen-left: Vanessa. Screen-right: Daniel.
+IN FRAME: Vanessa (VA4: emerald-green floor-length evening gown, hair in a high bun); Daniel (DA4: black tuxedo, black bow tie). References: Vanessa-VA4, Daniel-DA4, LOC-4A.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close two-shot, static.
+ACTION: Without turning her head or dropping her smile, Vanessa speaks to Daniel from the corner of her mouth.
+PROPS: none.
+DIALOGUE: Vanessa: "Cười lên. Tối nay là của em."
+EMOTION: Vanessa commanding. Daniel still.
+END: Daniel gives a small polite smile.

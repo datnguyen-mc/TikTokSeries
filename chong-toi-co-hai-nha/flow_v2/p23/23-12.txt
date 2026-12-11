@@ -1,0 +1,20 @@
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Cinematic live-action film shot on ARRI Alexa 35 with vintage anamorphic lenses, 24 fps, 16:9; real actors with natural skin texture, pores and micro-expressions, believable understated performances, motivated practical lighting, soft contrast, rich teal-and-amber grade, gentle halation, subtle 35mm film grain, shallow depth of field with creamy oval bokeh. A premium Vietnamese theatrical family drama-thriller, never CGI, never a video game, never an advertisement.
+
+[PLACE] The living room of a modern family townhouse at night: a grey fabric sofa, a low oak coffee table, framed family photos, a tall floor lamp, curtains drawn; warm lamplight and deep shadows.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly.
+- @Hanh = Hạnh, the wife (a beautiful 34-year-old Vietnamese woman); wears a cream cable-knit sweater, beige wide-leg trousers, a thin gold wedding ring. Attached image: "Hạnh · Ở nhà".
+Nobody else is in focus.
+
+[CAMERA] 85mm close-up on @Hanh (the wife), eyes in sharp focus, background melting into bokeh; a slow, steady push-in.
+
+[ACTION] Hanh finishes the bow and looks toward the door Lien left through.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, spoken on camera by @Hanh (woman of 34, low clear alto, controlled and precise, quiet steel under the calm, crisp Hà Nội diction, speaking slowly and softly with small natural pauses, quiet promise), said exactly once from 0.3s to 3.4s: "Quà cho bà nội. Món quà bà nợ mẹ con mình."
+Only @Hanh moves the lips. After the last word nobody speaks again until 5.0s. Standard Northern Vietnamese accent; never read these directions aloud.
+
+[SOUND] a quiet house at night, a clock ticking, the soft hum of the fridge far off. No music.
+
+[AVOID] On-screen text, subtitles, captions, logos, watermarks, readable writing on paper, screens or signs; any cut or second camera angle; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

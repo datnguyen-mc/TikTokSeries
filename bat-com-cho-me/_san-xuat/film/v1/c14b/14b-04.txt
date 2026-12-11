@@ -1,0 +1,23 @@
+A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue-grey winter night tones, deep shadows.
+
+[PLACE] The narrow weathered tiled corridor outside the treatment rooms of a rural commune health station at cold rainy dawn: whitewashed damp walls, a worn wooden waiting bench, a pale flickering fluorescent tube overhead, an open doorway to the wet courtyard. Match the attached location image (Bối cảnh · Hành lang trạm y tế xã): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @ChiHue = Chị Huệ, the wife (a 34-year-old Vietnamese woman with a small mole above her lip); wears a fitted bright-red wool coat over a short black knit dress, sheer black tights, black heeled ankle boots, a shiny black imitation-leather handbag, bold red lipstick, large gold-coloured hoop earrings, loose wavy hair. Attached character: Chị Huệ · Áo dạ đỏ đi chơi.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: a small worn sky-blue school notebook with a plain blank white label on the cover and dog-eared pages, no readable writing (attached image: Đạo cụ · Sổ xanh của Na).
+
+[CAMERA] 65mm medium close-up, slow push-in.
+
+[ACTION] ChiHue presses the worn blue school notebook tightly against her red wool coat, shoulders trembling, voice barely above a broken whisper.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–4.4s, @ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered): Con không xứng làm mẹ chúng nó. Con nợ các con nhiều quá rồi.
+After the last word nobody speaks until 8.0s. Never read these directions aloud.
+
+[SOUND] steady rain outside, a fluorescent tube humming. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

@@ -1,0 +1,11 @@
+MQ S02-C03 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1A: open living room and kitchen of a modern glass house on a hill. Floor-to-ceiling glass wall with a soft-focus view of a coastal city. Cream L-shaped sofa, white stone kitchen island with exactly 3 high stools, copper pendant lamps, light oak floor, one glass door to a terrace. Morning, soft early sunlight through the glass wall.
+IN FRAME: Vanessa (VA1: ivory silk shirt and matching wide-leg trousers, hair loose). References: Vanessa-VA1, LOC-1A-day.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+SHOT: 50 mm medium shot, camera follows slowly.
+ACTION: Vanessa walks in toward the island with her eyes on the phone in her hand. The phone screen faces away from the camera. She does not look up.
+PROPS: 1 PHONE in Vanessa's hand. PHONE = black smartphone, screen never readable.
+DIALOGUE: none
+EMOTION: Absorbed, distant.
+END: She stops beside the island, still looking at the phone.

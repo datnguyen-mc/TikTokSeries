@@ -1,0 +1,26 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The back yard of the house: a woodpile of rough timber logs and planks under a tin roof, a chopping block, a longan tree, the back door of the house, the side door of the carpentry workshop. Light: early morning: cool soft daylight, a little mist in the trees. The attached image CanhSanSau is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The house back door is on frame-right, the woodpile on frame-left, the workshop door at the back.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Khiem = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a thin, slightly stooped 58-year-old Vietnamese village carpenter with short salt-and-pepper hair, a lean weathered face with deep kind lines, quiet patient eyes, a small mole under his left eye, rough hands with a thick callus on the right thumb; wears a worn ivory long-sleeved shirt with a frayed collar, sleeves rolled to the forearm, old grey trousers. Attached Flow character: Khiem.
+- @Thuc = Bà Thục, his wife: a gentle 55-year-old Vietnamese woman with a soft oval face, hair in a low bun with grey strands, warm sad eyes, a small dimple on her right cheek; wears a muted blue áo dài over white trousers. Attached Flow character: Thuc.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Khiem stands at the chopping block by the woodpile on frame-left; @Bach stands facing him on frame-right. Screen sides: @Khiem on the frame-left side; @Thuc on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium-wide shot of @Khiem and @Thuc on a 32mm lens, figures framed from the knees up; the corner of the house. Locked-off static framing, perfectly still.
+
+[ACTION] Their son has just gone into the house. @Thuc stands at the corner of the wall on frame-right; she has heard everything. She speaks to her husband, hurt.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 1.5s–4.1s · @Thuc says (woman of 55, warm soft Northern voice, steady): Anh để con nó nói thế mà được à?
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] chickens, sparrows, a saw far away in the village. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

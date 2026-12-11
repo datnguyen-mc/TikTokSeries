@@ -1,6 +1,6 @@
 # Caption đăng phim đầy đủ — Chồng Tôi Có Hai Nhà
 
-File: `Chong_toi_co_hai_nha_FULL_V3.mp4` · 28:40 · 1280×720 · −14.5 LUFS (True Peak −1.5 dBFS)
+File: `Chong_toi_co_hai_nha_FULL_V12.mp4` · 28:40 · 1280×720 · −14.5 LUFS (True Peak −1.5 dBFS)
 
 ---
 
@@ -21,7 +21,7 @@ Người bạn thân sáu năm không gặp. Một đứa bé gọi chồng cô 
 0:56 Phần 2 – Bảy mươi hai tháng
 1:53 Phần 3 – Ngõ nhỏ có người gọi bố
 2:43 Phần 4 – Cách năm mươi mét
-3:42 Phần 5 – Bữa tối bồi dưỡng
+3:42 Phần 5 – Bữa sáng bồi dưỡng
 4:39 Phần 6 – Bí mật của Na
 5:37 Phần 7 – Chiếc vòng vàng
 6:32 Phần 8 – Bạn thân trở về

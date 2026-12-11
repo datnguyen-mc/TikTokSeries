@@ -1,0 +1,11 @@
+MQ S16-C05 | 12 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4B: empty hotel corridor behind the ballroom. Wood-panelled walls, navy carpet, warm wall lamps. Night, warm wall lamps.
+IN FRAME: Daniel (DA4: black tuxedo, black bow tie). References: Daniel-DA4, LOC-4B.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Daniel, static.
+ACTION: Daniel speaks evenly.
+PROPS: none.
+DIALOGUE: Daniel: "Căn nhà và công ty nằm trong quỹ đứng tên Lily từ năm năm trước. Chính em bảo anh lập."
+EMOTION: Even, without triumph.
+END: He holds her gaze off-screen.

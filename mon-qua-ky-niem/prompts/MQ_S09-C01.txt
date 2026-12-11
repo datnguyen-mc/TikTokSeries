@@ -1,0 +1,12 @@
+MQ S09-C01 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-1B: a child's bedroom. Single bed with white bedding, moon-shaped night lamp, sheer curtains, low bookshelf. Night, only the moon-shaped lamp is on. Screen-left: Daniel. Screen-right: Lily.
+IN FRAME: Daniel (DA1: navy fine-knit crew-neck sweater, beige chinos); Lily (L3: pale-blue pyjamas). References: Daniel-DA1, Lily-L3, LOC-1B.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER LILY: American girl, 8, light-brown hair in one long braid. VOICE: soft, clear child's voice.
+SHOT: 50 mm two-shot at the bedside, static.
+ACTION: Lily lies in bed. Daniel sits on the edge of the bed and tucks the blanket around her.
+PROPS: 1 moon-shaped night lamp, switched on.
+DIALOGUE: Daniel: "Hôm nay con đàn hay lắm." / Lily: "Ba ngồi hàng đầu thiệt."
+EMOTION: Tender, proud.
+END: Daniel smooths the blanket.

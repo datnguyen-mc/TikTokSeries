@@ -1,0 +1,23 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue-grey winter night tones, deep shadows.
+
+[PLACE] A half-built concrete apartment block in Hà Nội at night: bare concrete pillars, rebar, bamboo scaffolding, harsh white floodlights, the city glowing beyond. Match the attached location image (Bối cảnh · Công trường Hà Nội): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @AnhThat = Anh Thật, the husband, a construction worker (a 38-year-old Vietnamese construction worker); wears a worn dark-olive padded winter jacket over a faded grey shirt, dusty dark khaki trousers, scuffed canvas shoes. Attached character: Anh Thật · Áo khoác rét đi bán xe.
+- Also in frame: an unnamed weathered 45-year-old Vietnamese construction worker in a faded grey work shirt, standing or sitting beside AnhThat, face clearly visible. Not one of the attached people.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot under the site work lamps at dusk, locked off.
+
+[ACTION] Under the bright site work lamps at dusk, AnhThat bows his head gratefully toward his older coworker; the coworker places a plain brown paper envelope into AnhThat's hands and pats his shoulder warmly.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–4.4s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Anh giúp em đợt này. Ra Giêng em đi làm gửi lại anh nhé.
+- 4.9s–8.8s, an unnamed person (weathered 45-year-old Vietnamese construction worker in a faded grey work shirt) (man of 45, rough warm friendly voice): Anh em với nhau cả. Cầm về lo việc gia đình cho các cháu.
+After the last word nobody speaks until 10.0s. Never read these directions aloud.
+
+[SOUND] a generator humming, distant traffic, metal clanking. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

@@ -1,0 +1,23 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] A pavement street-food stall at night: low blue plastic tables and stools, a steaming noodle cart, a bare bulb on a wire, motorbikes passing in soft focus. Light: night: one bare bulb over the stall, warm steam, passing headlights in soft focus. The attached image "Bối cảnh · Quán ăn đêm vỉa hè" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: Bảo sits on frame-left, Diễm on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a soft beige knit top and jeans, hair loose, light makeup. Attached image: "Diễm · Áo len mỏng đi ăn đêm".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Bao and @Diem sit facing each other across a low blue plastic table, both already seated on low stools: @Bao on frame-left, @Diem on frame-right; two bowls of noodles between them. @Diem belongs on the frame-right side of this scene: when looking at the others, @Diem looks toward frame-left.
+
+[CAMERA] Close-up of @Diem on an 85mm lens, the face filling the frame, shallow focus; at the low table. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[ACTION] @Diem's smile stops for one moment, exactly where it is; her eyes drop to her bowl. Then she lifts them again and the smile comes back, a little thinner.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] sizzling, bowls clinking, motorbikes passing. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

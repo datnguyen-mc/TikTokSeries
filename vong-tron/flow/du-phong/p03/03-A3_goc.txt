@@ -1,0 +1,25 @@
+A single continuous 8-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The side yard of a three-storey Northern Vietnamese shop-house selling building materials: a blue-grey iron side gate between two brick pillars (sheet iron to chest height, open vertical bars above, so both sides see each other), a concrete yard, cement bags stacked under a tin lean-to at the back, an old three-wheeled cargo cycle under a dusty tarpaulin in the far corner, a tiled porch with three steps up to the front door; no signs, no writing anywhere. Light: about 8 a.m.: soft low morning sun from frame-left, long cool shadows, a slight haze. The attached image "Bối cảnh · Cổng và sân kho" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The gate is on frame-left, the porch and front door on frame-right. A visitor outside the gate is always on frame-left; the family inside is always on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @BaNoi = Bà nội, Thịnh's mother, the grandmother: a tiny 78-year-old Vietnamese grandmother with a bent back, white hair, a deeply wrinkled face and bright sharp eyes; wears a dark purple velvet áo dài over black silk trousers, a black velvet headband wrapped around her hair, a bamboo cane. Attached image: "Bà nội · Áo dài nhung tím".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @BaNoi stands on the porch in front of the open door, leaning on her cane; @Thinh, @Ngan and @Ha stand around her on the porch; @Diem is still outside the gate on frame-left. @BaNoi belongs on the frame-right side of this scene: when looking at the others, @BaNoi looks toward frame-left.
+
+[CAMERA] Medium shot of @BaNoi on a 40mm lens, framed from the waist up; from the yard, the dark open doorway behind her. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @BaNoi taps her cane in delight, wags a finger at an absent grandson, then beckons toward the gate with her whole arm.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–6.0s · @BaNoi (woman of 78, thin bright elderly voice, slow and warm): "Bạn gái à? Thằng quỷ, có người yêu mà giấu bà. Vào đây, vào đây!"
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

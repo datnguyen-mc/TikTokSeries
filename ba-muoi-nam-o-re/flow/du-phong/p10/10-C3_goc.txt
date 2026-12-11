@@ -1,0 +1,23 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The main hall of an old wood-carving family's house in a Vietnamese wood-carving village: a tall dark carved ancestral altar against the back wall with candles, an incense burner and a framed portrait of an old man kept soft and unreadable; a tall wooden stand to the left of the altar for a big carved panel; a polished wooden daybed (sập) on the left; a carved tea cabinet on the right; the kitchen doorway at the right end of the back wall; the front door to the yard; a tiled floor; red birthday decorations without any writing. Light: early afternoon: warm daylight through the doors, slow dust in the light. The attached image CanhGianTho is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The altar is centred on the back wall with the big panel stand to its left; the daybed on frame-left; the tea cabinet and the kitchen doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Doan = Cụ Đoan, his mother-in-law, the head of the house: a small, very old 80-year-old Vietnamese woman with white hair in a bun, a deeply wrinkled face, thin pressed lips and sharp proud eyes; wears a deep red velvet áo dài over black trousers, a black velvet khăn vấn turban. Attached Flow character: Doan.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] as before, but @Thuc now stands at the altar in the centre with the drawer pulled open. @Doan belongs on the frame-left side of this scene: when looking at the others, @Doan looks toward frame-right.
+
+[CAMERA] Tight insert close-up on a 100mm macro lens, very shallow focus; Đoan's hand on the fan. Locked-off static framing, perfectly still.
+
+[ACTION] @Doan does not answer. Her old hand tightens around the palm-leaf fan. Hand only.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] a wall clock ticking, sparrows outside, a radio far away in the village. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

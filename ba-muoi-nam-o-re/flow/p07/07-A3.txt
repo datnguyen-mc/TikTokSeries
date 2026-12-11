@@ -1,0 +1,28 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium two-shot of @Doan50 and @Thuc25Cuoi on a 35mm lens, both framed from the waist up in the same frame. Locked-off static framing, perfectly still.
+
+[PLACE] Still the wedding yard, the same set as the previous clip. Light: a bright day in 1996, warm and slightly faded. The attached image CanhSanCuoi1996 is this set: match it from the new camera angle; never show the image itself. Layout rule: The main tables are in the centre; the small lower tray is on a mat on frame-right by the kitchen doorway.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Doan50 = Cụ Đoan, his mother-in-law, the head of the house: a stern 50-year-old Vietnamese woman with black hair in a tight bun, thin pressed lips and sharp proud eyes; wears a dark plum áo dài over black trousers, dressed up for her daughter's wedding. Attached Flow character: Doan50.
+- @Thuc25Cuoi = Bà Thục, his wife: a pretty 25-year-old Vietnamese woman with a soft oval face, long black hair, bright warm eyes, a small dimple on her right cheek; wears a red wedding áo dài with a simple red khăn vấn headpiece. Attached Flow character: Thuc25Cuoi.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] at the wedding feast: @Doan50 and @Vuong30 stand at the main tables on frame-left; the young couple stand by the small lower tray on a mat by the kitchen doorway on frame-right. Screen sides: @Doan50 on the frame-left side; @Thuc25Cuoi on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Thuc25Cuoi, in her red wedding áo dài, protests. @Doan50 cuts her off.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–2.6s · @Thuc25Cuoi says (woman of 25, bright warm Northern voice): Mẹ, hôm nay là cưới con.
+- 3.2s–5.9s · @Doan50 says (woman of 50, sharp cold Northern voice): Cưới con chứ có phải cưới nó đâu.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] village chatter, bowls, a cassette player far away without a clear melody. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

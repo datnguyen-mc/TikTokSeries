@@ -1,0 +1,20 @@
+A single continuous 4-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Cinematic live-action film shot on ARRI Alexa 35 with vintage anamorphic lenses, 24 fps, 16:9; real actors with natural skin texture, pores and micro-expressions, believable understated performances, motivated practical lighting, soft contrast, rich teal-and-amber grade, gentle halation, subtle 35mm film grain, shallow depth of field with creamy oval bokeh. A premium Vietnamese theatrical family drama-thriller, never CGI, never a video game, never an advertisement.
+
+[PLACE] A small home study at night: a wooden desk with a laptop, stacks of bank statements, a red pen, a green-shaded banker's lamp, rain on the window; a single pool of lamplight.
+
+[CHARACTERS] Use the attached character image for each person: same face, same hair, same outfit, exactly.
+- @Na = Na, the daughter (a serious); wears light-blue long pajamas printed with little white clouds. Attached image: "Na · Đồ ngủ".
+Nobody else is in focus.
+
+[CAMERA] 85mm close-up on @Na (the daughter), eyes in sharp focus, background melting into bokeh; a static camera that holds perfectly still.
+
+[ACTION] Na lingers, her eyes on the red circles spread over the desk.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, spoken on camera by @Na (girl of 8, clear thin child's voice, serious and careful, speaking slowly and softly with small natural pauses, too knowing for her age), said exactly once from 0.3s to 2.1s: "Mẹ đang kiểm toán bố à?"
+Only @Na moves the lips. After the last word nobody speaks again until 4.0s. Standard Northern Vietnamese accent; never read these directions aloud.
+
+[SOUND] rain tapping the window, paper sliding, a pen scratching, the laptop fan. No music.
+
+[AVOID] On-screen text, subtitles, captions, logos, watermarks, readable writing on paper, screens or signs; any cut or second camera angle; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

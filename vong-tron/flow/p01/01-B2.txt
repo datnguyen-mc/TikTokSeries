@@ -1,0 +1,27 @@
+EXTEND the previous clip by 8 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CAMERA] No cut. Keep exactly the same camera setup, framing and focus as the previous clip: Medium two-shot of @Diem and @Ha on a 35mm lens, both framed from the waist up in the same frame; seen from inside the yard at a slight angle to the gate, the gate bars standing between the two women. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the side gate and yard; nothing in the place changes. Light: about 8 a.m.: soft low morning sun from frame-left, long cool shadows, a slight haze.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: dark sunglasses on; a small cream leather bag on her right shoulder. Attached image: "Diễm · Váy đỏ rượu".
+- @Ha = Hà, their daughter: a tall 29-year-old Vietnamese woman, hair tied back in a tight ponytail, a sharp no-nonsense face, quick eyes; wears a light-blue office shirt with rolled sleeves, dark trousers. Attached image: "Hà · Sơ mi xanh".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Diem stands outside the closed gate on frame-left; @Ha is inside the yard on frame-right, a few steps from the gate, holding a brass tray of five fruits; they see each other through the bars. Screen sides: @Diem on the frame-left side; @Ha on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Diem lifts her chin and answers coldly without moving from the gate. @Ha gives one short disbelieving laugh and shakes her head.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–4.1s · @Diem (woman of 27, low velvety voice, cool and controlled): "Tôi là bạn gái anh Bảo. Chặn số tôi là xong à?"
+- 4.7s–6.8s · @Ha (woman of 29, crisp quick blunt voice): "Bạn gái? Nó làm gì có bạn gái."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

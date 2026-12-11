@@ -1,0 +1,26 @@
+EXTEND the previous clip by 6 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CAMERA] No cut. Keep exactly the same camera setup, framing and focus as the previous clip: Medium two-shot of @Ngan and @Tu on a 35mm lens, both framed from the waist up in the same frame; at the corner of the table nearest the yard door. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the living room with the ancestral altar; nothing in the place changes. Light: about 1 p.m.: bright daylight from the yard door, incense haze, the altar candles burning low.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: no apron; her left sleeve pushed up, a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+- @Tu = Tú, the man from the bar: a skinny 25-year-old Vietnamese man with dyed light-brown hair and a cheeky tactless grin; wears a black-and-white baseball jacket over a T-shirt, skinny jeans; right now: an oversized gold watch hanging loose on his thin left wrist. Attached image: "Tú · Áo khoác bóng chày".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Ngan stands beside her chair at the table; @Thinh is still on his knees in front of the altar on frame-left; @BaNoi sits again at the head of the table; @Ha, @Bao, @Diem and @Tu are seated at the table. Screen sides: @Ngan on the frame-left side; @Tu on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Ngan says it, firm and without unkindness. @Tu nods quickly, both hands round the watch.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–4.2s · @Ngan (woman of 52, quiet even alto, unhurried): "Thừa thì mang trả. Nhà cô không cho ai thừa nữa."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a wall clock ticking, a ceiling fan, sparrows outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

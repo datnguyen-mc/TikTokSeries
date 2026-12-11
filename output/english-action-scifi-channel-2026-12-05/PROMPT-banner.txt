@@ -1,0 +1,15 @@
+Tool: built-in image_gen
+
+Use case: ads-marketing.
+Create an original landscape 16:9 YouTube CHANNEL BANNER for the proposed English-language Chinese action and science-fiction film channel FARSTRIKE CINEMA.
+The provided square image is a strict brand-symbol reference. Preserve the ivory custom F monogram and its burnt-orange slash faithfully; integrate a small clean version beside the wordmark. Do not copy the square background as a sticker.
+Cinematic fictional world design with realistic film photography: vast night-time futuristic industrial spaceport at the edge of a dense Asian coastal megacity, rain-dark concrete, tiny distant cargo ships, one elegant orbital arc high in the sky, a warm burnt-orange horizon opening through charcoal cloud. Original architecture, restrained real-world detail, no famous film stills, recognizable actors, existing spacecraft designs, Chinese dragons, flags, pagoda clichés, giant faces, gunfire or crowded montage. Subtle atmospheric grain, warm charcoal and bone ivory, deep slate shadows, controlled burnt-orange highlights. Confident premium action-cinema mood, not neon anime or a video game splash.
+CRITICAL YOUTUBE CROPPING: full canvas 2560x1440 proportions. ALL text and the F symbol must fit entirely inside a central safe rectangle occupying ONLY x=21% to79% and y=37% to63% of the frame (equivalent approx 1485x374 pixels). Put expendable scenery outside it. No important elements near edges. Keep the central safe rectangle dark and uncluttered so lettering survives narrow mobile banner cropping.
+Within that safe region, use a single compact elegant brand lockup. Exact text:
+“FARSTRIKE”
+“CINEMA”
+“Action Beyond Borders.”
+“CHINESE ACTION & SCI-FI • IN ENGLISH”
+FARSTRIKE in a distinctive custom wide condensed geometric cinema wordmark, uppercase warm ivory, restrained tracking, no decorative curls. CINEMA significantly smaller with spaced capitals. Tagline and descriptor small but readable, tasteful warm grey. Arrange all four lines and small F symbol so the COMPLETE lockup occupies less than 24% of canvas height, with ample space above and below.
+No extra words, availability claims, 'official', film titles, release dates, watermark, episode badge, celebrity faces or random UI. One finished brand banner, not a mockup or presentation board.
+

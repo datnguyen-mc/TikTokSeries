@@ -1,0 +1,26 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Thuc25 on a 50mm lens, framed from the chest up, at eye level. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still Khiêm's old workshop, the same set as the previous clip. Light: late afternoon in 1996: warm dusty light through the doorway. The attached image CanhXuongNhoKhiem1996 is this set: match it from the new camera angle; never show the image itself. Layout rule: The workbench is on frame-left, the doorway on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thuc25 = Bà Thục, his wife: a pretty 25-year-old Vietnamese woman with a soft oval face, long black hair, bright warm eyes, a small dimple on her right cheek; wears a small-floral 1990s blouse and dark trousers, hair in a long braid. Attached Flow character: Thuc25.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Khiem28 sits at the small workbench on frame-left; the bamboo doorway is on frame-right. @Thuc25 belongs on the frame-right side of this scene: when looking at the others, @Thuc25 looks toward frame-left.
+
+[ACTION] @Thuc25 smiles through her worry and says it simply.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–3.4s · @Thuc25 says (woman of 25, bright warm Northern voice): Em muốn anh sang từ ba năm nay rồi.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a chisel tapping, chickens, wind in bamboo. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

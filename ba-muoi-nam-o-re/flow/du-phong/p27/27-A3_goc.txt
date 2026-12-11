@@ -1,0 +1,27 @@
+A single continuous 9-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The family's carpentry workshop behind the house: a long scarred workbench with chisels and mallets laid out in rows, half-carved wooden panels and planks leaning on the walls, sawdust on the floor and floating in the air, one hanging bulb, a small window on the left wall, a wooden door. Light: early morning: pale gold sun through the small window, sawdust glowing. The attached image CanhXuongMoc is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The workbench runs along the back wall; the door on frame-right; the small window on frame-left.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @VuongTapDe = Ông Vượng, his brother-in-law, the eldest son: a heavy-set 60-year-old Vietnamese businessman with gelled-back dyed black hair, a round fleshy face and a self-important manner that hides nervousness; wears a white shirt with rolled sleeves under a new stiff carpenter's apron; right now: his left wrist is bare, no watch. Attached Flow character: VuongTapDe.
+- @KhiemTho = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a thin, slightly stooped 58-year-old Vietnamese village carpenter with short salt-and-pepper hair, a lean weathered face with deep kind lines, quiet patient eyes, a small mole under his left eye, rough hands with a thick callus on the right thumb; wears a faded grey T-shirt under a brown canvas carpenter's apron dusted with sawdust, old trousers. Attached Flow character: KhiemTho.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @KhiemTho stands in the middle of the workbench, @VuongTapDe on frame-left and @BachTapDe on frame-right, each with a chisel over a wood blank; the door is on frame-right. Screen sides: @VuongTapDe on the frame-left side; @KhiemTho in the centre. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @VuongTapDe and @KhiemTho on a 35mm lens, both framed from the waist up in the same frame. Locked-off static framing, perfectly still.
+
+[ACTION] @KhiemTho corrects @VuongTapDe's grip. @VuongTapDe grumbles, embarrassed.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–3.6s · @KhiemTho says (man of 58, low soft gentle Northern voice, slow, few words): Anh Vượng, cầm đục thấp xuống. Đừng gồng vai.
+- 4.2s–7.5s · @VuongTapDe says (man of 60, loud booming Northern voice that cracks when he is nervous): Sáu mươi tuổi mới đi học nghề. Nói ra người ta cười.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] chisels tapping, a mallet, sawdust settling, a rooster far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

@@ -1,0 +1,25 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Tight insert close-up on a 100mm macro lens, very shallow focus; Khiêm's fingertips on the carving. Locked-off static framing, perfectly still.
+
+[PLACE] Still the main hall, the same set as the previous clip. Light: mid-afternoon: warm low sun slanting across the tiled floor. The attached image CanhGianTho is this set: match it from the new camera angle; never show the image itself. Layout rule: The altar is centred on the back wall with the big panel stand to its left; the daybed on frame-left; the tea cabinet and the kitchen doorway on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Khiem = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a thin, slightly stooped 58-year-old Vietnamese village carpenter with short salt-and-pepper hair, a lean weathered face with deep kind lines, quiet patient eyes, a small mole under his left eye, rough hands with a thick callus on the right thumb; wears a worn ivory long-sleeved shirt with a frayed collar, sleeves rolled to the forearm, old grey trousers. Attached Flow character: Khiem.
+Exactly 1 person in focus; each named person appears once.
+The attached image DaoCuBachHac shows the big carved panel: one hundred flying cranes among carved clouds in dark wood; hidden under the wing of the last crane is one tiny carved stork, smaller than a grain of rice, turning its head back toward a nest on a branch; no writing anywhere.
+
+[BLOCKING] everyone gathers in front of the big panel on its stand to the left of the altar; @Khiem stands right at the panel on frame-left with @Tuong beside him; @Vuong, @Dieu, @Bach and @Thuc behind them on frame-right. @Khiem belongs on the frame-left side of this scene: when looking at the others, @Khiem looks toward frame-right.
+
+[ACTION] His fingertips glide over the carved wooden clouds and stop at one tiny spot beneath the wing of the last crane. Hand only.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] a wall clock ticking, sparrows outside, a radio far away in the village. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

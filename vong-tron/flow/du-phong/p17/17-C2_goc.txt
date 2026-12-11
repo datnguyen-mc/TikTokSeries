@@ -1,0 +1,28 @@
+A single continuous 9-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] A small office room behind the shop counter: a waist-high grey steel safe with an electronic keypad, a wooden desk with a lamp and a hard-cover ledger, a small ancestral shelf with a red lamp high on the wall, a dark doorway to the bedroom. Light: daytime: grey daylight from the shop, the desk lamp off. The attached image "Bối cảnh · Phòng két" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The safe is on frame-left, the desk in the centre, the doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a plain grey-blue cotton house blouse with matching trousers. Attached image: "Bà Ngân · Đồ bộ ở nhà".
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a navy polo shirt with a breast pocket, light trousers, a gold watch. Attached image: "Ông Thịnh · Áo polo đi tiếp khách".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Ngan sits on the chair beside the open safe on frame-left, already seated; the doorway is on frame-right. Screen sides: @Ngan on the frame-left side; @Thinh on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium-wide shot of @Ngan and @Thinh on a 32mm lens, figures framed from the knees up; from behind the desk, the doorway on frame-right. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Thinh walks past the open doorway on frame-right, looking at his phone (screen turned away). @Ngan closes the box and asks without turning her head. He pauses, answers lightly and walks on out of sight. She answers the empty doorway.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 1.0s–3.8s · @Ngan (woman of 52, quiet even alto, unhurried): "Anh có thấy cái vòng của em đâu không?"
+- 4.4s–6.1s · @Thinh (man of 55, thick baritone that stammers when cornered): "Chắc em cất đâu rồi quên."
+- 6.7s–7.3s · @Ngan (woman of 52, quiet even alto, unhurried): "Chắc thế."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] the soft beeps of a keypad, a clock ticking, the house asleep. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

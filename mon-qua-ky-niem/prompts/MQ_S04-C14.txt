@@ -1,0 +1,11 @@
+MQ S04-C14 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of a classic mansion. Long wooden table with 8 chairs, crystal chandelier, stone fireplace, moss-green velvet curtains. Night, warm chandelier and candle light.
+IN FRAME: Lily (L2: white dress with a bow at the waist). References: Lily-L2, LOC-2A.
+CHARACTER LILY: American girl, 8, light-brown hair in one long braid. VOICE: soft, clear child's voice.
+SHOT: 85 mm close-up of Lily, static.
+ACTION: Lily looks up at her father off-screen with a worried face.
+PROPS: none.
+DIALOGUE: none
+EMOTION: Worried, sensing something.
+END: She keeps looking at him.

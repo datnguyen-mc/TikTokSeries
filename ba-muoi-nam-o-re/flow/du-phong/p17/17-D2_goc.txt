@@ -1,0 +1,27 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[PLACE] The same main hall at an ordinary family meal: the upper tray of simple dishes on a low round table in the middle of the hall; the small lower tray on a straw mat on the floor right beside the kitchen doorway; the altar behind. Light: the next morning in 2009: soft grey daylight after rain, slightly faded colours. The attached image CanhGianTho is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The upper tray is in the centre with the altar behind it. The lower tray is on frame-right on the floor by the kitchen doorway.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Doan62 = Cụ Đoan, his mother-in-law, the head of the house: a stern 62-year-old Vietnamese woman with greying hair in a tight bun, thin pressed lips, sharp proud eyes and the first deep lines on her face; wears a dark navy-purple traditional blouse and black trousers. Attached Flow character: Doan62.
+- @Khiem40 = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a lean 40-year-old Vietnamese man with short black hair greying at the temples, a gentle tired face, a small mole under his left eye, rough hands; wears a grey sleeveless undershirt under a dark canvas apron. Attached Flow character: Khiem40.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Khiem40 sits on the straw mat at the small lower tray by the kitchen doorway; @Doan62 stands over the tray. Screen sides: @Doan62 on the frame-left side; @Khiem40 on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Doan62 and @Khiem40 on a 35mm lens, both framed from the waist up in the same frame; Khiêm seated on the mat, Đoan standing over him. Locked-off static framing, perfectly still.
+
+[ACTION] @Doan62 says it coldly, looking down at him. @Khiem40 bows his head.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–2.5s · @Doan62 says (woman of 62, sharp cold Northern voice): Ăn bám thì ngồi đấy.
+- 3.1s–3.7s · @Khiem40 says (man of 40, soft tired Northern voice): Vâng ạ.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] bowls and chopsticks, a wall clock, rain dripping from the eaves. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

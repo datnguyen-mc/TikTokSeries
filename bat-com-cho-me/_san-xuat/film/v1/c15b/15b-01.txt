@@ -1,0 +1,21 @@
+A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue-grey winter night tones, deep shadows.
+
+[PLACE] A modest dusty used-motorbike trading yard in a Northern Vietnamese district town on a cold overcast winter afternoon: a rusted corrugated-iron roof over wet concrete, rows of old unbranded motorbikes parked tightly, grey winter light. Match the attached location image (Bối cảnh · Chợ xe máy cũ thị trấn): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @AnhThat = Anh Thật, the husband, a construction worker (a 38-year-old Vietnamese construction worker); wears a worn dark-olive padded winter jacket over a faded grey shirt, dusty dark khaki trousers, scuffed canvas shoes. Attached character: Anh Thật · Áo khoác rét đi bán xe.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: an old red-and-cream step-through motorbike with no badges or logos, a cracked seat patched with tape, a wire basket on the front (attached image: Đạo cụ · Xe máy cũ).
+
+[CAMERA] 50mm medium shot under the rusted tin roof, slow push-in.
+
+[ACTION] Cold overcast afternoon at the district used-motorbike yard: AnhThat in his dark-olive winter jacket gently wipes dried mud off the taped seat and wire basket of his old red-and-cream motorbike one last time with his sleeve.
+
+[DIALOGUE] None. Every mouth stays closed; no voices at all.
+
+[SOUND] passing town motorbikes, cold wind, distant street chatter; passing street traffic. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

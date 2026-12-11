@@ -1,0 +1,26 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Close-up of @Thinh on an 85mm lens, the face filling the frame, shallow focus; in the corner behind the cupboard. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the family kitchen, the same set as the previous clip. Light: mid-morning daylight coming in through the door and windows, soft and even, a little incense haze in the air. The attached image "Bối cảnh · Bếp" is this set: match it from the new camera angle; never show the image itself. Layout rule: The dish cupboard and its hidden corner are on frame-left, the prep table in the centre, the doorway on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a crisp white long-sleeved shirt, dark dress trousers, a leather belt; right now: a heavy gold watch on his left wrist. Attached image: "Ông Thịnh · Sơ mi trắng ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Thinh and @Diem stand close together in the narrow corner behind the tall dish cupboard on the frame-left side of the kitchen: @Thinh on the left, @Diem on the right; the doorway to the living room is on frame-right. @Thinh belongs on the frame-left side of this scene: when looking at the others, @Thinh looks toward frame-right.
+
+[ACTION] @Thinh turns his head toward the photograph, turns back; his mouth works; the answer comes out barely audible.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–1.6s · @Thinh (man of 55, thick baritone that stammers when cornered; barely audible, defeated): "…Con trai anh."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] pots simmering, a knife on a board, voices from the next room. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

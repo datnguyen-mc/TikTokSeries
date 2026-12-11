@@ -1,0 +1,26 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium shot of @Vuong30 on a 40mm lens, framed from the waist up. Locked-off static framing, perfectly still.
+
+[PLACE] Still the wedding yard, the same set as the previous clip. Light: a bright day in 1996, warm and slightly faded. The attached image CanhSanCuoi1996 is this set: match it from the new camera angle; never show the image itself. Layout rule: The main tables are in the centre; the small lower tray is on a mat on frame-right by the kitchen doorway.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Vuong30 = Ông Vượng, his brother-in-law, the eldest son: a stocky 30-year-old Vietnamese man with black hair combed back, a round face and a cocky smile; wears a white short-sleeved shirt with a dark tie, tucked into dark trousers, dressed up for his sister's wedding. Attached Flow character: Vuong30.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] at the wedding feast: @Doan50 and @Vuong30 stand at the main tables on frame-left; the young couple stand by the small lower tray on a mat by the kitchen doorway on frame-right. @Vuong30 belongs on the frame-left side of this scene: when looking at the others, @Vuong30 looks toward frame-right.
+
+[ACTION] @Vuong30 grins and waves the groom toward the kitchen side.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–3.6s · @Vuong30 says (man of 30, loud cocky Northern voice): Chú ngồi đây cho gần bếp. Ăn xong còn dọn.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] village chatter, bowls, a cassette player far away without a clear melody. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

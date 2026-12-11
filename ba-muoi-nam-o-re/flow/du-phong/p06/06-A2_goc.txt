@@ -1,0 +1,29 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The same main hall laid for the birthday lunch: the upper tray of dishes on a low round table in the middle of the hall; the lower tray on a straw mat on the floor right beside the kitchen doorway; the altar glowing behind. Light: around noon: bright daylight bouncing in from the yard, warm. Layout rule: The upper tray is in the centre: cụ Đoan sits at its head with her back to the altar, the guests around it. The lower tray is on frame-right on the floor by the kitchen doorway.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Doan = Cụ Đoan, his mother-in-law, the head of the house: tiny woman of 80, white hair in a bun, sharp proud eyes; wears a deep red velvet áo dài over black trousers, a black velvet khăn vấn turban. Attached Flow character: Doan.
+- @Vuong = Ông Vượng, his brother-in-law, the eldest son: heavy-set man of 60, gelled-back dyed black hair, round fleshy face; wears a grey business suit with a shiny tie; right now: a big gold watch on his left wrist. No image attached: keep this person exactly as described and as seen earlier.
+- @Dieu = Bà Diệu, Vượng's wife: plump woman of 57, permed shoulder-length hair, heavy make-up; wears a loud bright floral áo dài, a jade bangle and gold earrings. No image attached: keep this person exactly as described and as seen earlier.
+- @Tuong = Ông Tường, Châu's father, a wood-art collector: slim man of 62, gold-rimmed glasses, neat grey hair; wears a brown tweed jacket over a cream shirt. Attached Flow character: Tuong.
+- @Chau = Châu, Bách's girlfriend: young woman of 25, long straight black hair, calm kind face; wears a pale pink áo dài. No image attached: keep this person exactly as described and as seen earlier.
+- @Bach = Bách, Khiêm and Thục's son: tall young man of 27, neat short black hair, a small dimple on his right cheek; wears a crisp white shirt and dark slacks. No image attached: keep this person exactly as described and as seen earlier.
+- @Khiem = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: thin, slightly stooped man of 58, salt-and-pepper hair, a small mole under his left eye; wears a worn ivory long-sleeved shirt with a frayed collar, sleeves rolled to the forearm, old grey trousers. Attached Flow character: Khiem.
+Exactly 7 people in focus; each named person appears once.
+
+[BLOCKING] lunch: @Doan sits at the head of the upper tray in the middle of the hall with @Vuong, @Dieu, @Tuong, @Chau and @Bach around it; the small lower tray is on a mat on the floor by the kitchen doorway on frame-right, where @Khiem sits. Screen sides: @Doan in the centre; @Vuong on the frame-left side; @Dieu on the frame-left side; @Tuong on the frame-right side; @Chau on the frame-right side; @Bach on the frame-right side; @Khiem on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Wide shot on a 24mm lens; from the front door, the whole hall. Locked-off static framing, perfectly still.
+
+[ACTION] The full upper tray in the middle of the hall with the family and guests around it; far to the right by the kitchen doorway, @Khiem eats alone at the lower tray.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] bowls and chopsticks, a wall clock, voices in the yard. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

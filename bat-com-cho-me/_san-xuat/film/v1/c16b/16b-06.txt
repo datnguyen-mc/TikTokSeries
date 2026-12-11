@@ -1,0 +1,23 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: cold blue-grey winter night tones, deep shadows.
+
+[PLACE] The rusty iron gate of the village house opening onto a narrow concrete lane between low brick walls and banana trees; daylight. Match the attached location image (Bối cảnh · Cổng nhà Thật): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BaSau = Bà Sáu, the husband's mother, the next-door neighbour (a 66-year-old Vietnamese grandmother in a black velvet headband); wears a faded brown traditional blouse with cloth buttons, loose black satin trousers, a black velvet headband wrapped around her hair, wooden clogs. Attached character: Bà Sáu · Áo cánh nâu.
+- @AnhThat = Anh Thật, the husband, a construction worker (a 38-year-old Vietnamese construction worker); wears an old grey hand-knitted wool sweater with a darned left elbow over a collared shirt, dark trousers, rubber sandals. Attached character: Anh Thật · Áo len xám.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot moving toward the bamboo fence, locked off.
+
+[ACTION] BaSau turns away toward her own gate clutching the booklet; AnhThat walks slowly beside her supporting her elbow.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–4.4s, @BaSau (woman of 66, rough nasal voice, blunt and fast, scolding): Nói thì dễ lắm. Làm được hãy quay về nhìn mặt các con mày.
+- 4.9s–8.5s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Mẹ vào nhà nghỉ đi, trưa rồi để con nấu nước cho mẹ.
+After the last word nobody speaks until 10.0s. Never read these directions aloud.
+
+[SOUND] a motorbike passing in the lane, chickens. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

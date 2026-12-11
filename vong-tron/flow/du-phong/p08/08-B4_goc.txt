@@ -1,0 +1,27 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] A small stylish serviced apartment at night: a dressing table with a round mirror, a bed with a pale bedspread, a floor lamp, rain streaking the window. Light: a rainy night: one warm floor lamp, rain streaking the dark window. The attached image "Bối cảnh · Căn hộ của Diễm" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The dressing table is on frame-left, the bed in the centre, the entrance door on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears an ivory silk house dress under a thin cardigan, hair loosely pinned up; right now: both her wrists bare. Attached image: "Diễm · Váy lụa ở nhà".
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a loud open-collar patterned shirt, a thin silver chain, ripped jeans; right now: his hair and shoulders wet with rain. Attached image: "Bảo · Sơ mi hoa đi chơi".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] the entrance door on frame-right has just opened: @Bao stands just inside it, wet from the rain; @Diem stands facing him on frame-left. Screen sides: @Diem on the frame-left side; @Bao on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Diem and @Bao on a 35mm lens, both framed from the waist up in the same frame; just inside the entrance door. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Diem looks up into his face, serious for once. @Bao lays his free hand on his heart and swears it with his easy grin.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–2.7s · @Diem (woman of 27, low velvety voice, cool and controlled): "Anh đừng biến em thành con ngốc."
+- 3.3s–4.9s · @Bao (man of 24, light easy tenor): "Anh mà thế thì trời đánh."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] rain on the window, a phone vibrating, distant traffic. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

@@ -1,0 +1,11 @@
+MQ S06-C03 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-5: open-plan architecture studio. One large drafting table, white wooden house models, shelves of rolled drawings, steel-framed windows. Morning, slanting sunlight with soft dust in the air.
+IN FRAME: Daniel (DA2: white shirt with rolled sleeves, grey trousers). References: Daniel-DA2, LOC-5-day.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Daniel at the table, static.
+ACTION: Daniel picks up the pencil, holds it over a blank drawing sheet, cannot begin, and puts the pencil down.
+PROPS: 1 pencil, blank drawing sheets.
+DIALOGUE: none
+EMOTION: Blocked, heavy.
+END: The pencil lies on the blank sheet.

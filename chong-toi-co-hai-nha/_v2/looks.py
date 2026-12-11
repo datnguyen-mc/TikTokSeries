@@ -1,0 +1,87 @@
+"""Chồng Tôi Có Hai Nhà — nhân vật theo bộ trang phục (mỗi bộ = 1 nhân vật trên Flow) và bối cảnh (không tên địa danh)."""
+
+FACE = {
+    "Hanh": "a beautiful 34-year-old Vietnamese woman, slender and composed, fair skin, a sleek chin-length straight black bob, sharp intelligent dark eyes under straight brows, a small beauty mark under her left eye, natural rose lips",
+    "Duc": "a handsome 38-year-old Vietnamese man, tall and broad-shouldered, short cropped black hair, a square jaw, thick dark brows, a small mole on his right cheek, a warm easy smile",
+    "Thao": "a 33-year-old Vietnamese woman with a warm approachable face, long wavy dark-brown hair with soft curtain bangs, a round face, large dark eyes, a gentle smile",
+    "Phong": "a lean 40-year-old Vietnamese man, slicked-back black hair, narrow watchful eyes, a neatly trimmed short goatee, a thin confident smile, no glasses",
+    "Lien": "a stern 63-year-old Vietnamese grandmother, silver-streaked hair in a tight low bun, sharp eyes, thin pressed lips, a green jade bangle on her wrist",
+    "Na": "a serious, bright 8-year-old Vietnamese girl with long black hair in a single neat braid, large thoughtful dark eyes, a small round face",
+    "Bin": "a sweet chubby 5-year-old Vietnamese boy with a short bowl haircut, round rosy cheeks, bright curious eyes",
+    "Quyen": "a sharp 45-year-old Vietnamese female lawyer, short pixie-cut black hair with a silver streak, a calm steady gaze, small pearl studs",
+}
+NAME = {"Hanh": "Hạnh", "Duc": "Đức", "Thao": "Thảo", "Phong": "Phong", "Lien": "Bà Liên", "Na": "Na", "Bin": "Bin", "Quyen": "Quyên"}
+ROLE = {"Hanh": "the wife", "Duc": "the husband", "Thao": "the best friend", "Phong": "the business partner",
+        "Lien": "the mother-in-law", "Na": "the daughter", "Bin": "the little boy", "Quyen": "the lawyer"}
+VOICE = {  # câu tả giọng cố định, lặp y hệt mọi clip; không gắn giọng preset Flow
+    "Hanh": "woman of 34, low clear alto, controlled and precise, quiet steel under the calm, crisp Hà Nội diction",
+    "Duc": "man of 38, deep warm baritone, easygoing but tired, slightly rough",
+    "Thao": "woman of 33, soft sweet mezzo with a breathy coaxing tone that turns sharp when cornered",
+    "Phong": "man of 40, dry nasal tenor, smooth and quick, always a little amused",
+    "Lien": "woman of 63, firm raspy elderly voice, clipped and commanding",
+    "Na": "girl of 8, clear thin child's voice, serious and careful",
+    "Bin": "boy of 5, high bright little child's voice, a bit lispy",
+    "Quyen": "woman of 45, brisk low voice, dry and matter-of-fact",
+}
+FLOW_VOICE = {}
+RATE = {"Na": 3.8, "Bin": 3.4, "Lien": 3.8}
+
+LOOKS = {
+    "HA1": ("Hanh", "Hạnh · Ở nhà", "a cream cable-knit sweater, beige wide-leg trousers, a thin gold wedding ring"),
+    "HA2": ("Hanh", "Hạnh · Công sở", "a tailored navy blazer over a white silk blouse, grey trousers, a slim silver watch, a thin gold wedding ring"),
+    "HA3": ("Hanh", "Hạnh · Áo khoác đen", "a long black trench coat over a black turtleneck, black trousers, a thin gold wedding ring"),
+    "HA4": ("Hanh", "Hạnh · Váy hồng", "a dusty-rose long-sleeve midi dress, small gold earrings, a thin gold wedding ring"),
+    "HA5": ("Hanh", "Hạnh · Đồ ngủ", "a long-sleeve charcoal-grey silk pajama set"),
+    "HA6": ("Hanh", "Hạnh · Áo dài đen", "a black silk áo dài with fine silver embroidery at the collar over white silk trousers, a pearl necklace"),
+    "HA7": ("Hanh", "Hạnh · Sơ mi trắng", "a crisp white linen shirt, light-grey tailored trousers, no ring"),
+    "DU1": ("Duc", "Đức · Sơ mi công trình", "a light-blue work shirt with rolled sleeves, dark-grey trousers, a steel wristwatch, a gold wedding ring"),
+    "DU2": ("Duc", "Đức · Ở nhà", "a navy polo shirt, beige chinos, a gold wedding ring"),
+    "DU4": ("Duc", "Đức · Vest đen", "a black suit with a white shirt and no tie"),
+    "DU5": ("Duc", "Đức · Áo bomber", "a dark-olive bomber jacket over a black T-shirt, jeans"),
+    "TH1": ("Thao", "Thảo · Ở nhà", "a plain white cotton T-shirt and a long navy floral maxi skirt, white sandals"),
+    "TH2": ("Thao", "Thảo · Váy len xanh", "a pastel-blue knit cardigan dress, small pearl earrings, a thin gold necklace"),
+    "TH3": ("Thao", "Thảo · Áo dài đỏ", "a bright red silk áo dài with gold floral embroidery over white trousers, gold earrings"),
+    "TH4": ("Thao", "Thảo · Váy hoa vàng", "a yellow dress with tiny white flowers, a straw tote bag"),
+    "PH1": ("Phong", "Phong · Vest xám", "a slim light-grey suit, an open-collar black shirt, a gold watch"),
+    "PH2": ("Phong", "Phong · Polo đen", "a black polo shirt and dark jeans, car keys in hand"),
+    "LI1": ("Lien", "Bà Liên · Áo lụa nâu", "a brown silk traditional blouse with cloth buttons, black silk trousers"),
+    "LI2": ("Lien", "Bà Liên · Áo dài tím", "a deep-purple velvet áo dài, a gold necklace"),
+    "NA1": ("Na", "Na · Đồng phục", "a white short-sleeve school shirt and a navy pleated skirt"),
+    "NA2": ("Na", "Na · Đồ ngủ", "light-blue long pajamas printed with little white clouds"),
+    "NA3": ("Na", "Na · Váy sinh nhật", "a white tulle party dress with a small pink bow, a paper birthday crown"),
+    "NA4": ("Na", "Na · Áo mưa vàng", "a bright yellow hooded raincoat over light-blue pajamas, small rubber boots"),
+    "NA5": ("Na", "Na · Áo dài hồng", "a small pale-pink silk áo dài"),
+    "BI1": ("Bin", "Bin · Áo khủng long", "a green T-shirt with a cartoon dinosaur and navy shorts"),
+    "BI2": ("Bin", "Bin · Áo dài xanh", "a small royal-blue silk áo dài and a matching round khăn xếp hat"),
+    "QU1": ("Quyen", "Quyên · Vest đen", "a sharp black pantsuit, a white shirt, a slim leather folder"),
+}
+
+PLACE = {
+    "S1": ("the family dining room", "the open kitchen and dining room of a modern family townhouse in the morning: a long warm-oak dining table, white kitchen cabinets, a bowl of fruit, a school bag on a chair, morning sun through a big window"),
+    "S2": ("the family living room at night", "the living room of a modern family townhouse at night: a grey fabric sofa, a low oak coffee table, framed family photos, a tall floor lamp, curtains drawn; warm lamplight and deep shadows"),
+    "S3": ("the parked SUV", "the interior of a black SUV parked in a quiet home garage by day: tan leather seats, a child seat in the back, dust motes in a shaft of light from the garage door"),
+    "S4": ("the home study at night", "a small home study at night: a wooden desk with a laptop, stacks of bank statements, a red pen, a green-shaded banker's lamp, rain on the window; a single pool of lamplight"),
+    "S5": ("the car at night", "the interior of a small white car on a city road at night in the rain: wipers sweeping, red taillights blurring through the wet windshield, dashboard glow on the driver's face"),
+    "S6": ("the quiet alley", "a narrow quiet residential alley at night after rain: wet concrete, a pink bougainvillea spilling over a wall, a small two-storey house painted pale yellow with a green iron gate, one warm porch lamp"),
+    "S7": ("the yellow house living room", "the small cosy living room of the pale-yellow house: toy dinosaurs on a rug, a small fish tank glowing, a low sofa with a knitted throw, children's crayon drawings taped to the wall; warm yellow light"),
+    "S8": ("the riverside at night", "a deserted riverside promenade at night: an iron railing, a wooden bench, a long bridge strung with lights reflected on black water; cold blue light and wind"),
+    "S9": ("the girl's bedroom", "an 8-year-old girl's tidy bedroom: a small white desk with schoolbooks, a bed with a cloud-print quilt, paper stars hanging from the ceiling, fairy lights; soft warm glow"),
+    "S10": ("the grandmother's house", "the main room of an old family house: dark carved-wood furniture, a round wooden table set for lunch with rice and dishes, a wooden ancestral altar with incense and fruit in the background, slanting afternoon light through wooden shutters"),
+    "S11": ("the café", "a quiet stylish café by day: a small marble table, rattan chairs, hanging plants, a big window onto a leafy street; soft warm daylight"),
+    "S12": ("the law office", "a lawyer's office by day: dark wooden shelves of law books, a broad desk with neat folders, a leather armchair, venetian-blind light stripes"),
+    "S13": ("the clinic corridor", "a clean modern medical laboratory clinic corridor: white walls, a row of pale-blue chairs, a reception counter, frosted glass doors; cool even white light"),
+    "S14": ("the yellow house at dawn", "the green iron gate of the small pale-yellow house in a quiet alley at dawn: light mist, the pink bougainvillea, wet ground, a black sedan parked by the wall; grey-blue dawn light"),
+    "S15": ("the company office", "a construction company office: glass partitions, architectural blueprints pinned to a wall, a white scale model of an apartment tower, a meeting table piled with ledgers and binders; cool daylight"),
+    "S16": ("the yellow house kitchen at night", "the small kitchen of the pale-yellow house late at night: a little dining table with two mugs of tea, a fridge covered in a child's drawings, a single pendant lamp; warm light in a dark house"),
+    "S17": ("the rainy street", "a city street at night in heavy rain: a covered bus stop, puddles reflecting neon-free street lamps, passing headlights smearing through the rain"),
+    "S18": ("the hospital corridor at night", "a hospital emergency wing corridor at night: pale green walls, a row of plastic chairs, a closed treatment-room door with a frosted window, flickering cool fluorescent light"),
+    "S19": ("the construction site", "an unfinished high-rise construction site at dusk: bare concrete floors, steel rebar, scaffolding, a temporary site office with a lit window, orange sky behind the city"),
+    "S20": ("the ceremony courtyard", "the courtyard of an old family house dressed for a family ceremony: red silk lanterns, round tables with white cloths and red chopsticks, rows of relatives seated in soft focus, an apricot-blossom tree; warm afternoon light"),
+    "S21": ("the altar room", "the altar room of an old family house dressed for a ceremony: a tall dark-wood ancestral altar glowing with red candles and incense smoke, trays of fruit and a roast chicken, red cloth on the table; warm candle-red light"),
+    "S22": ("the new apartment", "a bright new apartment on a sunny morning: white walls, light wood floor, potted plants, a small round dining table by a big window, unpacked boxes in a corner; fresh clean sunlight"),
+    "S23": ("the audit firm", "a modern audit firm office by day: rows of glass desks, monitors showing only charts and blurred columns, a glass meeting room; clean cool light"),
+    "S24": ("the family kitchen at night", "the open kitchen of the family townhouse late at night: lights off except the cooker-hood light, a dark staircase beside it, the fridge humming"),
+    "S26": ("the apartment gate", "the street-level gate of a modern apartment building on a sunny morning: a low hedge, a bench, young trees, bright clean sunlight"),
+    "S27": ("the car at dawn", "the interior of a small white car parked at the mouth of a quiet alley at dawn: misted windows, grey-blue light, a paper coffee cup on the dashboard"),
+    "S25": ("the kindergarten gate", "the gate of a cheerful kindergarten in the afternoon: a low painted fence, a small playground with a slide, parents in soft focus; warm afternoon light"),
+}

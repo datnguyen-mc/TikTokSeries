@@ -1,0 +1,25 @@
+A single continuous 9-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] A cramped old pawnshop: a glass display counter full of rings and watches, a steel cabinet, a desk lamp, a wall clock without numbers, an iron grille door open to the street; no signs and no writing. Light: dim interior: one desk lamp on the counter, daylight from the street door. Layout rule: Ông Lộc is always behind the counter on frame-right; customers stand in front of it on frame-left.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Loc = Ông Lộc, the pawnbroker: a thin 60-year-old Vietnamese pawnbroker, glasses low on his nose, sparse grey hair; wears a white sleeveless undershirt, a paper fan in his hand. Attached image: "Ông Lộc · Áo may ô".
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a loud open-collar patterned shirt, a thin silver chain, ripped jeans. Attached image: "Bảo · Sơ mi hoa đi chơi".
+Exactly 2 people in focus; each named person appears once.
+The attached image "Đạo cụ · Chiếc vòng vàng có vết móp" shows the bangle: plain smooth yellow gold, no stones, one small dent.
+
+[BLOCKING] @Bao stands in front of the glass counter on frame-left; @Loc sits behind it on frame-right. Screen sides: @Loc on the frame-right side; @Bao on the frame-left side. Nobody swaps sides.
+
+[CAMERA] Medium shot of @Loc on a 40mm lens, framed from the waist up; behind the counter, the glass cabinet beside him. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Loc writes a few words on a small slip of paper (never readable), tears it off and slides it across the glass. He lays the bangle on a velvet tray inside the glass cabinet, among rows of other families' wedding rings, and locks the little door. @Bao's hand takes the slip and pushes it into his jeans pocket.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] an old fan, the street outside, a clock ticking. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

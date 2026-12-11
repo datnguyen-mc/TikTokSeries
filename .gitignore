@@ -75,3 +75,7 @@ filmcraft/
 **/_qc/aud/
 **/_qc/tmp/
 **/_build/
+
+# Local Node runtime + npm cache for the english-dubbing editor (node binary is >100 MB)
+english-dubbing/tools/node/
+english-dubbing/tools/npm-cache/

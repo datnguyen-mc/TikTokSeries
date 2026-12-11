@@ -1,0 +1,27 @@
+EXTEND the previous clip by 8 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[CAMERA] No cut. Keep exactly the same camera setup, framing and focus as the previous clip: Medium two-shot of @Chinh and @Khiem28AoXanh on a 35mm lens, both framed from the waist up in the same frame. Locked-off static framing, perfectly still.
+
+[PLACE] Still cụ Chính's bedroom; nothing in the place changes. Light: night in 1996: one oil lamp, deep shadows.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Chinh = Cụ Chính, Khiêm's father-in-law, an old master carver: a gaunt 58-year-old Vietnamese man with thin grey hair, hollow cheeks and proud tired eyes; wears a plain white traditional shirt, a thin blanket over his legs. Attached Flow character: Chinh.
+- @Khiem28AoXanh = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a lean 28-year-old Vietnamese man with short thick black hair, a gentle earnest face, quiet patient eyes, a small mole under his left eye, strong rough hands; wears a clean but faded pale blue short-sleeved shirt tucked into brown trousers, his best shirt. Attached Flow character: Khiem28AoXanh.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Chinh lies propped against pillows on the bed on frame-left; @Khiem28AoXanh sits on a stool beside the bed on frame-right. Screen sides: @Chinh on the frame-left side; @Khiem28AoXanh on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Khiem28AoXanh asks the only question that matters to him. @Chinh answers without looking away.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–1.7s · @Khiem28AoXanh says (man of 28, warm soft Northern voice, a little shy): Còn tên con?
+- 2.3s–6.6s · @Chinh says (man of 58, weak hoarse Northern voice, slow but firm): Không ai được biết. Kể cả mẹ nó, kể cả cái Thục.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] an oil lamp hissing, crickets outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

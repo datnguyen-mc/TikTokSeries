@@ -1,0 +1,26 @@
+EXTEND the previous clip by 6 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Close-up of @Doan62 on an 85mm lens, the face filling the frame, shallow focus; outside the window, rain on her shoulders. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the carpentry workshop, the same set as the previous clip. Light: a rainy night in 2009: the hanging bulb glowing over the workbench inside, darkness and falling rain outside the window, the small flame of the oil lamp in Đoan's hand. The attached image CanhXuongMoc is this set: match it from the new camera angle; never show the image itself. Layout rule: Seen from outside through the small rain-streaked window: the workbench and Khiêm inside on frame-left, the window frame and Đoan in the dark on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Doan62 = Cụ Đoan, his mother-in-law, the head of the house: a stern 62-year-old Vietnamese woman with greying hair in a tight bun, thin pressed lips, sharp proud eyes and the first deep lines on her face; wears a dark navy-purple traditional blouse and black trousers. Attached Flow character: Doan62.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Doan62 stands outside the small window of the workshop in the rain, holding an oil lamp; inside, @Khiem40 bends over the workbench. @Doan62 belongs on the frame-right side of this scene: when looking at the others, @Doan62 looks toward frame-left.
+
+[ACTION] @Doan62 watches through the glass and whispers to herself.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–4.9s · @Doan62 says (woman of 62, sharp cold Northern voice; to herself, barely audible): Mười ba năm nay, đêm nào nó cũng thức thế này à?
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] heavy rain on leaves and the tin roof, a chisel tapping softly inside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

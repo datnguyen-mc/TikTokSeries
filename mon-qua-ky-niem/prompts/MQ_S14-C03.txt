@@ -1,0 +1,12 @@
+MQ S14-C03 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4A: hotel ballroom. High ceiling, 3 crystal chandeliers, round tables with white cloths, white flowers, a low stage with one lectern, plain navy velvet backdrop with no text. Night, warm chandelier light. Screen-left: Margaret. Screen-right: Lily.
+IN FRAME: Margaret (M3: silver-grey long velvet dress); Lily (L2: white dress with a bow at the waist); background guests in evening wear, soft-focus and silent. References: Margaret-M3, Lily-L2, LOC-4A.
+CHARACTER MARGARET: American woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+CHARACTER LILY: American girl, 8, light-brown hair in one long braid. VOICE: soft, clear child's voice.
+SHOT: 50 mm two-shot at the front round table, static.
+ACTION: Margaret sits with her hands folded and does not applaud. Lily, beside her, looks up at her grandmother. Background guests applaud out of focus.
+PROPS: none.
+DIALOGUE: none
+EMOTION: Margaret stony. Lily unsure.
+END: Margaret keeps looking at the stage.

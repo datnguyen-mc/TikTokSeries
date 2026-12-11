@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""Use the installed desktop app's supported CLI and existing backend."""
+import json, os, sys
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]
+runtime=json.loads((root/'config/runtime.json').read_text())
+cli=runtime['voice_studio_cli']
+os.execv(cli,[cli,*sys.argv[1:]])
+

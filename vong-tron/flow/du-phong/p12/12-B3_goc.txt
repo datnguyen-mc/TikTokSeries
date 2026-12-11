@@ -1,0 +1,25 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The cement storeroom behind the shop: tall stacks of grey cement bags forming a narrow aisle, a high barred window throwing a shaft of dusty light, a hand trolley. Light: a shaft of dusty daylight from the high barred window; the rest in cool shadow. The attached image "Bối cảnh · Kho xi măng" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: Thịnh is always on frame-left of the aisle, Bảo on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a creased white T-shirt and blue jeans. Attached image: "Bảo · Áo phông trắng".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Thinh and @Bao stand face to face in the narrow aisle between two tall stacks of cement bags: @Thinh on frame-left, @Bao on frame-right. @Bao belongs on the frame-right side of this scene: when looking at the others, @Bao looks toward frame-left.
+
+[CAMERA] Medium close-up of @Bao on a 50mm lens, framed from the chest up, at eye level; between the cement stacks. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[ACTION] @Bao shrugs, stung, and says it straight at him.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–4.0s · @Bao (man of 24, light easy tenor): "Thì bố lấy của mẹ đem cho bồ, bố còn hỏi con."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] muffled voices from the yard, dust settling, a far-off truck. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

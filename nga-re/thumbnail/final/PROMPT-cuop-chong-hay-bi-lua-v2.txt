@@ -1,0 +1,33 @@
+Mode: built-in ImageGen
+Date: 2026-12-05
+
+Use case: ads-marketing.
+Create a new, highly compelling cinematic Vietnamese family-drama YouTube thumbnail for the film “NGÃ RẼ”. Landscape 16:9. This is designed three-character promotional key art about infidelity, not a literal reproduced film frame. The affair and betrayal must be immediately obvious, while staying humane and true to the characters. All three adults fully clothed.
+
+STRICT ACTOR IDENTITY:
+Reference 1 = DIỆP, the wife: reproduce this exact mature Vietnamese woman's face, tired expressive eyes, natural skin and small mole below the mouth, black hair swept up in a black claw clip with loose wisps, light blue office button shirt. Do not beautify, de-age or replace her face.
+Reference 2 = TRÂM, the younger colleague/mistress: reproduce this exact Vietnamese woman's face and small lower-cheek mole, short chestnut bob with wispy fringe, gold leaf-shaped dangling earrings, mustard knit sweater. She MUST NOT become a generic glamorous woman with long hair or a red dress.
+Reference 3 = KHANG, the husband: reproduce this exact middle-aged Vietnamese man's face, short dark side-parted hair greying at temples, thin gold-rim rounded rectangular glasses, light mustache and stubble, off-white office shirt with rolled sleeves and loosened dark tie. His distinctive glasses, facial hair and proportions are important.
+Preserve individual facial identities; no blending or swapping actors.
+
+COMPOSITION AND STORY:
+One cohesive intimate Vietnamese film scene with three large faces. DIỆP occupies the LEFT foreground, chest-up and three-quarter toward camera so both eyes remain readable. She stares directly at her husband with wounded disbelief, wet eyes, controlled anger, lips gently pressed, emotionally strong and dignified.
+KHANG is center-right, just one step behind her, looking toward Diệp with a caught, guilty frozen expression. TRÂM stands extremely close at his RIGHT side, shoulder touching his upper arm, unmistakably an intimate couple separated from the wife. Trâm's ONE visible hand rests naturally, flat, gently on Khang's near upper arm over his shirt, simple relaxed fingers and normal wrist. No interlocked fingers, no clasped overlapping hands, no hand behind a neck. All other hands are BELOW the crop or naturally hidden. Her face turns toward the wife, startled and uncertain, not smiling triumphantly. Husband keeps his arms low and out of frame. No kiss, no slap, no yelling, no grabbing. The visible closeness and intimate touch tell the affair story clearly.
+Diệp and Trâm faces are the largest, husband's face about 85 percent of their scale; all three eyes remain clear. Exactly these THREE people, no child, extra portraits, floating faces or background crowd.
+A narrow old doorjamb or natural vertical shadow separates the wife's side from the couple to express the broken marriage without collage borders. Restrained worn ochre wall, dark green painted door edge, a softly blurred warm lamp in a modest Hanoi rented room. No fancy wedding, hotel bed or invented scandal props.
+Close powerful framing. Soft cooler natural light on the wife, warm indoor light on the couple; unified film exposure with natural Vietnamese skin, textured pores, real hair, no glossy AI skin, no neon blue/orange overgrading. Background quiet and darker than faces. Sophisticated theatrical Vietnamese drama, high photographic realism, subtle film grain.
+
+TEXT DESIGN:
+Only two text areas, precise Vietnamese diacritics. Keep every face unobstructed. At upper-left in a modest film-title lockup, write exactly “NGÃ RẼ”. Custom refined ivory high-contrast serif, restrained branching flourish on the R, elegant and compact, at most 24% image width, nothing ornate competing with faces.
+Across the lower portion, chiefly lower center/right, over a clean natural dark falloff, write exactly on two balanced lines:
+“CƯỚP CHỒNG”
+“HAY BỊ LỪA?”
+First line deep vivid cinnabar/burgundy red with sufficient contrast, second line warm ivory. Beautiful custom bold condensed cinematic serif with strong thick strokes and clean accented letters, high mobile readability, subtle aged-gold thin accent rule, no heavy bevel, no gold glitter or excessive decorative swashes. Text block occupies about 50% image width and at most 23% image height, 5% outer safe margins, visually balanced with wife's silhouette on left. Do not add quotation marks suggesting a literal dialogue quote.
+No extra tagline, fake phone messages, duration, episode badge, 4K, watermark, arrows, comic bubbles or clickbait stickers.
+Final image should communicate: a wife confronting her husband's affair, and a troubling question about his promises to the younger woman. Dramatic but uncluttered.
+
+References:
+/Users/iseul-a/Documents/TikTokSeries/nga-re/thumbnail/references/v11-t1030.jpg
+/Users/iseul-a/Documents/TikTokSeries/nga-re/thumbnail/references/v11-t1005.jpg
+/Users/iseul-a/Documents/TikTokSeries/nga-re/thumbnail/references/khang-ngoai-tinh-v11-t521.jpg
+

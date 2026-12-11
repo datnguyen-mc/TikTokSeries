@@ -1,0 +1,27 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium two-shot of @Doan and @Thuc on a 35mm lens, both framed from the waist up in the same frame; Thục hugging her mother from behind. Locked-off static framing, perfectly still.
+
+[PLACE] Still the main hall at lunch, the same set as the previous clip. Light: mid-afternoon: warm low sun slanting across the tiled floor. The attached image CanhGianTho is this set: match it from the new camera angle; never show the image itself. Layout rule: The upper tray is in the centre: cụ Đoan sits at its head with her back to the altar, the guests around it. The lower tray is on frame-right on the floor by the kitchen doorway.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Doan = Cụ Đoan, his mother-in-law, the head of the house: a small, very old 80-year-old Vietnamese woman with white hair in a bun, a deeply wrinkled face, thin pressed lips and sharp proud eyes; wears a deep red velvet áo dài over black trousers, a black velvet khăn vấn turban. Attached Flow character: Doan.
+- @Thuc = Bà Thục, his wife: a gentle 55-year-old Vietnamese woman with a soft oval face, hair in a low bun with grey strands, warm sad eyes, a small dimple on her right cheek; wears a muted blue áo dài over white trousers. Attached Flow character: Thuc.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] the lunch trays are still laid; @Doan stands by the rice pot next to the upper tray; @Khiem stands by the kitchen doorway on frame-right with @Thuc; @Dieu and @Vuong on frame-left. Screen sides: @Doan on the frame-left side; @Thuc on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Thuc wraps her arms around her mother from behind and whispers.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 1.5s–2.0s · @Thuc says (woman of 55, warm soft Northern voice, steady): Mẹ…
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] bowls and chopsticks, a wall clock, voices in the yard. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

@@ -1,0 +1,25 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Tight insert close-up on a 100mm macro lens, very shallow focus; on the keypad and handle of the steel safe. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the safe room, the same set as the previous clip. Light: night: the desk lamp lit, warm. The attached image "Bối cảnh · Phòng két" is this set: match it from the new camera angle; never show the image itself. Layout rule: The safe is on frame-left, the desk in the centre, the doorway on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: no apron; her left sleeve pushed up, a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+The attached image "Đạo cụ · Chiếc vòng vàng có vết móp" shows the bangle: plain smooth yellow gold, no stones, one small dent.
+
+[BLOCKING] @Ngan is alone, crouching at the open safe on frame-left.
+
+[ACTION] A woman's hand, a plain gold bangle with one small dent on its wrist, presses four keys on the softly glowing keypad of the safe; the lock whirs; the hand comes to rest flat on the closed steel door. Hand and wrist only; no face.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] the soft beeps of a keypad, a clock ticking, the house asleep; four soft keypad beeps, a lock whirring. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

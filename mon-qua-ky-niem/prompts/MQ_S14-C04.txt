@@ -1,0 +1,11 @@
+MQ S14-C04 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4A: hotel ballroom. High ceiling, 3 crystal chandeliers, round tables with white cloths, white flowers, a low stage with one lectern, plain navy velvet backdrop with no text. Night, warm chandelier light.
+IN FRAME: Daniel (DA4: black tuxedo, black bow tie). References: Daniel-DA4, LOC-4A.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Daniel beside the lectern, static.
+ACTION: Daniel stands with a small polite smile and lowered eyes.
+PROPS: none.
+DIALOGUE: none
+EMOTION: Enduring.
+END: He keeps his eyes down.

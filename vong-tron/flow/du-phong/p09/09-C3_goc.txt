@@ -1,0 +1,27 @@
+A single continuous 7-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The small back yard of the same shop-house: a pile of building sand under a second-floor balcony, an outdoor washing corner with a tap and basins, a clothesline, a narrow iron back gate onto an alley. Light: about 9 a.m.: clear morning sun, crisp shadows. Layout rule: The back gate is on frame-left; the house wall and balcony on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a creased white T-shirt and blue jeans; right now: a backpack on one shoulder. Attached image: "Bảo · Áo phông trắng".
+- @Ha = Hà, their daughter: a tall 29-year-old Vietnamese woman, hair tied back in a tight ponytail, a sharp no-nonsense face, quick eyes; wears a light-blue office shirt with rolled sleeves, dark trousers. Attached image: "Hà · Sơ mi xanh".
+- @Tu = Tú, the man from the bar: a skinny 25-year-old Vietnamese man with dyed light-brown hair and a cheeky tactless grin; wears a black-and-white baseball jacket over a T-shirt, skinny jeans. Attached image: "Tú · Áo khoác bóng chày".
+Exactly 3 people in focus; each named person appears once.
+
+[BLOCKING] @Bao stands inside the open back gate on frame-right; @Tu stands just outside it on frame-left, arms folded. Screen sides: @Bao on the frame-right side; @Ha on the frame-right side; @Tu on the frame-left side. Nobody swaps sides.
+
+[CAMERA] Medium-wide shot of @Tu, @Bao and @Ha on a 32mm lens, figures framed from the knees up; from the house side, the back gate on frame-left. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Bao spins toward the gate to slip away; @Tu simply leans in the gateway, filling it, and shakes his head with a grin. @Ha hooks two fingers into the back of @Bao's collar and marches him toward the house on frame-right. @Tu strolls after them, cheerful, and calls his line.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 3.5s–5.5s · @Tu (man of 25, nasal quick cheerful voice; trailing behind, cheerful): "Nhà có giỗ, cho em xin bát canh."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a dripping tap, sparrows, a motorbike in the alley. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

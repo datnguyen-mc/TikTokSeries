@@ -1,0 +1,38 @@
+Tool: built-in ImageGen
+References:
+/Users/iseul-a/Documents/TikTokSeries/nga-re/thumbnail/references/v11-t1030.jpg
+/Users/iseul-a/Documents/TikTokSeries/nga-re/thumbnail/references/v11-t1005.jpg
+/Users/iseul-a/Documents/TikTokSeries/nga-re/thumbnail/references/khang-ngoai-tinh-v11-t521.jpg
+
+Use case: identity-preserve / ads-marketing.
+Create a completely new premium Vietnamese cinema YouTube thumbnail for "NGÃ RẼ". Landscape 16:9, edge to edge. The story is an affair in which Khang tells Trâm that he is about to divorce, while discussing another baby with his wife Diệp. This is promotional composite key art expressing that conflicting promise, not a literal simultaneous three-person scene. Focus on confrontation between the two women and the husband's lie.
+
+REFERENCES ARE EXACT ACTOR IDENTITIES:
+1. DIỆP (wife): the mature Vietnamese woman with the light-blue button-up office shirt. Preserve her exact long oval face, slightly puffy tired eyes, real creases and skin, small mole below her mouth, understated natural lips, black hair up in a black claw clip with loose strands. Do not glamorize, de-age, change facial proportions, or replace her actress.
+2. TRÂM (younger woman): preserve this exact Vietnamese woman with short chestnut bob, wispy straight fringe, small mole on lower cheek, gold leaf-shaped dangling earrings, mustard knit crewneck sweater. Her rounder delicate face and actual eye/nose/mouth shapes must stay recognizable. No long hair, red dress, glamorous makeup or changed actress.
+3. KHANG (husband): preserve exact Vietnamese middle-aged man, short side-parted dark hair grey at temples, gold wire-frame glasses, slight moustache and stubble, off-white shirt and loose dark tie.
+
+NEW COMPOSITION:
+TRÂM is LARGE on the LEFT foreground, chest-up, her face occupying the upper-left third. In three-quarter view so both eyes show, she looks across at Diệp. Her eyes are wet and widened in disillusionment, brows tense and lips just parted, as if realizing what he told her was a lie. Subtle tear, real human acting, not an exaggerated scream.
+DIỆP is LARGE on the RIGHT foreground, slightly closer to the lens and equally dominant, face occupying upper-right third. She is upright, eyes level with Trâm, looking directly at her with quiet wounded strength. Wet red-rimmed eyes, jaw gently set, no sneer or triumphant grin, no cartoon rage. The eyes and expression communicate that she knows what he promised.
+KHANG is much SMALLER in the CENTRAL BACKGROUND between the two women, his face about 45 percent of either woman's face height. He appears halfway inside a softly shadowed doorway of a modest Hanoi room. Tense and unable to meet either woman's eyes. Glasses and moustache remain recognizable. He should not dominate or look heroic.
+Exactly THREE people. No child, additional faces, inset panels, crowd, photo thumbnails or mirror duplicates.
+The two foreground faces occupy roughly 70 percent of visual attention. Keep a deliberate dark interval between their silhouettes around the husband, so the composition reads clearly in one second. Women's shoulders are separate with natural perspective. All hands stay below the crop or naturally hidden, no hand gestures and no extra props.
+
+SETTING AND LIGHT:
+An understated Vietnamese rented room and its doorway: faded warm plaster, dark forest-green wood trim, one small blurred warm lamp far behind Khang, a muted suggestion of window light. No hotel, bed, wedding, luxury setting, phone screens, forged messages or documents.
+Natural skin tones and grounded Vietnamese film photography. A soft side window illuminates the women; gentle cool daylight on Diệp and restrained warm interior light on Trâm, subtly integrated. Rich charcoal-green shadows, mustard knit, pale blue cotton, quiet amber practical light. Real pores and fabric weave, very fine film grain. Sophisticated dramatic contrast, no neon colors, orange skin, waxy AI beauty, HDR halos, glowing outlines or collage seams.
+Both women's faces fully readable, no face cut by frame edge, no text across eyes. Give hair and forehead breathing room.
+
+TYPOGRAPHY:
+Only TWO text areas.
+At TOP RIGHT above Diệp, a modest elegant ivory serif title: "NGÃ RẼ". Correct spelling and accents, especially RẼ. Tasteful fine branching flourish from the R, compact under 20 percent frame width.
+At LOWER LEFT/LOWER CENTER, on a naturally darkened area below faces, exact hook in TWO lines:
+"ANH HỨA"
+"BỎ VỢ MÀ!"
+This is an editorial paraphrase of the promise, not a verbatim dialogue quote; do NOT add quotation marks or speech bubbles.
+Art-direct beautiful custom Vietnamese cinematic lettering: substantial high-contrast serif with strong stems, a subtle graceful flourish on the opening A, clear correctly placed diacritics and generous spacing. First line warm ivory, second line restrained champagne gold with a thin deep-red underline. Elegant but instantly legible on a small phone screen. Avoid thin illegible calligraphy, excessive swashes, cheap 3D bevels or glitter.
+Hook fits approximately 47 percent of width and bottom 25 percent of height, inset at least 4 percent from edges. Keep Diệp's lower-right area visually clean and keep all faces unobstructed. The typography must harmonize with the scene rather than act as a giant banner.
+No extra words, episode badges, duration, watermark, arrows, circles, broken-glass effects, flashy overlays or logos.
+A powerful emotionally credible cinematic thumbnail: TWO WOMEN, ONE FALSE PROMISE. Actual characters must be immediately recognizable.
+

@@ -1,0 +1,5646 @@
+[
+ {
+  "shot": "01-01",
+  "hash": "9ea62f5f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-01_9ea62f5f.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -19.6,
+  "peak": 0.6,
+  "voice_span": [
+   1.05,
+   3.5
+  ],
+  "max_voice_db": -14.9,
+  "flags": [
+   "PEAK(+0.6)",
+   "LOUD_SILENT(-15dB)"
+  ]
+ },
+ {
+  "shot": "01-01",
+  "hash": "fd2d4a2b",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-01_fd2d4a2b.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -23.1,
+  "peak": -1.0,
+  "voice_span": [
+   1.1,
+   3.8
+  ],
+  "max_voice_db": -16.5,
+  "flags": [
+   "LOUD_SILENT(-17dB)"
+  ]
+ },
+ {
+  "shot": "01-02",
+  "hash": "7d9bb3a3",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-02_7d9bb3a3.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -34.8,
+  "peak": -10.6,
+  "voice_span": [
+   1.55,
+   2.95
+  ],
+  "max_voice_db": -24.6,
+  "flags": []
+ },
+ {
+  "shot": "01-02",
+  "hash": "e0cc988f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-02_e0cc988f.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -30.9,
+  "peak": -6.6,
+  "voice_span": [
+   0.45,
+   4.0
+  ],
+  "max_voice_db": -22.2,
+  "flags": []
+ },
+ {
+  "shot": "01-03",
+  "hash": "ba97c252",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-03_ba97c252.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.2,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -20.1,
+  "peak": -6.3,
+  "voice_span": [
+   1.3,
+   3.6
+  ],
+  "max_voice_db": -18.4,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "01-04",
+  "hash": "427fd346",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-04_427fd346.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 6.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.5,
+  "peak": -2.1,
+  "voice_span": [
+   1.15,
+   6.15
+  ],
+  "max_voice_db": -11.2,
+  "flags": []
+ },
+ {
+  "shot": "01-04",
+  "hash": "7fe3271c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-04_7fe3271c.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 6.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.2,
+  "peak": -3.4,
+  "voice_span": [
+   1.15,
+   5.6
+  ],
+  "max_voice_db": -14.2,
+  "flags": []
+ },
+ {
+  "shot": "01-05",
+  "hash": "6f50e5f1",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-05_6f50e5f1.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -28.6,
+  "peak": 0.8,
+  "voice_span": [
+   0.45,
+   2.35
+  ],
+  "max_voice_db": -26.7,
+  "flags": [
+   "PEAK(+0.8)"
+  ]
+ },
+ {
+  "shot": "01-05",
+  "hash": "8c7a9144",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-05_8c7a9144.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -30.4,
+  "peak": -3.0,
+  "voice_span": [
+   1.55,
+   3.5
+  ],
+  "max_voice_db": -26.2,
+  "flags": []
+ },
+ {
+  "shot": "01-06",
+  "hash": "36ddcb72",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-06_36ddcb72.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -12.9,
+  "peak": -0.5,
+  "voice_span": [
+   0.65,
+   3.7
+  ],
+  "max_voice_db": -10.9,
+  "flags": []
+ },
+ {
+  "shot": "01-06",
+  "hash": "e0929fca",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-06_e0929fca.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   28,
+   28
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -10.9,
+  "peak": -0.9,
+  "voice_span": [
+   0.1,
+   3.25
+  ],
+  "max_voice_db": -9.3,
+  "flags": [
+   "BARS(28/28)"
+  ]
+ },
+ {
+  "shot": "01-07",
+  "hash": "1611e184",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-07_1611e184.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -22.3,
+  "peak": -0.4,
+  "voice_span": [
+   1.1,
+   3.0
+  ],
+  "max_voice_db": -25.3,
+  "flags": [
+   "PEAK(-0.4)"
+  ]
+ },
+ {
+  "shot": "01-07",
+  "hash": "3e2c9a67",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-07_3e2c9a67.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -23.4,
+  "peak": 0.5,
+  "voice_span": [
+   1.25,
+   3.15
+  ],
+  "max_voice_db": -23.1,
+  "flags": [
+   "PEAK(+0.5)"
+  ]
+ },
+ {
+  "shot": "01-08",
+  "hash": "52ea3c24",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-08_52ea3c24.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 4.7,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.8,
+  "peak": -0.6,
+  "voice_span": [
+   1.35,
+   4.7
+  ],
+  "max_voice_db": -10.6,
+  "flags": []
+ },
+ {
+  "shot": "01-08",
+  "hash": "c2a8a94c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-08_c2a8a94c.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 4.7,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.9,
+  "peak": 0.1,
+  "voice_span": [
+   1.2,
+   5.5
+  ],
+  "max_voice_db": -10.3,
+  "flags": [
+   "PEAK(+0.1)"
+  ]
+ },
+ {
+  "shot": "01-09",
+  "hash": "636fe23f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-09_636fe23f.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.4,
+  "peak": -2.0,
+  "voice_span": [
+   1.3,
+   5.9
+  ],
+  "max_voice_db": -12.9,
+  "flags": []
+ },
+ {
+  "shot": "01-09",
+  "hash": "d725f179",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-09_d725f179.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.3,
+  "peak": -2.2,
+  "voice_span": [
+   0.85,
+   3.35
+  ],
+  "max_voice_db": -12.9,
+  "flags": []
+ },
+ {
+  "shot": "01-10",
+  "hash": "095d5398",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-10_095d5398.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -29.0,
+  "peak": 0.4,
+  "voice_span": [
+   0.2,
+   3.5
+  ],
+  "max_voice_db": -27.7,
+  "flags": [
+   "PEAK(+0.4)"
+  ]
+ },
+ {
+  "shot": "01-10",
+  "hash": "e140a698",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-10_e140a698.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -31.3,
+  "peak": 0.6,
+  "voice_span": [
+   0.8,
+   2.3
+  ],
+  "max_voice_db": -27.4,
+  "flags": [
+   "PEAK(+0.6)"
+  ]
+ },
+ {
+  "shot": "01-11",
+  "hash": "3b195ff7",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-11_3b195ff7.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -47.4,
+  "peak": -20.3,
+  "voice_span": null,
+  "max_voice_db": -43.0,
+  "flags": []
+ },
+ {
+  "shot": "01-11",
+  "hash": "8fb8bd0d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_01-11_8fb8bd0d.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -42.2,
+  "peak": -23.6,
+  "voice_span": null,
+  "max_voice_db": -40.6,
+  "flags": []
+ },
+ {
+  "shot": "02-01",
+  "hash": "1ed55877",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-01_1ed55877.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -30.3,
+  "peak": -19.1,
+  "voice_span": null,
+  "max_voice_db": -34.7,
+  "flags": []
+ },
+ {
+  "shot": "02-01",
+  "hash": "dbbb9f53",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-01_dbbb9f53.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -27.5,
+  "peak": -14.6,
+  "voice_span": [
+   2.6,
+   3.95
+  ],
+  "max_voice_db": -30.6,
+  "flags": []
+ },
+ {
+  "shot": "02-02",
+  "hash": "6ce2b6d4",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-02_6ce2b6d4.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -34.9,
+  "peak": -15.8,
+  "voice_span": null,
+  "max_voice_db": -37.5,
+  "flags": []
+ },
+ {
+  "shot": "02-02",
+  "hash": "aa8eb44c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-02_aa8eb44c.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -33.7,
+  "peak": -18.8,
+  "voice_span": null,
+  "max_voice_db": -35.0,
+  "flags": []
+ },
+ {
+  "shot": "02-02",
+  "hash": "dbbb9f53",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-02_dbbb9f53.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -27.5,
+  "peak": -14.6,
+  "voice_span": [
+   2.6,
+   3.95
+  ],
+  "max_voice_db": -30.6,
+  "flags": []
+ },
+ {
+  "shot": "02-03",
+  "hash": "a210075f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-03_a210075f.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.4,
+  "peak": -1.0,
+  "voice_span": [
+   1.5,
+   3.1
+  ],
+  "max_voice_db": -12.5,
+  "flags": []
+ },
+ {
+  "shot": "02-03",
+  "hash": "aa8eb44c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-03_aa8eb44c.mp4",
+  "dur": 4.03,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -33.7,
+  "peak": -18.8,
+  "voice_span": null,
+  "max_voice_db": -35.0,
+  "flags": [
+   "DUR(4.0!=plan6)",
+   "SILENT_DIALOGUE"
+  ]
+ },
+ {
+  "shot": "02-03",
+  "hash": "db2b941c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-03_db2b941c.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.9,
+  "peak": -1.2,
+  "voice_span": [
+   1.55,
+   2.9
+  ],
+  "max_voice_db": -12.1,
+  "flags": []
+ },
+ {
+  "shot": "02-04",
+  "hash": "109ed423",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-04_109ed423.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.3,
+  "peak": -1.8,
+  "voice_span": [
+   0.75,
+   2.05
+  ],
+  "max_voice_db": -11.6,
+  "flags": []
+ },
+ {
+  "shot": "02-04",
+  "hash": "a210075f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-04_a210075f.mp4",
+  "dur": 6.04,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.4,
+  "peak": -1.0,
+  "voice_span": [
+   1.5,
+   3.1
+  ],
+  "max_voice_db": -12.5,
+  "flags": [
+   "DUR(6.0!=plan4)"
+  ]
+ },
+ {
+  "shot": "02-04",
+  "hash": "d69b0c51",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-04_d69b0c51.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.5,
+  "peak": -0.7,
+  "voice_span": [
+   0.75,
+   2.05
+  ],
+  "max_voice_db": -12.6,
+  "flags": []
+ },
+ {
+  "shot": "02-05",
+  "hash": "109ed423",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-05_109ed423.mp4",
+  "dur": 4.03,
+  "plan_dur": 6,
+  "cut_s": 4.2,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.3,
+  "peak": -1.8,
+  "voice_span": [
+   0.75,
+   2.05
+  ],
+  "max_voice_db": -11.6,
+  "flags": [
+   "DUR(4.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "02-05",
+  "hash": "17bcfad8",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-05_17bcfad8.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 4.2,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.6,
+  "peak": -3.0,
+  "voice_span": [
+   1.15,
+   3.55
+  ],
+  "max_voice_db": -13.4,
+  "flags": []
+ },
+ {
+  "shot": "02-06",
+  "hash": "17bcfad8",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-06_17bcfad8.mp4",
+  "dur": 6.04,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.6,
+  "peak": -3.0,
+  "voice_span": [
+   1.15,
+   3.55
+  ],
+  "max_voice_db": -13.4,
+  "flags": [
+   "DUR(6.0!=plan4)",
+   "LOUD_SILENT(-13dB)"
+  ]
+ },
+ {
+  "shot": "02-06",
+  "hash": "9ea33968",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-06_9ea33968.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -25.3,
+  "peak": -14.5,
+  "voice_span": [
+   1.75,
+   2.8
+  ],
+  "max_voice_db": -32.9,
+  "flags": []
+ },
+ {
+  "shot": "02-06",
+  "hash": "c58bb005",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-06_c58bb005.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -28.0,
+  "peak": -11.3,
+  "voice_span": [
+   3.0,
+   4.0
+  ],
+  "max_voice_db": -28.0,
+  "flags": []
+ },
+ {
+  "shot": "02-07",
+  "hash": "645d5a80",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-07_645d5a80.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.9,
+  "peak": -0.0,
+  "voice_span": [
+   0.8,
+   3.6
+  ],
+  "max_voice_db": -13.0,
+  "flags": [
+   "PEAK(-0.0)"
+  ]
+ },
+ {
+  "shot": "02-07",
+  "hash": "8861ca75",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-07_8861ca75.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   20,
+   20
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.8,
+  "peak": -2.6,
+  "voice_span": [
+   0.9,
+   2.7
+  ],
+  "max_voice_db": -12.9,
+  "flags": [
+   "BARS(20/20)"
+  ]
+ },
+ {
+  "shot": "02-08",
+  "hash": "a91065b9",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-08_a91065b9.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.1,
+  "peak": -1.7,
+  "voice_span": [
+   0.9,
+   2.2
+  ],
+  "max_voice_db": -11.3,
+  "flags": []
+ },
+ {
+  "shot": "02-08",
+  "hash": "c49770bb",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_02-08_c49770bb.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.9,
+  "peak": -1.5,
+  "voice_span": [
+   1.35,
+   2.6
+  ],
+  "max_voice_db": -12.0,
+  "flags": []
+ },
+ {
+  "shot": "03-01",
+  "hash": "328cbab7",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-01_328cbab7.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -19.7,
+  "peak": -9.8,
+  "voice_span": [
+   0.05,
+   6.0
+  ],
+  "max_voice_db": -29.5,
+  "flags": []
+ },
+ {
+  "shot": "03-01",
+  "hash": "eb578db3",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-01_eb578db3.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -22.5,
+  "peak": -11.8,
+  "voice_span": [
+   0.15,
+   5.05
+  ],
+  "max_voice_db": -31.2,
+  "flags": []
+ },
+ {
+  "shot": "03-02",
+  "hash": "090f5833",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-02_090f5833.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -35.0,
+  "peak": -22.0,
+  "voice_span": null,
+  "max_voice_db": -35.8,
+  "flags": []
+ },
+ {
+  "shot": "03-02",
+  "hash": "514df0e8",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-02_514df0e8.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -38.3,
+  "peak": -23.5,
+  "voice_span": null,
+  "max_voice_db": -36.1,
+  "flags": []
+ },
+ {
+  "shot": "03-03",
+  "hash": "0ceadd70",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-03_0ceadd70.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.5,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.2,
+  "peak": -3.1,
+  "voice_span": [
+   1.0,
+   4.0
+  ],
+  "max_voice_db": -11.9,
+  "flags": []
+ },
+ {
+  "shot": "03-03",
+  "hash": "d1afe70e",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-03_d1afe70e.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.5,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.3,
+  "peak": -2.3,
+  "voice_span": [
+   1.65,
+   2.75
+  ],
+  "max_voice_db": -11.7,
+  "flags": []
+ },
+ {
+  "shot": "03-04",
+  "hash": "c3a5d1c7",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-04_c3a5d1c7.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -11.9,
+  "peak": -0.0,
+  "voice_span": [
+   0.6,
+   2.85
+  ],
+  "max_voice_db": -11.5,
+  "flags": [
+   "PEAK(-0.0)"
+  ]
+ },
+ {
+  "shot": "03-04",
+  "hash": "db0b5269",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-04_db0b5269.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -12.3,
+  "peak": -0.6,
+  "voice_span": [
+   0.25,
+   2.3
+  ],
+  "max_voice_db": -11.9,
+  "flags": []
+ },
+ {
+  "shot": "03-05",
+  "hash": "188079b1",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-05_188079b1.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   20,
+   20
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -40.5,
+  "peak": -17.9,
+  "voice_span": null,
+  "max_voice_db": -39.6,
+  "flags": [
+   "BARS(20/20)"
+  ]
+ },
+ {
+  "shot": "03-05",
+  "hash": "4fa374c5",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-05_4fa374c5.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -35.4,
+  "peak": -11.0,
+  "voice_span": [
+   3.1,
+   3.15
+  ],
+  "max_voice_db": -31.9,
+  "flags": []
+ },
+ {
+  "shot": "03-06",
+  "hash": "96e6ed0d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-06_96e6ed0d.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.5,
+  "peak": -3.3,
+  "voice_span": [
+   0.8,
+   5.5
+  ],
+  "max_voice_db": -13.1,
+  "flags": []
+ },
+ {
+  "shot": "03-06",
+  "hash": "e0c31153",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-06_e0c31153.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.4,
+  "peak": 1.2,
+  "voice_span": [
+   0.35,
+   4.45
+  ],
+  "max_voice_db": -13.6,
+  "flags": [
+   "PEAK(+1.2)"
+  ]
+ },
+ {
+  "shot": "03-07",
+  "hash": "65498a38",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-07_65498a38.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -23.7,
+  "peak": -6.9,
+  "voice_span": [
+   0.1,
+   3.6
+  ],
+  "max_voice_db": -22.7,
+  "flags": []
+ },
+ {
+  "shot": "03-07",
+  "hash": "b41d2461",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-07_b41d2461.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -27.6,
+  "peak": -7.3,
+  "voice_span": [
+   0.4,
+   3.85
+  ],
+  "max_voice_db": -24.8,
+  "flags": []
+ },
+ {
+  "shot": "03-08",
+  "hash": "58da0824",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-08_58da0824.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.2,
+  "peak": -0.6,
+  "voice_span": [
+   1.25,
+   3.45
+  ],
+  "max_voice_db": -14.5,
+  "flags": []
+ },
+ {
+  "shot": "03-08",
+  "hash": "84aa9a84",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-08_84aa9a84.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.3,
+  "peak": -0.3,
+  "voice_span": [
+   1.1,
+   3.5
+  ],
+  "max_voice_db": -15.4,
+  "flags": [
+   "PEAK(-0.3)"
+  ]
+ },
+ {
+  "shot": "03-09",
+  "hash": "3d3ccf27",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-09_3d3ccf27.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.6,
+  "peak": -1.6,
+  "voice_span": [
+   0.25,
+   3.05
+  ],
+  "max_voice_db": -16.2,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "03-09",
+  "hash": "bfeabefe",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-09_bfeabefe.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.4,
+  "peak": -4.0,
+  "voice_span": [
+   0.95,
+   2.75
+  ],
+  "max_voice_db": -15.7,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "03-10",
+  "hash": "4b9347de",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-10_4b9347de.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -37.1,
+  "peak": -21.1,
+  "voice_span": null,
+  "max_voice_db": -36.6,
+  "flags": []
+ },
+ {
+  "shot": "03-10",
+  "hash": "b758902a",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_03-10_b758902a.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -42.3,
+  "peak": -30.2,
+  "voice_span": null,
+  "max_voice_db": -45.2,
+  "flags": []
+ },
+ {
+  "shot": "04-01",
+  "hash": "2c97741b",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-01_2c97741b.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.8,
+  "peak": -0.5,
+  "voice_span": [
+   1.8,
+   2.65
+  ],
+  "max_voice_db": -13.1,
+  "flags": []
+ },
+ {
+  "shot": "04-01",
+  "hash": "dcc940e2",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-01_dcc940e2.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.1,
+  "peak": -2.7,
+  "voice_span": [
+   0.35,
+   2.35
+  ],
+  "max_voice_db": -14.1,
+  "flags": []
+ },
+ {
+  "shot": "04-02",
+  "hash": "aca978e5",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-02_aca978e5.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.4,
+  "peak": -2.7,
+  "voice_span": [
+   1.55,
+   3.8
+  ],
+  "max_voice_db": -11.8,
+  "flags": []
+ },
+ {
+  "shot": "04-02",
+  "hash": "ecfe4b0b",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-02_ecfe4b0b.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.5,
+  "peak": -2.3,
+  "voice_span": [
+   1.2,
+   3.4
+  ],
+  "max_voice_db": -11.3,
+  "flags": []
+ },
+ {
+  "shot": "04-03",
+  "hash": "51760602",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-03_51760602.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.0,
+  "peak": -1.1,
+  "voice_span": [
+   1.4,
+   3.0
+  ],
+  "max_voice_db": -11.6,
+  "flags": []
+ },
+ {
+  "shot": "04-03",
+  "hash": "654274b2",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-03_654274b2.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   20,
+   20
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.2,
+  "peak": -2.3,
+  "voice_span": [
+   1.4,
+   3.05
+  ],
+  "max_voice_db": -13.8,
+  "flags": [
+   "BARS(20/20)"
+  ]
+ },
+ {
+  "shot": "04-04",
+  "hash": "8aa448f5",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-04_8aa448f5.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   16,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.1,
+  "peak": -1.8,
+  "voice_span": [
+   0.65,
+   2.75
+  ],
+  "max_voice_db": -11.2,
+  "flags": [
+   "BARS(16/12)"
+  ]
+ },
+ {
+  "shot": "04-04",
+  "hash": "c28bbe8c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-04_c28bbe8c.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.4,
+  "peak": -4.2,
+  "voice_span": [
+   0.9,
+   2.95
+  ],
+  "max_voice_db": -12.1,
+  "flags": []
+ },
+ {
+  "shot": "04-05",
+  "hash": "0cfd80ed",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-05_0cfd80ed.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.0,
+  "peak": -2.8,
+  "voice_span": [
+   1.65,
+   3.95
+  ],
+  "max_voice_db": -15.6,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "04-05",
+  "hash": "f1761d90",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-05_f1761d90.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.0,
+  "peak": -1.3,
+  "voice_span": [
+   0.7,
+   3.15
+  ],
+  "max_voice_db": -13.9,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "04-06",
+  "hash": "25d71649",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-06_25d71649.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -30.1,
+  "peak": -21.6,
+  "voice_span": [
+   0.7,
+   2.55
+  ],
+  "max_voice_db": -29.5,
+  "flags": []
+ },
+ {
+  "shot": "04-06",
+  "hash": "8551b568",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-06_8551b568.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -41.1,
+  "peak": -22.1,
+  "voice_span": null,
+  "max_voice_db": -38.0,
+  "flags": []
+ },
+ {
+  "shot": "04-07",
+  "hash": "0e1fa70b",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-07_0e1fa70b.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -38.0,
+  "peak": -6.6,
+  "voice_span": null,
+  "max_voice_db": -38.3,
+  "flags": []
+ },
+ {
+  "shot": "04-07",
+  "hash": "f3a0c0d9",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-07_f3a0c0d9.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -33.7,
+  "peak": -11.4,
+  "voice_span": [
+   0.85,
+   2.0
+  ],
+  "max_voice_db": -33.3,
+  "flags": []
+ },
+ {
+  "shot": "04-08",
+  "hash": "7f8c1386",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-08_7f8c1386.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -21.2,
+  "peak": -7.9,
+  "voice_span": [
+   1.1,
+   1.95
+  ],
+  "max_voice_db": -18.3,
+  "flags": []
+ },
+ {
+  "shot": "04-08",
+  "hash": "f733a4c9",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-08_f733a4c9.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -22.9,
+  "peak": -9.3,
+  "voice_span": [
+   1.5,
+   2.35
+  ],
+  "max_voice_db": -21.3,
+  "flags": []
+ },
+ {
+  "shot": "04-09",
+  "hash": "aab85d30",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-09_aab85d30.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -18.9,
+  "peak": -6.6,
+  "voice_span": [
+   0.95,
+   2.75
+  ],
+  "max_voice_db": -17.1,
+  "flags": []
+ },
+ {
+  "shot": "04-09",
+  "hash": "ee91c841",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-09_ee91c841.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.6,
+  "peak": -4.4,
+  "voice_span": [
+   1.55,
+   3.25
+  ],
+  "max_voice_db": -16.6,
+  "flags": []
+ },
+ {
+  "shot": "04-10",
+  "hash": "0f9915ea",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-10_0f9915ea.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -49.1,
+  "peak": -33.5,
+  "voice_span": null,
+  "max_voice_db": -46.1,
+  "flags": []
+ },
+ {
+  "shot": "04-10",
+  "hash": "5d094ed9",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_04-10_5d094ed9.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -37.6,
+  "peak": -25.9,
+  "voice_span": null,
+  "max_voice_db": -36.3,
+  "flags": []
+ },
+ {
+  "shot": "05-01",
+  "hash": "73aa0467",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-01_73aa0467.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -33.7,
+  "peak": -17.6,
+  "voice_span": [
+   0.8,
+   3.9
+  ],
+  "max_voice_db": -28.4,
+  "flags": []
+ },
+ {
+  "shot": "05-01",
+  "hash": "9499b416",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-01_9499b416.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -28.7,
+  "peak": -14.7,
+  "voice_span": [
+   0.8,
+   3.6
+  ],
+  "max_voice_db": -23.1,
+  "flags": []
+ },
+ {
+  "shot": "05-02",
+  "hash": "a0289803",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-02_a0289803.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   20,
+   20
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -21.5,
+  "peak": -5.5,
+  "voice_span": [
+   0.65,
+   2.95
+  ],
+  "max_voice_db": -17.4,
+  "flags": [
+   "BARS(20/20)"
+  ]
+ },
+ {
+  "shot": "05-02",
+  "hash": "cfb0184e",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-02_cfb0184e.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.6,
+  "peak": -4.8,
+  "voice_span": [
+   1.0,
+   2.75
+  ],
+  "max_voice_db": -14.1,
+  "flags": []
+ },
+ {
+  "shot": "05-03",
+  "hash": "05403734",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-03_05403734.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -38.6,
+  "peak": -16.4,
+  "voice_span": null,
+  "max_voice_db": -38.9,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "05-03",
+  "hash": "d22761c6",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-03_d22761c6.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   12,
+   16
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -40.5,
+  "peak": -15.5,
+  "voice_span": null,
+  "max_voice_db": -39.3,
+  "flags": [
+   "BARS(12/16)"
+  ]
+ },
+ {
+  "shot": "05-04",
+  "hash": "5ee82d90",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-04_5ee82d90.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -23.1,
+  "peak": -0.4,
+  "voice_span": [
+   2.65,
+   2.8
+  ],
+  "max_voice_db": -16.2,
+  "flags": [
+   "PEAK(-0.4)",
+   "LOUD_SILENT(-16dB)"
+  ]
+ },
+ {
+  "shot": "05-04",
+  "hash": "78de0fde",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-04_78de0fde.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -22.3,
+  "peak": -0.4,
+  "voice_span": [
+   3.5,
+   3.7
+  ],
+  "max_voice_db": -17.0,
+  "flags": [
+   "PEAK(-0.4)",
+   "LOUD_SILENT(-17dB)"
+  ]
+ },
+ {
+  "shot": "05-05",
+  "hash": "4f3b6886",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-05_4f3b6886.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -39.5,
+  "peak": -17.1,
+  "voice_span": null,
+  "max_voice_db": -38.8,
+  "flags": []
+ },
+ {
+  "shot": "05-05",
+  "hash": "e26c0a42",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-05_e26c0a42.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -42.6,
+  "peak": -20.8,
+  "voice_span": null,
+  "max_voice_db": -37.2,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "05-06",
+  "hash": "5ede6539",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-06_5ede6539.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.8,
+  "peak": -3.7,
+  "voice_span": [
+   1.25,
+   3.6
+  ],
+  "max_voice_db": -13.8,
+  "flags": []
+ },
+ {
+  "shot": "05-06",
+  "hash": "f81887b3",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-06_f81887b3.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.8,
+  "peak": -3.7,
+  "voice_span": [
+   1.5,
+   3.8
+  ],
+  "max_voice_db": -15.0,
+  "flags": []
+ },
+ {
+  "shot": "05-07",
+  "hash": "2748a33f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-07_2748a33f.mp4",
+  "dur": 3.03,
+  "plan_dur": 4,
+  "cut_s": 2.2,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   32,
+   32
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -24.3,
+  "peak": -10.4,
+  "voice_span": [
+   0.75,
+   0.95
+  ],
+  "max_voice_db": -21.8,
+  "flags": [
+   "DUR(3.0!=plan4)",
+   "BARS(32/32)"
+  ]
+ },
+ {
+  "shot": "05-07",
+  "hash": "d111357e",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-07_d111357e.mp4",
+  "dur": 3.03,
+  "plan_dur": 4,
+  "cut_s": 2.2,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -23.8,
+  "peak": -9.8,
+  "voice_span": [
+   0.95,
+   1.2
+  ],
+  "max_voice_db": -20.8,
+  "flags": [
+   "DUR(3.0!=plan4)",
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "05-08",
+  "hash": "8a245866",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-08_8a245866.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -28.8,
+  "peak": -4.4,
+  "voice_span": [
+   2.35,
+   2.4
+  ],
+  "max_voice_db": -28.7,
+  "flags": []
+ },
+ {
+  "shot": "05-08",
+  "hash": "ac047431",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-08_ac047431.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -39.4,
+  "peak": -13.4,
+  "voice_span": null,
+  "max_voice_db": -38.2,
+  "flags": []
+ },
+ {
+  "shot": "05-09",
+  "hash": "2beeec56",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-09_2beeec56.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   16,
+   28
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.1,
+  "peak": -7.6,
+  "voice_span": [
+   1.2,
+   3.45
+  ],
+  "max_voice_db": -17.3,
+  "flags": [
+   "BARS(16/28)"
+  ]
+ },
+ {
+  "shot": "05-09",
+  "hash": "d0581c7c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_05-09_d0581c7c.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -18.2,
+  "peak": -8.1,
+  "voice_span": [
+   1.45,
+   3.25
+  ],
+  "max_voice_db": -17.4,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "06-01",
+  "hash": "6bba18bd",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-01_6bba18bd.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -32.4,
+  "peak": -14.8,
+  "voice_span": [
+   4.15,
+   5.65
+  ],
+  "max_voice_db": -24.6,
+  "flags": []
+ },
+ {
+  "shot": "06-01",
+  "hash": "d5ab9397",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-01_d5ab9397.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -33.6,
+  "peak": -13.0,
+  "voice_span": [
+   1.05,
+   5.95
+  ],
+  "max_voice_db": -26.3,
+  "flags": []
+ },
+ {
+  "shot": "06-02",
+  "hash": "3ae83a44",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-02_3ae83a44.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -42.6,
+  "peak": -28.0,
+  "voice_span": null,
+  "max_voice_db": -41.8,
+  "flags": []
+ },
+ {
+  "shot": "06-02",
+  "hash": "5ad828cf",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-02_5ad828cf.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   20,
+   16
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -44.5,
+  "peak": -27.0,
+  "voice_span": null,
+  "max_voice_db": -41.1,
+  "flags": [
+   "BARS(20/16)"
+  ]
+ },
+ {
+  "shot": "06-03",
+  "hash": "715ed252",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-03_715ed252.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.7,
+  "peak": -4.6,
+  "voice_span": [
+   0.65,
+   3.55
+  ],
+  "max_voice_db": -13.2,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "06-03",
+  "hash": "b0a070ff",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-03_b0a070ff.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.0,
+  "peak": -5.2,
+  "voice_span": [
+   0.75,
+   2.75
+  ],
+  "max_voice_db": -13.8,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "06-04",
+  "hash": "941f908c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-04_941f908c.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 4.2,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -24.2,
+  "peak": -10.1,
+  "voice_span": [
+   1.15,
+   3.4
+  ],
+  "max_voice_db": -23.7,
+  "flags": [
+   "DUR(5.0!=plan6)",
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "06-04",
+  "hash": "af95797e",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-04_af95797e.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 4.2,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   16
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -24.7,
+  "peak": -11.3,
+  "voice_span": [
+   1.75,
+   3.65
+  ],
+  "max_voice_db": -23.0,
+  "flags": [
+   "DUR(5.0!=plan6)",
+   "BARS(12/16)"
+  ]
+ },
+ {
+  "shot": "06-05",
+  "hash": "808f93c8",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-05_808f93c8.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.3,
+  "peak": -0.6,
+  "voice_span": [
+   0.65,
+   3.15
+  ],
+  "max_voice_db": -13.2,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "06-05",
+  "hash": "f6b2eaf9",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-05_f6b2eaf9.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.7,
+  "peak": -1.3,
+  "voice_span": [
+   0.7,
+   4.45
+  ],
+  "max_voice_db": -12.7,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "06-06",
+  "hash": "5cafe708",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-06_5cafe708.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -34.0,
+  "peak": -14.0,
+  "voice_span": null,
+  "max_voice_db": -36.5,
+  "flags": []
+ },
+ {
+  "shot": "06-06",
+  "hash": "69b62332",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-06_69b62332.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -38.6,
+  "peak": -20.4,
+  "voice_span": null,
+  "max_voice_db": -36.9,
+  "flags": []
+ },
+ {
+  "shot": "06-07",
+  "hash": "00680ac2",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-07_00680ac2.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -18.7,
+  "peak": -6.0,
+  "voice_span": [
+   0.9,
+   4.0
+  ],
+  "max_voice_db": -26.1,
+  "flags": []
+ },
+ {
+  "shot": "06-07",
+  "hash": "a0c9349c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-07_a0c9349c.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -19.2,
+  "peak": -7.5,
+  "voice_span": [
+   1.55,
+   4.0
+  ],
+  "max_voice_db": -24.0,
+  "flags": []
+ },
+ {
+  "shot": "06-08",
+  "hash": "1946f006",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-08_1946f006.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.2,
+  "peak": -0.9,
+  "voice_span": [
+   0.05,
+   5.35
+  ],
+  "max_voice_db": -27.6,
+  "flags": []
+ },
+ {
+  "shot": "06-08",
+  "hash": "91399e70",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-08_91399e70.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.2,
+  "peak": -2.5,
+  "voice_span": [
+   0.6,
+   5.45
+  ],
+  "max_voice_db": -28.3,
+  "flags": []
+ },
+ {
+  "shot": "06-09",
+  "hash": "2e286322",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-09_2e286322.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   24,
+   28
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -21.8,
+  "peak": -6.5,
+  "voice_span": null,
+  "max_voice_db": -36.1,
+  "flags": [
+   "BARS(24/28)"
+  ]
+ },
+ {
+  "shot": "06-09",
+  "hash": "9c835864",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-09_9c835864.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -19.8,
+  "peak": -2.9,
+  "voice_span": [
+   0.45,
+   4.0
+  ],
+  "max_voice_db": -23.2,
+  "flags": []
+ },
+ {
+  "shot": "06-10",
+  "hash": "27ee8aa0",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-10_27ee8aa0.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -21.0,
+  "peak": -10.0,
+  "voice_span": [
+   1.85,
+   5.7
+  ],
+  "max_voice_db": -33.2,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "06-10",
+  "hash": "9c68a856",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_06-10_9c68a856.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -33.8,
+  "peak": -15.7,
+  "voice_span": [
+   3.2,
+   3.95
+  ],
+  "max_voice_db": -28.1,
+  "flags": []
+ },
+ {
+  "shot": "07-01",
+  "hash": "31aeda69",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-01_31aeda69.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -23.0,
+  "peak": -10.3,
+  "voice_span": [
+   3.8,
+   5.45
+  ],
+  "max_voice_db": -30.9,
+  "flags": []
+ },
+ {
+  "shot": "07-01",
+  "hash": "b5fc61cc",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-01_b5fc61cc.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -22.2,
+  "peak": -10.3,
+  "voice_span": [
+   2.15,
+   6.0
+  ],
+  "max_voice_db": -30.5,
+  "flags": []
+ },
+ {
+  "shot": "07-02",
+  "hash": "4ca2a793",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-02_4ca2a793.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -35.8,
+  "peak": -22.0,
+  "voice_span": [
+   0.95,
+   3.95
+  ],
+  "max_voice_db": -31.1,
+  "flags": []
+ },
+ {
+  "shot": "07-02",
+  "hash": "8fcdb049",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-02_8fcdb049.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -34.1,
+  "peak": -18.3,
+  "voice_span": [
+   1.1,
+   3.65
+  ],
+  "max_voice_db": -28.2,
+  "flags": []
+ },
+ {
+  "shot": "07-03",
+  "hash": "d4a51008",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-03_d4a51008.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.5,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.1,
+  "peak": -0.6,
+  "voice_span": [
+   1.25,
+   3.85
+  ],
+  "max_voice_db": -14.0,
+  "flags": []
+ },
+ {
+  "shot": "07-03",
+  "hash": "f7e7f090",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-03_f7e7f090.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.5,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.2,
+  "peak": -1.6,
+  "voice_span": [
+   1.6,
+   2.35
+  ],
+  "max_voice_db": -14.1,
+  "flags": []
+ },
+ {
+  "shot": "07-04",
+  "hash": "317806b3",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-04_317806b3.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   36,
+   32
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -18.1,
+  "peak": -6.5,
+  "voice_span": [
+   1.35,
+   2.8
+  ],
+  "max_voice_db": -16.5,
+  "flags": [
+   "BARS(36/32)"
+  ]
+ },
+ {
+  "shot": "07-04",
+  "hash": "3f8f64a2",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-04_3f8f64a2.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   16,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -21.7,
+  "peak": -8.4,
+  "voice_span": [
+   1.05,
+   3.9
+  ],
+  "max_voice_db": -18.1,
+  "flags": [
+   "BARS(16/12)"
+  ]
+ },
+ {
+  "shot": "07-05",
+  "hash": "8da1cef6",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-05_8da1cef6.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   40,
+   40
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -26.2,
+  "peak": -9.8,
+  "voice_span": [
+   0.9,
+   2.35
+  ],
+  "max_voice_db": -22.0,
+  "flags": [
+   "BARS(40/40)"
+  ]
+ },
+ {
+  "shot": "07-05",
+  "hash": "cb74c3f8",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-05_cb74c3f8.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   20,
+   20
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -25.9,
+  "peak": -9.0,
+  "voice_span": [
+   0.9,
+   4.0
+  ],
+  "max_voice_db": -23.2,
+  "flags": [
+   "BARS(20/20)"
+  ]
+ },
+ {
+  "shot": "07-06",
+  "hash": "24807de5",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-06_24807de5.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 4.7,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   44,
+   44
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.6,
+  "peak": -0.4,
+  "voice_span": [
+   1.25,
+   4.45
+  ],
+  "max_voice_db": -12.9,
+  "flags": [
+   "BARS(44/44)",
+   "PEAK(-0.4)"
+  ]
+ },
+ {
+  "shot": "07-06",
+  "hash": "ad1f0b94",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-06_ad1f0b94.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 4.7,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   20,
+   20
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.5,
+  "peak": -1.5,
+  "voice_span": [
+   0.8,
+   4.25
+  ],
+  "max_voice_db": -11.8,
+  "flags": [
+   "BARS(20/20)"
+  ]
+ },
+ {
+  "shot": "07-07",
+  "hash": "05295c02",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-07_05295c02.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -18.2,
+  "peak": -3.9,
+  "voice_span": [
+   0.2,
+   4.35
+  ],
+  "max_voice_db": -13.3,
+  "flags": [
+   "DUR(5.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "07-07",
+  "hash": "15997b9a",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-07_15997b9a.mp4",
+  "dur": 5.03,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.2,
+  "peak": -2.4,
+  "voice_span": [
+   0.5,
+   4.6
+  ],
+  "max_voice_db": -12.8,
+  "flags": [
+   "DUR(5.0!=plan6)",
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "07-08",
+  "hash": "0f99e4bc",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-08_0f99e4bc.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.5,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -12.6,
+  "peak": -2.5,
+  "voice_span": [
+   1.3,
+   3.05
+  ],
+  "max_voice_db": -14.0,
+  "flags": []
+ },
+ {
+  "shot": "07-08",
+  "hash": "98691ce0",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-08_98691ce0.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.5,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.0,
+  "peak": -3.8,
+  "voice_span": [
+   0.7,
+   2.6
+  ],
+  "max_voice_db": -13.6,
+  "flags": []
+ },
+ {
+  "shot": "07-09",
+  "hash": "e68b399c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-09_e68b399c.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.4,
+  "peak": -2.3,
+  "voice_span": [
+   1.1,
+   5.3
+  ],
+  "max_voice_db": -14.4,
+  "flags": []
+ },
+ {
+  "shot": "07-09",
+  "hash": "e960812e",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-09_e960812e.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.5,
+  "peak": -1.1,
+  "voice_span": [
+   0.65,
+   5.5
+  ],
+  "max_voice_db": -11.5,
+  "flags": []
+ },
+ {
+  "shot": "07-10",
+  "hash": "248a83d1",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-10_248a83d1.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -35.7,
+  "peak": -18.8,
+  "voice_span": [
+   1.7,
+   4.1
+  ],
+  "max_voice_db": -28.7,
+  "flags": []
+ },
+ {
+  "shot": "07-10",
+  "hash": "38960df2",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_07-10_38960df2.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -31.4,
+  "peak": -15.5,
+  "voice_span": [
+   1.8,
+   5.8
+  ],
+  "max_voice_db": -23.8,
+  "flags": []
+ },
+ {
+  "shot": "08-01",
+  "hash": "6b50c7dc",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-01_6b50c7dc.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   20,
+   16
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -41.7,
+  "peak": -16.4,
+  "voice_span": null,
+  "max_voice_db": -40.2,
+  "flags": [
+   "BARS(20/16)"
+  ]
+ },
+ {
+  "shot": "08-01",
+  "hash": "e58752bc",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-01_e58752bc.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   20,
+   20
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -37.4,
+  "peak": -12.2,
+  "voice_span": [
+   2.25,
+   2.3
+  ],
+  "max_voice_db": -32.0,
+  "flags": [
+   "BARS(20/20)"
+  ]
+ },
+ {
+  "shot": "08-02",
+  "hash": "2719b319",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-02_2719b319.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   36,
+   32
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -41.7,
+  "peak": -20.5,
+  "voice_span": null,
+  "max_voice_db": -38.6,
+  "flags": [
+   "BARS(36/32)"
+  ]
+ },
+ {
+  "shot": "08-02",
+  "hash": "e4ae1fed",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-02_e4ae1fed.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -41.4,
+  "peak": -22.3,
+  "voice_span": null,
+  "max_voice_db": -38.3,
+  "flags": []
+ },
+ {
+  "shot": "08-03",
+  "hash": "6384ebd0",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-03_6384ebd0.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -37.8,
+  "peak": -15.6,
+  "voice_span": [
+   1.8,
+   1.85
+  ],
+  "max_voice_db": -31.7,
+  "flags": []
+ },
+ {
+  "shot": "08-03",
+  "hash": "e970e56b",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-03_e970e56b.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -34.3,
+  "peak": -16.4,
+  "voice_span": [
+   2.05,
+   2.1
+  ],
+  "max_voice_db": -31.3,
+  "flags": []
+ },
+ {
+  "shot": "08-04",
+  "hash": "2f7ad32c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-04_2f7ad32c.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   32,
+   36
+  ],
+  "bar_jump": true,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -40.1,
+  "peak": -19.2,
+  "voice_span": null,
+  "max_voice_db": -36.8,
+  "flags": [
+   "BARS(32/36!)"
+  ]
+ },
+ {
+  "shot": "08-04",
+  "hash": "809d0f4d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-04_809d0f4d.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -45.9,
+  "peak": -20.7,
+  "voice_span": null,
+  "max_voice_db": -41.4,
+  "flags": []
+ },
+ {
+  "shot": "08-05",
+  "hash": "805a3507",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-05_805a3507.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -39.4,
+  "peak": -22.4,
+  "voice_span": null,
+  "max_voice_db": -37.4,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "08-06",
+  "hash": "20db47ce",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-06_20db47ce.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -44.1,
+  "peak": -24.8,
+  "voice_span": null,
+  "max_voice_db": -39.8,
+  "flags": []
+ },
+ {
+  "shot": "08-06",
+  "hash": "b8679af4",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-06_b8679af4.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -20.0,
+  "peak": -0.2,
+  "voice_span": [
+   1.95,
+   2.35
+  ],
+  "max_voice_db": -15.3,
+  "flags": [
+   "PEAK(-0.2)",
+   "LOUD_SILENT(-15dB)"
+  ]
+ },
+ {
+  "shot": "08-06",
+  "hash": "f9ed3517",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-06_f9ed3517.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -23.1,
+  "peak": -2.7,
+  "voice_span": [
+   2.15,
+   2.4
+  ],
+  "max_voice_db": -16.8,
+  "flags": [
+   "LOUD_SILENT(-17dB)"
+  ]
+ },
+ {
+  "shot": "08-07",
+  "hash": "098e3a28",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-07_098e3a28.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   40,
+   40
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -45.0,
+  "peak": -24.8,
+  "voice_span": null,
+  "max_voice_db": -39.0,
+  "flags": [
+   "BARS(40/40)"
+  ]
+ },
+ {
+  "shot": "08-07",
+  "hash": "8cd6e32d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-07_8cd6e32d.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -44.6,
+  "peak": -25.4,
+  "voice_span": null,
+  "max_voice_db": -39.0,
+  "flags": []
+ },
+ {
+  "shot": "08-08",
+  "hash": "75ea5169",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-08_75ea5169.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -12.0,
+  "peak": -1.4,
+  "voice_span": [
+   1.2,
+   2.65
+  ],
+  "max_voice_db": -10.2,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "08-08",
+  "hash": "7a3849c8",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-08_7a3849c8.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -12.3,
+  "peak": -2.0,
+  "voice_span": [
+   1.05,
+   2.65
+  ],
+  "max_voice_db": -10.2,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "08-09",
+  "hash": "a9749959",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-09_a9749959.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -36.3,
+  "peak": -17.8,
+  "voice_span": [
+   2.95,
+   3.55
+  ],
+  "max_voice_db": -28.0,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "08-09",
+  "hash": "eccb8da8",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_08-09_eccb8da8.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -36.5,
+  "peak": -17.5,
+  "voice_span": [
+   2.6,
+   3.95
+  ],
+  "max_voice_db": -28.9,
+  "flags": []
+ },
+ {
+  "shot": "09-01",
+  "hash": "75b11eff",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-01_75b11eff.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -30.5,
+  "peak": -14.1,
+  "voice_span": [
+   1.4,
+   2.35
+  ],
+  "max_voice_db": -23.9,
+  "flags": []
+ },
+ {
+  "shot": "09-01",
+  "hash": "beb1ff2a",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-01_beb1ff2a.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -28.4,
+  "peak": -9.4,
+  "voice_span": [
+   1.45,
+   2.4
+  ],
+  "max_voice_db": -23.3,
+  "flags": []
+ },
+ {
+  "shot": "09-02",
+  "hash": "6c4d5e21",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-02_6c4d5e21.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -32.9,
+  "peak": -20.5,
+  "voice_span": null,
+  "max_voice_db": -37.1,
+  "flags": []
+ },
+ {
+  "shot": "09-02",
+  "hash": "92ac3904",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-02_92ac3904.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -36.4,
+  "peak": -23.6,
+  "voice_span": null,
+  "max_voice_db": -40.4,
+  "flags": [
+   "BARS(12/12)"
+  ]
+ },
+ {
+  "shot": "09-03",
+  "hash": "406cdbb2",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-03_406cdbb2.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -18.5,
+  "peak": -1.2,
+  "voice_span": [
+   1.45,
+   7.7
+  ],
+  "max_voice_db": -14.2,
+  "flags": []
+ },
+ {
+  "shot": "09-03",
+  "hash": "4a2f2c24",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-03_4a2f2c24.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -20.1,
+  "peak": -3.3,
+  "voice_span": [
+   0.8,
+   3.45
+  ],
+  "max_voice_db": -13.4,
+  "flags": []
+ },
+ {
+  "shot": "09-04",
+  "hash": "4c3caea2",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-04_4c3caea2.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   20,
+   20
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -34.9,
+  "peak": -22.7,
+  "voice_span": null,
+  "max_voice_db": -36.9,
+  "flags": [
+   "BARS(20/20)"
+  ]
+ },
+ {
+  "shot": "09-04",
+  "hash": "ddfcae45",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-04_ddfcae45.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -33.6,
+  "peak": -18.1,
+  "voice_span": [
+   2.4,
+   2.95
+  ],
+  "max_voice_db": -31.3,
+  "flags": []
+ },
+ {
+  "shot": "09-05",
+  "hash": "52312723",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-05_52312723.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -18.7,
+  "peak": -4.2,
+  "voice_span": [
+   1.45,
+   5.0
+  ],
+  "max_voice_db": -16.0,
+  "flags": []
+ },
+ {
+  "shot": "09-05",
+  "hash": "fdccaf32",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-05_fdccaf32.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -20.3,
+  "peak": -4.3,
+  "voice_span": [
+   1.0,
+   3.65
+  ],
+  "max_voice_db": -18.2,
+  "flags": []
+ },
+ {
+  "shot": "09-06",
+  "hash": "42995eeb",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-06_42995eeb.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -33.5,
+  "peak": -12.0,
+  "voice_span": [
+   2.35,
+   3.4
+  ],
+  "max_voice_db": -31.8,
+  "flags": []
+ },
+ {
+  "shot": "09-06",
+  "hash": "bf5a71c9",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-06_bf5a71c9.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -29.8,
+  "peak": -8.4,
+  "voice_span": [
+   2.55,
+   4.0
+  ],
+  "max_voice_db": -28.0,
+  "flags": []
+ },
+ {
+  "shot": "09-07",
+  "hash": "7a4e2cec",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-07_7a4e2cec.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -17.0,
+  "peak": -2.1,
+  "voice_span": [
+   1.3,
+   4.45
+  ],
+  "max_voice_db": -10.3,
+  "flags": []
+ },
+ {
+  "shot": "09-07",
+  "hash": "b5b5ddf4",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_09-07_b5b5ddf4.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.6,
+  "peak": -0.7,
+  "voice_span": [
+   1.35,
+   4.25
+  ],
+  "max_voice_db": -11.9,
+  "flags": []
+ },
+ {
+  "shot": "10-01",
+  "hash": "346d88b4",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-01_346d88b4.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -26.8,
+  "peak": -11.1,
+  "voice_span": [
+   3.9,
+   3.95
+  ],
+  "max_voice_db": -32.5,
+  "flags": []
+ },
+ {
+  "shot": "10-01",
+  "hash": "a51dcd3d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-01_a51dcd3d.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -22.6,
+  "peak": -6.8,
+  "voice_span": [
+   0.05,
+   4.0
+  ],
+  "max_voice_db": -27.9,
+  "flags": []
+ },
+ {
+  "shot": "10-02",
+  "hash": "9b8383fa",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-02_9b8383fa.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -27.6,
+  "peak": -12.7,
+  "voice_span": [
+   0.25,
+   0.65
+  ],
+  "max_voice_db": -33.7,
+  "flags": []
+ },
+ {
+  "shot": "10-02",
+  "hash": "9d67d496",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-02_9d67d496.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -29.6,
+  "peak": -14.1,
+  "voice_span": null,
+  "max_voice_db": -36.6,
+  "flags": []
+ },
+ {
+  "shot": "10-03",
+  "hash": "89406d75",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-03_89406d75.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 4.2,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -18.8,
+  "peak": -4.4,
+  "voice_span": [
+   1.25,
+   5.8
+  ],
+  "max_voice_db": -15.2,
+  "flags": []
+ },
+ {
+  "shot": "10-04",
+  "hash": "4ce78a1d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-04_4ce78a1d.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.4,
+  "peak": -2.4,
+  "voice_span": [
+   0.75,
+   3.55
+  ],
+  "max_voice_db": -11.4,
+  "flags": []
+ },
+ {
+  "shot": "10-05",
+  "hash": "35ef6a1d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-05_35ef6a1d.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": true,
+  "lufs": -32.4,
+  "peak": -7.4,
+  "voice_span": [
+   1.1,
+   5.85
+  ],
+  "max_voice_db": -28.3,
+  "flags": [
+   "GREY_FLASH"
+  ]
+ },
+ {
+  "shot": "10-05",
+  "hash": "765e9df1",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-05_765e9df1.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -32.5,
+  "peak": -7.4,
+  "voice_span": [
+   1.2,
+   5.65
+  ],
+  "max_voice_db": -28.3,
+  "flags": []
+ },
+ {
+  "shot": "10-06",
+  "hash": "459cd466",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-06_459cd466.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.8,
+  "peak": -2.9,
+  "voice_span": [
+   1.05,
+   2.4
+  ],
+  "max_voice_db": -10.4,
+  "flags": []
+ },
+ {
+  "shot": "10-06",
+  "hash": "ca580cd8",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-06_ca580cd8.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 2.8,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.8,
+  "peak": -2.6,
+  "voice_span": [
+   1.45,
+   2.7
+  ],
+  "max_voice_db": -11.4,
+  "flags": []
+ },
+ {
+  "shot": "10-07",
+  "hash": "dcfdbecc",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-07_dcfdbecc.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -12.8,
+  "peak": -1.1,
+  "voice_span": [
+   0.8,
+   3.1
+  ],
+  "max_voice_db": -11.7,
+  "flags": []
+ },
+ {
+  "shot": "10-08",
+  "hash": "00841686",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-08_00841686.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 8,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": true,
+  "lufs": -35.4,
+  "peak": -8.4,
+  "voice_span": [
+   0.75,
+   3.9
+  ],
+  "max_voice_db": -32.7,
+  "flags": [
+   "GREY_FLASH"
+  ]
+ },
+ {
+  "shot": "10-08",
+  "hash": "2dd4637d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-08_2dd4637d.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 8,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": true,
+  "lufs": -38.3,
+  "peak": -10.8,
+  "voice_span": [
+   4.95,
+   6.1
+  ],
+  "max_voice_db": -30.9,
+  "flags": [
+   "GREY_FLASH"
+  ]
+ },
+ {
+  "shot": "10-09",
+  "hash": "f144fe14",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_10-09_f144fe14.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.3,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.8,
+  "peak": -5.7,
+  "voice_span": [
+   1.45,
+   3.7
+  ],
+  "max_voice_db": -15.9,
+  "flags": []
+ },
+ {
+  "shot": "11-01",
+  "hash": "32689ca1",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-01_32689ca1.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -26.2,
+  "peak": -0.7,
+  "voice_span": [
+   1.0,
+   4.8
+  ],
+  "max_voice_db": -31.5,
+  "flags": []
+ },
+ {
+  "shot": "11-01",
+  "hash": "e5403252",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-01_e5403252.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   24,
+   24
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -27.3,
+  "peak": -1.2,
+  "voice_span": [
+   0.15,
+   3.1
+  ],
+  "max_voice_db": -28.5,
+  "flags": [
+   "BARS(24/24)"
+  ]
+ },
+ {
+  "shot": "11-02",
+  "hash": "10274841",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-02_10274841.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 3.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   32,
+   28
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.4,
+  "peak": -0.0,
+  "voice_span": [
+   1.45,
+   3.35
+  ],
+  "max_voice_db": -16.6,
+  "flags": [
+   "BARS(32/28)",
+   "PEAK(-0.0)"
+  ]
+ },
+ {
+  "shot": "11-03",
+  "hash": "0dd45f01",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-03_0dd45f01.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 4.5,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.4,
+  "peak": -0.2,
+  "voice_span": [
+   1.25,
+   3.9
+  ],
+  "max_voice_db": -12.5,
+  "flags": [
+   "PEAK(-0.2)"
+  ]
+ },
+ {
+  "shot": "11-03",
+  "hash": "a6147b51",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-03_a6147b51.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 4.5,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   12,
+   12
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.3,
+  "peak": 0.2,
+  "voice_span": [
+   0.95,
+   3.75
+  ],
+  "max_voice_db": -11.4,
+  "flags": [
+   "BARS(12/12)",
+   "PEAK(+0.2)"
+  ]
+ },
+ {
+  "shot": "11-04",
+  "hash": "da9f280f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-04_da9f280f.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -32.2,
+  "peak": -10.4,
+  "voice_span": [
+   1.35,
+   4.75
+  ],
+  "max_voice_db": -27.2,
+  "flags": []
+ },
+ {
+  "shot": "11-04",
+  "hash": "faec4055",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-04_faec4055.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -28.4,
+  "peak": -4.9,
+  "voice_span": [
+   1.75,
+   5.9
+  ],
+  "max_voice_db": -22.5,
+  "flags": []
+ },
+ {
+  "shot": "11-05",
+  "hash": "8ac6e710",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-05_8ac6e710.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -22.6,
+  "peak": -10.5,
+  "voice_span": [
+   0.1,
+   2.65
+  ],
+  "max_voice_db": -32.0,
+  "flags": []
+ },
+ {
+  "shot": "11-05",
+  "hash": "e8aefbce",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-05_e8aefbce.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -28.3,
+  "peak": -5.6,
+  "voice_span": [
+   0.4,
+   2.6
+  ],
+  "max_voice_db": -24.7,
+  "flags": []
+ },
+ {
+  "shot": "11-05",
+  "hash": "f031e808",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-05_f031e808.mp4",
+  "dur": 4.03,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -24.8,
+  "peak": -12.5,
+  "voice_span": [
+   0.95,
+   3.15
+  ],
+  "max_voice_db": -27.7,
+  "flags": [
+   "DUR(4.0!=plan6)"
+  ]
+ },
+ {
+  "shot": "11-06",
+  "hash": "5b32eccf",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-06_5b32eccf.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -34.2,
+  "peak": -6.3,
+  "voice_span": [
+   2.25,
+   2.8
+  ],
+  "max_voice_db": -26.6,
+  "flags": []
+ },
+ {
+  "shot": "11-06",
+  "hash": "f0a54706",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_11-06_f0a54706.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -28.1,
+  "peak": -4.3,
+  "voice_span": [
+   2.45,
+   2.6
+  ],
+  "max_voice_db": -21.7,
+  "flags": []
+ },
+ {
+  "shot": "12-01",
+  "hash": "5b32eccf",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_12-01_5b32eccf.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -34.2,
+  "peak": -6.3,
+  "voice_span": [
+   2.25,
+   2.8
+  ],
+  "max_voice_db": -26.6,
+  "flags": []
+ },
+ {
+  "shot": "12-01",
+  "hash": "ab0246fe",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_12-01_ab0246fe.mp4",
+  "dur": 8.04,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -12.9,
+  "peak": -1.0,
+  "voice_span": [
+   1.25,
+   5.65
+  ],
+  "max_voice_db": -12.7,
+  "flags": [
+   "DUR(8.0!=plan4)",
+   "LOUD_SILENT(-13dB)"
+  ]
+ },
+ {
+  "shot": "12-02",
+  "hash": "77d5c3ab",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_12-02_77d5c3ab.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 6.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -14.3,
+  "peak": -1.9,
+  "voice_span": [
+   1.0,
+   5.55
+  ],
+  "max_voice_db": -14.3,
+  "flags": []
+ },
+ {
+  "shot": "12-02",
+  "hash": "eae8866f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_12-02_eae8866f.mp4",
+  "dur": 4.03,
+  "plan_dur": 8,
+  "cut_s": 6.1,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -32.4,
+  "peak": -17.0,
+  "voice_span": null,
+  "max_voice_db": -34.2,
+  "flags": [
+   "DUR(4.0!=plan8)",
+   "SILENT_DIALOGUE"
+  ]
+ },
+ {
+  "shot": "12-04",
+  "hash": "79783f0c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_12-04_79783f0c.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.9,
+  "peak": -2.7,
+  "voice_span": [
+   0.95,
+   3.3
+  ],
+  "max_voice_db": -14.8,
+  "flags": []
+ },
+ {
+  "shot": "12-04",
+  "hash": "e3297d18",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_12-04_e3297d18.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.6,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -15.3,
+  "peak": -0.3,
+  "voice_span": [
+   0.9,
+   3.1
+  ],
+  "max_voice_db": -13.4,
+  "flags": [
+   "PEAK(-0.3)"
+  ]
+ },
+ {
+  "shot": "12-05",
+  "hash": "b67d7956",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_12-05_b67d7956.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -30.1,
+  "peak": -10.3,
+  "voice_span": [
+   0.2,
+   3.25
+  ],
+  "max_voice_db": -24.1,
+  "flags": []
+ },
+ {
+  "shot": "12-05",
+  "hash": "de647a5c",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_12-05_de647a5c.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -35.3,
+  "peak": -11.6,
+  "voice_span": [
+   2.4,
+   2.55
+  ],
+  "max_voice_db": -26.1,
+  "flags": []
+ },
+ {
+  "shot": "13-01",
+  "hash": "5cf89b4d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-01_5cf89b4d.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -19.1,
+  "peak": -2.2,
+  "voice_span": [
+   0.3,
+   4.0
+  ],
+  "max_voice_db": -20.1,
+  "flags": []
+ },
+ {
+  "shot": "13-04",
+  "hash": "40648276",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-04_40648276.mp4",
+  "dur": 4.03,
+  "plan_dur": 4,
+  "cut_s": 4,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.9,
+  "peak": -6.3,
+  "voice_span": [
+   0.95,
+   4.0
+  ],
+  "max_voice_db": -21.8,
+  "flags": []
+ },
+ {
+  "shot": "13-06",
+  "hash": "8016f52f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-06_8016f52f.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   24,
+   24
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -16.7,
+  "peak": -4.2,
+  "voice_span": [
+   1.9,
+   4.95
+  ],
+  "max_voice_db": -14.4,
+  "flags": [
+   "BARS(24/24)"
+  ]
+ },
+ {
+  "shot": "13-07",
+  "hash": "0c2a56bc",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-07_0c2a56bc.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.7,
+  "peak": -0.5,
+  "voice_span": [
+   1.15,
+   4.25
+  ],
+  "max_voice_db": -12.5,
+  "flags": []
+ },
+ {
+  "shot": "13-07",
+  "hash": "ed50e423",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-07_ed50e423.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -13.0,
+  "peak": -0.4,
+  "voice_span": [
+   0.8,
+   3.85
+  ],
+  "max_voice_db": -11.1,
+  "flags": [
+   "PEAK(-0.4)"
+  ]
+ },
+ {
+  "shot": "13-08",
+  "hash": "082c257f",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-08_082c257f.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -32.2,
+  "peak": -10.5,
+  "voice_span": null,
+  "max_voice_db": -40.5,
+  "flags": []
+ },
+ {
+  "shot": "13-09",
+  "hash": "71ac10a5",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-09_71ac10a5.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 8,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -21.5,
+  "peak": -3.3,
+  "voice_span": [
+   1.4,
+   7.8
+  ],
+  "max_voice_db": -23.1,
+  "flags": []
+ },
+ {
+  "shot": "13-09",
+  "hash": "a087b275",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-09_a087b275.mp4",
+  "dur": 8.04,
+  "plan_dur": 8,
+  "cut_s": 8,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -21.9,
+  "peak": -2.2,
+  "voice_span": [
+   4.35,
+   8.0
+  ],
+  "max_voice_db": -22.1,
+  "flags": []
+ },
+ {
+  "shot": "13-10",
+  "hash": "00e0245d",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_13-10_00e0245d.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 6,
+  "has_lines": false,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -26.0,
+  "peak": -2.2,
+  "voice_span": [
+   1.6,
+   5.4
+  ],
+  "max_voice_db": -22.3,
+  "flags": []
+ },
+ {
+  "shot": "14-01",
+  "hash": "d5ce2a32",
+  "path": "bat-com-cho-me/_san-xuat/film/v1/clips/BCM_14-01_d5ce2a32.mp4",
+  "dur": 6.04,
+  "plan_dur": 6,
+  "cut_s": 3.9,
+  "has_lines": true,
+  "res": "1280x720",
+  "bars": [
+   0,
+   0
+  ],
+  "bar_jump": false,
+  "cuts": [],
+  "black_fr": 0,
+  "grey_flash": false,
+  "lufs": -19.3,
+  "peak": -4.4,
+  "voice_span": [
+   1.4,
+   3.65
+  ],
+  "max_voice_db": -17.2,
+  "flags": []
+ }
+]

@@ -1,0 +1,26 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium shot of @Dieu on a 40mm lens, framed from the waist up; at the left end of the row. Locked-off static framing, perfectly still.
+
+[PLACE] Still the main hall, the same set as the previous clip. Light: 7 a.m.: soft morning daylight through the front door, incense haze, warm candlelight on the altar. The attached image CanhGianTho is this set: match it from the new camera angle; never show the image itself. Layout rule: The altar is centred on the back wall with the big panel stand to its left; the daybed on frame-left; the tea cabinet and the kitchen doorway on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Dieu = Bà Diệu, Vượng's wife: a plump 57-year-old Vietnamese woman with permed shoulder-length hair, heavy make-up and a sharp, sarcastic face; wears a loud bright floral áo dài, a jade bangle and gold earrings. Attached Flow character: Dieu.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] the family stands in one row in front of the altar for a birthday photo, already in place: from frame-left Diệu, Vượng, cụ Đoan in the centre, Bách, Thục, and Khiêm at the far right end; the photographer stands in front of them with his camera; the big panel beside the altar is covered with a red cloth. @Dieu belongs on the frame-left side of this scene: when looking at the others, @Dieu looks toward frame-right.
+
+[ACTION] @Dieu turns her head toward the right end of the row and flicks her fingers, as if shooing a fly.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–3.6s · @Dieu says (woman of 57, shrill quick Northern voice, sarcastic): Thôi, chú Khiêm ra ngoài đi. Ảnh này chụp người nhà.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] a wall clock ticking, sparrows outside, a radio far away in the village. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

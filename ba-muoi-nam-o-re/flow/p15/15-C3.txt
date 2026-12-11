@@ -1,0 +1,26 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Chau on a 50mm lens, framed from the chest up, at eye level. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the pond, the same set as the previous clip. Light: afternoon: dappled sun through the longan leaves. The attached image CanhBoAo is this set: match it from the new camera angle; never show the image itself. Layout rule: The pond is on frame-left, the tree trunk on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Chau = Châu, Bách's girlfriend: a gentle 25-year-old Vietnamese woman with long straight black hair and a calm, kind face; wears a pale pink áo dài. Attached Flow character: Chau.
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Tuong sits on the low thick trunk of the longan tree at the pond edge on frame-right; @Bach stands in front of him on frame-left, head bowed; @Chau stands a little behind @Bach. @Chau belongs on the frame-left side of this scene: when looking at the others, @Chau looks toward frame-right.
+
+[ACTION] @Chau smiles a little.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–5.1s · @Chau says (woman of 25, soft clear Northern voice): Bức ấy có một con cò. Mình quen nhau vì một con cò đấy anh.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] water lapping, insects, a distant motorbike. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

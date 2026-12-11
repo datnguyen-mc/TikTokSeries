@@ -1,0 +1,27 @@
+EXTEND the previous clip by 8 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CAMERA] No cut. Keep exactly the same camera setup, framing and focus as the previous clip: Medium two-shot of @Diem and @Ngan on a 35mm lens, both framed from the waist up in the same frame; seen from inside the yard, the open gateway between them. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the side gate and yard; nothing in the place changes. Light: about 2 p.m.: hard white early-afternoon sun, short shadows.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: no sunglasses; a small cream leather bag on her right shoulder. Attached image: "Diễm · Váy đỏ rượu".
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: no apron; her left sleeve pushed up, a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] the gate stands open; @Diem stands just outside it on frame-left, her bag on her shoulder; @Ngan stands just inside it on frame-right; they are exactly where they stood this morning. Screen sides: @Diem on the frame-left side; @Ngan on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Ngan answers with a question, without heat. @Diem defends the one thing she can.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–3.6s · @Ngan (woman of 52, quiet even alto, unhurried): "Mắng cháu thì chồng cô có tốt lên không?"
+- 4.2s–6.7s · @Diem (woman of 27, low velvety voice, cool and controlled): "Cháu không biết đấy là vòng cưới của cô."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

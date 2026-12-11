@@ -1,0 +1,13 @@
+MQ S13-C05 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-4A: hotel ballroom. High ceiling, 3 crystal chandeliers, round tables with white cloths, white flowers, a low stage with one lectern, plain navy velvet backdrop with no text. Night, warm chandelier light. Screen-left: Vanessa. Centre: Margaret. Screen-right: Lily.
+IN FRAME: Vanessa (VA4: emerald-green floor-length evening gown, hair in a high bun); Margaret (M3: silver-grey long velvet dress); Lily (L2: white dress with a bow at the waist); background guests in evening wear, soft-focus and silent. References: Vanessa-VA4, Margaret-M3, Lily-L2, LOC-4A.
+CHARACTER VANESSA: American woman, 35, tall, slim, long honey-blonde hair in soft waves to mid-back, green eyes, red lipstick. VOICE: higher, sharp, quick, cool.
+CHARACTER MARGARET: American woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+CHARACTER LILY: American girl, 8, light-brown hair in one long braid. VOICE: soft, clear child's voice.
+SHOT: 50 mm medium shot, static.
+ACTION: Margaret walks in holding Lily's hand. They walk straight past Vanessa without stopping. Vanessa turns her head after them.
+PROPS: none.
+DIALOGUE: Vanessa: "Mẹ."
+EMOTION: Margaret stern. Vanessa surprised.
+END: Margaret and Lily have passed her.

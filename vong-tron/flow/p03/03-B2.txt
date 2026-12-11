@@ -1,0 +1,26 @@
+EXTEND the previous clip by 6 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Ngan on a 50mm lens, framed from the chest up, at eye level; at the open gate. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the side gate and yard, the same set as the previous clip. Light: about 8 a.m.: soft low morning sun from frame-left, long cool shadows, a slight haze. The attached image "Bối cảnh · Cổng và sân kho" is this set: match it from the new camera angle; never show the image itself. Layout rule: The gate is on frame-left, the porch and front door on frame-right. A visitor outside the gate is always on frame-left; the family inside is always on frame-right.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: a plain cotton apron; both long sleeves buttoned down over her wrists, no jewellery visible. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Ngan now stands just inside the gate on frame-right; @Diem outside it on frame-left; the others stay on the porch. @Ngan belongs on the frame-right side of this scene: when looking at the others, @Ngan looks toward frame-left.
+
+[ACTION] @Ngan answers with a faint smile; on the second sentence she turns her head and looks back over her shoulder toward the porch (frame-right), where her husband is.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–4.5s · @Ngan (woman of 52, quiet even alto, unhurried): "Nó ở trên gác. Trong nhà này không ai trốn được đâu."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] sparrows, a distant motorbike, a neighbour's radio far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

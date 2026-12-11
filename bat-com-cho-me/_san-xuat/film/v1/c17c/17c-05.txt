@@ -1,0 +1,23 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: soft warm spring tones, gentle and hopeful.
+
+[PLACE] The main room of the same village house on New Year's Eve night: damp-stained whitewashed walls, a small modest branch of pink peach blossoms in a ceramic vase on the cabinet, a low wooden table on a woven mat laid with square bánh chưng, boiled chicken and four porcelain bowls under one warm hanging tungsten bulb. Match the attached location image (Bối cảnh · Bàn thờ và mâm tất niên nhà Thật): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @AnhThat = Anh Thật, the husband, a construction worker (a 38-year-old Vietnamese construction worker); wears a clean neat dark-navy collared jacket worn over his grey wool sweater, dark trousers, rubber sandals. Attached character: Anh Thật · Áo ấm đêm giao thừa.
+- @BaSau = Bà Sáu, the husband's mother, the next-door neighbour (a 66-year-old Vietnamese grandmother in a black velvet headband); wears a faded brown traditional blouse with cloth buttons, loose black satin trousers, a black velvet headband wrapped around her hair, wooden clogs. Attached character: Bà Sáu · Áo cánh nâu.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[CAMERA] 50mm two-shot in warm hanging-bulb light, locked off.
+
+[ACTION] AnhThat sees his mother's quiet gesture and looks across at her softly; BaSau sighs and lifts her porcelain teacup.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–3.3s, @AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice): Mẹ vẫn còn giận cô ấy lắm phải không mẹ?
+- 3.8s–7.7s, @BaSau (woman of 66, rough nasal voice, blunt and fast, scolding): Giận thì giận. Nó chịu đi làm thật, tao cũng không nỡ tuyệt tình.
+After the last word nobody speaks until 10.0s. Never read these directions aloud.
+
+[SOUND] distant muffled firecrackers, crickets, soft night breeze. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

@@ -1,0 +1,24 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[PLACE] A cramped old pawnshop: a glass display counter full of rings and watches, a steel cabinet, a desk lamp, a wall clock without numbers, an iron grille door open to the street; no signs and no writing. Light: dim interior: one desk lamp on the counter, daylight from the street door. The attached image "Bối cảnh · Tiệm cầm đồ" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: Ông Lộc is always behind the counter on frame-right; customers stand in front of it on frame-left.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a plain grey-blue cotton house blouse with matching trousers. Attached image: "Bà Ngân · Đồ bộ ở nhà".
+Exactly 1 person in focus; each named person appears once.
+The attached image "Đạo cụ · Chiếc vòng vàng có vết móp" shows the bangle: plain smooth yellow gold, no stones, one small dent.
+
+[BLOCKING] @Ngan stands in front of the glass counter on frame-left, her helmet hanging from her forearm; @Loc sits behind it on frame-right. @Ngan belongs on the frame-left side of this scene: when looking at the others, @Ngan looks toward frame-right.
+
+[CAMERA] Medium close-up of @Ngan on a 50mm lens, framed from the chest up, at eye level; the edge of the glass counter in the foreground. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] The old man's hand comes in from frame-right and sets a plain gold bangle on the glass in front of her. @Ngan looks down at it and goes completely still; even her breathing seems to stop.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] an old fan, the street outside, a clock ticking. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

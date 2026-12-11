@@ -1,0 +1,25 @@
+A single continuous 10-second shot, 16:9, one camera angle, no cuts.
+
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: soft warm spring tones, gentle and hopeful.
+
+[PLACE] The grandmother's small brick courtyard beside her old tile-roofed house on a soft misty early-spring morning: a big jackfruit tree, a mossy stone water jar, fallen leaves on clean swept bricks, warm gentle morning sunlight. Match the attached location image (Bối cảnh · Sân nhà bà Sáu mùa xuân): same layout, walls and furniture; time of day and light exactly as described here.
+
+[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
+- @BaSau = Bà Sáu, the husband's mother, the next-door neighbour (a 66-year-old Vietnamese grandmother in a black velvet headband); wears a faded brown traditional blouse with cloth buttons, loose black satin trousers, a black velvet headband wrapped around her hair, wooden clogs. Attached character: Bà Sáu · Áo cánh nâu.
+- @ChiHue = Chị Huệ, the wife (a 34-year-old Vietnamese woman with a small mole above her lip); wears a plain dark-brown padded winter jacket worn open over her light-blue factory worker's uniform, hair in a neat low ponytail held by a small pearl hair clip, no makeup, plain black flat shoes, a gold wedding band on a thin red string around her neck. Attached character: Chị Huệ · Áo khoác công nhân đêm Tết.
+Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+
+[PROPS] Use the attached object image exactly, same shape and colour: a well-worn dented two-tier aluminium tiffin lunchbox carrier (cặp lồng cơm) with a wire latch handle and no brand logos (attached image: Đạo cụ · Cặp lồng cơm cũ).
+
+[CAMERA] 50mm two-shot beside the low brick wall, locked off.
+
+[ACTION] BaSau nudges the warm aluminium tiffin carrier toward ChiHue with her blunt practical tone hiding her emotion; ChiHue grips the handle tightly with both hands, nodding through tears.
+
+[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
+- 0.5s–4.4s, @BaSau (woman of 66, rough nasal voice, blunt and fast, scolding): Cầm lấy về mà ăn. Chiều nay trường con Na họp phụ huynh đấy.
+- 4.9s–8.2s, @ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered): Vâng, con nhớ rồi mẹ ạ! Con cảm ơn mẹ nhiều lắm.
+After the last word nobody speaks until 10.0s. Never read these directions aloud.
+
+[SOUND] morning birds, a bamboo broom brushing brick, light breeze. No music.
+
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.

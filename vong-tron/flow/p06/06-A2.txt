@@ -1,0 +1,28 @@
+EXTEND the previous clip by 9 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CAMERA] No cut. Keep exactly the same camera setup, framing and focus as the previous clip: Medium two-shot of @Thinh and @Diem on a 35mm lens, both framed from the waist up in the same frame; tight in the corner behind the tall dish cupboard. The camera is locked off on a tripod, perfectly still.
+
+[PLACE] Still the family kitchen; nothing in the place changes. Light: mid-morning daylight coming in through the door and windows, soft and even, a little incense haze in the air.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Thinh = Ông Thịnh, the husband: a heavy-set 55-year-old Vietnamese businessman with a soft belly, dyed jet-black combed-back hair, a fleshy confident face that sweats easily; wears a crisp white long-sleeved shirt, dark dress trousers, a leather belt; right now: a heavy gold watch on his left wrist. Attached image: "Ông Thịnh · Sơ mi trắng ngày giỗ".
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: no sunglasses; a small cream leather bag on her right shoulder. Attached image: "Diễm · Váy đỏ rượu".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Thinh and @Diem stand close together in the narrow corner behind the tall dish cupboard on the frame-left side of the kitchen: @Thinh on the left, @Diem on the right; the doorway to the living room is on frame-right. Screen sides: @Thinh on the frame-left side; @Diem on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Thinh pleads and orders in the same whisper, patting the air with both palms. @Diem looks him in the eye and answers; he blinks, thrown, and asks.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 0.8s–3.0s · @Thinh (man of 55, thick baritone that stammers when cornered): "Em về ngay. Cần gì tối anh đưa."
+- 3.6s–5.6s · @Diem (woman of 27, low velvety voice, cool and controlled): "Em không tìm anh. Em tìm Bảo."
+- 6.2s–7.6s · @Thinh (man of 55, thick baritone that stammers when cornered): "Em tìm nó làm gì?"
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] pots simmering, a knife on a board, voices from the next room. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

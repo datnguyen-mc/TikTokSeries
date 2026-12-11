@@ -1,0 +1,27 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Bao on a 50mm lens, framed from the chest up, at eye level; at the counter. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the pawnshop, the same set as the previous clip. Light: dim interior: one desk lamp on the counter, daylight from the street door. The attached image "Bối cảnh · Tiệm cầm đồ" is this set: match it from the new camera angle; never show the image itself. Layout rule: Ông Lộc is always behind the counter on frame-right; customers stand in front of it on frame-left.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a loud open-collar patterned shirt, a thin silver chain, ripped jeans. Attached image: "Bảo · Sơ mi hoa đi chơi".
+Exactly 1 person in focus; each named person appears once.
+The attached image "Đạo cụ · Chiếc vòng vàng có vết móp" shows the bangle: plain smooth yellow gold, no stones, one small dent.
+
+[BLOCKING] @Bao stands in front of the glass counter on frame-left; @Loc sits behind it on frame-right. @Bao belongs on the frame-left side of this scene: when looking at the others, @Bao looks toward frame-right.
+
+[ACTION] @Bao takes the bangle back (the old man's hand passes it into frame) and turns it over; a small frown, as at something almost remembered. He shakes it off and says it lightly.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 2.5s–3.3s · @Bao (man of 24, light easy tenor): "Trông quen quen."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] an old fan, the street outside, a clock ticking. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

@@ -1,0 +1,26 @@
+A single continuous 7-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[PLACE] A dim bedroom in 1996: a dark wooden bed with a mosquito net tied up, pillows, an oil lamp on a small table, a wooden door. Light: night in 1996: one oil lamp, deep shadows. The attached image CanhBuongCuChinh1996 is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The bed is on frame-left, the door on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Chinh = Cụ Chính, Khiêm's father-in-law, an old master carver: a gaunt 58-year-old Vietnamese man with thin grey hair, hollow cheeks and proud tired eyes; wears a plain white traditional shirt, a thin blanket over his legs. Attached Flow character: Chinh.
+- @Khiem28AoXanh = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a lean 28-year-old Vietnamese man with short thick black hair, a gentle earnest face, quiet patient eyes, a small mole under his left eye, strong rough hands; wears a clean but faded pale blue short-sleeved shirt tucked into brown trousers, his best shirt. Attached Flow character: Khiem28AoXanh.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Chinh lies propped against pillows on the bed on frame-left; @Khiem28AoXanh stands by the bed on frame-right. Screen sides: @Chinh on the frame-left side; @Khiem28AoXanh on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Chinh and @Khiem28AoXanh on a 35mm lens, both framed from the waist up in the same frame; across the bed. Locked-off static framing, perfectly still.
+
+[ACTION] The thin old man studies the young carver for a long moment, then speaks.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 1.5s–5.1s · @Chinh says (man of 58, weak hoarse Northern voice, slow but firm; weak but firm): Ta cho anh lấy cái Thục. Với một điều kiện.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] an oil lamp hissing, crickets outside. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

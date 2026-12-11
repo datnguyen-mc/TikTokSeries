@@ -1,0 +1,26 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The family's carpentry workshop behind the house: a long scarred workbench with chisels and mallets laid out in rows, half-carved wooden panels and planks leaning on the walls, sawdust on the floor and floating in the air, one hanging bulb, a small window on the left wall, a wooden door. Light: daytime: daylight through the small window and the open door, sawdust glowing in the beam. The attached image CanhXuongMoc is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The workbench runs along the back wall; the door on frame-right; the small window on frame-left.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Khiem = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a thin, slightly stooped 58-year-old Vietnamese village carpenter with short salt-and-pepper hair, a lean weathered face with deep kind lines, quiet patient eyes, a small mole under his left eye, rough hands with a thick callus on the right thumb; wears a worn ivory long-sleeved shirt with a frayed collar, sleeves rolled to the forearm, old grey trousers. Attached Flow character: Khiem.
+- @Vuong = Ông Vượng, his brother-in-law, the eldest son: a heavy-set 60-year-old Vietnamese businessman with gelled-back dyed black hair, a round fleshy face and a self-important manner that hides nervousness; wears a grey business suit with a shiny tie; right now: a big gold watch on his left wrist. Attached Flow character: Vuong.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Khiem stands at the workbench on frame-left with a hand plane; @Vuong stands just inside the closed door on frame-right. Screen sides: @Khiem on the frame-left side; @Vuong on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium two-shot of @Khiem and @Vuong on a 35mm lens, both framed from the waist up in the same frame; at the workbench. Locked-off static framing, perfectly still.
+
+[ACTION] @Khiem answers quietly, without heat.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 0.8s–4.5s · @Khiem says (man of 58, low soft gentle Northern voice, slow, few words): Tôi không nói gì cả. Tôi hứa với bố là không nói.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] chisels tapping, a mallet, sawdust settling, a rooster far away. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

@@ -1,0 +1,28 @@
+EXTEND the previous clip by 7 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Khiem on a 50mm lens, framed from the chest up, at eye level; Thục soft in the foreground. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the back yard, the same set as the previous clip. Light: early morning: cool soft daylight, a little mist in the trees. The attached image CanhSanSau is this set: match it from the new camera angle; never show the image itself. Layout rule: The house back door is on frame-right, the woodpile on frame-left, the workshop door at the back.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Khiem = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a thin, slightly stooped 58-year-old Vietnamese village carpenter with short salt-and-pepper hair, a lean weathered face with deep kind lines, quiet patient eyes, a small mole under his left eye, rough hands with a thick callus on the right thumb; wears a worn ivory long-sleeved shirt with a frayed collar, sleeves rolled to the forearm, old grey trousers. Attached Flow character: Khiem.
+- @Thuc = Bà Thục, his wife: a gentle 55-year-old Vietnamese woman with a soft oval face, hair in a low bun with grey strands, warm sad eyes, a small dimple on her right cheek; wears a muted blue áo dài over white trousers. Attached Flow character: Thuc.
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] @Khiem stands at the chopping block by the woodpile on frame-left; @Bach stands facing him on frame-right. Screen sides: @Khiem on the frame-left side; @Thuc on the frame-right side. Nobody swaps sides.
+
+[ACTION] @Khiem looks toward the house, where the main hall is, and answers quietly. @Thuc freezes and asks.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 1.5s–3.4s · @Khiem says (man of 58, low soft gentle Northern voice, slow, few words; quiet, final): Anh hứa với bố em rồi.
+- 4.0s–5.7s · @Thuc says (woman of 55, warm soft Northern voice, steady; stunned): Bố em bắt anh hứa gì?
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] chickens, sparrows, a saw far away in the village. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, burned-in captions, labels, logos; readable writing; never flash or cut to an attached reference portrait or a plain grey studio backdrop; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

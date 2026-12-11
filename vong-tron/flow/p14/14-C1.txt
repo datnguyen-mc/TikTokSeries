@@ -1,0 +1,25 @@
+A single continuous 5-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] A clean tiled family kitchen: a tall old wooden dish cupboard, a gas stove with steaming pots, a wooden prep table loaded with trays of feast food, a framed family photograph on the wall with faces kept soft, a doorway to the living room. Light: mid-morning daylight coming in through the door and windows, soft and even, a little incense haze in the air. The attached image "Bối cảnh · Bếp" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: The dish cupboard and its hidden corner are on frame-left, the prep table in the centre, the doorway on frame-right.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ha = Hà, their daughter: a tall 29-year-old Vietnamese woman, hair tied back in a tight ponytail, a sharp no-nonsense face, quick eyes; wears a light-blue office shirt with rolled sleeves, dark trousers. Attached image: "Hà · Sơ mi xanh".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] @Ngan stands at the prep table on frame-left; @Diem is on her feet on frame-right, her bag held against her chest. @Ha belongs on the frame-right side of this scene: when looking at the others, @Ha looks toward frame-left.
+
+[CAMERA] Medium shot of @Ha on a 40mm lens, framed from the waist up; in the kitchen doorway. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Ha stands in the kitchen doorway on frame-right; she has clearly been there for some time. Her knuckles are white on a broom handle and her eyes are blazing.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 2.0s–2.5s · @Ha (woman of 29, crisp quick blunt voice; a strangled, outraged cry, kept low): "Mẹ!"
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] pots simmering, a knife on a board, voices from the next room. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

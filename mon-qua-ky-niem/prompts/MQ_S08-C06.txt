@@ -1,0 +1,11 @@
+MQ S08-C06 | 8 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2B: rose garden of the mansion. Gravel path, white rose bushes, white iron tea table with exactly 2 chairs. Afternoon, low golden sunlight.
+IN FRAME: Daniel (DA1: navy fine-knit crew-neck sweater, beige chinos). References: Daniel-DA1, LOC-2B.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+SHOT: 85 mm close-up of Daniel, static.
+ACTION: Daniel looks at the envelope off-screen, recognises it, and lifts his eyes to Margaret in shock.
+PROPS: none.
+DIALOGUE: none
+EMOTION: Stunned.
+END: He stares at her.

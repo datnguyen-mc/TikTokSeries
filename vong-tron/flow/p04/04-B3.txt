@@ -1,0 +1,24 @@
+EXTEND the previous clip by 6 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox. This is a memory: the image is slightly warmer and softer with a faint haze, but faces stay sharp and real.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Ngan on a 50mm lens, framed from the chest up, at eye level; at the breakfast table. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the breakfast table, the same set as the previous clip. Light: early morning: soft daylight from the door on the right, steam rising from the bowls. The attached image "Bối cảnh · Phòng khách có bàn thờ" is this set: match it from the new camera angle; never show the image itself. Layout rule: Bà nội sits at the head of the table; Thịnh on her right-hand side; Ngân and then Hà on her left-hand side.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a plain grey-blue cotton house blouse with matching trousers. Attached image: "Bà Ngân · Đồ bộ ở nhà".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] breakfast, everyone already seated: @BaNoi at the head of the table; @Thinh at her right hand on the frame-left side; @Ngan and then @Ha along the frame-right side. @Ngan belongs on the frame-right side of this scene: when looking at the others, @Ngan looks toward frame-left.
+
+[ACTION] @Ngan watches her husband (off-screen, frame-left) for a long moment and says nothing. Then she opens the hard-cover ledger lying beside her bowl and writes one single line with a ballpoint pen; the page is never readable.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] spoons on bowls, a kettle, sparrows. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

@@ -1,0 +1,26 @@
+A single continuous 7-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained performances with flashes of dry comedy; motivated natural light, a warm-neutral palette, fine film grain, shallow depth of field. A prosperous provincial Northern Vietnamese shop-house family, lived-in and real: never CGI, never glossy TV-soap.
+
+[PLACE] The long dining table in the same living room, laid for a memorial feast: a boiled chicken, sticky rice, pork roll, spring rolls, bowls of soup, seven bowls and seven pairs of chopsticks; the altar glowing behind the head of the table. Light: around noon: bright daylight bouncing in from the yard door, incense haze, the warm glow of the altar candles. The attached image "Bối cảnh · Bàn ăn ngày giỗ" is this exact set: match its architecture, furniture and props from this camera angle; never show the image itself. Layout rule: Seating never changes: Bà nội at the head of the table with her back to the altar; along her left-hand side, in order from her: Diễm, Bảo, Tú; along her right-hand side, in order from her: Thịnh, Ngân, Hà.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Ngan = Bà Ngân, the wife: a slim 52-year-old Vietnamese woman, hair in a neat low bun with a few grey strands, calm steady eyes that miss nothing, a composed face with fine lines; wears a brown silk blouse with long sleeves, black trousers; right now: a plain cotton apron; her left sleeve pushed up, a plain gold bangle with one small dent on her left wrist. Attached image: "Bà Ngân · Áo lụa nâu ngày giỗ".
+- @Bao = Bảo, their son: a good-looking 24-year-old Vietnamese man with lazy charm, tousled black hair, an easy lopsided grin, a slim build; wears a creased white T-shirt and blue jeans. Attached image: "Bảo · Áo phông trắng".
+Exactly 2 people in focus; each named person appears once.
+
+[BLOCKING] all seven are seated at the feast table and nobody changes seat: @BaNoi at the head with her back to the altar; along the frame-left side from the head down: @Thinh, @Ngan, @Ha; along the frame-right side from the head down: @Diem, @Bao, @Tu. Screen sides: @Ngan on the frame-left side; @Bao on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium-wide shot of @Ngan and @Bao on a 32mm lens, figures framed from the knees up; across the middle of the table. The camera is locked off on a tripod, perfectly still.
+
+[ACTION] @Ngan puts one finger on the slip of folded paper and pushes it slowly across the tablecloth until it rests in front of @Bao. Then she says it, almost tenderly.
+
+[DIALOGUE] Vietnamese, natural Hà Nội (Northern) accent, lips in sync, never shown as text; times count from the start of this clip.
+- 2.5s–5.0s · @Ngan (woman of 52, quiet even alto, unhurried): "Hôm qua mẹ đi giặt quần cho con."
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] the ceiling fan, a clock ticking, chopsticks and bowls when touched. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, screens, signs or banknotes; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change colour; plastic skin; a reference portrait or studio backdrop; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

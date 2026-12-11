@@ -1,0 +1,27 @@
+A single continuous 6-second shot, 16:9, one camera setup, no cuts.
+
+[LOOK] A frame from a premium contemporary Vietnamese family drama made for cinema: ARRI Alexa 35, 24 fps, 16:9 full frame, no letterbox. Real film actors with natural skin and micro-expressions; restrained, heartfelt performances; motivated natural light, warm wood tones, fine film grain, shallow depth of field. A traditional wood-carving family in a Vietnamese craft village, lived-in and real: never CGI, never glossy TV-soap. This is a memory from years ago: the image is slightly warmer and softer with a faint haze and the colours of that era, but faces stay sharp and real.
+
+[PLACE] The front yard of the same house in 1996 at a simple village wedding: a blue-and-white striped awning, low tables with feast trays, red paper decorations without writing, the kitchen doorway on one side. Light: a bright day in 1996, warm and slightly faded. Layout rule: The main tables are in the centre; the small lower tray is on a mat on frame-right by the kitchen doorway.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Doan50 = Cụ Đoan, his mother-in-law, the head of the house: a stern 50-year-old Vietnamese woman with black hair in a tight bun, thin pressed lips and sharp proud eyes; wears a dark plum áo dài over black trousers, dressed up for her daughter's wedding. Attached Flow character: Doan50.
+- @Khiem28Cuoi = Ông Khiêm, the son-in-law who has lived in his wife's family home for thirty years: a lean 28-year-old Vietnamese man with short thick black hair, a gentle earnest face, quiet patient eyes, a small mole under his left eye, strong rough hands; wears a plain white long-sleeved wedding shirt tucked into black trousers. Attached Flow character: Khiem28Cuoi.
+- @Thuc25Cuoi = Bà Thục, his wife: a pretty 25-year-old Vietnamese woman with a soft oval face, long black hair, bright warm eyes, a small dimple on her right cheek; wears a red wedding áo dài with a simple red khăn vấn headpiece. Attached Flow character: Thuc25Cuoi.
+Exactly 3 people in focus; each named person appears once.
+
+[BLOCKING] at the wedding feast: @Doan50 and @Vuong30 stand at the main tables on frame-left; the young couple stand by the small lower tray on a mat by the kitchen doorway on frame-right. Screen sides: @Doan50 on the frame-left side; @Khiem28Cuoi on the frame-right side; @Thuc25Cuoi on the frame-right side. Nobody swaps sides.
+
+[CAMERA] Medium-wide shot of @Doan50, @Khiem28Cuoi and @Thuc25Cuoi on a 32mm lens, figures framed from the knees up; the wedding yard. Locked-off static framing, perfectly still.
+
+[ACTION] @Doan50 points the young groom down to the lower tray on the mat.
+
+[DIALOGUE] Vietnamese, natural Northern Vietnamese accent, lips in sync. Each spoken line is written after a colon at the end of its row; it is only spoken aloud, never shown as text or subtitles. Times count from the start of this clip.
+- 1.5s–4.6s · @Doan50 says (woman of 50, sharp cold Northern voice): Rể thì ngồi mâm dưới. Nhà này có phép.
+Only these lines are spoken, once each, by the named speaker; all other mouths stay closed.
+
+[SOUND] village chatter, bowls, a cassette player far away without a clear melody. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing on paper, letters, certificates, screens or signs; any extra cut or camera angle; rooms or furniture that change; people changing seat, side of frame, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; plastic skin; burned-in captions; never flash or cut to an attached reference portrait or a plain grey studio backdrop at the start or end; any line that is not listed; a narrator; music; real place names or famous landmarks; Southern or Central Vietnamese accents.

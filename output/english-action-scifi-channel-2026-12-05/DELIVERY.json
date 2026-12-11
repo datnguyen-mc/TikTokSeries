@@ -1,0 +1,19 @@
+{
+  "channel_name": "FARSTRIKE CINEMA (proposal; handle not verified)",
+  "image_tool": "built-in image_gen",
+  "assets": [
+    "farstrike-avatar-800.png",
+    "farstrike-watermark-150.png",
+    "farstrike-banner-2560x1440.jpg",
+    "farstrike-thumbnail-concept-1280x720.jpg",
+    "PROMPT-avatar.txt",
+    "PROMPT-banner.txt",
+    "PROMPT-thumbnail-concept.txt",
+    "PROMPT-DUB-ENGLISH.txt",
+    "SETUP-MAC.md",
+    "KE-HOACH-KENH.md"
+  ],
+  "makemyclip": "installed and synthetic MP4 export verified",
+  "voicestudio": "existing backend healthy on Apple MPS; new TTS model selection pending",
+  "publication_status": "not published"
+}

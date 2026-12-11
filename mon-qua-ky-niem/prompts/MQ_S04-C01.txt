@@ -1,0 +1,13 @@
+MQ S04-C01 | 10 s
+GLOBAL: Realistic premium-cinema family drama. One continuous shot, full-frame 16:9, no cuts. No on-screen text, subtitles, logos or name labels. No music. Vietnamese dialogue with a Southern accent, only the written lines, each spoken once. Nobody looks at the camera.
+SCENE: LOC-2A: dining room of a classic mansion. Long wooden table with 8 chairs, crystal chandelier, stone fireplace, moss-green velvet curtains. Night, warm chandelier and candle light. Screen-left: Daniel. Centre: Lily. Screen-right: Margaret.
+IN FRAME: Daniel (DA3: charcoal suit, white shirt with open collar, no tie); Lily (L2: white dress with a bow at the waist); Margaret (M1: navy long-sleeve silk dress). References: Daniel-DA3, Lily-L2, Margaret-M1, LOC-2A.
+CHARACTER DANIEL: American man, 38, tall, lean athletic build, short neat dark-brown hair with a side parting, clean-shaven, warm brown eyes. VOICE: deep, warm, slow.
+CHARACTER LILY: American girl, 8, light-brown hair in one long braid. VOICE: soft, clear child's voice.
+CHARACTER MARGARET: American woman, 62, upright posture, silver-grey chin-length bob, single-strand pearl necklace. VOICE: older woman, slightly husky, slow and clear.
+SHOT: 28 mm wide shot down the length of the table, eye level, static.
+ACTION: Margaret sits at the head of the table. Daniel and Lily sit on the screen-left side. Two chairs on the screen-right side are empty.
+PROPS: 5 place settings, 2 lit candles.
+DIALOGUE: Margaret: "Vanessa lại trễ." / Daniel: "Cô ấy bận ở phòng tranh, mẹ."
+EMOTION: Margaret displeased. Daniel apologetic.
+END: All three look toward the door off-screen.

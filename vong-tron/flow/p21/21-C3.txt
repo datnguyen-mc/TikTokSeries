@@ -1,0 +1,24 @@
+EXTEND the previous clip by 5 seconds. Continue from its final frame with no time skip: the same place, the same light and colour grade, the same people with exactly the same faces, hair, clothes and voices. Same premium Vietnamese family-drama look with real actors and natural light, 16:9, no letterbox.
+
+[CUT] On the very first frame make one straight editor's hard cut (not a pan, zoom, whip or dissolve) to a new camera setup in the same place, then hold it with no further cuts.
+[CAMERA] Medium close-up of @Diem on a 50mm lens, framed from the chest up, at eye level; from across the table. The camera makes a very slow, barely perceptible push-in and never pans away.
+
+[PLACE] Still the feast table, the same set as the previous clip. Light: around noon: bright daylight bouncing in from the yard door, incense haze, the warm glow of the altar candles. The attached image "Bối cảnh · Bàn ăn ngày giỗ" is this set: match it from the new camera angle; never show the image itself. Layout rule: Seating never changes: Bà nội at the head of the table with her back to the altar; along her left-hand side, in order from her: Diễm, Bảo, Tú; along her right-hand side, in order from her: Thịnh, Ngân, Hà.
+
+[CONTINUITY] Nothing changes from the previous clip unless the action below says so: same positions, same clothes, same props in the same hands, same time of day.
+
+[CHARACTERS] Each person matches their attached image exactly (face, hair, outfit); never copy its background.
+- @Diem = Diễm, the mistress: a strikingly beautiful 27-year-old Vietnamese woman, tall and slender, luminous fair skin, long glossy black hair in soft waves, sharp intelligent almond eyes, wine-red lips, the poise of a film star: elegant, never vulgar; wears a wine-red knee-length fitted dress with elbow-length sleeves, small gold stud earrings, nude heels; right now: no sunglasses; no bag. Attached image: "Diễm · Váy đỏ rượu".
+Exactly 1 person in focus; each named person appears once.
+
+[BLOCKING] all seven are seated at the feast table and nobody changes seat: @BaNoi at the head with her back to the altar; along the frame-left side from the head down: @Thinh, @Ngan, @Ha; along the frame-right side from the head down: @Diem, @Bao, @Tu. @Diem belongs on the frame-right side of this scene: when looking at the others, @Diem looks toward frame-left.
+
+[ACTION] @Diem closes her eyes.
+
+[DIALOGUE] None. Every mouth stays closed; no voices.
+
+[SOUND] the ceiling fan, a clock ticking, chopsticks and bowls when touched. No music.
+
+[END] Everyone holds pose and expression, mouths closed, for the final half second.
+
+[AVOID] On-screen text, subtitles, captions, labels, logos; readable writing; any cut that is not listed; people changing side, seat, face, hair or clothes; the same person twice; extra people in focus; extra or distorted hands; props that appear, vanish or change; any line that is not listed; a narrator; music; Southern or Central Vietnamese accents.

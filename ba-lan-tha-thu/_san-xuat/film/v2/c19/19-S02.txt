@@ -2,11 +2,11 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
 
-[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described.
+[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described. Axis: wooden bedside table + warm lamp + ONLY ONE glass of water on white saucer strictly on LEFT of bed (no extra mugs); dark window.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] 85mm close-up, locked off. Eyeline: Phong looks toward screen-left, at the person just off camera, never into the lens.
 

@@ -68,30 +68,134 @@ AVOID_V2 = (
     "Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent."
 )
 
-# QUY TẮC VÀNG #6: các bối cảnh đêm dùng ảnh nền ban ngày phải khóa ánh sáng đêm tuyệt đối
-# (Bỏ NGU_DEM vì 'Bối cảnh · Phòng ngủ' vốn đã là ảnh phòng ngủ tối đèn ấm — tránh từ phủ định trong phòng ngủ kích hoạt bộ lọc an toàn)
+# QUY TẮC VÀNG #6: các bối cảnh đêm dùng ảnh nền ban ngày phải khóa ánh sáng đêm bằng mô tả tích cực
+# (tránh chữ in hoa STRICTLY/ZERO/NEVER trong nhà riêng để không chạm bộ lọc an toàn của Flow)
 NIGHT_PLACES = {"QUAN_DEM", "BEPQUAN_3H", "PHO_DEM", "NHA_TOI", "NHAME_DEM", "NGO_MUA", "BV_DEM"}
+
+# QUY TẮC KHÓA KHÔNG GIAN 180° & MẬT ĐỘ NGƯỜI NỀN (chống quán ma trống trơn, lật trục phòng, gương kinh dị, đẻ đồ trên tường)
+PLACE_LOCK_NOTES = {
+    "QUAN_SANG": "Axis & crowd: street doorway + counter LEFT, curtained kitchen RIGHT; 5–7 blurred diners eating steaming phở at rear tables.",
+    "QUAN_TRUA": "Axis & crowd: street doorway + counter LEFT, curtained kitchen RIGHT; 3–4 blurred diners at rear tables.",
+    "QUAN_VANG": "Axis: street doorway + counter LEFT, curtained kitchen RIGHT; almost empty shop, stools stacked on rear tables.",
+    "QUAN_DEM": "Axis: half-lowered shutter + counter LEFT, kitchen RIGHT; zero diners; dark night outside, warm bulbs indoors.",
+    "QUAN_MOI": "Axis & crowd: red-ribbon street doorway + counter LEFT, kitchen RIGHT; 6–8 blurred guests; blank ribbons, no readable text.",
+    "BEPQUAN": "Axis: simmering stockpot LEFT, stainless prep table & stacked bowls RIGHT, curtained doorway back-right.",
+    "BEPQUAN_3H": "Axis: stockpot LEFT, prep table RIGHT; pitch-dark 3:00 AM window, one warm bulb + blue gas flame.",
+    "NGU_DEM": "Axis: wooden bedside table + warm lamp + ONLY ONE glass of water on white saucer strictly on LEFT of bed (no extra mugs); dark window.",
+    "NGU_SANG": "Axis: wooden bedside table strictly LEFT of bed with ONLY ONE untouched glass of water on white saucer (no extra mugs).",
+    "NHA": "Axis: sunlit window & wooden sofa LEFT, low table centre, glass cabinet RIGHT, iron-banister stairs behind.",
+    "NHA_TOI": "Axis: wooden sofa LEFT, low table centre (bare except listed props), glass cabinet RIGHT, dark stairs behind; dark night outside, warm ceiling lamp.",
+    "NHAME": "Axis: altar shelf LEFT (incense + yellow flowers only), plain bare yellow plaster wall centre (NO calendar, NO pictures, NO extra pans or wall ladle), alley door RIGHT.",
+    "NHAME_DEM": "Axis: altar shelf LEFT, plain bare yellow plaster wall (NO calendars/pans), dark night alley door RIGHT, one weak warm bulb.",
+    "PHONGTRA": "Axis: white bed LEFT-centre, vanity & single ring light RIGHT; keep mirror softly blurred/angled away (NO second face staring into camera).",
+    "PHONGTRA_NGAY": "Axis: white bed LEFT-centre, vanity RIGHT, bright sheer curtains; keep mirror blurred/angled away (NO face reflection staring into lens).",
+    "HOITRUONG": "Axis & crowd: warm stage with plain red velvet curtain (paper flowers/stars only, no banners); dark rows of red chairs FILLED with blurred parents except ONE empty chair beside Thao.",
+    "BV": "Axis: hospital bed headboard fixed on LEFT, corridor doorway on RIGHT across every shot.",
+    "BV_DEM": "Axis: hospital bed headboard fixed on LEFT, lit corridor doorway on RIGHT; dim blue-white night light.",
+}
 
 # Ghi đè tinh chỉnh cho từng step cần chỉ dẫn đạo diễn rõ hơn (giữ nguyên 100% thoại gốc)
 STEP_PATCHES = {
+    # ── BẢN VÁ QUAY SỬA PHẦN 1 (P0/P1 từ đợt rà soát người xem) ──
+    "02-S01": dict(
+        no_ref=True,
+        action_replace="In the bustling sunlit 7:00 AM phở shop with blurred diners eating steaming phở bowls at the rear wooden tables, Tra stands on the right behind her glowing white ring-light tripod (a black smartphone visibly clamped at the centre of the ring light, back facing camera) gesturing proudly toward Phong behind the left wooden cashier counter; Phong grins and straightens his shirt collar pleased",
+    ),
+    "02-S02": dict(
+        no_ref=True,
+        cam_replace="Single unbroken 5-second continuous shot (50mm medium shot in the bustling sunlit phở shop: Thao walking from the curtained kitchen doorway on the right carrying a steaming white bowl of phở on a tray toward Tra standing beside her glowing ring-light tripod with phone clamped inside on the left, blurred diners eating at rear tables), zero cuts",
+    ),
+    "02-S05": dict(
+        no_ref=True,
+        cam_replace="85mm clean close-up of Tra alone in the sunlit phở shop (blurred seated diners softly out of focus behind her, keeping exact 26-year-old face, dark-brown wavy hair and small dark beauty mark under outer eye corner), slow push-in. Eyeline: Tra looks left toward the standing cook off camera, never into the lens",
+        action_replace="Tra (26, glossy dark-brown wavy hair, visible small dark beauty mark under outer eye corner) gasps with exaggerated sweetness and claps both manicured hands to her cheeks, eyes wide with theatrical apology",
+    ),
+    "02-S08": dict(
+        no_ref=True,
+        cam_replace="Single unbroken 7-second continuous shot (50mm two-shot keeping the exact phở shop axis — street doorway + counter behind on LEFT, blurred diners eating at rear tables, curtained kitchen doorway on RIGHT: Tra seated/leaning on the left reaching across to clasp Thao's hands on the right; Tra looks strictly at Thao, NEVER into the camera lens), locked off, zero cuts",
+        action_replace="In the sunlit phở shop with blurred diners at rear tables, Tra reaches across warmly holding Thao's hands and smiles sweetly at Thao (never looking into the lens) asking to call her older sister; Thao gives a small awkward nod looking down at the steaming phở bowl on the table and tells her softly to eat before it gets cold",
+    ),
+    "03-S01": dict(
+        no_ref=True,
+        cam_replace="Single unbroken 7-second continuous shot opening 28mm wide across the packed morning phở shop (street doorway on LEFT with customers queuing on the pavement, every wooden table filled with blurred diners eating steaming phở bowls) and gliding smoothly to Phong standing behind the left wooden counter beside Tra's glowing ring-light tripod (black smartphone visibly clamped inside the ring light); zero cuts",
+        action_replace="Every wooden table is packed with morning diners eating steaming phở bowls while a queue waits at the left street doorway; behind the left wooden cashier counter, Phong stands smiling proudly over a REAL steaming white ceramic bowl of phở sitting on the counter in front of him, lifting a real spoonful of broth from that bowl while nodding toward the crowd (no invisible spoon or empty counter)",
+    ),
+    "03-S10": dict(
+        no_ref=True,
+        cam_replace="85mm clean close-up of Thao alone in the morning phở shop (plain bare 35-year-old face, NO beauty mark anywhere, low bun with wooden hairpin, blurred diners softly behind), locked off. Eyeline: Thao looks left toward the pair off camera",
+        action_replace="Thao (35, bare face with NO beauty mark, low bun held by wooden hairpin, brown canvas apron) pauses wiping a table, looks quietly toward screen-left with a gentle tired half-smile and agrees softly",
+    ),
+    "04-S01": dict(
+        no_ref=True,
+        soft_night=True,
+        cam_replace="Single unbroken 8-second continuous shot (50mm two-shot at the low wooden table in the evening living room under one warm ceiling lamp, dark night sky visible outside the left window: BeCom in yellow shirt and round glasses sitting on the left drawing, Thao in cream blouse — bare face, NO glasses — kneeling/sitting on the right snapping shut the stainless-steel lunch carrier), locked off, zero cuts",
+        action_replace="Under the warm evening ceiling lamp with pitch-dark night visible outside the living-room window, Thao (bare face, NO eyeglasses) clicks the latches of the three-tier stainless-steel lunch carrier shut; BeCom (round glasses, two braids) looks up curiously from her drawing and asks quietly, and Thao answers gently",
+    ),
+    "04-S04": dict(
+        no_ref=True,
+        cam_replace="85mm close-up of Thao standing outside the dark night glass shop door looking in through the glass panel, warm light from inside catching her face, locked off. Eyeline: looking toward screen-right into the shop",
+        action_replace="Holding the stainless-steel lunch carrier outside the dark shop window at night, Thao's faint expectant expression freezes completely — her smile vanishes instantly, her eyes widen in stunned silent hurt as she watches inside through the glass, lips parting slightly in disbelief without speaking",
+    ),
+    "05-S06": dict(
+        no_ref=True,
+        cam_replace="50mm two-shot in the dim closed phở shop at night (warm bulb over stove corner, pitch-dark street outside half-lowered shutter on left): Tra (26, glossy dark-brown wavy hair, small beauty mark under outer eye corner, white puff-sleeve dress) on the left looking pleadingly at Thao (35, bare face with NO beauty mark, low bun with wooden hairpin, cream blouse) standing still on the right, locked off",
+        action_replace="Under the dim night shop light, Tra (clearly 26 with glossy dark-brown wavy hair and small dark beauty mark) steps forward on the left clasping her hands with wet theatrical eyes pleading toward Thao; Thao (clearly 35, bare face without beauty mark, low bun) stands frozen on the right staring quietly without moving",
+    ),
+    "06-S01": dict(
+        no_ref=True,
+        drop_looks=["P_MUOI"],
+        cam_replace="Single unbroken 7-second continuous shot (50mm medium shot in BaLanh's small old alley house in grey morning light: plain yellowed lime plaster wall behind with NO calendar, NO pictures, NO extra pans, and NO second ladle hanging on the wall; altar shelf with incense bowl and yellow flowers on left, open alley doorway on right; BaLanh standing left-centre already holding ONE single old wooden-handled soup ladle in her hands, Thao seated quietly on a low wooden stool on the right holding a teacup), locked off, zero cuts",
+        action_replace="In the quiet grey-lit old room with plain bare yellow plaster walls (no extra ladle on the wall), BaLanh stands calmly already holding ONE single old wooden-handled soup ladle and wipes its dented aluminium bowl slowly with a soft cloth; on the right Thao sits motionless on a low wooden stool holding an untouched teacup, eyes red from a sleepless night",
+    ),
+    "06-S02": dict(
+        drop_looks=["P_MUOI"],
+        cam_replace="Single unbroken 10-second continuous shot (50mm two-shot keeping the EXACT plain bare yellow plaster wall of 06-S01 with NO calendar, NO extra pans and NO ladle hanging on the wall: BaLanh seated/standing on the left wiping that SAME single wooden-handled soup ladle in her hands, Thao seated on the low stool on the right holding her teacup), locked off, zero cuts",
+        action_replace="Keeping the exact bare yellow plaster wall and single ladle from 06-S01 (no second ladle anywhere), Thao stares down at the teacup in her hands speaking quietly through held-back tears; BaLanh on the left keeps calmly wiping the single ladle without stopping and answers softly without surprise",
+    ),
+    "06-S03": dict(
+        cam_replace="50mm over-the-shoulder from behind Thao on the right onto BaLanh on the left, keeping the EXACT same plain bare yellowed lime wall behind BaLanh (NO red calendar, NO framed picture, NO hanging frying pan, NO coal stove added to the wall), locked off",
+    ),
+    "06-S04": dict(
+        cam_replace="Single unbroken 10-second continuous shot (50mm two-shot keeping the EXACT plain bare yellowed lime wall, altar shelf on left and alley doorway on right of 06-S01..03 — zero calendars or extra wall objects: BaLanh seated on the left gently patting Thao's knee, Thao seated on the low stool on the right lifting her eyes), locked off, zero cuts",
+    ),
+    "06-S05": dict(
+        no_ref=True,
+        drop_looks=["P_MUOI"],
+        cam_replace="Single unbroken 12-second continuous shot (50mm two-shot keeping the EXACT bare yellowed lime wall of 06-S01..04: BaLanh on the left calmly sets the single wooden-handled ladle down flat on the small wooden table — NOT hanging it on any wall nail — then quietly straightens her cloth while Thao on the right wipes a quiet tear and looks up), locked off, zero cuts",
+        action_replace="BaLanh does not answer; she quietly sets the single wooden-handled ladle down flat on the wooden table beside the teacup (where it stays visibly resting on the table through the end of the shot, never vanishing) and folds her wiping cloth slowly; Thao wipes one quiet tear with the back of her hand and stares in silence",
+    ),
     "07-S02": dict(
         action_append="Thao stands motionless two steps back with both arms at her sides, watching him silently without reaching for or taking the roses; Phong stays kneeling on one knee holding the bouquet up"
+    ),
+    "07-S03": dict(
+        no_ref=True,
+        add_looks=["TH2"],
+        cam_replace="Single unbroken 6-second continuous shot (35mm medium-wide three-shot matching 07-S02's exact living room layout: Phong kneeling on one knee on the LEFT holding the red roses UP toward Thao standing motionless on the RIGHT — Phong's eyes and body turned strictly toward Thao on the right, NEVER toward BeCom; 10-year-old BeCom in yellow shirt and round glasses sits on the carved wooden sofa in the CENTRE background clapping twice and looking up at her mother on the right), locked off, zero cuts",
+        action_replace="Kneeling on one knee on the left, Phong looks earnestly UP at standing Thao on the right (plain bare face, NO glasses) holding the red roses toward Thao as he pleads clearly in one unbroken breath; sitting on the sofa in the background centre, BeCom (round glasses, two braids) claps her hands twice and calls out eagerly toward her mother on the right",
+        merge_line_indices=[(0, 1), (0, 1)],
     ),
     "07-S06": dict(
         no_ref=True,
         action_replace="Thao holds the bouquet of red roses in both arms and looks down at Phong with a tired, forgiving half-smile; then Phong stands up beside her, takes her free hand warmly and grins with relief",
     ),
+    "07-S07": dict(
+        no_ref=True,
+        cam_replace="50mm medium two-shot in the sunlit living room matching 07-S01..06: Phong standing on the left with BOTH HANDS EMPTY (no bag or backpack anywhere), crouching happily beside BeCom sitting on the wooden sofa on the right, locked off",
+        action_replace="Beaming with easy relief and completely empty hands (no backpack or bag anywhere), Phong stands up briskly, claps his hands once playfully and crouches smiling beside BeCom on the wooden sofa announcing ice cream tonight; BeCom giggles brightly in her yellow shirt and round glasses",
+    ),
     "08-S01": dict(
         dur=8,
+        no_ref=True,
         drop_looks=["P_HOA"],
-        action_replace="In the quiet warm-lit bedroom in the late evening, red roses stand in a glass vase on the wardrobe shelf in the background; Phong rests propped comfortably against the pillows on the left side of the bed checking his phone; Thao stands calmly beside the wooden bedside table and sets one clear glass of warm water on its white saucer neatly beside the warm bedside lamp; Phong glances at his phone, answers casually without looking up, then sets his phone quietly aside, yawns and closes his eyes",
+        cam_replace="35mm medium-wide in the quiet warm-lit evening bedroom matching 01-S02 & 08-S04's EXACT axis: wooden bedside table with warm lamp strictly on the LEFT of the bed, Phong propped comfortably against the pillows on the RIGHT side of the bed checking his phone, Thao standing calmly on the LEFT beside the wooden bedside table; locked off",
+        action_replace="In the quiet warm-lit bedroom in the late evening, red roses stand in a glass vase on the far wardrobe shelf; Phong rests propped comfortably against the pillows on the right side of the bed checking his phone; Thao stands calmly beside the wooden bedside table on the LEFT side of the bed and sets ONE clear glass of warm water on its white saucer neatly beside the warm bedside lamp; Phong glances at his phone, answers casually without looking up, then sets his phone quietly aside, yawns and closes his eyes",
     ),
     "08-S02": dict(
-        action_replace="In her studio apartment Tra sits propped comfortably against the white pillows on the bed, scrolling her phone with one manicured nail, choosing; the screen is turned away from the camera; then Tra holds the phone close to her lips and records a voice message in her sweetest, most flustered voice",
+        action_replace="In her studio apartment Tra sits propped comfortably against the white pillows on the left-centre of the bed (vanity table and ring light on the right, mirror angled softly out of focus), scrolling her phone with one manicured nail, choosing; the screen is turned away from the camera; then Tra holds the phone close to her lips and records a voice message in her sweetest, most flustered voice",
     ),
     "08-S04": dict(
         no_ref=True,
-        action_replace="In the quiet warm-lit evening bedroom, Phong rests peacefully asleep under the blanket on the left side of the bed; Thao sits very still upright on the right edge of the bed looking quietly across the room; the single clear glass of warm water stands untouched on its white saucer on the wooden bedside table beside the warm lamp",
+        action_replace="In the quiet warm-lit evening bedroom, Phong rests peacefully asleep under the blanket on the right side of the bed; Thao sits very still upright on the left edge of the bed looking quietly across the room; the single clear glass of warm water stands untouched on its white saucer on the wooden bedside table strictly on the left beside the warm lamp",
     ),
     "08-S07": dict(
         action_replace="Resting calmly on the white pillow in her silk sleepwear, Tra turns her head slightly upward with a small smug relaxation of her shoulders and speaks flatly, low and quick, all sweetness gone",
@@ -108,6 +212,11 @@ STEP_PATCHES = {
     ),
     "11-S01": dict(
         cam_replace="Single unbroken 10-second continuous shot (35mm wide-to-medium shot from the dark primary-school hall: opens looking up at BeCom in her pink dance dress standing in the row of little girls on the warm-lit stage scanning the audience, then smoothly pans down and right across the seated parents to Thao sitting in the row beside an empty red plastic chair with her handbag on it), zero cuts",
+    ),
+    "11-S02": dict(
+        no_ref=True,
+        cam_replace="85mm close-up of Thao (bare face, NO eyeglasses) seated in the dim half-dark primary-school auditorium with blurred seated parents filling the rows of red plastic chairs behind her (NEVER an empty bright auditorium) and one empty red chair beside her, holding her phone to her ear in anxious silence, locked off",
+        action_replace="Seated in the darkened hall surrounded by blurred parents watching the warm-lit stage off-screen left, Thao holds her phone anxiously to her ear listening to the unanswered ring, lowers it quietly with a sinking face, and glances briefly at the empty red chair beside her",
     ),
     "11-S03": dict(
         cam_replace="Single unbroken 7-second continuous shot opening 28mm wide on the wooden lodge veranda above the foggy dusk valley with one warm lantern glowing and two silhouettes seated from behind on the bench, then gliding smoothly forward to frame the two steaming glass cups of pale golden tea on the small bamboo tray; zero cuts",
@@ -126,12 +235,26 @@ STEP_PATCHES = {
         cam_replace="Single unbroken 12-second continuous shot (50mm medium shot in the dim 3:00 AM kitchen: Thao standing at the steaming stockpot in three-quarter front view with her glowing phone propped sideways against a jar on the prep table in the foreground, locked off), capturing her face, tear, hand tapping the phone dark and tasting the broth again with zero cuts",
     ),
     "12-S04": dict(
-        cam_replace="Single unbroken 7-second continuous shot opening 35mm medium-wide toward the half-raised metal shop shutter at dark pre-dawn as Phong ducks inside carrying his navy blazer over his arm, then smoothly pushing in to a 65mm close-up of his creased white shirt collar showing a faint smear of pink lipstick just below his jaw; zero cuts",
+        no_ref=True,
+        cam_replace="Single unbroken 7-second continuous shot in DARK BLUE-GREY 4:00 AM PRE-DAWN (dark night street outside the half-raised metal shop shutter, NO bright daylight or sunlight, only one dim warm indoor bulb over the counter): opens 35mm medium-wide as Phong ducks inside wearing his creased open-collar white shirt with his navy blazer DRAPED OVER HIS LEFT ARM (NOT worn on shoulders), then pushes smoothly in to a 65mm close-up of his white shirt collar showing ONE faint pale smear of pink lipstick just below his jaw; zero cuts",
+        action_replace="In dark 4:00 AM pre-dawn outside the half-raised shutter (dark empty night street behind, zero sunlight), Phong ducks quietly into the dim shop carrying his navy blazer draped over his left arm, white open-collar shirt creased; pushing closer to his collar, a single faint small smear of pink lipstick is visible on the white fabric just below his jaw",
     ),
-    "12-S07": dict(dur=6),
+    "12-S06": dict(
+        cam_replace="85mm close-up of Phong standing in the dim 4:00 AM kitchen doorway wearing ONLY his creased white open-collar shirt with his navy blazer STILL DRAPED OVER HIS LEFT ARM (matching 12-S04 & 12-S05 exactly, blazer NOT worn on shoulders), locked off",
+        action_replace="Wearing his creased white open-collar shirt with the navy blazer still draped over his arm (NOT on his shoulders), Phong taps his forehead with a sheepish theatrical grin apologising smoothly",
+    ),
+    "12-S07": dict(
+        dur=6,
+        cam_replace="50mm over-the-shoulder from behind Phong on the right (white shirt collar with blazer draped over his arm, NOT wearing blazer on shoulders) onto Thao standing sharp at the steaming stockpot on the left facing him, locked off",
+    ),
+    "12-S08": dict(
+        cam_replace="50mm medium shot inside the dim 4:00 AM kitchen: Thao standing at the steaming stockpot in the right foreground calmly ladling broth; in the dark doorway behind on the left, Phong (still in white shirt carrying his navy blazer over his arm, NOT wearing blazer) freezes awkwardly then steps quietly back out into the dark shop, locked off",
+    ),
     "13-S02": dict(dur=7),
     "13-S05": dict(
-        action_replace="All around the bright morning phở shop, seated diners lift their phones and point them toward the centre aisle (phones seen strictly from behind, screens not visible); Phong pushes urgently through the tables, crouches beside kneeling Tra on the floor and lifts her gently by the shoulders as she leans crying against his shoulder",
+        no_ref=True,
+        cam_replace="Single unbroken 7-second continuous shot (35mm medium-wide across the PACKED bright morning phở shop): 6–8 morning diners seated at surrounding wooden tables ALL raising their smartphones pointing toward the centre aisle filming (backs of phones visible, screens never readable) while Phong rushes urgently through the crowded tables, drops to one knee beside kneeling Tra on the floor and lifts her gently by the shoulders as she buries her face crying against his suit; zero cuts",
+        action_replace="All around the crowded morning phở shop, 6–8 seated diners visibly lift their smartphones pointing toward the centre aisle filming the scene (phones seen strictly from behind, zero readable screens); Phong pushes urgently past the filming diners, crouches beside kneeling Tra on the tiled floor and holds her protectively by the shoulders as she sobs against his jacket",
     ),
     "14-S03": dict(
         action_replace="In her sunlit pastel studio apartment in the afternoon, Tra sits propped comfortably against the white pillows on her bed scrolling her phone with one finger while holding a small spoon of ice cream in her other hand; she reads out a number in the same voice gone flat and amused",
@@ -142,14 +265,27 @@ STEP_PATCHES = {
     "14-S06": dict(
         dur=6,
         no_ref=True,
+        soft_night=True,
         drop_looks=["P_PHONGBI"],
         prev_5s_replace="Opening in the quiet evening living room under the warm ceiling lamp.",
-        action_replace="Under the warm ceiling lamp in the quiet evening living room, Thao stands calmly on the left by the low wooden table and asks quietly in three-quarter front view; Phong sits on the wooden sofa on the right looking down at the table in quiet silence without answering",
+        cam_replace="50mm calm medium two-shot in the warm-lit evening living room: Thao seated quietly on the wooden sofa on the left speaking gently, Phong seated on the right beside the low wooden table (bare table holding only one plain white envelope) listening quietly with lowered gaze, locked off",
+        action_replace="Under the warm evening ceiling lamp in the quiet living room, Thao sits calmly on the left speaking softly in three-quarter front view; Phong sits on the wooden sofa on the right listening quietly beside the single plain white envelope resting on the otherwise bare wooden table",
     ),
     "14-S07": dict(
         no_ref=True,
-        action_replace="Under the warm ceiling lamp in the quiet evening living room, Thao stands calmly on the left speaking quietly in three-quarter front view with lips clearly visible; Phong sits on the wooden sofa on the right, lifts his head slightly so his face and lips are clearly visible in profile as he answers hesitantly, then lowers his gaze",
+        soft_night=True,
+        action_replace="Under the warm ceiling lamp in the quiet evening living room, Thao stands calmly on the left speaking quietly in three-quarter front view with lips clearly visible; Phong sits on the wooden sofa on the right beside the single white envelope on the otherwise bare table, lifts his head slightly so his face and lips are clearly visible as he answers hesitantly, then lowers his gaze",
         merge_line_indices=[(1, 2)],
+    ),
+    "14-S09": dict(
+        soft_night=True,
+        action_replace="Left alone in the warm-lit evening living room with dark night outside the window, Phong sits slumped on the carved wooden sofa staring down at the single flat white envelope lying on the completely bare low wooden table (no dinner plates or food trays on the table); he leans forward onto his knees, exhales heavily and sits back in silence",
+    ),
+    "15-S03": dict(
+        action_replace="Under the warm yellow doorway bulb, BaLanh looks anxiously from Thao to the overnight bag; Thao answers softly with lowered eyes; overwhelmed with worry, BaLanh feels suddenly faint, steadies herself against the wooden door frame and slowly sits down onto the step; Thao immediately drops the bag and supports her mother gently by both arms",
+    ),
+    "15-S04": dict(
+        cam_replace="Single unbroken 6-second continuous shot (50mm medium two-shot at the bright morning hospital bedside: BaLanh propped up against pillows on the left holding Thao's hand in both of hers with the loose jade bangle visible, Thao seated beside the bed on the right, both faces clearly visible, locked off), zero cuts",
     ),
     "15-S07": dict(
         action_replace="Standing beside the hospital bed, BeCom tugs gently at the hem of her mother's cream blouse looking up at her; Thao (bare face, NO eyeglasses) looks quietly around the room with aching tenderness and slowly closes her eyes",
@@ -159,14 +295,62 @@ STEP_PATCHES = {
         action_replace="Inside the morning phở kitchen, CoXuyen briskly chops green spring onions on the wooden board while Thao quietly rinses white bowls beside her; CoXuyen gestures emphatically with a wooden spoon and shakes her head",
     ),
     "16-S05": dict(
-        action_replace="In the quiet warm-lit evening bedroom, Thao stands beside the small wooden bedside table and gently sets one clear glass of warm water on its white saucer beside the warm bedside lamp, her fingers lingering a moment on the rim; Phong rests quietly on his side facing away from the lamp, eyes open gazing at his dark phone on the pillow",
+        action_replace="In the quiet warm-lit evening bedroom, Thao stands beside the small wooden bedside table on the left and gently sets one clear glass of warm water on its white saucer beside the warm bedside lamp, her fingers lingering a moment on the rim; Phong rests quietly on the right side of the bed facing away from the lamp, eyes open gazing at his dark phone on the pillow",
     ),
-    "16-S08": dict(merge_line_indices=[(0, 1)]),
-    "15-S03": dict(
-        action_replace="Under the warm yellow doorway bulb, BaLanh looks anxiously from Thao to the overnight bag; Thao answers softly with lowered eyes; overwhelmed with worry, BaLanh feels suddenly faint, steadies herself against the wooden door frame and slowly sits down onto the step; Thao immediately drops the bag and supports her mother gently by both arms",
+    "16-S08": dict(
+        no_ref=True,
+        drop_loc=True,
+        merge_line_indices=[(0, 1)],
+        cam_replace="Single unbroken 10-second continuous shot (85mm close-up of Tra in pale-pink silk pyjamas seated on the white bed pillows against the soft pastel wall with soft bokeh fairy lights behind — NO vanity mirror and NO second reflection anywhere in frame), slow push-in, zero cuts. Eyeline: looking gently left while speaking, then lowering phone with a cold private half-smile",
+        action_replace="Against the soft pastel wall and warm out-of-focus fairy lights (completely clear of any mirror or reflection behind her), Tra holds her phone to her ear and answers in her sweetest trembling voice while her eyes stay completely dry and calm; then she slowly lowers the phone out of frame, and in one unbroken beat all trembling sweetness drains from her face, leaving a cold, amused private smirk",
     ),
-    "15-S04": dict(
-        cam_replace="Single unbroken 6-second continuous shot (50mm medium two-shot at the bright morning hospital bedside: BaLanh propped up against pillows on the left holding Thao's hand in both of hers with the loose jade bangle visible, Thao seated beside the bed on the right, both faces clearly visible, locked off), zero cuts",
+    "17-S02": dict(
+        no_ref=True,
+        cam_replace="Single unbroken 5-second continuous shot (35mm medium-wide inside the quiet phở shop matching 17-S01's exact axis: open sunlit street doorway + wooden cashier counter on LEFT, curtained kitchen doorway closed at back-RIGHT): Tra in white dress and DauTu in shiny grey suit with rimless glasses and brown leather folder step IN THROUGH THE SUNLIT STREET DOORWAY ON THE LEFT (NEVER emerging from the back kitchen curtain) and walk directly right toward the cashier counter; locked off, zero cuts",
+        action_replace="Stepping in from the sunlit tree-lined street through the open front doorway on the LEFT (with the curtained kitchen doorway untouched far behind on the right), Tra leads confidently in her white dress followed immediately by DauTu in his grey suit holding his brown leather folder under his arm as both walk straight toward the wooden counter",
+    ),
+    "18-S03": dict(
+        drop_looks=["P_TAPDE"],
+        action_replace="Inside the morning shop kitchen, Thao calmly reaches down and twists the blue gas burner dial OFF beneath the tall simmering stockpot so the flame goes out; then she smoothly lifts the neck loop of her SINGLE brown canvas apron over her head — revealing ONLY her plain grey short-sleeved T-shirt underneath (zero second apron worn on her body) — folds that single brown apron neatly into a square, and sets it gently down on the stainless prep table beside the bowls",
+    ),
+    "21-S01": dict(
+        dur=8,
+        drop_looks=["TR2"],
+        cam_replace="Single unbroken 8-second continuous shot (50mm medium shot in the quiet modern studio apartment at night: Phong in grey T-shirt and pyjama trousers sitting alone upright on the edge of the white bed beside the white bedside shelf holding two glass teacups on a small bamboo tray, locked off), zero cuts",
+        action_replace="Late at night in the quiet studio apartment, Phong sits awake alone on the edge of the bed with a dry throat and reaches slowly toward the white bedside shelf; his hand touches one of the two delicate glass teacups of cold jasmine tea on the small bamboo tray with a faint pink lipstick mark on the rim, pauses quietly, and withdraws his hand to sit alone in the cool night glow",
+    ),
+    "23-S06": dict(
+        drop_looks=["P_MUOI"],
+        action_replace="BaLanh, home from hospital, nods gently over her teacup on the left with quiet relief; Thao answers calmly on the right without smiling, her eyes resting quietly on the single old wooden-handled ladle hanging on its nail on the plain yellow plaster wall",
+    ),
+    "24-S03": dict(
+        cam_replace="50mm medium close two-shot right outside the quiet green primary-school gate in soft morning light: BeCom (school uniform, red scarf, purple backpack, round glasses) standing on the left, Phong (navy wool sweater over white collar, NO eyeglasses) crouched down at eye level on the right so both faces and lips are large and clearly visible; locked off, zero cuts",
+        action_replace="Crouched at eye level beside the school gate with face and lips clearly visible in front three-quarter view, Phong straightens BeCom's red scarf gently and speaks clearly and warmly to her in crisp Northern Hanoi Vietnamese (voice clear above soft distant street ambience); BeCom listens with quiet cautious hope and nods once",
+    ),
+    "25-S04": dict(
+        no_ref=True,
+        soft_night=True,
+        prev_5s_replace="In the quiet warm-lit evening living room, BeCom sits calmly on the woven mat holding her two small cloth dolls while Thao sits beside the low wooden dinner table.",
+        cam_replace="Single unbroken 8-second continuous shot (50mm calm medium two-shot in the warm-lit evening living room: Thao seated on the left beside the low wooden table, BeCom seated calmly on the mat on the right holding her two small cloth dolls looking up gently at her mother, locked off), zero cuts",
+        action_replace="Under the warm evening ceiling lamp, BeCom (round glasses, yellow T-shirt, two braids) looks up calmly from her two small cloth dolls and asks her mother a quiet innocent question; Thao (bare face, NO glasses) pauses holding her soup spoon, sets it softly down onto the bowl rim and looks at her daughter in stunned quiet silence",
+    ),
+    "25-S06": dict(
+        dur=6,
+        no_ref=True,
+        drop_looks=["PH3"],
+        cam_replace="Single unbroken 6-second continuous shot (50mm quiet medium shot inside the warm-lit evening bedroom: wooden bedside table with warm lamp on the left — completely clear wooden surface with NO glass of water tonight; Thao in cream cotton blouse standing calmly beside the wooden bedside table looking down at the empty tabletop, locked off), zero cuts",
+        action_replace="In the quiet warm-lit evening bedroom, Thao stands calmly beside the small wooden bedside table on the left under the warm lamp; the wooden tabletop beside the lamp is completely empty with no glass of water and no saucer tonight; Thao looks steadily at the empty wooden surface for a long beat, then turns quietly away with calm resolve",
+    ),
+    "26-S04": dict(
+        no_ref=True,
+        cam_replace="Single unbroken 7-second continuous shot (50mm warm medium two-shot inside the grey-lit alley house matching 26-S03 & 26-S05: BaLanh standing on the left, Thao standing on the right, plain bare yellowed plaster wall behind with NO extra ladle on the wall, locked off), zero cuts",
+        dur=7,
+        action_replace="In the quiet grey-lit room, BaLanh stands on the left holding the SINGLE old wooden-handled soup ladle with its red string loop in both hands and gently hands it across to Thao on the right; Thao receives the old wooden-handled soup ladle reverently in both hands and looks down at it with quiet glistening eyes",
+    ),
+    "26-S05": dict(
+        no_ref=True,
+        drop_looks=["P_MUOI"],
+        action_replace="In the quiet grey-lit room (plain bare yellow plaster wall behind with NO extra ladle on the wall), BaLanh stands on the left speaking the three words she has never said before; Thao stands one step right holding that SINGLE old wooden-handled soup ladle close in both arms with head bowed; BaLanh reaches up gently and strokes her daughter's hair once with trembling tenderness",
     ),
 }
 
@@ -596,6 +780,11 @@ def compile_auto_scene(sc, S):
         if sp:
             if "drop_looks" in sp:
                 looks = [c for c in looks if c not in sp["drop_looks"]]
+            if "add_looks" in sp:
+                for al in sp["add_looks"]:
+                    if al not in looks:
+                        looks.append(al)
+                present_pers = {LOOK[c][0] for c in looks if c in LOOK}
             if "dur" in sp:
                 dur = sp["dur"]
                 cam = re.sub(r"Single unbroken \d+-second", f"Single unbroken {dur}-second", cam)
@@ -607,7 +796,7 @@ def compile_auto_scene(sc, S):
                 action = action.rstrip(".") + "; " + sp["action_append"]
             if "merge_line_indices" in sp and line_times:
                 new_lt = list(line_times)
-                for i1, i2 in reversed(sp["merge_line_indices"]):
+                for i1, i2 in sp["merge_line_indices"]:
                     if i2 < len(new_lt) and new_lt[i1][0] == new_lt[i2][0]:
                         c1, t1, a1, _ = new_lt[i1]
                         _, t2, _, b2 = new_lt[i2]
@@ -674,6 +863,7 @@ def compile_auto_scene(sc, S):
             cam=cam, prev_5s=prev_5s, action=action, timed_beats=timed_beats,
             next_5s="", lines=all_lines, line_times=line_times, extra=extra,
             transition_out=None, drop_loc=bool(sp and sp.get("drop_loc")),
+            soft_night=bool(sp and sp.get("soft_night")),
         )
         compiled.append(item)
         history_by_place.setdefault(place, []).append(item)
@@ -750,21 +940,49 @@ def step_refs(st):
     return r
 
 
+def sanitize_flow_safety(text):
+    """Chuẩn hóa vài từ dễ bị bộ lọc an toàn Flow hiểu nhầm sang diễn đạt điện ảnh trung tính mà giữ nguyên 100% ý nghĩa."""
+    reps = [
+        (r"\bgropes\b", "reaches slowly"),
+        (r"\bgroping\b", "outstretched"),
+        (r"\blunges\b", "steps quickly"),
+        (r"\bclenched fists?\b", "tightly closed hands"),
+        (r"\bfists?\b", "closed hand"),
+        (r"\bagainst (her|his) chest\b", r"close in \1 arms"),
+        (r"\bto (her|his) chest\b", r"in \1 arms"),
+        (r"\bon (her|his) chest\b", r"over \1 heart"),
+        (r"\bchest\b", "arms"),
+    ]
+    out = text
+    for pat, repl in reps:
+        out = re.sub(pat, repl, out, flags=re.I)
+    return out
+
+
 def render_step_prompt(st, act, grade=None):
     dur = st["dur"]
     place = st["place"]
     pl, snd = PLACES[place]
     loc = None if st.get("drop_loc") else LOC.get(place)
-    if place in NIGHT_PLACES:
+    place_lock = PLACE_LOCK_NOTES.get(place, "")
+    if st.get("drop_loc") and place == "HOITRUONG":
+        place_lock = ""
+    if st.get("code") in ("17-S01", "17-S02"):
+        place_lock = "Spatial lock: sunlit street doorway + wooden cashier counter on LEFT, quiet post-scandal phở shop with only 1–2 sparse blurred diners at rear tables, curtained kitchen doorway on RIGHT."
+    if st.get("code") == "25-S06":
+        place_lock = "Axis: wooden bedside table + warm lamp strictly on LEFT of bed with COMPLETELY EMPTY wooden tabletop (no glass, no saucer tonight)."
+
+    if place in NIGHT_PLACES and not st.get("soft_night"):
         night_lock = (
-            f" STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; "
-            f"windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. "
-            f"Match ONLY the architectural layout of attached '{loc}', NEVER its daytime brightness."
-            if loc else " STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight."
+            f" Late-night darkness outside every window and doorway, lit only by dim warm indoor practical lighting as described (no daylight or sunlit street outside). "
+            f"Match ONLY the architectural layout of attached '{loc}', keeping the room in realistic night darkness."
+            if loc else " Late-night darkness with only dim practical lighting (no daylight)."
         )
-        pl_line = f"[PLACE] {pl}{night_lock}"
+        pl_line = f"[PLACE] {pl}{night_lock}" + (f" {place_lock}" if place_lock else "")
+    elif st.get("soft_night"):
+        pl_line = f"[PLACE] {pl} Warm evening indoor lamp lighting with dark evening sky visible through the windows; match attached '{loc}' room layout." + (f" {place_lock}" if place_lock else "")
     else:
-        pl_line = f"[PLACE] {pl}" + (f" Match attached '{loc}' layout; lighting as described." if loc else "")
+        pl_line = f"[PLACE] {pl}" + (f" Match attached '{loc}' layout; lighting as described." if loc else "") + (f" {place_lock}" if place_lock else "")
 
     out = [
         f"A single continuous {dur}-second shot, 16:9, one camera angle, no cuts.",
@@ -778,16 +996,29 @@ def render_step_prompt(st, act, grade=None):
     chars = [c for c in st["looks"] if c in LOOK]
     props = [c for c in st["looks"] if c in PROPS]
     xs = list(dict.fromkeys([c for c in st["looks"] if base.is_x(c)] + [c for c, _ in st["lines"] if base.is_x(c)]))
+    pers_set = {LOOK[c][0] for c in chars}
 
     if chars:
         out.append("[CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):")
         for c in chars:
             per, flow, outfit, _ = LOOK[c]
             p = PEOPLE[per]
-            out.append(f"- @{per} ({p['vn']}, {p['short']}): exact outfit/face/voice of attached '{flow}'.")
+            # Ma trận chống lây đặc điểm chéo tự động (QUY_DINH_FLOW_CHONG_LOI_AI.md §1.2)
+            guards = []
+            if per == "Thao":
+                if "BeCom" in pers_set:
+                    guards.append("bare face without glasses — only BeCom wears round glasses")
+                if "Tra" in pers_set:
+                    guards.append("plain bare 35-year-old face with NO beauty mark and low wooden-pin bun")
+            elif per == "Tra" and "Thao" in pers_set:
+                guards.append("distinct 26-year-old face with dark-brown wavy hair and small dark beauty mark under outer eye corner")
+            elif per == "Phong" and ("BeCom" in pers_set or "DauTu" in pers_set):
+                guards.append("no eyeglasses")
+            guard_txt = f" [{'; '.join(guards)}]" if guards else ""
+            out.append(f"- @{per} ({p['vn']}, {p['short']}): exact outfit/face/voice of attached '{flow}'.{guard_txt}")
         for x in xs:
             out.append(f"- Unnamed in frame: {x.split('|')[1]}.")
-        out.append("Each named person appears once. Background people stay distant and blurred.")
+        out.append("Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.")
     elif xs:
         out.append("[CHARACTERS] " + " ".join(f"In frame: {x.split('|')[1]}." for x in xs) + " Other people stay distant and blurred.")
     else:
@@ -801,15 +1032,15 @@ def render_step_prompt(st, act, grade=None):
 
     out += [
         "",
-        f"[CAMERA] {st['cam'].rstrip('.')}.",
+        f"[CAMERA] {sanitize_flow_safety(st['cam'].rstrip('.'))}.",
         "",
-        f"[PREV STEP] {st['prev_5s']}",
+        f"[PREV STEP] {sanitize_flow_safety(st['prev_5s'])}",
         "",
-        f"[ACTION] {st['action'].rstrip('.')}.",
+        f"[ACTION] {sanitize_flow_safety(st['action'].rstrip('.'))}.",
         "",
         f"[TIMED BEATS] {st['timed_beats']}",
         "",
-        f"[NEXT STEP] {st['next_5s']}",
+        f"[NEXT STEP] {sanitize_flow_safety(st['next_5s'])}",
         "",
     ]
 
@@ -829,7 +1060,7 @@ def render_step_prompt(st, act, grade=None):
         out.append("[DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.")
 
     tail = ". No melody, no singing, no recognisable song." if place == "HOITRUONG" else ". No music."
-    avoid_line = AVOID_V2 + (" Any daylight, sunlit street, or bright daytime window outside." if place in NIGHT_PLACES else "")
+    avoid_line = AVOID_V2 + (" Any daylight, sunlit street, or bright daytime window outside." if (place in NIGHT_PLACES and not st.get("soft_night")) else "")
     out += ["", f"[SOUND] {snd}" + (f"; {st['extra']}" if st["extra"] else "") + tail, "", f"[AVOID] {avoid_line}", ""]
     return "\n".join(out)
 

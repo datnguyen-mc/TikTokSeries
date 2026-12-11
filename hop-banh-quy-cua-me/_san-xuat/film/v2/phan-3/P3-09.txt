@@ -1,0 +1,66 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 9s, 13s; moments later along the muddy rear garden path in cold November drizzle toward the small tin-roofed shed as Nết now wearing her conical palm-leaf hat and clear plastic raincoat turns back pleading with Ngoan standing dry under the rear kitchen eaves about mother's medicine and porridge, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A wet rear garden path looking between tin-roofed shed at SCREEN-LEFT and dry rear kitchen eaves at SCREEN-RIGHT, 180-degree rule: @Net and @Nghia strictly SCREEN-LEFT facing right toward house; @Ngoan strictly SCREEN-RIGHT under dry rear kitchen eaves facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Vườn sau và cây bưởi and Bối cảnh · Lán vườn (NEVER attach front veranda frame). Background MUST show muddy rain-slick rear vegetable garden path, tall pomelo tree, small tin-roofed garden shed at left, and dry sheltered rear kitchen eaves outside back kitchen door at right.
+[CAST PRESENCE & WARDROBE LOCK]: COSTUME TRANSITION — @Net now wearing NE2 (Nết · Nón lá áo mưa: dripping conical palm-leaf hat nón lá + transparent plastic raincoat over faded navy-blue tiny-flower shirt, black trousers, holding cloth bundle dry under raincoat); @Ngoan in NO1 (plain pale blue-grey blouse and trousers, low bun, BROWN WOODEN BEAD BRACELET ON LEFT WRIST, dry under rear eaves); @Nghia in NG1 (rain-darkened faded blue denim work jacket, carrying red toolbox and rolled reed mat toward shed).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Net already wearing transparent plastic raincoat and dripping nón lá carried moments earlier; @Nghia carrying dented red metal toolbox and rolled reed mat ahead toward tin-roofed shed. Action: @Net pauses pleading about mother's eight-o'clock medicine and soft porridge; @Ngoan answers serenely 'Nhân quả cả đấy ạ'; @Net follows @Nghia inside dim tin-roofed shed. PROP_END (15.0s): @Net and @Nghia stepping inside damp tin-roofed garden shed in falling cold November drizzle.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in rainy village realism matching the cold grey November afternoon drizzle, wet glistening rain textures, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Muted cold grey rainy November afternoon daylight matching the cold rainy afternoon mood, fine silver drizzle catching pale grey sky light across wet banana leaves, muddy rear garden path, rusted tin shed roof and the dry sheltered rear kitchen eaves outside the back kitchen doorway.
+
+[LOCATION]
+The wet muddy rear vegetable garden path behind Bà Hậu's old three-bay village house leading past the tall pomelo tree toward a small weathered corrugated tin-roofed storage shed at the far rear edge of the garden, with the dry sheltered rear kitchen eaves outside the back kitchen doorway clearly visible at RIGHT overlooking the rear garden path and shed. Match the attached location images (Bối cảnh · Vườn sau và cây bưởi; Bối cảnh · Lán vườn).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the cold November drizzle and wet rear village garden atmosphere.
+- @Net = Nết, 30, gentle youngest daughter-in-law now wearing her rainy outfit (Nết · Nón lá áo mưa): transparent plastic raincoat over her faded navy-blue tiny-flower cotton shirt, dripping conical palm-leaf hat (nón lá), plain black trousers, plastic sandals; slim, round face, small mole on chin, no makeup, clutching her cloth bundle tucked dry under the clear raincoat.
+- @Ngoan = Ngoan, 38, soft-spoken second daughter-in-law standing completely dry under the sheltered rear kitchen eaves outside the back kitchen doorway at RIGHT overlooking the rear garden path and shed; plain makeup-free oval face, black hair in a neat low bun, serene gentle half-smile, brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse and matching trousers, flat cloth shoes.
+- @Nghia = Nghĩa, 34, youngest son trudging steadily ahead in the rain toward the small tin-roofed garden shed at LEFT carrying his dented red metal toolbox and rolled reed mat; all ten fingertips permanently stained black with engine grease; faded blue denim work jacket darkened by rain with small mended patch on left shoulder, dark trousers, worn canvas shoes.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 35mm wide-medium along the muddy rain-slick rear garden path toward the small tin-roofed shed (Vườn sau và cây bưởi) — @Nghia (rain-darkened blue denim work jacket, carrying dented red toolbox and rolled mat) strides steadily ahead toward the small tin-roofed shed at left while @Net (transparent plastic raincoat over faded navy-blue tiny-flower shirt, dripping conical palm-leaf hat nón lá, holding cloth bundle) slows mid-path and turns earnestly back toward the dry rear kitchen eaves at right; locked off, 100% SILENT of speech.
+- Shot 2, 4–9s: 65mm close-up in cold silver drizzle along the wet rear garden path (Vườn sau và cây bưởi) — rain beads drip off the rim of @Net (dripping conical hat nón lá, transparent plastic raincoat)'s palm-leaf hat as she looks anxiously back toward @Ngoan under the rear kitchen eaves, pleading earnestly about mother's eight-o'clock medicine and smooth blended porridge; locked off.
+- Shot 3, 9–13s: 65mm medium close-up under the dry sheltered rear eaves outside the back kitchen doorway (Hiên bếp sau / Vườn sau) — @Ngoan (plain pale blue-grey long blouse, brown wooden bead bracelet resting calmly over her folded hands) answers smoothly with her unhurried serene half-smile and trademark soft remark about karma; locked off.
+- Shot 4, 13–15s: 50mm over-the-shoulder shot from behind @Ngoan (pale blue-grey long blouse)'s dry shoulder under the rear kitchen eaves looking out across the cold rain toward the rear garden path and shed — @Net (dripping conical hat nón lá, transparent plastic raincoat) lowers her gaze silently and follows @Nghia through the drizzle into the dim doorway of the small tin-roofed garden shed; locked off, 100% SILENT of speech.
+- Continuity: introduces @Net wearing the rainy outfit she carried in her arms moments earlier (Nết · Nón lá áo mưa: transparent plastic raincoat + dripping conical palm-leaf hat nón lá), locks @Ngoan under the rear kitchen eaves facing the rear vegetable garden and tin-roofed shed, and locks @Ngoan's chilling soft-spoken line "Nhân quả cả đấy ạ.".
+- Incoming handoff: Moments later along the muddy rear garden path after the expulsion — @Net has slipped on her clear plastic raincoat and conical palm-leaf hat while following @Nghia and his red toolbox toward the tin-roofed garden shed.
+- Outgoing handoff: Settles on @Net and @Nghia disappearing quietly inside the damp tin-roofed garden shed under cold November drizzle, transitioning naturally into heavy pouring night rain inside mother's bedroom.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Net stands left in the rain turning back right toward @Ngoan; @Ngoan stands dry right under the eaves facing left toward @Net.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, selfless anxious maternal care in pouring cold rain vs dry serene hypocrisy; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Along the muddy rain-drenched garden path past the pomelo tree, @Nghia trudges steadily left carrying his heavy red metal toolbox and rolled sleeping mat toward the small tin-roofed shed.
+- 1–2s (Second 2, Shot 1): Behind him in the cold drizzle, @Net wears her transparent plastic raincoat over her navy-floral shirt and dripping conical palm-leaf hat, holding her cloth bundle dry under the plastic cape.
+- 2–3s (Second 3, Shot 1): Halfway down the wet rear garden path, @Net pauses her plastic sandals in the rain and pivots anxiously back toward the dry rear kitchen eaves at right.
+- 3–4s (Second 4, Shot 1): Cold raindrops spatter softly across @Net's conical hat brim as she locks eyes with @Ngoan standing dry under the rear eaves outside the back kitchen doorway before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Close-up on @Net standing in cold falling drizzle under her dripping conical palm-leaf hat and clear plastic raincoat, starting to call back earnestly at 4.3s in her clear 30-year-old voice.
+- 5–6s (Second 6, Shot 2): @Net reminds @Ngoan anxiously that mother takes her medicine promptly at eight o'clock.
+- 6–7s (Second 7, Shot 2): @Net pleads gently that mother's rice porridge must be blended completely smooth so she can swallow easily.
+- 7–8s (Second 8, Shot 2): Water trickles quietly down the edge of @Net's clear plastic collar as she finishes conveying her heartfelt care instructions.
+- 8–9s (Second 9, Shot 2): @Net finishes her heartfelt plea cleanly by 8.3s, closes her mouth and waits in silent anxious hope across the curtain of rain before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Medium close-up under the dry sheltered rear eaves outside the back kitchen doorway — @Ngoan stands effortlessly neat in her pale blue-grey blouse with brown wooden beads on her left wrist, wearing a serene half-smile as she begins speaking very softly at 9.3s in her slow sweet 38-year-old voice.
+- 10–11s (Second 11, Shot 3): @Ngoan reassures @Net smoothly not to worry at all, keeping her tone gentle and completely unraised.
+- 11–12s (Second 12, Shot 3): @Ngoan delivers her chilling calm remark that everything is karma anyway, keeping her serene unhurried cadence.
+- 12–13s (Second 13, Shot 3): @Ngoan finishes cleanly by 12.4s and closes her mouth softly, holding her composed unblinking half-smile before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — over-the-shoulder past @Ngoan's dry pale blue-grey shoulder under the rear kitchen eaves looking out across the rain-veiled rear garden: @Net bows her conical hat silently and turns left along the muddy path.
+- 14–15s (Second 15, Shot 4): @Net follows @Nghia quietly through cold drizzle into the low dark doorway of the small corrugated tin-roofed garden shed. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 4.3–8.3s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Northern Hà Nội accent, speaking at a natural, even conversational pace, earnest and anxious): "Chị ơi, tám giờ mẹ uống thuốc. Cháo mẹ phải xay nhuyễn chị ạ."
+- Turn 2, 9.3–12.4s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, Northern Hà Nội accent, speaking slowly and softly, unhurried, with a short natural pause between phrases, chillingly serene): "Thím cứ yên tâm. Nhân quả cả đấy ạ."
+- Pacing: silent rainy march toward the shed (0.0–4.3s), @Net's earnest caregiving plea through the drizzle (4.3–8.3s, silent 8.3–9.3s), @Ngoan's silky cold dismissal (9.3–12.4s), then silent retreat into the tin-roofed garden shed (12.4–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; @Nghia stays silent; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), stark contrast between sincere warm 30yo @Net and slow silky 38yo @Ngoan.
+- All speech is over by 12.4s. From 12.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: steady cold drizzle drumming softly on plastic raincoat, palm-leaf conical hat and corrugated tin shed roof, muddy footsteps squelching lightly along garden path, continuous roof-eave drip. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), front veranda or courtyard setting, @Net missing her conical hat or transparent plastic raincoat, religious statues or shrines near @Ngoan, @Ngoan raising her voice, sunny weather, theatrical grimacing, exaggerated weeping or melodrama, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 9s, 13s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -2,17 +2,17 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
 
-[PLACE] The pavement outside the phở shop late at night: closed metal shutters along the street, the shop's own shutter half raised with warm light spilling through a glass door panel, old trees, one streetlamp, a parked scooter without badges. Match attached 'Bối cảnh · Trước cửa quán' layout; lighting as described.
+[PLACE] The pavement outside the phở shop late at night: closed metal shutters along the street, the shop's own shutter half raised with warm light spilling through a glass door panel, old trees, one streetlamp, a parked scooter without badges. Late-night darkness outside every window and doorway, lit only by dim warm indoor practical lighting as described (no daylight or sunlit street outside). Match ONLY the architectural layout of attached 'Bối cảnh · Trước cửa quán', keeping the room in realistic night darkness.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: a three-tier stainless-steel stacked lunch carrier with a folding handle (Đạo cụ · Cặp lồng inox).
 
 [CAMERA] Single unbroken 7-second continuous shot (50mm from behind Thao toward the lit glass door panel, locked off), subtly reframing as the beats unfold with zero cuts.
 
-[PREV STEP] 5 seconds earlier (04-S01, adjacent space): Thao clicks the tiers of a stainless-steel lunch carrier shut; the child off camera looks up from her drawing. Pick up the narrative momentum immediately in this space from 0.0s.
+[PREV STEP] 5 seconds earlier (04-S01, adjacent space): Under the warm evening ceiling lamp with pitch-dark night visible outside the living-room window, Thao (bare face, NO eyeglasses) clicks the latche.... Pick up the narrative momentum immediately in this space from 0.0s.
 
 [ACTION] Thao walks along the quiet night street under the trees with the lunch carrier swinging gently from her hand, a soft tired smile on her face; then Thao slows as she sees the light still on inside; she steps closer to the glass.
 
@@ -24,4 +24,4 @@ Each named person appears once. Background people stay distant and blurred.
 
 [SOUND] crickets in the trees, a distant scooter, a moth tapping the lamp; her sandals on the pavement. No music.
 
-[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.

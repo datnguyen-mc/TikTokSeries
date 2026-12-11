@@ -1,0 +1,66 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 7s, 10s; quiet mild dry late-year morning inside Bà Hậu's bedroom corner as Nết dresses her in her plum-red velvet áo dài and Bà Hậu whispers the hiding place of the second biscuit tin, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A/B intimate left-bay bedroom corner, 180-degree rule: @BaHau strictly SCREEN-LEFT facing right toward @Net; @Net strictly SCREEN-RIGHT facing left toward @BaHau.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Giường bà Hậu and Bối cảnh · Gian giữa góc buồng trái (Plate B). Background behind @BaHau MUST show ONLY the dark wooden four-poster bed with tucked white mosquito net, weathered ochre plaster wall, and wooden-barred rear window. Strictly NO ancestral altar centered behind, NO kitchen doorway, NO gold earrings on @BaHau.
+[CAST PRESENCE & WARDROBE LOCK]: @BaHau in BH3 (traditional plum-red velvet áo dài over black satin trousers, freshly wrapped black velvet headband, COMPLETELY EMPTY EARLOBES with empty piercing holes, weak right arm resting in lap, functional LEFT hand steady); @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @BaHau seated on left bed edge in BH3 as @Net fastens top collar button, smooth bamboo walking stick (Đạo cụ · Gậy tre) leaning within reach beside bedhead. Action: @BaHau grips @Net's wrist with her functional LEFT hand and whispers the secret location under the rice jar. PROP_END (15.0s): @BaHau holds steady calm unblinking gaze toward @Net off-right in quiet shared secret.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in quiet morning domestic realism, rich deep plum-red velvet texture against lime-washed bedroom walls, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Soft daylight of a mild dry crisp late-year Hà Nội morning (~22°C) angling through the wooden-barred rear window of the left bedroom bay, gently illuminating the rich folds of plum-red velvet, silver-white hair beneath the black velvet headband, and the calm intimate closeness between mother-in-law and daughter-in-law.
+
+[LOCATION]
+Bà Hậu's quiet bedroom corner in the left bay of the old three-bay village house (Bối cảnh · Giường bà Hậu): dark-wood bed with tucked white mosquito net, neatly folded cotton quilt, small bedside wooden table with a glass of water, wooden-barred window on the rear wall, smooth darkened bamboo walking stick (Đạo cụ · Gậy tre) leaning within easy reach beside the head of the bed.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; both characters are already in place in the very first frame.
+- @BaHau = Bà Hậu, 72, small dignified village grandmother sitting upright on the edge of her wooden bed on the LEFT side; soft deeply wrinkled face, kind deep-set dark eyes that miss nothing, silver-white hair freshly wrapped neatly in her black velvet headband (khăn vấn), NO earrings (empty earlobes with small empty piercing holes clearly visible); wearing her traditional plum-red velvet áo dài over loose black satin trousers; her weak RIGHT arm rests softly in her lap while her functional LEFT hand moves steadily.
+- @Net = Nết, 30, gentle village daughter-in-law sitting attentively right beside her on the RIGHT side; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair tied in a low ponytail, no makeup; wearing her faded navy-blue cotton shirt with tiny white flowers (sleeves rolled to elbow), plain black trousers.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–3s: 50mm medium two-shot inside the sunlit left bedroom bay (Giường bà Hậu) — @Net (faded navy-blue tiny-flower shirt, black trousers) (right) carefully fastens the top cloth button of @BaHau (traditional plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) (left)'s collar and smooths her black velvet headband neatly; locked off, 100% SILENT of speech.
+- Shot 2, 3–7s: 65mm close-up inside the left bedroom bay (Giường bà Hậu) — @BaHau (traditional plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) reaches out her wrinkled LEFT hand to grip @Net (faded navy-blue tiny-flower shirt)'s wrist steadily, leaning slightly closer to whisper slowly and clearly; locked off.
+- Shot 3, 7–10s: 65mm reverse close-up inside the left bedroom bay (Giường bà Hậu) — @Net (faded navy-blue tiny-flower shirt, black trousers) leans in attentively, eyes widening slightly in gentle question as she whispers softly back; locked off.
+- Shot 4, 10–15s: 85mm tight close-up inside the left bedroom bay (Giường bà Hậu) — @BaHau (traditional plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) fixes her clear dark eyes squarely on @Net off-right, whispering slowly and unmistakably the secret location before holding a steady calm gaze; locked off.
+- Continuity: establishes @BaHau's death-anniversary costume (plum-red velvet áo dài, freshly wrapped black velvet headband, empty earlobes still missing her gold earrings) and reveals the hidden red-string biscuit tin under the rice jar.
+- Incoming handoff: Morning transition from pre-dawn altar preparations into the bright left bedroom corner where @Net finishes dressing @BaHau in her plum-red velvet áo dài.
+- Outgoing handoff: Settles cleanly on @BaHau's calm unblinking dark eyes and closed lips in quiet shared secret inside the sunlit left bedroom corner.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau on left looking right toward @Net; @Net on right looking left toward @BaHau.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet intimate family trust; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Inside the sunlit left bedroom corner (Giường bà Hậu), @Net in her faded navy-blue tiny-flower shirt carefully loops the top cloth frog button at the collar of @BaHau's plum-red velvet áo dài.
+- 1–2s (Second 2, Shot 1): @Net gently smooths the edge of @BaHau's freshly wrapped black velvet headband, revealing @BaHau's empty earlobes with no earrings in the crisp morning light.
+- 2–3s (Second 3, Shot 1): @Net lowers her hands smiling warmly as @BaHau lifts her functional LEFT hand deliberately toward @Net's wrist before the cut.
+- 3–4s (Second 4, CUT to Shot 2): Close-up in the left bedroom corner — @BaHau (plum-red velvet áo dài, empty earlobes) grips @Net's hand firmly with her wrinkled LEFT hand and begins whispering slowly and clearly in her weathered 72-year-old voice.
+- 4–5s (Second 5, Shot 2): @BaHau holds @Net's gaze steadily, articulating each brief phrase with quiet deliberate strength.
+- 5–6s (Second 6, Shot 2): @BaHau quietly whispers her request for @Net to bring the biscuit tin out for her today.
+- 6–7s (Second 7, Shot 2): @BaHau finishes her final whispered word cleanly by 6.4s, closes her lips softly, and keeps holding @Net's wrist in quiet stillness before the cut.
+- 7–8s (Second 8, CUT to Shot 3): Reverse close-up in the left bedroom corner — @Net (faded navy-blue tiny-flower shirt) inclines her head gently, whispering back in her soft clear 30-year-old voice.
+- 8–9s (Second 9, Shot 3): @Net asks softly whether mother means the sewing tin on top of the cabinet.
+- 9–10s (Second 10, Shot 3): @Net finishes her quiet question cleanly by 9.1s, closes her mouth attentively, and waits silently listening closely before the cut.
+- 10–11s (Second 11, CUT to Shot 4): Tight close-up in the left bedroom corner — @BaHau (plum-red velvet áo dài, empty earlobes) gives one tiny calm shake of her head and begins whispering slowly in her weathered 72-year-old voice.
+- 11–12s (Second 12, Shot 4): @BaHau pronounces slowly and clearly the words about the tin tied with red cloth string.
+- 12–13s (Second 13, Shot 4): @BaHau whispers deliberately where it is hidden, beneath the earthenware rice jar.
+- 13–14s (Second 14, Shot 4): @BaHau finishes cleanly by 13.3s and relaxes her lips softly closed into total silence, holding @Net's gaze with quiet resolute understanding.
+- 14–15s (Second 15, Shot 4): Morning light rests softly over @BaHau's plum-red velvet collar and wrinkled dignified face. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 3.3–6.4s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly and softly in a clear deliberate whisper with brief pauses): "Hôm nay… con mang cái hộp… ra cho mẹ."
+- Turn 2, 7.3–9.1s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Northern Hà Nội accent, speaking at a natural soft quiet pace): "Hộp kim chỉ trên tủ ạ?"
+- Turn 3, 10.4–13.3s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly and softly in a clear deliberate whisper with brief pauses): "Hộp… buộc dây đỏ. Dưới đáy… chum gạo."
+- Pacing: quiet silent dressing beat (0.0–3.3s), @BaHau's clear deliberate whisper (3.3–6.4s), @Net's soft quiet question (7.3–9.1s), @BaHau's slow secret reveal (10.4–13.3s), then calm resonant silence (13.3–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), distinct contrast between weathered 72yo @BaHau and warm 30yo @Net.
+- All speech is over by 13.3s. From 13.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft rustle of plum-red velvet fabric, tiny click of cloth button fastening, quiet village sparrows chirping outside the wooden-barred window. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), gold earrings on @BaHau (her earlobes MUST stay unadorned here), @BaHau wearing her brown everyday blouse instead of the plum-red velvet áo dài, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 3s, 7s, 10s, jump cuts, extra people, extra or fused fingers, face, headband or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -2,12 +2,12 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
 
-[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Phòng khách', NEVER its daytime brightness.
+[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. Late-night darkness outside every window and doorway, lit only by dim warm indoor practical lighting as described (no daylight or sunlit street outside). Match ONLY the architectural layout of attached 'Bối cảnh · Phòng khách', keeping the room in realistic night darkness. Axis: wooden sofa LEFT, low table centre (bare except listed props), glass cabinet RIGHT, dark stairs behind; dark night outside, warm ceiling lamp.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Đồ ở nhà'.
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'. [bare face without glasses — only BeCom wears round glasses]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: two small soft cloth dolls: a boy doll in a white shirt and grey trousers, and a girl doll in a brown dress with black yarn hair in a bun (Đạo cụ · Hai búp bê).
 
@@ -15,13 +15,13 @@ Each named person appears once. Background people stay distant and blurred.
 
 [CAMERA] Single unbroken 5-second continuous shot (50mm two-shot at the child's eye level, Thao kneeling on the left, BeCom on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 
-[PREV STEP] 5 seconds earlier (25-S04, same space & light): BeCom looks up from the dolls in her lap, simply wanting to know; then A soup ladle slips from Thao's fingers, only her hand in frame, and clatters.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (25-S04, same space & light): Under the warm evening ceiling lamp, BeCom (round glasses, yellow T-shirt, two braids) looks up calmly from her two small cloth dolls and asks her.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] BeCom waits for the answer with the two dolls in her lap, calm and patient; then Thao kneels down to her daughter's height and gently takes the girl doll out of her hand.
 
 [TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–3.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.3s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 25-S06 (Night: the bedside table on his side is bare, no saucer and no glass, only a pale ring mark on the wood where a glass has...).
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 25-S06 (In the quiet warm-lit evening bedroom, Thao stands calmly beside the small wooden bedside table on the left under the warm...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 1.6s–3.3s, @Thao (Hanoi accent; woman of 35 from Hanoi, soft warm alto, slow and quiet, never raises her voice): Không. Con không được nói thế.

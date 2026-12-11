@@ -2,12 +2,12 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
 
-[PLACE] The small living room upstairs from the shop: a carved wooden sofa set with a low table, a glass-door cabinet with drawers against the wall, a staircase with an iron banister coming up at the back, a window to the street; soft afternoon daylight. Match attached 'Bối cảnh · Phòng khách' layout; lighting as described.
+[PLACE] The small living room upstairs from the shop: a carved wooden sofa set with a low table, a glass-door cabinet with drawers against the wall, a staircase with an iron banister coming up at the back, a window to the street; soft afternoon daylight. Match attached 'Bối cảnh · Phòng khách' layout; lighting as described. Axis: sunlit window & wooden sofa LEFT, low table centre, glass cabinet RIGHT, iron-banister stairs behind.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Đồng phục'.
-- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
-Each named person appears once. Background people stay distant and blurred.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'. [no eyeglasses]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 5-second continuous shot (50mm two-shot across the low table, BeCom on the left with a small bowl, Phong on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 
@@ -17,7 +17,7 @@ Each named person appears once. Background people stay distant and blurred.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.6s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 23-S06 (the elderly mother off camera, home from hospital, nods over her tea with quiet satisfaction; the cook off camera answers...).
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 23-S06 (the elderly mother off camera, home from hospital, nods gently over her teacup on the left with quiet relief; the cook off...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–1.9s, @BeCom (Hanoi accent; girl of 10 from Hanoi, clear small voice, matter-of-fact, asks direct questions): Bố về hẳn chưa?

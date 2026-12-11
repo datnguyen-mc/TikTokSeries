@@ -2,17 +2,17 @@ A single continuous 10-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
 
-[PLACE] A stylish small studio apartment at night: a bed with white linen, a white bedside shelf, a vanity table with a round lit mirror, a ring light on a tripod in the corner, pastel walls, a string of fairy lights; cool white and soft pink light. Match attached 'Bối cảnh · Phòng Trà' layout; lighting as described.
+[PLACE] A stylish small studio apartment at night: a bed with white linen, a white bedside shelf, a vanity table with a round lit mirror, a ring light on a tripod in the corner, pastel walls, a string of fairy lights; cool white and soft pink light. Axis: white bed LEFT-centre, vanity & single ring light RIGHT; keep mirror softly blurred/angled away (NO second face staring into camera).
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Đồ ngủ lụa'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[CAMERA] Single unbroken 10-second continuous shot (50mm medium shot into the round lit mirror of the vanity table, locked off), subtly reframing as the beats unfold with zero cuts. Eyeline: Tra speaks into the phone, eyes angled toward screen-left, never into the camera lens.
+[CAMERA] Single unbroken 10-second continuous shot (85mm close-up of Tra in pale-pink silk pyjamas seated on the white bed pillows against the soft pastel wall with soft bokeh fairy lights behind — NO vanity mirror and NO second reflection anywhere in frame), slow push-in, zero cuts. Eyeline: looking gently left while speaking, then lowering phone with a cold private half-smile.
 
 [PREV STEP] 5 seconds earlier (16-S07, adjacent space): the husband off camera stands by the half-raised shutter at dawn, speaking low into his phone and rubbing his forehead. Pick up the narrative momentum immediately in this space from 0.0s.
 
-[ACTION] Tra answers in her sweetest trembling voice while her eyes stay completely dry and still; then She lowers the phone; in one continuous beat the trembling sweetness drains out of her face and leaves it cold and amused; then She meets her own eyes in the lit mirror and speaks in the same voice gone flat and quick.
+[ACTION] Against the soft pastel wall and warm out-of-focus fairy lights (completely clear of any mirror or reflection behind her), Tra holds her phone to her ear and answers in her sweetest trembling voice while her eyes stay completely dry and calm; then she slowly lowers the phone out of frame, and in one unbroken beat all trembling sweetness drains from her face, leaving a cold, amused private smirk.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–8.1s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.1s–10.0s: silent reaction & steady final hold (lips closed, props fixed).
 

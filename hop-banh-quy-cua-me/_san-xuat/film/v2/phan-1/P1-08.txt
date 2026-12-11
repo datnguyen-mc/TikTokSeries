@@ -1,5 +1,11 @@
 A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 13s; continuous late-afternoon scene in the modest concrete parking yard outside the district hospital, sound continuous across the cuts.
 
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A hospital concrete motorbike parking yard, 180-degree rule: @Net strictly SCREEN-LEFT cradling red toolbox looking right; @Nghia strictly SCREEN-RIGHT facing left (and handing bike to buyer exiting OFF-SCREEN RIGHT) before both turn OFF-SCREEN LEFT toward hospital entrance.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Sân gửi xe bệnh viện: simple corrugated-iron shade roof, faded ochre plaster hospital fence wall with ZERO signs or text, blurred parked commuter bikes in distance, hospital entrance off-screen left, exit road off-screen right.
+[CAST PRESENCE & WARDROBE LOCK]: @Nghia in NG1 (faded blue denim work jacket with mended left shoulder patch, ALL TEN FINGERTIPS BLACK WITH ENGINE GREASE, worn canvas shoes); @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin, plastic sandals). Unnamed 40yo local motorbike buyer exits cleanly off-right by 5.0s (no third tag).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Nghia's old dark-blue step-through motorbike (Đạo cụ · Xe máy cũ của Nghĩa — zero badges/plates) standing in yard; dented red metal toolbox already unstrapped and cradled by @Net. Action: PERMANENT MOTORBIKE SALE — @Nghia hands ignition key + laminated registration card to buyer receiving plain folded BROWN KRAFT CASH POUCH (distinct from Kim's white envelope), buyer wheels dark-blue motorbike OFF-SCREEN RIGHT FOREVER; @Nghia tucks brown kraft pouch into denim chest pocket and lifts red toolbox from @Net. PROP_END (15.0s): motorbike gone forever; @Nghia and @Net stepping side-by-side off-screen left toward hospital entrance carrying only the dented red metal toolbox.
+
 [STYLE]
 Photorealistic documentary-grounded Vietnamese live-action rural family drama set in northern Vietnam today; ARRI Alexa 35 look, unpolished lived-in realism, flat pale late-afternoon outdoor light, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
@@ -7,20 +13,20 @@ Photorealistic documentary-grounded Vietnamese live-action rural family drama se
 Muted overcast late-afternoon natural daylight in an outdoor rural Vietnamese district hospital parking yard, soft flat shadows on worn concrete paving and faded ochre hospital fence walls.
 
 [LOCATION]
-The modest open concrete motorbike parking yard just outside a rural Vietnamese district hospital: simple corrugated-iron shade roof, faded ochre concrete wall, a few blurred parked scooters in the far background, the district hospital entrance doorway off-screen to the left, and the road exit gate off-screen to the right.
+The modest open concrete motorbike parking yard just outside a rural Vietnamese district hospital: simple corrugated-iron shade roof, faded ochre concrete wall, a few blurred parked scooters in the far background, the district hospital entrance doorway off-screen to the left, and the road exit gate off-screen to the right (match attached: Bối cảnh · Sân gửi xe bệnh viện).
 
 [CHARACTERS]
 Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
 - @Nghia = Nghĩa, 34, youngest son, motorbike mechanic; thin, dark tanned skin, short untidy black hair, calm honest resolute face, all ten fingertips visibly stained black with engine grease; faded blue denim work jacket with small mended patch on left shoulder over grey T-shirt, dark work trousers, worn canvas shoes.
 - @Net = Nết, 30, gentle village daughter-in-law standing two steps to the left watching quietly; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals; holding Nghĩa's dented red metal toolbox that has just been unstrapped from the motorbike.
-- Extra: a plain 40-year-old Vietnamese local man in a faded dark collared shirt and worn trousers buying the motorbike, holding a plain white envelope.
+- Extra: a plain 40-year-old Vietnamese local man in a faded dark collared shirt and worn trousers buying the motorbike, holding a plain folded brown kraft cash pouch with zero text.
 - Prop (attached: Đạo cụ · Xe máy cũ của Nghĩa): an old dark-blue step-through Vietnamese commuter motorbike with scratched black seat and no brand badges or readable license plate.
 No other people appear in focus.
 
 [SHOT LIST — 4 shots, hard cuts only at the marked seconds]
-- Shot 1, 0–5s: 50mm medium-wide in the concrete hospital parking yard — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) hands the key of his old dark-blue motorbike to the 40yo local buyer and takes a plain white envelope in return while @Net (faded navy-blue tiny-flower shirt, black trousers) stands left cradling the dented red metal toolbox; the buyer thanks @Nghia briefly and wheels the dark-blue motorbike off-screen right; locked off.
-- Shot 2, 5–9s: 50mm medium close-up of @Net (faded navy-blue tiny-flower shirt, black trousers) standing in the parking yard clutching the dented red metal toolbox against her hip, gazing sadly toward the departing motorbike off-right as she speaks softly to @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers); locked off.
-- Shot 3, 9–13s: 65mm close-up of @Nghia tucking the plain white envelope carefully into his faded denim jacket chest pocket with grease-blackened fingers, looking calmly and steadily at @Net (faded navy-blue tiny-flower shirt, black trousers) on the left; locked off.
+- Shot 1, 0–5s: 50mm medium-wide in the concrete hospital parking yard — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) hands the ignition key and small laminated registration card of his old dark-blue motorbike to the 40yo local buyer and takes a plain folded brown kraft cash pouch in return while @Net (faded navy-blue tiny-flower shirt, black trousers) stands left cradling the dented red metal toolbox; the buyer thanks @Nghia briefly and wheels the dark-blue motorbike off-screen right; locked off.
+- Shot 2, 5–9s: 50mm medium close-up of @Net (faded navy-blue tiny-flower shirt, black trousers) standing in the parking yard clutching the dented red metal toolbox against her hip, gazing sadly toward the departing motorbike off-right as she speaks softly to her husband off-right; locked off.
+- Shot 3, 9–13s: 65mm close-up of @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) tucking the folded dark-brown paper packet carefully into his faded denim jacket chest pocket with grease-blackened fingers, looking calmly and steadily toward his wife off-left; locked off.
 - Shot 4, 13–15s: 50mm medium two-shot — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) gently takes the heavy red metal toolbox from @Net (faded navy-blue tiny-flower shirt, black trousers)'s arms with one hand and the couple turn quietly together toward the hospital doorway off-screen left; locked off, 100% SILENT of speech.
 - Continuity: establishes permanent story continuity — @Nghia sells his old dark-blue motorbike here — he is left holding only his red toolbox; all characters are already in place in frame 1.
 - Incoming handoff: Follows directly in late-afternoon pale light outside in the district hospital motorbike parking yard; @Nghia wears the exact same faded blue denim jacket and grease-stained fingers.
@@ -30,33 +36,33 @@ No other people appear in focus.
 
 [TIMELINE — second by second]
 Restrained everyday Vietnamese realism, quiet working-class sacrifice without melodrama; one clear physical action per second; clothing stays fully worn.
-- 0–1s (Second 1, Shot 1): Beside the old dark-blue step-through motorbike in the concrete parking yard, @Nghia pulls the key cleanly from the ignition and holds it out to the 40yo buyer while @Net stands quietly left holding the dented red metal toolbox.
-- 1–2s (Second 2, Shot 1): The buyer takes the motorbike key and hands @Nghia a plain white paper envelope firmly with both hands.
-- 2–3s (Second 3, Shot 1): The buyer gives a brief polite nod and speaks concisely in an ordinary 40-year-old voice while gripping the motorbike handlebars.
-- 3–4s (Second 4, Shot 1): The buyer finishes speaking cleanly by 3.9s, closes his mouth, and rolls the old dark-blue motorbike smoothly off-screen right toward the exit gate.
-- 4–5s (Second 5, Shot 1): @Nghia watches his old motorbike roll completely out of frame to the right in quiet silence before the cut.
-- 5–6s (Second 6, CUT to Shot 2): Medium close-up on @Net holding the heavy dented red toolbox against her waist, her eyes following the empty concrete off-right as she starts speaking softly in her warm 30-year-old voice.
-- 6–7s (Second 7, Shot 2): @Net turns her worried eyes gently toward @Nghia off-right, saying quietly that the motorbike was their livelihood.
-- 7–8s (Second 8, Shot 2): @Net finishes her last word cleanly by 8.3s and closes her mouth with quiet restraint.
-- 8–9s (Second 9, Shot 2): @Net lowers her gaze briefly to the scratched red metal toolbox in silence before the cut.
-- 9–10s (Second 10, CUT to Shot 3): Close-up on @Nghia sliding the plain white envelope securely into his faded denim chest pocket with his grease-blackened fingers, beginning to speak slowly in his calm low 34-year-old baritone.
-- 10–11s (Second 11, Shot 3): @Nghia looks steadily into @Net's eyes with plain quiet resolve, saying a motorbike can be bought again.
-- 11–12s (Second 12, Shot 3): @Nghia finishes softly that they only have one mother cleanly by 12.3s and closes his mouth firmly.
-- 12–13s (Second 13, Shot 3): @Nghia gives one tiny reassuring nod in silence before the cut.
+- 0–1s (Second 1, Shot 1): Beside the old dark-blue step-through motorbike in the concrete parking yard, @Nghia pulls the key cleanly from the ignition and holds it out together with a small laminated registration card to the 40yo buyer while @Net stands quietly left holding the dented red metal toolbox.
+- 1–2s (Second 2, Shot 1): The buyer takes the motorbike key and registration card, hands @Nghia a plain folded brown kraft cash pouch firmly with both hands, and starts speaking politely at 1.7s in an ordinary respectful 40-year-old voice.
+- 2–3s (Second 3, Shot 1): The buyer grips the motorbike handlebars, saying respectfully that he has paid in full for grandmother's medicine.
+- 3–4s (Second 4, Shot 1): The buyer gives a warm appreciative nod thanking @Nghia while kicking up the side stand steadily.
+- 4–5s (Second 5, Shot 1): The buyer finishes speaking cleanly by 4.4s, closes his mouth, and rolls the old dark-blue motorbike smoothly off-screen right toward the exit gate while @Nghia watches in silence before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium close-up on @Net holding the heavy dented red toolbox against her waist, her eyes following the empty concrete off-right as she starts speaking softly at 5.3s in her warm 30-year-old voice.
+- 6–7s (Second 7, Shot 2): @Net turns her worried eyes gently toward her husband off-right, saying quietly that the motorbike was their livelihood.
+- 7–8s (Second 8, Shot 2): @Net continues softly with quiet restraint, hands holding tightly to the dented red metal toolbox.
+- 8–9s (Second 9, Shot 2): @Net finishes her last word cleanly by 8.3s, closes her mouth, and lowers her gaze briefly to the scratched red metal toolbox in silence before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Close-up on @Nghia sliding the folded dark-brown paper packet securely into his faded denim chest pocket with his grease-blackened fingers, beginning to speak slowly at 9.3s in his calm low 34-year-old baritone.
+- 10–11s (Second 11, Shot 3): @Nghia looks steadily toward his wife off-left with plain quiet resolve, saying a motorbike can be bought again.
+- 11–12s (Second 12, Shot 3): @Nghia adds calmly and warmly that they only have one mother.
+- 12–13s (Second 13, Shot 3): @Nghia finishes cleanly by 12.3s, closes his mouth firmly, and gives one tiny reassuring nod in silence before the cut.
 - 13–14s (Second 14, CUT to Shot 4): Medium two-shot in the pale afternoon yard — @Nghia quietly takes the heavy red metal toolbox from @Net's arms so she does not have to carry it.
 - 14–15s (Second 15, Shot 4): Shoulder to shoulder in silent solidarity, @Nghia and @Net turn and walk steadily off-screen left toward the hospital entrance. The sequence settles on this as its final frame.
 
 [AUDIO]
 - Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
-- Turn 1, 2.2–3.9s, spoken on camera by the 40-year-old male buyer (Vietnamese man of 40, plain ordinary mid-low everyday voice, speaking at a natural, even conversational pace, respectful and brief): "Tôi gửi đủ. Cảm ơn chú."
+- Turn 1, 1.7–4.4s, spoken on camera by the 40-year-old male buyer (Vietnamese man of 40, plain ordinary mid-low everyday voice, speaking at a natural, even conversational pace, respectful and brief): "Tôi gửi đủ tiền thuốc cho bà. Cảm ơn chú."
 - Turn 2, 5.3–8.3s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking slowly and softly, unhurried, with a short natural pause between phrases, quietly worried): "Xe là cần câu cơm của mình mà anh."
 - Turn 3, 9.3–12.3s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, speaking slowly and softly, unhurried, with a short natural pause between phrases, calm and resolute): "Xe mua lại được. Mẹ thì chỉ có một."
-- Pacing: quiet key/envelope handover (0.0–2.2s), buyer's brief thanks (2.2–3.9s, silent 3.9–5.3s as bike rolls out), @Net speaks softly (5.3–8.3s, silent 8.3–9.3s), @Nghia answers steadily (9.3–12.3s), then silent walk back inside (12.3–15.0s).
+- Pacing: quiet key, registration card and kraft cash pouch handover (0.0–1.7s), buyer's respectful words (1.7–4.4s, silent 4.4–5.3s as bike rolls out), @Net speaks softly (5.3–8.3s, silent 8.3–9.3s), @Nghia answers steadily (9.3–12.3s), then silent walk back inside (12.3–15.0s).
 - Throughout, only the active speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
 - Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), clear age and tone contrast across 40yo buyer, 30yo @Net, and 34yo husky baritone @Nghia.
 - All speech is over by 12.3s. From 12.3s to 15.0s nobody says a word.
 - Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
-- SFX: soft metallic key jingle, crisp paper envelope rustle, bicycle/motorbike tyres rolling over rough concrete, distant town street murmur, metal handle of red toolbox shifting softly, steady footsteps on concrete. Ambience continues to 15.0s. No music.
+- SFX: soft metallic key jingle, crisp brown kraft paper packet rustle, motorbike tyres rolling over rough concrete, distant town street murmur, metal handle of red toolbox shifting softly, steady footsteps on concrete. Ambience continues to 15.0s. No music.
 
 [AVOID]
-On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable motorbike brand badges or license plate text, theatrical grimacing, exaggerated weeping or melodrama, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable motorbike brand badges, license plate text, or text on registration card or kraft pouch, white paper envelope, theatrical grimacing, exaggerated weeping or melodrama, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

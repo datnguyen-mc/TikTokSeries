@@ -1,0 +1,66 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 13s; damp grey overcast November morning in Bà Hậu's back vegetable garden as land broker Hưng pulls a yellow measuring tape across Nết's neat mustard-green beds, a blurred helper drives a red-topped wooden survey stake straight into the soil, and Diễm points dismissively at the tall pomelo tree demanding it be cut down, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A damp overcast morning rear vegetable garden axis, 180-degree rule: @Hung strictly SCREEN-LEFT-CENTER facing right across mustard beds; @Diem strictly SCREEN-RIGHT on dry brick border facing left toward tall pomelo tree.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Vườn sau và cây bưởi (corner-lot rear vegetable garden whose low weathered ochre brick fence runs along concrete village lane frontage, lush wet mustard-green beds, tall gnarled pomelo tree heavy with fruit, ochre rear house wall with wooden-barred bedroom window at right, tin-roofed shed far back left). Strictly NO text or banners.
+[CAST PRESENCE & WARDROBE LOCK]: @Hung in HG1 (loud floral short-sleeved shirt, beige trousers, thin gold chain, black leather clutch under arm, pulling bright yellow metal measuring tape); @Diem in DI1 (fitted wine-red dress, sunglasses pushed up, glossy red nails, brass-clasp cream handbag, red high heels kept on dry brick border). Shot 2 shows ONLY blurred gloved worker hands driving stake (no third tag).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): lush unbroken rain-wet mustard-green beds; @Hung stretching yellow measuring tape across beds. Action: blurred gloved hands plant and mallet short wooden bright red-topped survey stake (Đạo cụ · Cọc mốc đỏ) deep into center of mustard row; @Diem points dismissively up at tall pomelo tree demanding it chopped; hurried canvas footsteps approach from shed off-left. PROP_END (15.0s): bright red-topped survey stake driven firmly in crushed mustard greens as @Hung nods toward pomelo tree.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village garden realism, damp post-rain grey November morning tones, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat damp overcast grey November morning daylight spreading evenly across the rain-softened garden soil, glistening green mustard leaves, weathered ochre rear wall of the village house and tall fruit-laden pomelo tree.
+
+[LOCATION]
+The back vegetable garden behind Bà Hậu's old three-bay village house after a rainy night, sitting on a corner plot whose low weathered ochre brick fence runs right along the concrete village lane frontage (mặt ngõ) at the outer edge: neat rain-wet raised beds of lush green mustard greens and herbs running parallel to that wide lane-facing low brick fence, the tall old gnarled pomelo tree heavy with fruit standing beside the garden path near the corner fence, the weathered ochre rear house wall with its wooden-barred bedroom window facing strictly the rear garden and shed visible at right, and the small corrugated tin-roofed garden shed visible further back at left. Match the attached location image (Bối cảnh · Vườn sau và cây bưởi).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; both characters are already in place in the garden in the first frame.
+- @Hung = Hưng, 35, slick village land broker stepping briskly along the damp garden bed edge; wiry, sun-tanned, buzz-cut hair, quick restless eyes, thin gold chain at his neck; loud short-sleeved floral shirt, beige trousers, black leather clutch tucked under one arm, pulling a bright yellow metal measuring tape taut across the mustard beds.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law standing carefully on the dry brick garden border at RIGHT; slim, heavy elegant makeup, long chestnut-dyed hair, sunglasses pushed up on her head, glossy red manicured nails; fitted wine-red dress, cream designer-style handbag with brass clasp slung on her forearm, red high heels kept off the mud.
+- Prop (attached: Đạo cụ · Cọc mốc đỏ): a short wooden survey stake with its top painted bright red.
+In Shot 2 only, a blurred out-of-focus helper in a plain dark work shirt and muddy work gloves (face unseen, no tag) drives the wooden red-topped survey stake into the soil with a wooden mallet.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 35mm wide-medium across the damp overcast vegetable garden (Vườn sau và cây bưởi) — @Hung (loud floral shirt, beige trousers, black leather clutch under arm) pulls his yellow metal measuring tape cleanly across the neat rain-wet rows of green mustard leaves while calling out briskly to @Diem (fitted wine-red dress, cream handbag) standing cleanly on the brick path edge at right; locked off.
+- Shot 2, 5–9s: 65mm low insert right down on the damp dark garden soil between crushed green mustard leaves (Vườn sau và cây bưởi) — a blurred worker's gloved hands set the short wooden red-topped survey stake (Đạo cụ · Cọc mốc đỏ) straight into the center of the lush mustard row and drive it deep into the earth with three solid realistic wooden mallet blows; locked off, 100% SILENT of speech.
+- Shot 3, 9–13s: 50mm medium shot beside the brick garden path (Vườn sau và cây bưởi) — @Diem (fitted wine-red dress, sunglasses pushed up on head, glossy red nails) raises her red-nailed hand pointing impatiently up toward the tall fruit-laden pomelo tree trunk, declaring briskly that it should be chopped down to open the frontage; locked off.
+- Shot 4, 13–15s: 65mm medium close-up of @Hung (loud floral shirt, buzz-cut hair) grinning smoothly and nodding briskly toward the tall pomelo tree as hurried canvas-shoe footsteps crunch up the muddy garden path from the tin-roofed shed off-left; locked off, 100% SILENT of speech.
+- Continuity: master damp overcast morning garden setup locking the mustard beds, the tall pomelo tree, the red-topped wooden survey stake (Đạo cụ · Cọc mốc đỏ) driven straight into Nết's vegetable bed, and the threat to cut down father's pomelo tree.
+- Incoming handoff: Damp post-rain overcast morning time jump — opens cleanly across the glistening green vegetable garden as @Hung stretches his measuring tape across Nết's mustard beds.
+- Outgoing handoff: Settles on @Hung nodding briskly toward the tall pomelo tree as rapid footsteps approach from the tin-roofed shed off-left, leading straight into Nghĩa stepping in front of the tree trunk next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Hung stands left-center facing right toward @Diem and the pomelo tree; @Diem stands right facing left across the garden bed toward the pomelo tree.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, callous casual trampling of lived-in family labor; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): In the damp grey overcast morning garden, @Hung locks the yellow measuring tape firmly across the green mustard-leaf beds and starts calling out eagerly at 0.4s in his fast smooth 35-year-old salesman voice.
+- 1–2s (Second 2, Shot 1): @Hung gestures briskly along the full width of the garden plot, praising how wide the road frontage is.
+- 2–3s (Second 3, Shot 1): @Hung signals casually downward to mark the boundary stake right through the middle of the green mustard bed.
+- 3–4s (Second 4, Shot 1): @Hung points cleanly along the low lane-facing brick fence edge as he finishes sizing up the corner plot frontage.
+- 4–5s (Second 5, Shot 1): @Hung finishes speaking cleanly by 4.1s, reels the yellow metal tape briskly back toward his palm, closes his mouth and nods downward toward the soil as his blurred helper kneels by the green row before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Total silence of speech — low close insert on damp dark soil and bruised mustard leaves as gloved hands hold the short wooden red-topped survey stake upright right in the center of the row.
+- 6–7s (Second 7, Shot 2): A heavy wooden mallet comes down steadily once — solid dull thud driving the red-topped stake halfway into wet earth.
+- 7–8s (Second 8, Shot 2): Two more solid rhythmic wooden mallet blows sink the bright red-topped survey stake firmly upright through the crushed green mustard stalks.
+- 8–9s (Second 9, Shot 2): The gloved hands pull back cleanly leaving the stark red wooden stake standing rigidly in the green vegetable bed before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Medium shot beside the brick garden border — @Diem lifts her glossy red-nailed hand pointing straight toward the tall fruit-laden pomelo tree and begins speaking briskly at 9.3s in her bright sharp 42-year-old voice.
+- 10–11s (Second 11, Shot 3): @Diem complains dismissively that the big pomelo tree blocks the view completely.
+- 11–12s (Second 12, Shot 3): @Diem orders casually to chop the tree down so the lane-facing corner frontage looks open and clean.
+- 12–13s (Second 13, Shot 3): @Diem finishes cleanly by 12.1s and lowers her hand smoothly to her cream handbag strap with cool indifference before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence of speech — medium close-up on @Hung grinning eagerly and nodding once toward the pomelo tree trunk.
+- 14–15s (Second 15, Shot 4): Brisk urgent footsteps crunch rapidly up the wet garden path from the tin-roofed shed off-left, drawing @Hung's restless eyes left. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, eager and brisk): "Mặt tiền rộng lắm chị ơi! Đóng mốc ngay giữa luống cải này luôn nhé!"
+- Turn 2, 9.3–12.1s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, dismissive and sharp): "Cây bưởi này vướng quá. Chặt đi cho thoáng mặt tiền."
+- Pacing: @Hung's eager measurement pitch (0.4–4.1s), silent red-stake mallet insert into the mustard greens (4.1–9.3s), @Diem's cold order to cut down the pomelo tree (9.3–12.1s), then silent approaching footsteps along the garden path (12.1–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), crisp slick contrast between fast 35yo salesman @Hung and sharp clipped 42yo @Diem.
+- All speech is over by 12.1s. From 12.1s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: metallic zip of yellow measuring tape extending and retracting, three heavy dull wooden mallet thuds driving wooden stake into wet soil (6–8s) with soft crunch of crushed mustard leaves, damp overcast morning birdsong, hurried canvas-shoe footsteps approaching on wet earth at 14.0s. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), bright sunny dry weather, theatrical grimacing, exaggerated expressions, blurry faces on principal actors, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people in sharp focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

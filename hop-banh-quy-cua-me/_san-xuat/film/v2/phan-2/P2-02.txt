@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 8s, 12s; continues immediately on Bà Hậu's sunlit front veranda as Diễm and Kim perform an exuberant show of affection around the wheelchair, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A sunlit front veranda master axis, 180-degree rule: @BaHau in steel wheelchair strictly SCREEN-LEFT facing slightly right; @Diem and @ChiKim enter strictly from SCREEN-RIGHT facing left toward @BaHau before clearing off-right.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Hiên nhà bà Hậu (colorful gift bags piled ONLY on far-right outer brick steps, weathered ochre wall, dark round lim-wood pillars, open tall wooden lattice doors behind). Save clean wide veranda frame after @Diem and @ChiKim clear right edge so neither lingers frozen next.
+[CAST PRESENCE & WARDROBE LOCK]: @BaHau in BH1 (faded brown traditional blouse with cloth buttons, black velvet headband, SMALL GOLD STUD EARRINGS CLEARLY VISIBLE IN BOTH EARS, weak limp right arm still on right lap, functional LEFT hand resting calmly on left lap); @Diem in DI1 (fitted wine-red dress, sunglasses on head, bare smiling face, ZERO tissue); @ChiKim in KI1 (loose purple silk blouse, gold bangles, carrying glossy wrapped fruit hamper).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @BaHau seated upright in old steel wheelchair (Đạo cụ · Xe lăn) on left veranda; colorful gift bags stacked along far-right outer steps. Action: @Diem embraces @BaHau eagerly with empty bare hands then clears off-screen right; @ChiKim sets wrapped fruit hamper onto veranda step beside wheelchair boasting proudly. PROP_END (15.0s): wrapped fruit hamper added to step beside wheelchair; @BaHau calm and unfooled in left wheelchair with right side clear for Ngoan and Tài.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in realism contrasting gaudy urban fabrics against weathered village brick and timber, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Bright crisp late-October morning sunlight slanting across the front veranda steps, ochre-washed walls, and open wooden lattice doors; warm dappled shade under the overhanging tile roof keeping natural detail on Bà Hậu's wrinkled face and colorful silk and wine-red outfits.
+
+[LOCATION]
+The sunlit front veranda of Bà Hậu's old three-bay village house (Bối cảnh · Hiên nhà bà Hậu): colorful glossy gift bags and fruit hampers from the previous scene stacked along the far-right outer red-brick veranda steps, weathered timber pillars, open tall wooden lattice doors leading into the main room behind, sunlit red-brick courtyard edge to the right. Bà Hậu's old steel wheelchair (Đạo cụ · Xe lăn) rests positioned smoothly in the shaded left veranda left-of-center facing slightly right. Match the attached location image (Bối cảnh · Hiên nhà bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; every character is already in place on the sunlit front veranda.
+- @BaHau = Bà Hậu, 72, small dignified grandmother seated upright in the old steel wheelchair on the veranda left-of-center facing right; soft deeply wrinkled face, kind clear deep-set dark eyes that miss nothing, silver-white hair neatly wrapped in her black velvet headband (khăn vấn), small gold stud earrings clearly visible in both ears; faded brown traditional blouse with cloth buttons, loose black satin trousers, plastic sandals; her weak limp RIGHT arm rests quietly along her right lap, her functional LEFT hand rests calmly on her left lap; completely silent throughout.
+- @Diem = Diễm, 42, eldest daughter-in-law; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on her head, long glossy red manicured nails, bright uncovered smiling face; fitted wine-red dress, red high heels, both empty red-manicured hands empty and reaching warmly forward — stark hypocrisy compared to her hospital visit.
+- @ChiKim = Kim, 48, eldest daughter, goldsmith-shop owner; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, holding a glossy wrapped fruit hamper cleanly in her hands.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 45mm medium shot on the sunlit front veranda (Bối cảnh · Hiên nhà bà Hậu) — @BaHau (faded brown traditional blouse, black velvet headband, small gold stud earrings) sits quietly in the steel wheelchair left-of-center facing slightly right while @Diem (fitted wine-red dress, sunglasses on head, red manicured nails, uncovered smiling face) bends eagerly down from the right to wrap both empty arms warmly around @BaHau's shoulders in a showy embrace; locked off.
+- Shot 2, 5–8s: 85mm close-up over @Diem (fitted wine-red dress)'s chestnut-haired shoulder onto @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings) sitting completely motionless in the wheelchair — her clear lucid dark eyes look steadily past @Diem with quiet unfooled stillness; locked off, 100% SILENT of speech.
+- Shot 3, 8–12s: 50mm medium two-shot on the sunlit veranda (Bối cảnh · Hiên nhà bà Hậu) — @Diem (fitted wine-red dress) steps smoothly back off-screen right while @ChiKim (loose purple silk blouse, gold bangles) steps promptly in from the right setting a bright fruit basket onto the veranda step beside @BaHau (faded brown traditional blouse, gold stud earrings)'s wheelchair and chiming proudly; locked off.
+- Shot 4, 12–15s: 75mm close-up on @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings) seated in the steel wheelchair looking calmly toward @ChiKim off-right without a flicker of reaction, lips closed in quiet dignity; locked off, 100% SILENT of speech.
+- Continuity: continues directly onto the front veranda from the lane arrival; colorful gift bags sit piled along the far-right outer brick veranda steps behind; @BaHau wears her faded brown blouse, black velvet headband and small gold stud earrings; @Diem embraces her warmly with a uncovered face.
+- Incoming handoff: Transitions directly from outside the open iron gate onto the sunlit front veranda where @BaHau sits in her steel wheelchair facing right as @Diem steps eagerly in to hug her.
+- Outgoing handoff: Settles cleanly on @BaHau seated calmly in the steel wheelchair on the left veranda with the right space beside the wheelchair clear for Ngoan and Tài to step in next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau on left in steel wheelchair facing right; @Diem and @ChiKim enter and approach from right facing left toward @BaHau.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, bright syrupy insincerity from the urban relatives contrasted with @BaHau's calm unmoved stillness; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): On the sunlit front veranda with colorful gift bags stacked on the far-right outer steps, @Diem in her fitted wine-red dress leans eagerly down from the right with a bright uncovered face, wrapping both empty arms warmly around @BaHau's shoulders and beginning to speak brightly from 0.4s in her 42-year-old sharp voice.
+- 1–2s (Second 2, Shot 1): @Diem presses her cheek lightly near @BaHau's black velvet headband while proclaiming warmly how much she missed mother.
+- 2–3s (Second 3, Shot 1): @Diem rests one red-manicured hand lightly on @BaHau's brown blouse shoulder as she promises sweetly to stay with her today.
+- 3–4s (Second 4, Shot 1): @Diem leans closely with an overflowing practiced smile as she voices the final bright syllable of her sweet greeting.
+- 4–5s (Second 5, Shot 1): @Diem finishes her last word cleanly by 4.1s and closes her mouth smiling brightly while @BaHau's arms stay completely still on her lap during a quiet silent beat before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Total silence — tight close-up over @Diem's wine-red shoulder onto @BaHau's weathered wrinkled face, small gold stud earrings catching morning light.
+- 6–7s (Second 7, Shot 2): @BaHau's deep-set dark eyes remain perfectly clear, dry and unfooled as she looks quietly forward past @Diem's hair.
+- 7–8s (Second 8, Shot 2): @Diem begins straightening up smoothly from the embrace and shifting back toward the right edge of frame before the cut.
+- 8–9s (Second 9, CUT to Shot 3): On the sunlit front veranda, @Diem has stepped clear off-screen right while @ChiKim in her purple silk blouse steps smoothly into place from the right, setting a colorful wrapped fruit hamper onto the brick step and starting to speak crisply in her 48-year-old firm alto.
+- 9–10s (Second 10, Shot 3): @ChiKim's thin gold bangles clink lightly as she smooths the sleeve of @BaHau's faded brown blouse with brisk possessive pride.
+- 10–11s (Second 11, Shot 3): @ChiKim declares smugly that only a daughter truly loves her mother best.
+- 11–12s (Second 12, Shot 3): @ChiKim finishes her final word cleanly by 11.4s, closes her mouth with a crisp self-satisfied smile, and steps back neatly off-screen right along the veranda edge before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — close-up on @BaHau seated calmly in the steel wheelchair on the veranda, black velvet headband neat and small gold earrings gleaming softly.
+- 13–14s (Second 14, Shot 4): @BaHau watches quietly right with steady patient eyes, not nodding and not smiling back.
+- 14–15s (Second 15, Shot 4): Soft morning shade rests calmly over @BaHau's unmoved face. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking at a natural, even conversational pace, syrupy and performatively sweet): "Mẹ ơi, con nhớ mẹ quá. Hôm nay con về ở với mẹ nhé."
+- Turn 2, 8.3–11.4s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, speaking at a natural, even conversational pace, brisk and smugly affectionate): "Con gái mới là người thương mẹ nhất đấy mẹ ạ."
+- Pacing: @Diem's showy hug and greeting (0.4–4.1s), silent unfooled close-up on @BaHau (4.1–8.3s), @ChiKim's brisk claim beside the fruit basket (8.3–11.4s), then quiet silent stillness on @BaHau (11.4–15.0s).
+- Throughout, only the active speaker moves the lips; @BaHau stays completely silent throughout; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), distinct bright 42yo @Diem and brisk firm 48yo alto @ChiKim.
+- All speech is over by 11.4s. From 11.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft fabric rustle of wine-red dress during hug, light cellophane crinkle of fruit basket set onto brick veranda step, delicate clink of thin gold bangles, distant village birds in crisp morning air. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), @Diem holding or using a tissue, @BaHau speaking or smiling warmly back, missing gold stud earrings on @BaHau, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face, headband or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

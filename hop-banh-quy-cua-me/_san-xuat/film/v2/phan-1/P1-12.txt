@@ -1,25 +1,31 @@
 A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 7s, 11s; continues immediately inside the exact same Sunday hospital ward as the previous scene, sound and action continuous across the cuts.
 
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-B reverse hospital ward angle near foot/right doorway side (DO NOT attach headboard saved frame), 180-degree rule: @Nghia strictly SCREEN-LEFT facing right extending hand; @AnhTai and @Diem strictly SCREEN-RIGHT facing left before @Diem pivots right toward corridor doorway.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Phòng bệnh viện nhìn cửa phải (Plate B) and Bối cảnh · Phòng bệnh viện huyện: pale peeling mint-green walls, foot rail of worn steel hospital bed at left edge, open faded pale-green wooden corridor doorway clearly OFF-SCREEN RIGHT FOREGROUND (ZERO barred window behind exiting visitors, ZERO bright modern ICU white walls!).
+[CAST PRESENCE & WARDROBE LOCK]: @Nghia in NG1 (faded blue denim work jacket with mended left shoulder patch, ALL TEN FINGERTIPS VISIBLY STAINED BLACK WITH ENGINE GREASE); @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch, plain black car key fob); @Diem in DI1 (fitted wine-red dress, sunglasses pushed up on hair, glossy red nails, cream handbag, holding folded white tissue).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Nghia re-enters from right corridor holding small plain white paper pharmacy bag in his left hand; @Diem holds folded white tissue over nose. Action: @Nghia extends grease-blackened right hand in greeting; @AnhTai glances coolly down keeping both hands motionless forcing @Nghia to withdraw hand slowly toward pocket; @AnhTai checks gold wristwatch brushing responsibility onto @Nghia; @Diem lowers tissue snapping 'Chăm kiểu gì mà để mẹ ra thế này?' and pivots right toward wooden corridor doorway. PROP_END (15.0s): @Diem striding off-screen right foreground toward corridor doorway.
+
 [STYLE]
-Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta district hospital today; ARRI Alexa 35 look, unpolished lived-in clinical realism identical to the attached previous ward frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta district hospital today; ARRI Alexa 35 look, unpolished lived-in clinical realism matching the district hospital ward, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
 [LIGHTING]
-Cold flat white overhead fluorescent tube lighting identical to the attached previous hospital ward frame, pale peeling green walls, soft flat daylight from the barred window behind.
+Cold flat white overhead fluorescent tube lighting matching the district hospital ward, pale peeling green walls, soft flat daylight from the barred window behind.
 
 [LOCATION]
-Near the foot and right side of the exact same hospital ward from the attached previous saved frame: pale peeling green walls, edge of the white metal hospital bed visible on the left, worn tiled floor, barred window blurred in the background, wooden corridor doorway OFF-SCREEN TO THE RIGHT FOREGROUND. Match the attached previous ward frame identically.
+Near the foot and right side of the exact same district hospital ward: pale peeling green walls, edge of the white metal hospital bed visible on the left, worn tiled floor, barred window blurred in the background, wooden corridor doorway OFF-SCREEN TO THE RIGHT FOREGROUND. Match the attached reverse-doorway location plate (Bối cảnh · Phòng bệnh viện nhìn cửa phải (Plate B)) and Bối cảnh · Phòng bệnh viện huyện.
 
 [CHARACTERS]
 Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place at the first frame of their shot.
-- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic; thin, dark tanned skin, short untidy black hair, shy honest face, ALL TEN FINGERTIPS VISIBLY STAINED BLACK WITH ENGINE GREASE; faded blue denim work jacket with small mended patch on left shoulder over grey T-shirt, dark work trousers.
+- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic having just walked back in from the corridor holding a small plain white paper pharmacy bag in his left hand; thin, dark tanned skin, short untidy black hair, shy honest face, ALL TEN FINGERTIPS VISIBLY STAINED BLACK WITH ENGINE GREASE; faded blue denim work jacket with small mended patch on left shoulder over grey T-shirt, dark work trousers.
 - @AnhTai = Tài, 45, eldest son, businessman standing stiffly on the right; broad and pot-bellied, fleshy face, side-parted slicked black hair; grey business suit with open-collared white shirt and no tie, gold wristwatch, holding a plain black car key fob lightly in one hand.
 - @Diem = Diễm, 42, eldest daughter-in-law standing near the right edge holding her folded white tissue; slim, elegant makeup, long straight chestnut hair, sunglasses pushed up on her head, glossy red manicured nails, fitted wine-red dress, cream handbag.
 No other people appear in focus.
 
 [SHOT LIST — 4 shots, hard cuts only at the marked seconds]
-- Shot 1, 0–4s: 50mm medium two-shot near the right side of the ward — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) (left) steps politely toward @AnhTai (grey business suit, open-collared white shirt, gold watch) (right) extending his grease-blackened right hand in humble greeting; @AnhTai glances down coolly at the stained fingers and keeps both his own hands motionless; locked off.
+- Shot 1, 0–4s: 50mm medium two-shot near the right side of the ward — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) (left), having just walked back in from the corridor holding a small plain white paper pharmacy bag in his left hand, steps politely toward @AnhTai (grey business suit, open-collared white shirt, gold watch) (right) extending his grease-blackened right hand in humble greeting; @AnhTai glances down coolly at the stained fingers and keeps both his own hands motionless; locked off.
 - Shot 2, 4–7s: 85mm tight macro insert on @Nghia's outstretched grease-blackened right hand suspended alone in mid-air beside @AnhTai's crisp grey suit cuff — @Nghia slowly withdraws his ignored hand back toward his denim pocket; locked off, 100% SILENT of speech.
-- Shot 3, 7–11s: 65mm medium close-up of @AnhTai (grey business suit, open-collared white shirt, gold watch) glancing briefly down at his gold wristwatch with flat matter-of-fact arrogance while brushing off responsibility to @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers); locked off.
+- Shot 3, 7–11s: 65mm medium close-up of @AnhTai (grey business suit, open-collared white shirt, gold watch) glancing briefly down at his gold wristwatch with flat matter-of-fact arrogance while brushing off responsibility to his youngest brother off-left; locked off.
 - Shot 4, 11–15s: 65mm medium close-up of @Diem (fitted wine-red dress, sunglasses pushed up on hair, red nails) near the right edge lowering her white tissue an inch, shooting a sharp cutting look off-screen left toward Nết as she snaps her accusation; locked off.
 - Continuity: matches exact cold fluorescent light, pale green ward walls and wardrobe from the previous hospital-ward scenes; establishes the ignored grease-stained hand setup for the film's climax.
 - Incoming handoff: Continues in the exact same Sunday hospital ward beside the foot/right side of the bed (same pale green walls, cold fluorescent light, bedside props established).
@@ -29,33 +35,33 @@ No other people appear in focus.
 
 [TIMELINE — second by second]
 Restrained everyday Vietnamese realism, quiet humiliation and cool understated arrogance; one clear physical action per second; clothing stays fully worn.
-- 0–1s (Second 1, Shot 1): Near the foot of the hospital bed, @Nghia bows his head slightly in respectful greeting, extends his grease-blackened right hand toward @AnhTai, and speaks humbly in his quiet 34-year-old baritone.
+- 0–1s (Second 1, Shot 1): Having just walked back into the ward from the corridor holding a small plain white paper pharmacy bag in his left hand, @Nghia bows his head slightly near the foot of the hospital bed, extends his grease-blackened right hand toward @AnhTai, and speaks humbly at 0.4s in his quiet 34-year-old baritone.
 - 1–2s (Second 2, Shot 1): @Nghia finishes his brief greeting cleanly by 1.8s and closes his mouth, keeping his stained hand politely offered.
 - 2–3s (Second 3, Shot 1): @AnhTai's eyes drop briefly onto @Nghia's blackened fingertips; @AnhTai keeps his own wrists stiffly by his grey suit without reaching out.
 - 3–4s (Second 4, Shot 1): An awkward cold silent beat holds between the two brothers before the cut.
 - 4–5s (Second 5, CUT to Shot 2): Total silence — tight close-up on @Nghia's rough right hand with all five fingertips dark with engine grease hanging completely unshaken beside @AnhTai's pristine grey suit sleeve.
 - 5–6s (Second 6, Shot 2): @Nghia's grease-stained fingers curl gently inward in quiet embarrassment.
 - 6–7s (Second 7, Shot 2): @Nghia pulls his hand slowly down out of frame beside his faded denim trousers before the cut.
-- 7–8s (Second 8, CUT to Shot 3): Medium close-up on @AnhTai lifting his left wrist briefly to glance at his gold wristwatch with cool flat detachment, starting to speak in his loud deep 45-year-old baritone.
-- 8–9s (Second 9, Shot 3): @AnhTai turns his black car key fob lightly between two fingers while declaring he only has ten minutes before a meeting.
-- 9–10s (Second 10, Shot 3): @AnhTai finishes telling his younger brother to handle things cleanly by 10.2s and drops his wrist casually.
-- 10–11s (Second 11, Shot 3): @AnhTai closes his mouth with a flat self-satisfied demeanor in silence before the cut.
-- 11–12s (Second 12, CUT to Shot 4): Medium close-up on @Diem lowering her folded white tissue slightly from her nose, fixing a sharp impatient stare off-left and snapping fast in her crisp 42-year-old voice.
-- 12–13s (Second 13, Shot 4): @Diem finishes her biting accusation cleanly by 13.0s, lifting her chin slightly with cool disdain.
-- 13–14s (Second 14, Shot 4): @Diem closes her mouth cleanly, raises the folded white tissue back near her cheek and pivots briskly right toward the wooden corridor doorway.
+- 7–8s (Second 8, CUT to Shot 3): Medium close-up on @AnhTai lifting his left wrist briefly to glance at his gold wristwatch with cool flat detachment, starting to speak at 7.2s in his loud deep 45-year-old baritone.
+- 8–9s (Second 9, Shot 3): @AnhTai turns his black car key fob lightly between two fingers while declaring he and Diễm only have ten minutes and are busy.
+- 9–10s (Second 10, Shot 3): @AnhTai curtly tells his youngest brother at home to handle looking after mother.
+- 10–11s (Second 11, Shot 3): @AnhTai finishes cleanly by 10.3s, drops his wrist casually, and closes his mouth with a flat self-satisfied demeanor in silence before the cut.
+- 11–12s (Second 12, CUT to Shot 4): Medium close-up on @Diem lowering her folded white tissue slightly from her nose, fixing a sharp impatient stare off-left and snapping fast at 11.3s in her crisp 42-year-old voice.
+- 12–13s (Second 13, Shot 4): @Diem sharply blames Nết for letting mother end up in this condition, lifting her chin with cool disdain.
+- 13–14s (Second 14, Shot 4): @Diem finishes her biting accusation cleanly by 13.4s, closes her mouth, raises the folded white tissue back near her cheek and pivots briskly right toward the wooden corridor doorway.
 - 14–15s (Second 15, Shot 4): @Diem begins striding decisively off-screen right foreground toward the corridor exit in icy silence, heels clicking on the ward tile. The sequence settles on this as its final frame.
 
 [AUDIO]
 - Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
 - Turn 1, 0.4–1.8s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, speaking slowly and softly, unhurried, respectful): "Anh mới về ạ."
-- Turn 2, 7.3–10.2s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, speaking quickly in short lively phrases, every word still clear, flat and dismissive): "Mười phút thôi, anh còn họp. Chú ở nhà thì lo đi."
-- Turn 3, 11.3–13.0s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, speaking quickly in short lively phrases, every word still clear, cold and blaming): "Chăm kiểu gì mà để mẹ ngã?"
-- Pacing: @Nghia's humble greeting (0.4–1.8s), 5.5 seconds of stinging silence over the unshaken grease-stained hand (1.8–7.3s), @AnhTai's curt brush-off (7.3–10.2s, silent 10.2–11.3s), @Diem's sharp jab (11.3–13.0s), then icy silence (13.0–15.0s).
+- Turn 2, 7.2–10.3s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, speaking quickly in short lively phrases, every word still clear, flat and dismissive): "Mười phút thôi, anh với Diễm còn bận. Chú ở nhà lo đi."
+- Turn 3, 11.3–13.4s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, speaking quickly in short lively phrases, every word still clear, cold and blaming): "Chăm kiểu gì mà để mẹ ra thế này?"
+- Pacing: @Nghia's humble greeting (0.4–1.8s), 5.4 seconds of stinging silence over the unshaken grease-stained hand (1.8–7.2s), @AnhTai's curt brush-off naming Diễm (7.2–10.3s, silent 10.3–11.3s), @Diem's sharp jab (11.3–13.4s), then icy silence (13.4–15.0s).
 - Throughout, only the active speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
 - Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp three-way contrast across 34yo husky humble @Nghia, 45yo loud commanding @AnhTai, and 42yo crisp biting @Diem.
-- All speech is over by 13.0s. From 13.0s to 15.0s nobody says a word.
+- All speech is over by 13.4s. From 13.4s to 15.0s nobody says a word.
 - Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
-- SFX: soft fabric rustle of denim sleeve and wool suit, quiet light click of car key fob, faint rustle of white tissue, quiet district hospital fluorescent hum. Ambience continues to 15.0s. No music.
+- SFX: soft fabric rustle of denim sleeve, paper pharmacy bag and wool suit, quiet light click of car key fob, faint rustle of white tissue, quiet district hospital fluorescent hum. Ambience continues to 15.0s. No music.
 
 [AVOID]
-On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), theatrical grimacing, exaggerated scowling or dramatic hand waving, @AnhTai shaking @Nghia's hand, clean unstained fingers on @Nghia, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 7s, 11s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), sunglasses worn over eyes, readable text on pharmacy bag, theatrical grimacing, exaggerated scowling or dramatic hand waving, @AnhTai shaking @Nghia's hand, clean unstained fingers on @Nghia, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 7s, 11s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -2,11 +2,11 @@ A single continuous 12-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
 
-[PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Bếp quán', NEVER its daytime brightness.
+[PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. Late-night darkness outside every window and doorway, lit only by dim warm indoor practical lighting as described (no daylight or sunlit street outside). Match ONLY the architectural layout of attached 'Bối cảnh · Bếp quán', keeping the room in realistic night darkness. Axis: stockpot LEFT, prep table RIGHT; pitch-dark 3:00 AM window, one warm bulb + blue gas flame.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Tạp dề bếp'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: a tall dented aluminium stockpot of clear simmering beef broth with marrow bones, charred ginger and onion, steam rising (Đạo cụ · Nồi nước dùng).
 
@@ -20,7 +20,7 @@ Each named person appears once. Background people stay distant and blurred.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 12-S04 (The metal shutter rattles halfway up; the husband off camera ducks in from the grey pre-dawn street, blazer over his arm...).
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 12-S04 (In dark 4:00 AM pre-dawn outside the half-raised shutter (dark empty night street behind, zero sunlight), the husband off...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

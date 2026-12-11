@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; continues immediately inside the exact same noon memorial-feast main room as Bà Xoan stands up confirming she bought Tài's share back in 2015 for her tea stall so he could open his company, and Bà Hậu calmly points across father's four-box diagram accounting for Kim's gold shop, Lộc's apartment, and resting her wrinkled left palm squarely on the fourth square that belongs to her youngest son who never asked for a single share, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-B-COURTYARD reverse on right-front doorway (Shot 1) cutting to CAM-B-LEFT tight MCU/close-up across tabletop diagram at head-left (Shots 2–3), 180-degree rule: @BaXoan strictly SCREEN-RIGHT-FRONT facing left; @BaHau strictly SCREEN-LEFT facing down onto diagram and right across children.
+[SET & BACKGROUND LOCK]: Shot 1 exact match to Bối cảnh · Gian giữa nhìn ngược ra sân (Plate B) — background behind standing @BaXoan MUST show ONLY folded-open wooden lattice doors, sunlit courtyard, and village lane beyond (STRICTLY NO ancestral altar behind her). Shots 2–3 exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) + attached previous tabletop frame (NO alcohol, NO readable text on diagram).
+[CAST PRESENCE & WARDROBE LOCK]: @BaXoan in XO1 (faded floral bà ba blouse, black trousers, bamboo fan in waistband) with blurred neighbors at courtyard doorway; @BaHau in BH3 (plum-red velvet áo dài, black velvet headband, EMPTY EARLOBES, weak right arm still in lap, moving ONLY functional LEFT hand steadily over diagram) with blurred grey-suit shoulder of Tài at far-right edge.
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): open dusty plain blue tin, yellowed 4-box land diagram (Đạo cụ · Sơ đồ đất của ông), and three aged signed family receipts laid flat before @BaHau on dark tabletop. Action: @BaXoan confirms 2015 purchase from doorway; @BaHau touches squares 2 and 3 with weathered LEFT fingers, then lays her LEFT palm squarely over the fourth square. PROP_END (15.0s): @BaHau's weathered LEFT palm resting steadily over the fourth box of father's yellowed diagram.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, crisp documentary truth unfolding box by box over the yellowed school paper, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the dark wooden feast table and yellowed squared diagram.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front with modest dishes (ZERO alcohol), open dusty plain solid-blue metal tin, yellowed four-box squared diagram (Đạo cụ · Sơ đồ đất của ông) and three folded signed family receipts laid flat in front of Bà Hậu at the left head of the table, open lattice doorway right beside Bà Xoan's right-front side table, softly blurred relatives listening intently in silence.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @BaXoan = Bà Xoan, 60, lively outspoken village neighbor standing firmly up from the right-front side table near the open lattice doorway; round sunburnt face with deep laugh lines, short grey-streaked hair, sharp honest eyes; wearing her faded floral cotton bà ba blouse, black trousers, bamboo hand fan tucked in her waistband.
+- @BaHau = Bà Hậu, 72, small dignified grandmother seated upright at the left head of the feast table directly behind the yellowed four-box diagram; deeply wrinkled face, calm steady dark eyes, freshly wrapped black velvet headband (khăn vấn), NO earrings (empty earlobes clearly visible); wearing her traditional plum-red velvet áo dài over black satin trousers, moving only her functional LEFT hand steadily across the paper while her weak resting right arm rests still.
+Softly blurred siblings and village relatives sit silently around the table without drawing focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot near the open wooden lattice doors of the main room (Gian giữa nhà bà Hậu) — @BaXoan (faded floral bà ba blouse, black trousers) rises squarely from her side table gesturing briskly toward the village lane outside, announcing cleanly to the entire room that she bought Tài's share back in 2015 where her tea stall stands today and he took that money to open his company; locked off.
+- Shot 2, 5–10s: 65mm medium close-up at the left head of the table over the yellowed four-box diagram (Gian giữa nhà bà Hậu) — @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) touches the second and third hand-drawn squares evenly with her wrinkled LEFT fingertips, stating slowly that Kim's share became the gold shop and Lộc's share became the city apartment; locked off.
+- Shot 3, 10–15s: 85mm close-up framed low across the yellowed four-box diagram up to @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) at head-left inside the main room (Gian giữa nhà bà Hậu) — @BaHau lowers her wrinkled LEFT palm steadily to rest squarely over the fourth final box of the hand-drawn diagram, stating calmly that this square belongs to her youngest son who has never asked for a single share, then holding one quiet solemn beat; locked off.
+- Continuity: continues directly from the exposed yellowed four-box land diagram and three signed family papers; pays off Bà Xoan's lane-side hint from earlier and reveals clearly the exact moral truth of all four shares.
+- Incoming handoff: Continues immediately at 0–1s inside the hushed noon main room as @BaXoan stands briskly up by the right-front doorway confirming the first box on the diagram.
+- Outgoing handoff: Settles cleanly on @BaHau's weathered left palm resting steadily over the fourth square of father's yellowed diagram in solemn quiet right before Kim erupts in protest.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaXoan at right-front doorway speaking across left toward the feast table; @BaHau at head-left glancing down at the diagram and calmly right across her children.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, plain undeniable village witness and unhurried maternal reckoning; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly inside the hushed noon main room (Gian giữa nhà bà Hậu), @BaXoan in her faded floral bà ba blouse rises squarely from the side table and begins speaking quickly and crisply at 0.3s in her raspy folksy 60-year-old voice.
+- 1–2s (Second 2, Shot 1): @BaXoan declares clearly that she herself bought eldest son Tài's share back in 2015, thumbing confidently toward the lane mouth visible outside the open lattice doors.
+- 2–3s (Second 3, Shot 1): @BaXoan confirms crisply that the land under her tea stall is that exact plot.
+- 3–4s (Second 4, Shot 1): @BaXoan adds briskly that Tài used that money to launch his company.
+- 4–5s (Second 5, Shot 1): @BaXoan finishes her punchy eyewitness testimony cleanly by 4.5s with a firm matter-of-fact nod as quiet murmurs ripple among blurred village relatives before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium close-up at the left head of the table (Gian giữa nhà bà Hậu) — @BaHau in her plum-red velvet áo dài and empty earlobes rests her weathered LEFT forefinger cleanly on the second square of father's yellowed diagram and begins speaking slowly at 5.3s in her weathered 72-year-old voice.
+- 6–7s (Second 7, Shot 2): @BaHau states calmly that daughter Kim's share became her town gold shop.
+- 7–8s (Second 8, Shot 2): @BaHau slides her weathered LEFT forefinger cleanly onto the third square of the squared school sheet.
+- 8–9s (Second 9, Shot 2): @BaHau states calmly that son Lộc's share became his city apartment.
+- 9–10s (Second 10, Shot 2): @BaHau finishes cleanly by 9.4s, pausing gently as her calm dark eyes look down toward the fourth remaining box on the yellowed paper before the cut.
+- 10–11s (Second 11, CUT to Shot 3): Close-up framing the yellowed four-box diagram and @BaHau (plum-red velvet áo dài, empty earlobes) at head-left — @BaHau lowers her open wrinkled LEFT palm flat and steady squarely onto the fourth box while beginning to speak slowly at 10.3s in her weathered 72-year-old voice.
+- 11–12s (Second 12, Shot 3): @BaHau says gently and firmly that this square belongs to her youngest son.
+- 12–13s (Second 13, Shot 3): Lifting her clear dark eyes across the table, @BaHau states plainly that he has never asked for a single portion.
+- 13–14s (Second 14, Shot 3): @BaHau holds her quiet steady gaze as she completes her unhurried protective phrase.
+- 14–15s (Second 15, Shot 3): @BaHau finishes cleanly by 14.1s and rests her weathered lips closed while her wrinkled left palm remains protectively over the fourth square of father's yellowed paper in heavy quiet. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.3–4.5s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, quick sharp teasing rural Northern Hà Nội accent, speaking quickly and firmly, plain eyewitness certainty): "Phần anh Tài, tôi mua năm hai mười lăm. Đất quán tôi đấy. Tiền anh mở công ty."
+- Turn 2, 5.3–9.4s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, even unhurried truth): "Phần cái Kim… thành hiệu vàng. Phần thằng Lộc… thành chung cư."
+- Turn 3, 10.3–14.1s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, quiet protective weight): "Ô này… của thằng út. Nó chưa xin… một phần nào."
+- Pacing: @BaXoan's brisk village witness confirming 2015 and her tea-stall land (0.3–4.5s), @BaHau's steady accounting of shares two and three (5.3–9.4s), then her wrinkled hand claiming share four for the youngest son (10.3–14.1s) followed by solemn quiet (14.1–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), crisp folksy 60yo @BaXoan vs slow weathered dignified 72yo @BaHau.
+- All speech is over by 14.1s. From 14.1s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: light scrape of wooden stool as Bà Xoan rises, soft papery brush of Bà Hậu's aged fingertips sliding across squared paper and settling flat onto the fourth box, quiet attentive stillness across the room. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable words or numbers on the yellowed four-box diagram, gold earrings on @BaHau (her earlobes MUST stay unadorned here), alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 10s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

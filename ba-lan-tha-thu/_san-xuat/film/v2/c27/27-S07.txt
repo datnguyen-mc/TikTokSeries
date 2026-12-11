@@ -2,18 +2,18 @@ A single continuous 10-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
 
-[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described.
+[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described. Axis: simmering stockpot LEFT, stainless prep table & stacked bowls RIGHT, curtained doorway back-right.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
-- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy đỏ'.
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Sơ mi trắng'.
-Each named person appears once. Background people stay distant and blurred.
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy đỏ'. [distinct 26-year-old face with dark-brown wavy hair and small dark beauty mark under outer eye corner]
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Sơ mi trắng'. [plain bare 35-year-old face with NO beauty mark and low wooden-pin bun]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 10-second continuous shot (50mm two-shot, Tra on the left, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 
 [PREV STEP] 5 seconds earlier (27-S06, same space & light): the husband off camera glances toward the dining room, lowering his voice; Thao almost smiles. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Tra slips through the curtain in her red dress; in the space of one step her eyes go from sharp to brimming; then Tra presses a hand to her chest, a tear already on its way; then Thao looks at her calmly, without hatred.
+[ACTION] Tra slips through the curtain in her red dress; in the space of one step her eyes go from sharp to brimming; then Tra presses a hand in her arms, a tear already on its way; then Thao looks at her calmly, without hatred.
 
 [TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–8.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.6s–10.0s: silent reaction & steady final hold (lips closed, props fixed).
 

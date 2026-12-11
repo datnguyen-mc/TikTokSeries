@@ -2,18 +2,18 @@ A single continuous 10-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
 
-[PLACE] The same narrow Hanoi alley on a rainy winter night: rain falling through the light of a single lamp, wet paving stones shining, and under the tin awning a small charcoal stove glowing red beneath a pot. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Ngõ nhà bà Lành', NEVER its daytime brightness.
+[PLACE] The same narrow Hanoi alley on a rainy winter night: rain falling through the light of a single lamp, wet paving stones shining, and under the tin awning a small charcoal stove glowing red beneath a pot. Late-night darkness outside every window and doorway, lit only by dim warm indoor practical lighting as described (no daylight or sunlit street outside). Match ONLY the architectural layout of attached 'Bối cảnh · Ngõ nhà bà Lành', keeping the room in realistic night darkness.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Áo bông gánh phở'.
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 10-second continuous shot (50mm two-shot, Thao on the left, Phong on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 
 [PREV STEP] 5 seconds earlier (29-S03, adjacent space): Thao speaks gently, as to a tired child; then the young woman in white off camera takes the glass without understanding; she looks down into the cl.... Pick up the narrative momentum immediately in this space from 0.0s.
 
-[ACTION] Night; rain falls through the single lamp of the alley; under the tin awning a small charcoal stove glows red beneath a pot; then Thao crouches under the awning fanning the charcoal with a palm-leaf fan; steam and sparks rise; then At the mouth of the alley Phong stands in the rain without an umbrella, his jacket soaked, a folded paper in his fist; he walks toward the glow.
+[ACTION] Night; rain falls through the single lamp of the alley; under the tin awning a small charcoal stove glows red beneath a pot; then Thao crouches under the awning fanning the charcoal with a palm-leaf fan; steam and sparks rise; then At the mouth of the alley Phong stands in the rain without an umbrella, his jacket soaked, a folded paper in his closed hand; he walks toward the glow.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–8.8s: core continuous silent action at feature-film cadence | 8.8s–10.0s: quiet hold on final pose & fixed props (zero teleportation).
 

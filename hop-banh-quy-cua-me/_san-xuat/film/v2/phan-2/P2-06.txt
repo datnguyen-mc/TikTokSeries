@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 12s; continues immediately inside the exact same midday main room as Ngoan chimes in smoothly and three distinct manicured, bangled and beaded hands land simultaneously on the wheelchair armrests, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU around wheelchair (Shots 1–2) to 85mm/100mm macro insert on black-padded wheelchair armrests (Shots 3–4), 180-degree rule: @Diem strictly SCREEN-LEFT facing right-down; @Ngoan and @ChiKim strictly SCREEN-RIGHT facing left-down toward center wheelchair.
+[SET & BACKGROUND LOCK]: Exact match to attached previous midday main-room frame and Bối cảnh · Gian giữa nhà bà Hậu (raised wooden platform and dark altar behind, blurred shoulder of Bà Hậu in brown blouse seated inside wheelchair center, blurred grey suit of Tài near front doorway edge). Strictly NO empty unpopulated wide shots, NO portrait photo.
+[CAST PRESENCE & WARDROBE LOCK]: @Ngoan in NO1 (plain pale blue-grey blouse, low bun, BROWN WOODEN BEAD BRACELET CLEARLY VISIBLE ON LEFT WRIST); @Diem in DI1 (fitted wine-red dress, sunglasses pushed up, long glossy red manicured nails); @ChiKim in KI1 (loose purple silk blouse, heavy thin gold bangles on both wrists).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): steel wheelchair (Đạo cụ · Xe lăn) centered before raised wooden platform with @Diem left and @ChiKim right. Action: @Ngoan offers peaceful home; @Diem snaps 'Thôi thím đừng tranh'; THREE distinct hands (glossy red manicured nails, thin gold bangles, smooth brown wooden beads) land smoothly and simultaneously onto worn black wheelchair armrests without physical violence. PROP_END (15.0s): tight macro holding on all three rival hands resting motionless on wheelchair armrests.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in timber-house domestic realism identical to the attached previous main-room frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Exact same soft midday late-October daylight streaming through the tall wooden lattice doors into the main room as the attached previous main-room frame; crisp clean detail on the worn black armrests of the steel wheelchair and the three women's distinct hands and sleeves.
+
+[LOCATION]
+The exact same main room of Bà Hậu's old three-bay village house (Bối cảnh · Gian giữa nhà bà Hậu) from the attached previous frame: dark lacquered ancestral altar holding brass incense bowl and candlesticks behind the raised wooden platform (phản) centered rear, tall dark wooden cabinet with plain solid-blue sewing tin on top along the center-left timber wall, wooden partition wall with its dark wooden bedroom door standing WIDE OPEN revealing mother's wooden bed with tucked white mosquito net in the LEFT bay, open kitchen steps doorway on the RIGHT separate from the far right-rear side bedroom doorway, steel wheelchair (Đạo cụ · Xe lăn) centered in front of the platform. Match the attached previous main-room frame identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and steel wheelchair from the attached previous frame.
+- @Ngoan = Ngoan, 38, second sister-in-law stepping gracefully near the center-right edge of the wheelchair; plain makeup-free oval face, black hair in a neat low bun, serene gentle half-smile, brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse and matching trousers, flat cloth shoes.
+- @Diem = Diễm, 42, eldest daughter-in-law standing on the left side of the wheelchair; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on her head, long glossy red manicured nails; fitted wine-red dress, red high heels.
+- @ChiKim = Kim, 48, eldest daughter standing on the right side of the wheelchair; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers.
+The seated elderly mother's faded brown blouse edge stays softly visible at the lower edge of the wheelchair frame without crowding focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium close-up inside the exact same midday main room (Bối cảnh · Gian giữa nhà bà Hậu, raised wooden platform behind) — @Ngoan (plain pale blue-grey blouse, brown wooden bead bracelet) leans mildly forward with a calm serene half-smile, quietly offering her house as the most peaceful choice for mother; locked off.
+- Shot 2, 5–9s: 45mm medium two-shot beside the raised wooden platform inside the main room (Bối cảnh · Gian giữa nhà bà Hậu) — @Diem (fitted wine-red dress, glossy red manicured nails) cuts back swiftly from the left while @ChiKim (loose purple silk blouse, thin gold bangles) narrows her eyes right beside her; locked off.
+- Shot 3, 9–12s: 85mm close-up insert directly on the black-padded armrests of the steel wheelchair inside the main room — THREE unmistakable hands land smoothly and simultaneously onto the armrests, resting firmly and motionlessly in calm silent claim: @Diem (wine-red sleeve)'s hand with long glossy red manicured nails on the left armrest, @ChiKim (purple silk sleeve)'s wrist heavy with thin gold bangles landing right beside the front edge, and @Ngoan (pale blue-grey sleeve)'s left hand wearing the brown wooden bead bracelet settling calmly onto the right armrest; locked off, 100% SILENT of speech.
+- Shot 4, 12–15s: 100mm tight macro close-up holding still on the three distinct competing hands — glossy red manicured nails, gleaming thin gold bangles, and smooth brown wooden beads — resting firmly in motionless silent rivalry along the worn black steel wheelchair armrests; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached previous main-room frame (same locked three-bay interior, same steel wheelchair, same wine-red, purple silk and pale blue-grey outfits); iconic visual metaphor of three daughters-in-law and daughter laying claim to mother without any physical violence.
+- Incoming handoff: Continues directly from the silent standoff between @Diem and @ChiKim beside the wheelchair inside the main room as @Ngoan steps smoothly in with her calm half-smile.
+- Outgoing handoff: Settles cleanly on the three rival hands resting motionless on the black armrests of the steel wheelchair, preparing Nết's quiet interruption from the right next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Diem on left facing right-down; @Ngoan and @ChiKim on right facing left-down toward the center wheelchair.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, icy polite rivalry conveyed through calm voices and three distinct hands landing simultaneously in quiet unmoving claim; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly inside the sunlit main room beside the raised wooden platform, @Ngoan in her pale blue-grey blouse tilts her head politely with her serene half-smile and begins speaking very softly in her 38-year-old calm sweet voice.
+- 1–2s (Second 2, Shot 1): @Ngoan folds her hands lightly near her chest showing the brown wooden bead bracelet on her left wrist, mentioning smoothly how quiet and peaceful her home is.
+- 2–3s (Second 3, Shot 1): @Ngoan keeps her voice completely unraised as she politely suggests bringing mother home to rest with her.
+- 3–4s (Second 4, Shot 1): @Ngoan finishes her gentle sentence cleanly by 3.9s and closes her mouth, holding her serene half-smile steadily.
+- 4–5s (Second 5, Shot 1): A cool quiet beat inside the main room as @Ngoan's eyes glance mildly toward @Diem off-left before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium two-shot inside the main room — @Diem in her wine-red dress gives a crisp impatient flick of her chin beside @ChiKim in purple silk, starting immediately to speak sharply in her 42-year-old clipped voice.
+- 6–7s (Second 7, Shot 2): @Diem tells @Ngoan briskly not to fight over mother, insisting mother belongs at her city apartment instead.
+- 7–8s (Second 8, Shot 2): @ChiKim shifts her square shoulders firmly beside @Diem as @Diem insists crisply on taking mother up to her city apartment to care for her.
+- 8–9s (Second 9, Shot 2): @Diem finishes her final clipped word cleanly by 8.3s and closes her mouth; all three women simultaneously reach gently forward toward the steel wheelchair armrests in taut silent coordination before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Total silence — 85mm close-up on the black-padded armrests of the steel wheelchair as @Diem's red-nailed hand, @ChiKim's gold-bangled hand, and @Ngoan's wooden-beaded left hand descend smoothly together.
+- 10–11s (Second 11, Shot 3): All three distinct hands touch down firmly onto the black wheelchair armrests at the exact same instant — neat, polite, still and composed.
+- 11–12s (Second 12, Shot 3): Thin gold bangles settle with one tiny metallic clink against the steel armrest frame before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — tight macro shot holding motionless on the glossy red manicured nails, gleaming thin gold bangles, and brown wooden bead bracelet claiming the worn black wheelchair armrests.
+- 13–14s (Second 14, Shot 4): None of the three hands lifts or yields by even a millimeter, fingers resting firmly over the scuffed black vinyl.
+- 14–15s (Second 15, Shot 4): Soft midday village daylight highlights the stark contrast of red nails, gold bangles and wooden beads on the old steel chair. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.9s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, speaking at a natural, even conversational pace, velvety and calm): "Nhà con yên tĩnh, hợp người ốm ạ. Để con đón mẹ."
+- Turn 2, 5.3–8.3s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly and crisply, brisk and territorial): "Thôi thím đừng tranh. Để chị đón mẹ lên phố chăm."
+- Pacing: @Ngoan's soft polite pitch (0.4–3.9s), @Diem's crisp territorial snap (5.3–8.3s), followed by a 6.7-second completely silent visual payoff of the three rival hands landing simultaneously on the wheelchair armrests (8.3–15.0s).
+- Throughout, only the active speaker moves the lips; @ChiKim stays silent in this clip; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), smooth soft 38yo @Ngoan versus crisp bright 42yo @Diem.
+- All speech is over by 8.3s. From 8.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft muted pat of three palms landing simultaneously on vinyl wheelchair armrests, delicate metallic clink of thin gold bangles, tiny wooden rattle of bead bracelet, quiet midday breeze through wooden lattice doors. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), portrait photo on the ancestral altar, violent grabbing, pushing, shoving, wrestling or shaking the wheelchair, religious icons or prayer gestures, @Ngoan raising her voice, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, extra or fused fingers on the three hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 12s, jump cuts, extra people in focus, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -1,0 +1,66 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 12s; bright mild dry crisp late-year Hà Nội morning (~22°C) outside the open iron gate as three city cars pull up alongside the land broker's scooter and Diễm steps out in bright red silk ready to close the land deal, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A village lane exterior outside open iron gate, 180-degree rule: @Hung strictly SCREEN-LEFT facing right toward @Diem; @Diem and @AnhTai strictly SCREEN-RIGHT facing left before all three walk inward through the open iron gate.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Cổng và ngõ (and exterior alignment with Bối cảnh · Sân gạch nhìn ra cổng sắt (Plate B)). Background MUST show ONLY the narrow concrete village lane, mossy brick garden wall, empty blue-tarp repair stand beside gate, three unbranded dark sedans, and scooter. Strictly NO brand logos on cars, NO wall signs or text.
+[CAST PRESENCE & WARDROBE LOCK]: @Hung in HG1 (loud floral short-sleeved shirt, beige trousers, thin gold chain, measuring tape at belt, black leather clutch under arm); @Diem in DI2 (bright red silk áo dài with subtle gold pattern, red high heels, sunglasses pushed up on chestnut hair, glossy red nails, plain cream handbag); @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): three unbranded dark sedans parked along lane, @Hung dismounting scooter clutching black leather clutch bag. Action: @Diem steps out smoothing bright red silk áo dài, @Hung pats clutch confirming readiness, @AnhTai shuts car door and leads them through open gate. PROP_END (15.0s): @AnhTai, @Diem, and @Hung stepping smoothly inward through the open iron gate.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, sharp visual contrast between glossy city cars and weathered village concrete lane, bright silk and tailored suit against muted village walls, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Bright sunlight of a mild dry crisp late-year Hà Nội morning (~22°C) slanting cleanly across the narrow concrete village lane, catching gleaming dark car paint, bright red patterned silk, and the open rusted iron gate without harsh artificial studio glare.
+
+[LOCATION]
+Outside the open dark iron gate of the old three-bay village house opening onto the narrow concrete village lane (Bối cảnh · Cổng và ngõ): low mossy brick garden walls, Nghĩa's tiny empty roadside motorbike repair stand tucked quietly under a blue tarpaulin beside the gate, three polished unbranded dark city sedans lined up along the lane, and a parked scooter nearby.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card.
+- @Hung = Hưng, 35, wiry sun-tanned land broker standing right by his parked scooter near the open iron gate; buzz-cut hair, quick restless eyes, thin gold chain on neck; wearing his loud short-sleeved floral shirt, beige trousers, measuring tape clipped at belt, clutching his black leather clutch bag firmly under one arm.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law stepping gracefully out of the lead dark sedan; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on her head, long glossy red manicured nails; wearing her festive bright red silk áo dài with a subtle gold pattern, red high heels, cream handbag with no logo.
+- @AnhTai = Tài, 45, broad pot-bellied eldest son stepping out of the driver's side of the lead sedan; fleshy face, side-parted slicked black hair, loud confident smile; wearing his grey business suit with open-collared white shirt and no tie, gold wristwatch, polished black shoes.
+No other people appear in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 35mm wide exterior shot along the crisp sunlit village lane outside the open iron gate (Cổng và ngõ) — three unbranded polished dark city cars sit parked in a row blocking the narrow lane while @Hung (loud short-sleeved floral shirt, beige trousers, black leather clutch bag) steps off his parked scooter near the gate, glancing smoothly toward the lead sedan; locked off, 100% SILENT of speech.
+- Shot 2, 4–8s: 50mm medium shot beside the open front passenger door of the lead sedan (Cổng và ngõ) — @Diem (bright red silk áo dài with gold pattern, red high heels, sunglasses pushed up on chestnut hair, red nails) steps sleekly out, smooths her red silk skirt, and turns smiling smoothly toward @Hung off-left as she speaks briskly; locked off.
+- Shot 3, 8–12s: 65mm close-up outside the open iron gate (Cổng và ngõ) — @Hung (loud short-sleeved floral shirt, thin gold chain, black leather clutch bag) pats his black leather clutch tucked firmly under his arm with an eager slick grin as he replies quickly toward @Diem off-right; locked off.
+- Shot 4, 12–15s: 45mm medium shot by the open iron gate (Cổng và ngõ) — @AnhTai (grey business suit, open-collared white shirt, gold wristwatch) shuts the car door crisply, adjusts his grey suit jacket with smug ease, and steps together with @Diem (bright red silk áo dài) and @Hung (loud floral shirt) through the open iron gate toward the courtyard; locked off, 100% SILENT of speech.
+- Continuity: establishes festive death-anniversary outfits for @Diem (bright red silk áo dài) and confirms @Hung's arrival with paperwork in his black leather clutch alongside @AnhTai.
+- Incoming handoff: Exterior morning transition from inside the quiet bedroom corner out onto the bright mild late-year lane outside the open iron gate.
+- Outgoing handoff: Settles cleanly as @AnhTai, @Diem, and @Hung cross smoothly through the open iron gate into the village courtyard.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Hung on left looking right toward @Diem; @Diem on right looking left toward @Hung before all three turn inward through the gate.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, sleek urban arrogance colliding with quiet village lane; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Outside the open iron gate along the sunlit village lane (Cổng và ngõ), the third polished dark sedan settles to a halt behind two other cars lining the narrow concrete road.
+- 1–2s (Second 2, Shot 1): Beside the mossy gate pillar, @Hung in his loud floral shirt swings smoothly off his scooter, kicking down the metal kickstand with practiced ease.
+- 2–3s (Second 3, Shot 1): @Hung tucks his black leather clutch bag tightly under his left arm and glances toward the front sedan as its passenger door swings open.
+- 3–4s (Second 4, Shot 1): A gleaming red high-heeled shoe steps cleanly onto the concrete village lane before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Medium shot beside the lead car outside the iron gate (Cổng và ngõ) — @Diem in her bright red silk áo dài with gold pattern and sunglasses pushed up on her hair rises gracefully, shuts the car door softly, and begins speaking smoothly in her bright sharp 42-year-old voice.
+- 5–6s (Second 6, Shot 2): @Diem smiles confidently with red-painted lips, glancing briskly at @Hung while smoothing the red silk front panel of her áo dài.
+- 6–7s (Second 7, Shot 2): @Diem tells @Hung briskly that today the whole family is gathered to settle the big matter.
+- 7–8s (Second 8, Shot 2): @Diem finishes her line cleanly by 7.3s, closes her mouth with a satisfied smirk, and gestures subtly with her red-nailed hand toward the open iron gate before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Close-up outside the iron gate (Cổng và ngõ) — @Hung in his loud floral shirt pats his black leather clutch twice with quick eagerness and begins speaking smoothly in his fast slick 35-year-old tenor.
+- 9–10s (Second 10, Shot 3): @Hung grins shrewdly, assuring @Diem that he has prepared everything cleanly in advance.
+- 10–11s (Second 11, Shot 3): @Hung adds briskly that they just need to stick to the deadline and transfer ownership.
+- 11–12s (Second 12, Shot 3): @Hung finishes cleanly by 11.2s, closes his mouth with a quick nod, and shifts his eager eyes toward the courtyard beyond the gate in silence before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Medium shot at the open iron gate (Cổng và ngõ) — @AnhTai in his grey business suit and open-collared white shirt shuts the driver's door with a solid thud and straightens his grey jacket lapels smoothly.
+- 13–14s (Second 14, Shot 4): @AnhTai nods complacently as @Diem in bright red silk áo dài and @Hung in floral shirt fall smoothly into step beside him.
+- 14–15s (Second 15, Shot 4): All three cross calmly through the open iron gate toward the red-brick courtyard in bright mild late-year morning sun. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 4.4–7.3s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly and smoothly, sleek confident smirk): "Cậu vào đi. Hôm nay cả nhà có mặt, xong việc lớn nhé."
+- Turn 2, 8.3–11.2s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, Northern Hà Nội accent, speaking quickly and smoothly, eager shrewd grin): "Em chuẩn bị đủ rồi chị. Cứ đúng hẹn mà sang tên thôi."
+- Pacing: quiet crisp arrival outside gate (0.0–4.4s), @Diem's brisk confident greeting (4.4–7.3s), @Hung's quick slick reply (8.3–11.2s), then confident silent entry into the yard (11.2–15.0s).
+- Throughout, only the active speaker moves the lips; @AnhTai stays silent throughout; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between 42yo clipped @Diem and 35yo fast slick @Hung.
+- All speech is over by 11.2s. From 11.2s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: low purr of sedan engines switching off, crisp metallic scooter kickstand clack, heavy luxury car doors thudding shut, sharp tap of red high heels on concrete lane, soft morning village breeze and distant chatter inside the yard. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable car license plates or car brand logos, @Diem wearing her wine-red dress instead of her bright red silk áo dài, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

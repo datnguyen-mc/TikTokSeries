@@ -1,0 +1,66 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 13s; continues immediately in a secluded quiet corner beside the weathered brick garden wall as Hưng secretly slides a thick plain white envelope into Diễm's hand warning of double penalty if the land transfer misses one month, and Diễm signs quickly tucking the envelope into her cream handbag, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, intimate two-shot and 85mm hand macro inside secluded garden corner behind pomelo trunk, 180-degree rule: @Hung strictly SCREEN-LEFT facing right; @Diem strictly SCREEN-RIGHT facing left before @Hung exits cleanly off-screen left.
+[SET & BACKGROUND LOCK]: Exact match to attached previous damp morning garden frame and Bối cảnh · Vườn sau và cây bưởi: moss-streaked weathered ochre brick corner wall shielded from tin-roofed shed off-left, with angled rear house kitchen doorway, rear wooden shutter, and wooden-barred rear bedroom window visible softly in rear distance. Strictly NO text on envelope or walls.
+[CAST PRESENCE & WARDROBE LOCK]: @Hung in HG1 (loud floral short-sleeved shirt, beige trousers, thin gold chain, black leather clutch under arm); @Diem in DI1 (fitted wine-red dress, sunglasses pushed up, glossy red nails, cream designer-style handbag with brass clasp unclasped at hip, red heels).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Hung holds thick completely plain white paper envelope (Đạo cụ · Phong bì — zero writing) and folded white receipt slip with ballpoint pen atop his black leather clutch. Action: @Hung slides thick plain white envelope into @Diem's hand warning of one-month double-return deadline; @Diem scribbles quick unreadable signature, tucks thick plain white envelope deep inside her cream handbag, and snaps brass clasp shut; @Hung tucks signed slip into clutch and exits off-screen left. PROP_END (15.0s): @Diem smugly patting clasped brass-clasp cream handbag holding thick white envelope while shadowed rear house openings loom softly behind.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism identical to the attached previous damp morning garden frame, muted conspiratorial overcast tones, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat damp overcast grey November morning daylight identical to the attached previous morning garden frame, slightly dimmer in the narrow shadow beside the moss-streaked ochre brick garden wall.
+
+[LOCATION]
+A secluded quiet corner of the back vegetable garden tucked behind the gnarled trunk of the tall pomelo tree beside the moss-streaked weathered ochre brick corner fence — shielded specifically from Nghĩa's angle near the tin-roofed garden shed at far left, while angled sightlines from the house's rear kitchen doorway, the rear wooden shutter of Gian giữa, and the wooden-barred rear bedroom window still look diagonally straight down onto this spot in soft distant background (match attached: Bối cảnh · Vườn sau và cây bưởi and the attached previous garden frame).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; both characters stand tucked closely beside the weathered brick garden wall behind the pomelo trunk in the first frame.
+- @Hung = Hưng, 35, slick village land broker standing on the LEFT; wiry, sun-tanned, buzz-cut hair, quick restless eyes, thin gold chain at neck; loud short-sleeved floral shirt, beige trousers, black leather clutch bag under one arm, holding a thick plain white paper envelope (Đạo cụ · Phong bì) and a small folded white receipt slip with a ballpoint pen.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law standing on the RIGHT; slim, heavy elegant makeup, long chestnut-dyed hair, sunglasses pushed up on her head, glossy long red manicured nails; fitted wine-red dress, cream designer-style handbag with a small brass clasp and no logo held slightly unclasped at her hip, red high heels.
+- Prop (attached: Đạo cụ · Phong bì): a thick completely plain white paper envelope with zero writing and zero markings.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium two-shot in the quiet garden corner beside the weathered brick wall (Vườn sau và cây bưởi) — glancing briefly over his shoulder, @Hung (loud floral shirt, black leather clutch) draws a thick completely plain white envelope (Đạo cụ · Phong bì) from his clutch and slides it smoothly into @Diem (fitted wine-red dress, glossy red nails)'s hand while murmuring fast and slick about the one-month double-penalty deadline; locked off.
+- Shot 2, 5–9s: 85mm tight macro close-up on hands beside the brick wall (Vườn sau và cây bưởi) — @Diem (fitted wine-red dress, glossy red nails)'s red-manicured fingers scribble one crisp quick unreadable signature onto a folded white slip resting atop @Hung's black leather clutch, then briskly tuck the thick plain white envelope deep inside her cream designer-style handbag and snap the small brass clasp cleanly shut; locked off, 100% SILENT of speech.
+- Shot 3, 9–13s: 65mm close-up beside the weathered brick wall (Vườn sau và cây bưởi) — @Diem (fitted wine-red dress, sunglasses pushed up on head) lifts her chin with smug hurried confidence, reassuring @Hung in clipped low tones that all papers will be finished clean within the month; locked off.
+- Shot 4, 13–15s: 50mm medium shot in the secluded garden corner behind the pomelo trunk (Vườn sau và cây bưởi) — @Hung (loud floral shirt) slips the signed paper neatly into his leather clutch and steps swiftly off-screen left toward the lane while @Diem (fitted wine-red dress) pats her clasped cream handbag with cool satisfaction, shielded from the shed angle yet completely unaware of the clear angled sightlines from the house's rear kitchen doorway, rear shutter and wooden-barred bedroom window behind her; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached previous morning garden frame; plants secret holding-deposit envelope and one-month double-penalty deadline, unifies @Diem's cream handbag brass clasp, and clarifies why the pomelo trunk hides them from Nghĩa near the shed while leaving angled rear-house sightlines wide open for the three silent witnesses.
+- Incoming handoff: Continues immediately as @Diem and @Hung arrive in the quiet hidden garden corner beside the brick boundary wall behind the pomelo tree.
+- Outgoing handoff: Settles on @Diem smugly patting her cream handbag containing the thick plain white envelope while the silent house doorway and windows loom softly behind her, priming the three silent witnesses next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Hung stands left facing right toward @Diem; @Diem stands right facing left toward @Hung.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, slick secret back-wall transaction conducted quickly in hushed confidence; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Tucked quietly beside the moss-streaked brick garden wall, @Hung glances rapidly once behind him, slips the thick plain white envelope smoothly into @Diem's red-nailed hand and begins murmuring fast at 0.4s in his slick 35-year-old salesman tenor.
+- 1–2s (Second 2, Shot 1): @Hung states smoothly that this is her holding-place payment right here.
+- 2–3s (Second 3, Shot 1): @Hung lowers his gaze shrewdly, warning her clearly that if the land transfer is not done within one month she must pay back double.
+- 3–4s (Second 4, Shot 1): @Hung holds up his black leather clutch flat with a folded slip and ballpoint pen as he presses his double-penalty warning.
+- 4–5s (Second 5, Shot 1): @Hung finishes his crisp hushed warning cleanly by 4.1s as @Diem presses her lips tightly together and takes the pen swiftly in silence before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Total silence — tight close-up on hands: @Diem's glossy red-manicured fingers scribble one rapid unreadable signature cleanly across the bottom of the folded slip resting on @Hung's black leather clutch.
+- 6–7s (Second 7, Shot 2): @Diem hands the ballpoint pen briskly back to @Hung while holding the thick plain white envelope flat against her waist.
+- 7–8s (Second 8, Shot 2): @Diem opens her cream designer-style handbag smoothly and slips the thick plain white envelope deep inside out of sight.
+- 8–9s (Second 9, Shot 2): @Diem snaps the small brass clasp of her cream handbag briskly shut with one crisp click before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Close-up on @Diem in her wine-red dress lifting her chin briskly with self-assured impatience, starting to speak low and fast at 9.3s in her bright clipped 42-year-old voice.
+- 10–11s (Second 11, Shot 3): @Diem tells @Hung briskly not to worry at all.
+- 11–12s (Second 12, Shot 3): @Diem promises sharply that every piece of paperwork will be completely settled inside this month.
+- 12–13s (Second 13, Shot 3): @Diem finishes cleanly by 12.3s and closes her mouth with a tight confident half-smile before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — medium shot beside the brick wall behind the pomelo trunk: @Hung folds the signed receipt smoothly inside his leather clutch and steps swiftly off-screen left toward the side lane path.
+- 14–15s (Second 15, Shot 4): Left alone by the wall shielded from the shed angle, @Diem pats her clasped cream handbag lightly with smug relief, completely oblivious to the angled sightlines from the house's rear kitchen doorway, rear wooden shutter and wooden-barred bedroom window behind. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two hushed brisk turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, low conspiratorial murmur): "Tiền giữ chỗ của chị. Một tháng không sang tên là đền gấp đôi nhé."
+- Turn 2, 9.3–12.3s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, hushed and brisk): "Yên tâm đi cậu. Trong tháng này xong sạch giấy tờ ngay."
+- Pacing: @Hung's fast low deposit warning (0.4–4.1s), silent quick signing and snapping the thick white envelope inside the brass-clasp cream handbag (4.1–9.3s), @Diem's brisk hushed guarantee (9.3–12.3s), then silent smug departure leaving the house windows behind (12.3–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), crisp conspiratorial contrast between slick 35yo @Hung and clipped confident 42yo @Diem.
+- All speech is over by 12.3s. From 12.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: crisp heavy paper rustle of thick plain white envelope passing hands, rapid ballpoint scratch across paper, crisp brass clasp snap of cream handbag closing shut, soft garden-path footsteps retreating left, damp morning village breeze. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable writing on the receipt slip or envelope, visible cash bills fanned out in the open, theatrical grimacing, exaggerated villainous smirks, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

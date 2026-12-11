@@ -1,0 +1,60 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 12s; pre-dawn 3:00 AM kitchen preparations transitioning cleanly to pale ~6:00 AM early dawn inside the quiet main room of the Red River Delta village house for the father's death anniversary, natural time progression across the two rooms.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A kitchen hearth (Shots 1–2) to CAM-A main-room center altar (Shots 3–4), 180-degree rule: @Net angled SCREEN-RIGHT toward the clay wood stove; @Nghia centered facing straight inward toward the rear ancestral altar.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Bếp dưới (Shots 1–2) and Bối cảnh · Gian giữa nhà bà Hậu (Shots 3–4). Background MUST show ONLY the dark firelit low kitchen with glazed brown earthenware rice jar in rear corner (Shots 1–2) and pale-dawn ancestral altar with zero portrait photo (Shots 3–4). Strictly NO portrait photo, NO alcohol, NO daylight in Shots 1–2.
+[CAST PRESENCE & WARDROBE LOCK]: @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, no makeup) alone in Shots 1–2; @Nghia in NG2 (ironed slightly yellowed old white long-sleeved shirt, dark trousers, all ten fingertips permanently stained black with engine grease) alone in Shots 3–4.
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): steaming aluminum sticky-rice pot and simmering boiled chicken pot on glowing wood stove, glazed brown rice jar (Đạo cụ · Chum gạo) closed in rear kitchen corner. Action: @Net lifts lid and plates golden chicken, then at dawn @Nghia wipes altar and places one green backyard pomelo on the ceramic fruit tray. PROP_END (15.0s): single fresh green pomelo resting centered on the clean dark lacquered ancestral altar tray as @Nghia withdraws grease-stained hands.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in domestic realism on a mild dry crisp late-year Hà Nội morning (~22°C), warm dim lamp and wood-stove hearth glow at 3:00 AM shifting cleanly into pale ~6:00 AM early-dawn daylight inside the old timber main room, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Shots 1–2 (3:00 AM pre-dawn): dim warm overhead tungsten lamp blended with flickering orange wood-stove firelight in the low kitchen, steam catching golden hearth light against soot-darkened walls while pitch-dark night rests outside the small kitchen window. Shots 3–4 (~6:00 AM pale early dawn): soft pale early-dawn daylight of a mild dry crisp late-year Hà Nội morning (~22°C) filtering cleanly through the wooden lattice doors of the main room onto the dark lacquered ancestral altar, quiet natural morning shadows.
+
+[LOCATION]
+Two adjoining rooms of the old three-bay Red River Delta village house locked along its fixed axis:
+- Shots 1–2 (Bối cảnh · Bếp dưới, 3:00 AM): the low kitchen down two brick steps from the right bay — clay wood stove glowing with embers, steaming aluminum sticky-rice pot, boiled chicken in a wide pot, soot-darkened utensils, dark night outside the small window, the big glazed brown earthenware rice jar (Đạo cụ · Chum gạo) with wooden lid resting visibly in the shadowed rear corner, straw mat rolled to one side.
+- Shots 3–4 (Bối cảnh · Gian giữa nhà bà Hậu, ~6:00 AM): the main room with dark timber pillars and red terracotta floor — the dark lacquered ancestral altar centered against the rear wall holding ONLY a ceramic incense bowl, brass candlesticks, and a ceramic fruit tray (ZERO portrait photo), the raised dark-wood platform bed (phản) resting behind near the rear ancestral altar, mother's wooden bed in the left bay, doorway down to the kitchen in the right bay.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card.
+- @Net = Nết, 30, gentle village daughter-in-law working alone by the wood stove in the low kitchen at 3:00 AM; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair tied neatly in a low ponytail, no makeup; wearing her faded navy-blue cotton shirt with tiny white flowers (sleeves rolled to elbow), plain black trousers, plastic sandals.
+- @Nghia = Nghĩa, 34, quiet youngest son standing solemnly before the center ancestral altar in the main room at ~6:00 AM, having already washed up and changed respectfully for his father's death anniversary; thin, dark tanned skin, short untidy black hair, shy honest face, all ten fingertips permanently stained black with engine grease; wearing his carefully ironed old slightly yellowed white long-sleeved shirt, dark trousers, plain black shoes.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 35mm wide shot inside the warm firelit low kitchen (Bếp dưới) — @Net (faded navy-blue tiny-flower shirt, black trousers) stands alone by the glowing clay wood stove lifting the lid off a steaming pot of sticky rice as white steam billows into the warm hearth glow, the big glazed brown earthenware rice jar clearly visible in the rear corner; locked off, 100% SILENT of speech.
+- Shot 2, 4–8s: 65mm close-up inside the warm firelit low kitchen (Bếp dưới) — @Net (faded navy-blue tiny-flower shirt, black trousers) carefully lifts a whole golden boiled chicken out of the simmering pot with wooden chopsticks and lays it neatly onto a plain white ceramic platter; locked off, 100% SILENT of speech.
+- Shot 3, 8–12s: 45mm medium shot transitioning cleanly to pale ~6:00 AM early dawn inside the quiet main room (Gian giữa nhà bà Hậu) — already washed up and changed into his carefully ironed old slightly yellowed white long-sleeved shirt and dark trousers (all ten fingertips still permanently stained black with grease), @Nghia wipes the dark lacquered ancestral altar surface reverently with a clean damp white cloth beside the ceramic incense bowl, brass candlesticks, and ceramic fruit tray (zero portrait photo); locked off, 100% SILENT of speech.
+- Shot 4, 12–15s: 85mm close-up at the dark lacquered ancestral altar in pale ~6:00 AM early dawn inside the main room (Gian giữa nhà bà Hậu) — @Nghia (ironed old yellowed white shirt, grease-stained fingertips)'s dark-stained hands gently set one fresh green pomelo picked from their own backyard tree respectfully onto the center of the ceramic fruit tray; locked off, 100% SILENT of speech.
+- Continuity: opens the mild dry crisp late-year death-anniversary morning (~22°C), moving naturally from 3:00 AM kitchen cooking to ~6:00 AM early dawn when @Nghia has changed into his carefully ironed old white shirt to tend the clean dark lacquered ancestral altar (zero portrait photo) and offer the green backyard pomelo, while establishing the shadowed earthenware rice jar in the low kitchen.
+- Incoming handoff: New late-year morning chapter opening at 3:00 AM inside the dim warm firelit low kitchen (dark night outside) with @Net cooking alone before transitioning cleanly to pale ~6:00 AM early dawn in the main room.
+- Outgoing handoff: Settles cleanly on the fresh green pomelo resting centered on the clean dark lacquered ancestral altar fruit tray in quiet early-morning light as @Nghia withdraws his grease-stained hands.
+- Zero spoken dialogue throughout this opening sequence.
+- Eyelines: strict 180-degree rule — @Net angled right toward the wood stove; @Nghia facing straight toward the rear-center ancestral altar.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, reverent quiet pre-dawn labor without words; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Inside the warm firelit low kitchen (Bếp dưới), @Net in her faded navy-blue tiny-flower shirt stands alone beside the glowing clay wood stove and grips the warm handles of the steamer lid with a folded cloth.
+- 1–2s (Second 2, Shot 1): @Net lifts the aluminum steamer lid steadily upward as fragrant white steam curls from the cooked sticky rice across the amber hearth light.
+- 2–3s (Second 3, Shot 1): @Net checks the glossy sticky rice gently with wooden chopsticks while the big glazed brown earthenware rice jar stands quietly in the shadowed corner behind her.
+- 3–4s (Second 4, Shot 1): @Net sets the steamer lid back softly onto the rim in quiet concentration before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Close-up in the warm low kitchen (Bếp dưới) — @Net in her faded navy-blue tiny-flower shirt steadies a steaming pot beside the stove and hooks wooden chopsticks carefully beneath a whole golden boiled chicken.
+- 5–6s (Second 6, Shot 2): @Net lifts the steaming boiled chicken slowly out of the broth, letting hot droplets fall cleanly back into the pot.
+- 6–7s (Second 7, Shot 2): @Net lowers the whole boiled chicken smoothly onto a clean white ceramic platter waiting on the wooden kitchen counter.
+- 7–8s (Second 8, Shot 2): @Net sets the chopsticks down lightly and wipes a bead of sweat from her forehead with the back of her wrist before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Medium shot transitioning cleanly to pale ~6:00 AM early dawn inside the quiet main room (Gian giữa nhà bà Hậu) — already changed into his carefully ironed old yellowed white shirt and dark trousers, @Nghia stands solemnly before the center dark lacquered ancestral altar (incense bowl, brass candlesticks, ceramic fruit tray, zero portrait photo).
+- 9–10s (Second 10, Shot 3): @Nghia wipes slowly and carefully across the dark lacquered wood around the ceramic incense bowl with a clean folded white cloth, his grease-stained fingertips clearly visible against the white cotton.
+- 10–11s (Second 11, Shot 3): @Nghia finishes wiping the altar ledge clean, folds the damp cloth neatly in one hand, and reaches beside him for a fresh green pomelo.
+- 11–12s (Second 12, Shot 3): @Nghia cradles the round green pomelo reverently in both hands before the altar before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Close-up at the dark lacquered ancestral altar inside the main room (Gian giữa nhà bà Hậu) — @Nghia's ten grease-blackened fingertips carefully lower the fresh green pomelo onto the center of the ceramic fruit tray.
+- 13–14s (Second 14, Shot 4): @Nghia adjusts the green pomelo slightly so its stem stands straight and balanced in the quiet dim dawn light.
+- 14–15s (Second 15, Shot 4): @Nghia slowly draws his grease-stained hands back from the fruit tray, leaving the green pomelo resting peacefully on the clean altar. The sequence settles on this as its final frame.
+
+[AUDIO]
+- 100% SILENT of speech — zero spoken dialogue, zero whispering, zero narration throughout all 15 seconds.
+- SFX: gentle crackle of dry wood burning inside the clay stove, soft hiss of sticky-rice steam escaping as the lid lifts, light clatter of wooden chopsticks and broth dripping softly into the pot, quiet wipe of damp cotton cloth across lacquered wood, faint distant village roosters crowing in the mild dry crisp late-year Hà Nội dawn air, subtle rustle of fresh morning breeze through the yard. Ambience continues cleanly to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), portrait photo or framed human face on the ancestral altar, religious statues, alcohol bottles or liquor cups, theatrical grimacing, exaggerated expressions, any spoken words or voice-over, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 12s, jump cuts, extra people, extra or fused fingers, face or costume changes, Nghĩa wearing his blue mechanic jacket instead of the ironed old white shirt, clean grease-free fingernails on Nghĩa, Southern or Central Vietnamese accents.

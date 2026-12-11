@@ -1,0 +1,66 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 12s; continues immediately inside the exact same noon memorial-feast main room as Diễm urges Bà Hậu's thumb down toward the red ink pad and Ngoan rises calmly in her pale blue-grey outfit to interrupt in a whisper-soft voice that mother has already given her thumbprint, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-B-LEFT head-left tight two-shot (Shots 1, 3) alternating with CAM-A tight MCU on right side of feast table (Shots 2, 4), 180-degree rule: @BaHau at head-left and @Diem at left-center strictly SCREEN-LEFT facing right; @Ngoan strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa ngày giỗ (Plate C) and Bối cảnh · Gian giữa góc buồng trái (Plate B) (Shots 1, 3) plus attached previous frame. Background behind @BaHau/@Diem shows dark pillar and left-bay bed; behind @Ngoan shows dark timber doorway side and blurred seated relatives. Strictly NO empty unpopulated table stretches, NO alcohol, NO portrait photo.
+[CAST PRESENCE & WARDROBE LOCK]: @Diem in DI2 (bright red silk áo dài, glossy red nails) beside blurred grey-suit shoulder of Tài; @BaHau in BH3 (plum-red velvet áo dài, black velvet headband, EMPTY EARLOBES, weak right arm still in lap); @Ngoan in NO1 (plain pale blue-grey blouse and trousers, low bun, smooth BROWN WOODEN BEAD BRACELET INTACT ON LEFT WRIST) beside blurred pale-blue checked shoulder of Lộc and emerald-green velvet edge of Kim.
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @BaHau's weathered LEFT thumb hovers right above open small round red ink pad (Đạo cụ · Hộp mực đỏ) and typed consent sheet beside smooth bamboo cane; folded red-thumbprinted A4 sheet hidden inside @Ngoan's blouse pocket. Action: @Ngoan rises softly halting @Diem; @Diem freezes mid-air; @Ngoan slips bead-braceleted left hand into blouse pocket. PROP_END (15.0s): @Ngoan's wooden-bead-wearing left hand tucked calmly inside her pale blue-grey pocket.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, crisp contrast between bright red silk, plum-red velvet, and pale blue-grey cloth, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the dark wooden feast table and curling altar incense.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front with modest dishes (ZERO alcohol), Nghĩa's folded white signed non-dispute sheet lying near Tài at left-center, plus the typed family-consent sheet (blurred unreadable text) and open small round red ink pad (Đạo cụ · Hộp mực đỏ) right beside @BaHau's wooden armchair at the left head of the table, mother's wooden bed in the LEFT bay, kitchen doorway in the RIGHT bay, softly blurred relatives seated across the background.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law leaning from left-center (immediately right of Bà Hậu's chair) holding @BaHau's functional LEFT hand over the open red ink pad; slim, heavy elegant makeup, chestnut hair with sunglasses pushed up, long glossy red manicured nails; wearing her bright red silk áo dài with gold pattern.
+- @BaHau = Bà Hậu, 72, small dignified grandmother seated calmly in her wooden armchair at the left head of the feast table; deeply wrinkled face, clear dark eyes, black velvet headband (khăn vấn), NO earrings (empty earlobes clearly visible); wearing her traditional plum-red velvet áo dài over black satin trousers, smooth bamboo walking stick resting beside her left knee, her weak resting RIGHT arm resting still in her lap while @Diem holds her functional LEFT hand.
+- @Ngoan = Ngoan, 38, soft-spoken second daughter-in-law seated on the right side of the main feast table; plain makeup-free oval face, black hair in a neat low bun, serene gentle half-smile, smooth brown wooden wrist bead bracelet on her left wrist; wearing her loose plain pale blue-grey long blouse and matching trousers.
+Softly blurred relatives remain out of focus in the background.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium two-shot at the left head of the main feast table (Gian giữa nhà bà Hậu) — continuing directly from the attached previous frame, @Diem (bright red silk áo dài with gold pattern, red nails) leaning from left-center presses @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings, weak resting right arm resting still in her lap)'s functional LEFT hand and weathered LEFT thumb gently closer to the open red ink pad while urging briskly; locked off.
+- Shot 2, 5–9s: 45mm medium shot across the right side of the main feast table (Gian giữa nhà bà Hậu) — @Ngoan (loose plain pale blue-grey blouse and matching trousers, low bun, smooth brown wooden wrist bead bracelet on left wrist) rises slowly and gracefully from her seat on the right, keeping her serene half-smile and never raising her voice as she gently halts @Diem; locked off.
+- Shot 3, 9–12s: 65mm close-up beside the mother's chair at head-left (Gian giữa nhà bà Hậu) — @Diem (bright red silk áo dài, red nails)'s hand freezes completely still holding @BaHau's functional LEFT hand inches above the open red ink pad as her slick smile drops instantly and her head snaps right toward @Ngoan; locked off, 100% SILENT of speech.
+- Shot 4, 12–15s: 85mm close-up on the right side of the feast table (Gian giữa nhà bà Hậu) — @Ngoan (plain pale blue-grey blouse, makeup-free oval face, serene half-smile) keeps her unruffled gaze calmly on @Diem off-left while her left hand wearing the smooth brown wooden wrist bead bracelet slips quietly into her blouse pocket; locked off, 100% SILENT of speech.
+- Continuity: picks up seamlessly from @BaHau's weathered LEFT thumb hovering over the open red ink pad; introduces @Ngoan's quiet devastating interruption without ever raising her voice.
+- Incoming handoff: Continues seamlessly at 0–1s from @Diem guiding @BaHau's functional LEFT hand and weathered LEFT thumb right over the open red ink pad in the exact same noon main room.
+- Outgoing handoff: Settles cleanly on @Ngoan's calm half-smile as her wooden-bead-wearing left hand reaches smoothly into her pale blue-grey blouse pocket to withdraw the hidden document.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau at head-left and @Diem at left-center facing right; @Ngoan rising on the right looking left across the table toward @Diem.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, icy polite sabotage versus brittle urban haste; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly from the attached previous frame beside the wooden feast table (Gian giữa nhà bà Hậu), @Diem in her bright red silk áo dài holds @BaHau's functional LEFT hand right over the open red ink pad (while @BaHau's weak resting right arm rests still in her lap) and starts speaking smoothly in her bright sharp 42-year-old voice.
+- 1–2s (Second 2, Shot 1): @Diem coaxes briskly that mother only needs to let her guide one light thumbprint down to settle all the paperwork cleanly.
+- 2–3s (Second 3, Shot 1): @BaHau in her plum-red velvet áo dài and empty earlobes stays utterly still, clear dark eyes watching @Diem's fingers on her functional LEFT hand without resisting.
+- 3–4s (Second 4, Shot 1): @Diem guides @BaHau's weathered LEFT thumb down the final inch toward the red ink as she delivers the final words of her coaxing line.
+- 4–5s (Second 5, Shot 1): @Diem finishes cleanly by 4.1s, closing her lips just before skin touches red ink as a calm chair slides back smoothly on the right before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium shot on the right side of the main feast table (Gian giữa nhà bà Hậu) — @Ngoan in her loose pale blue-grey blouse rises gracefully with a serene half-smile and begins speaking very softly in her smooth 38-year-old voice, never raising her volume.
+- 6–7s (Second 7, Shot 2): @Ngoan politely asks her elder sister-in-law to hold on for just a moment, hands folded calmly showing her smooth brown wooden wrist bead bracelet.
+- 7–8s (Second 8, Shot 2): @Ngoan announces gently and smoothly that mother has already given her thumbprint.
+- 8–9s (Second 9, Shot 2): @Ngoan finishes cleanly by 8.3s and closes her mouth softly as complete stunned hush falls instantly across the feast table before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Total silence — close-up on @Diem in her bright red silk áo dài beside @BaHau's chair; @Diem's red-nailed hand freezes abruptly in mid-air above the red ink pad.
+- 10–11s (Second 11, Shot 3): @Diem's polished smile vanishes instantly; she turns her head sharply right across the table staring hard at @Ngoan.
+- 11–12s (Second 12, Shot 3): @Diem holds her stunned glare in stiff silence while @BaHau sits motionless beside her before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — tight close-up on @Ngoan in her pale blue-grey blouse, plain makeup-free face calm and serene, her gentle half-smile untouched.
+- 13–14s (Second 14, Shot 4): @Ngoan smoothly slides her left hand wearing the brown wooden bead bracelet down into the side pocket of her pale blue-grey blouse.
+- 14–15s (Second 15, Shot 4): @Ngoan's fingers grip a folded sheet inside her pocket as she keeps looking sweetly at @Diem off-left. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly and smoothly, coaxing brisk urgency): "Mẹ cứ để con cầm tay ấn một cái là xong hết thủ tục ạ."
+- Turn 2, 5.3–8.3s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, Northern Hà Nội accent, speaking slowly and softly, serene unhurried calm): "Khoan đã chị ơi. Mẹ điểm chỉ rồi ạ."
+- Pacing: @Diem's hurried coaxing (0.4–4.1s), @Ngoan's whisper-calm interruption (5.3–8.3s), then 6.7 seconds of stunned frozen silence across the table (8.3–15.0s).
+- Throughout, only the active speaker moves the lips; @BaHau stays completely silent; @Ngoan never raises her voice; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between fast 42yo @Diem and ultra-soft slow 38yo @Ngoan.
+- All speech is over by 8.3s. From 8.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: gentle scrape of a wooden stool pushed neatly back, subtle rustle of pale blue-grey fabric, soft click of smooth brown wooden wrist beads brushing cloth, sudden total hush falling over distant courtyard dishes. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), gold earrings on @BaHau (her earlobes MUST stay unadorned here), @Ngoan raising her voice or shouting, religious icons or temple attire, alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 12s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

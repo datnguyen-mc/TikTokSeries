@@ -2,20 +2,18 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
 
-[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway. Match attached 'Bối cảnh · Quán phở' layout; lighting as described.
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; early-morning rush, low golden sunlight slanting in from the street, steam drifting from the kitchen doorway. Match attached 'Bối cảnh · Quán phở' layout; lighting as described. Axis & crowd: street doorway + counter LEFT, curtained kitchen RIGHT; 5–7 blurred diners eating steaming phở at rear tables.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
-- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'.
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Tạp dề bếp'.
-Each named person appears once. Background people stay distant and blurred.
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'. [distinct 26-year-old face with dark-brown wavy hair and small dark beauty mark under outer eye corner]
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Tạp dề bếp'. [plain bare 35-year-old face with NO beauty mark and low wooden-pin bun]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-02-S07-END) strictly to lock the exact lighting, room layout, colours and character continuity in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
-
-[CAMERA] Single unbroken 7-second continuous shot (50mm two-shot, Tra on the left, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+[CAMERA] Single unbroken 7-second continuous shot (50mm two-shot keeping the exact phở shop axis — street doorway + counter behind on LEFT, blurred diners eating at rear tables, curtained kitchen doorway on RIGHT: Tra seated/leaning on the left reaching across to clasp Thao's hands on the right; Tra looks strictly at Thao, NEVER into the camera lens), locked off, zero cuts.
 
 [PREV STEP] 5 seconds earlier (02-S07, same space & light): the husband off camera finally speaks up, waving a hand toward the kitchen as if introducing a piece of furniture; Tra nods eagerly; then Tra takes.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Tra takes both of Thao's work-roughened hands in hers and swings them a little like a schoolgirl; Thao, awkward, lets her; then Still holding Thao's hands, Tra lets her eyes slide past Thao's shoulder toward the counter; the sweet smile stays, the eyes sharpen.
+[ACTION] In the sunlit phở shop with blurred diners at rear tables, Tra reaches across warmly holding Thao's hands and smiles sweetly at Thao (never looking into the lens) asking to call her older sister; Thao gives a small awkward nod looking down at the steaming phở bowl on the table and tells her softly to eat before it gets cold.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–5.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.3s–7.0s: silent reaction & steady final hold (lips closed, props fixed).
 
@@ -28,4 +26,4 @@ Silent (lips closed) before 0.8s and after 5.3s until 7.0s. Never repeat any phr
 
 [SOUND] chopsticks and spoons on bowls, cheerful chatter, the street waking up outside. No music.
 
-[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

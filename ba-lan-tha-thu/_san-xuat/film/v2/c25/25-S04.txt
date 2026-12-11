@@ -1,34 +1,31 @@
-A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
 
-[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Phòng khách', NEVER its daytime brightness.
+[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. Warm evening indoor lamp lighting with dark evening sky visible through the windows; match attached 'Bối cảnh · Phòng khách' room layout. Axis: wooden sofa LEFT, low table centre (bare except listed props), glass cabinet RIGHT, dark stairs behind; dark night outside, warm ceiling lamp.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Đồ ở nhà'.
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'. [bare face without glasses — only BeCom wears round glasses]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: two small soft cloth dolls: a boy doll in a white shirt and grey trousers, and a girl doll in a brown dress with black yarn hair in a bun (Đạo cụ · Hai búp bê).
 
-[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-25-S02-END) strictly to lock the exact lighting, room layout, colours and character continuity in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
+[CAMERA] Single unbroken 8-second continuous shot (50mm calm medium two-shot in the warm-lit evening living room: Thao seated on the left beside the low wooden table, BeCom seated calmly on the mat on the right holding her two small cloth dolls looking up gently at her mother, locked off), zero cuts.
 
-[CAMERA] Single unbroken 8-second continuous shot (50mm two-shot at floor level, BeCom on the mat on the left looking up, Thao at the low table on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+[PREV STEP] In the quiet warm-lit evening living room, BeCom sits calmly on the woven mat holding her two small cloth dolls while Thao sits beside the low wooden dinner table.
 
-[PREV STEP] 5 seconds earlier (25-S03, same space & light): the husband off camera comes up the stairs late, in the navy blazer again, loosening his collar and avoiding the table; then the husband off camera.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[ACTION] Under the warm evening ceiling lamp, BeCom (round glasses, yellow T-shirt, two braids) looks up calmly from her two small cloth dolls and asks her mother a quiet innocent question; Thao (bare face, NO glasses) pauses holding her soup spoon, sets it softly down onto the bowl rim and looks at her daughter in stunned quiet silence.
 
-[ACTION] BeCom looks up from the dolls in her lap, simply wanting to know; then A soup ladle slips from Thao's fingers, only her hand in frame, and clatters onto the tiles, spinning once before it lies still; then Thao stares at her daughter; the question goes through her like cold water; no answer comes.
-
-[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–6.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 6.2s–8.0s: silent reaction & steady final hold (lips closed, props fixed).
+[TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.6s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
 
 [NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 25-S05 (BeCom waits for the answer with the two dolls in her lap, calm and patient; then Thao kneels down to her daughter's height...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
-- 0.8s–1.6s, @BeCom (Hanoi accent; girl of 10 from Hanoi, clear small voice, matter-of-fact, asks direct questions): Mẹ ơi.
-- 2.0s–4.0s, @BeCom (same Hanoi voice): Sau này chồng con có cô khác,
-- 4.5s–6.2s, @BeCom (same Hanoi voice): con cũng nói thế hả mẹ?
-Silent (lips closed) before 0.8s and after 6.2s until 8.0s. Never repeat any phrase. Never read directions aloud.
+- 0.8s–2.5s, @BeCom (Hanoi accent; girl of 10 from Hanoi, clear small voice, matter-of-fact, asks direct questions): Mẹ ơi. Sau này lớn lên,
+- 2.9s–4.6s, @BeCom (same Hanoi voice): con cũng nói thế hả mẹ?
+Silent (lips closed) before 0.8s and after 4.6s until 6.0s. Never repeat any phrase. Never read directions aloud.
 
 [SOUND] a wall clock ticking, a television murmuring next door; a ladle clattering on tiles. No music.
 
-[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

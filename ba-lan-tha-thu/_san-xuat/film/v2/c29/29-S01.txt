@@ -5,9 +5,9 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 [PLACE] A narrow Hanoi alley outside the old house on a grey winter afternoon: mossy walls, tangled overhead wires, a tin awning over a wooden door, potted plants on the step, a low stool. Match attached 'Bối cảnh · Ngõ nhà bà Lành' layout; lighting as described.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
-- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Mặt mộc'.
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Áo bông gánh phở'.
-Each named person appears once. Background people stay distant and blurred.
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Mặt mộc'. [distinct 26-year-old face with dark-brown wavy hair and small dark beauty mark under outer eye corner]
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Áo bông gánh phở'. [plain bare 35-year-old face with NO beauty mark and low wooden-pin bun]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 7-second continuous shot (50mm two-shot, Tra on the left, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 
@@ -17,7 +17,7 @@ Each named person appears once. Background people stay distant and blurred.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 29-S02 (Tra clasps her hands in front of her chest; the words come out fast; then For once her face is blotchy and unlovely with r...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 29-S02 (Tra clasps her hands in front of her arms; the words come out fast; then For once her face is blotchy and unlovely with r...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

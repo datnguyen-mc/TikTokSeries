@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 8s, 13s; cool grey overcast November morning down inside the low village kitchen as Ngoan quietly reveals the corner of the thumbprinted sheet to a pale alarmed Lộc and smoothly justifies betraying Tài and Diễm while a glimpse of purple silk slips quietly away outside the kitchen steps, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A overcast grey morning low kitchen axis looking toward narrow upper doorway steps, 180-degree rule: @Ngoan strictly SCREEN-LEFT facing right; @AnhLoc strictly SCREEN-RIGHT facing left; blurred purple silk sleeve glimpsed outside upper rear doorway step in Shot 4.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Bếp dưới under cool overcast morning window light: unlit clay wood stove, soot-dark pots, big glazed brown earthenware rice jar (Đạo cụ · Chum gạo) clearly planted in rear corner background, narrow dark wooden steps leading up to main room behind them. Strictly NO firelight (cool morning), NO text.
+[CAST PRESENCE & WARDROBE LOCK]: @Ngoan in NO1 (plain pale blue-grey blouse with deep pocket, low bun, BROWN WOODEN BEAD BRACELET ON LEFT WRIST, voice calm and hushed); @AnhLoc in LO1 (pale-blue checked shirt buttoned all the way to collar, thin metal-rimmed glasses, grey trousers, wide nervous guilty eyes). Shot 4 includes ONLY a brief blurred flash of purple silk hem outside upper wooden doorframe (no third tag).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): folded red-thumbprinted typed A4 sheet (Đạo cụ · Tờ giấy dấu tay) tucked in @Ngoan's pale blue-grey blouse pocket; big glazed brown rice jar closed in rear kitchen corner. Action: @Ngoan reveals one folded corner of red-thumbprinted sheet to alarmed @AnhLoc ('Tên anh. Một mình anh thôi'), slides sheet back deep into pocket justifying betrayal; blurred purple silk hem slips silently away outside upper doorway. PROP_END (15.0s): pale speechless @AnhLoc beside stove as blurred purple silk vanishes outside upper kitchen steps.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village kitchen realism, muted grey overcast morning light through a small low kitchen window, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool overcast grey November morning daylight filtering softly through the small low kitchen window and down the narrow wooden doorway steps from the main room, leaving corners around the clay stove and earthenware rice jar in hushed shadow.
+
+[LOCATION]
+The low kitchen of Bà Hậu's old three-bay village house down two steps from the main room: unlit clay wood stove and small gas ring, soot-dark aluminium pots, big glazed brown earthenware rice jar (Đạo cụ · Chum gạo) resting quietly in the rear corner, small window letting in grey morning light, and the narrow dark wooden doorway steps leading up to the main room clearly visible in the background behind them. Match the attached location image (Bối cảnh · Bếp dưới).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; both characters are already standing quietly close beside the kitchen counter in the first frame.
+- @Ngoan = Ngoan, 38, soft-spoken second daughter-in-law standing calmly on the LEFT; plain makeup-free oval face, black hair in a neat low bun, serene cool half-smile, brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse and matching trousers, flat cloth shoes; partially showing one folded corner of the typed thumbprinted sheet (Đạo cụ · Tờ giấy dấu tay) peeking from her blouse pocket.
+- @AnhLoc = Lộc, 40, second son standing stiffly on the RIGHT; thin, pale narrow face, thin metal-rimmed glasses, neat short hair, wide nervous uneasy eyes; pale-blue checked shirt buttoned all the way to the collar, grey trousers, brown leather shoes.
+- Prop (attached: Đạo cụ · Tờ giấy dấu tay): single folded typed A4 paper showing blurred unreadable lines and one small red thumbprint visible at the corner.
+In Shot 4 only, just outside the shadowed upper wooden doorway step behind them, the blurred hem of a purple silk sleeve disappears quietly out of sight (no third tag).
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium two-shot down inside the quiet overcast low kitchen (Bếp dưới) beside the clay stove and big brown rice jar — @Ngoan (plain pale blue-grey long blouse, brown wooden bead bracelet on left wrist) lifts one folded corner of the red-thumbprinted typed sheet (Đạo cụ · Tờ giấy dấu tay) briefly from her pocket just enough for @AnhLoc (pale-blue checked shirt buttoned to collar, thin metal-rimmed glasses) to see, whispering smoothly that the paper now bears his name alone; locked off.
+- Shot 2, 5–8s: 65mm close-up inside the low kitchen (Bếp dưới) — pale @AnhLoc (pale-blue checked shirt buttoned to collar, thin metal-rimmed glasses) blinks rapidly in nervous guilty alarm behind his glasses, stammering quietly that this means deceiving eldest brother Tài too; locked off.
+- Shot 3, 8–13s: 65mm close-up inside the low kitchen (Bếp dưới) — @Ngoan (plain pale blue-grey long blouse, low bun, serene cool half-smile) slides the folded sheet calmly back deep into her pocket and answers very softly without a trace of guilt that Tài and Diễm cheated them first since Diễm already accepted holding money; locked off.
+- Shot 4, 13–15s: 50mm medium shot angled past frozen @AnhLoc (pale-blue checked shirt, glasses) toward the narrow dark wooden kitchen doorway steps (Bếp dưới) — @AnhLoc stands pale and speechless beside the stove while outside the upper wooden doorframe shadow, a brief blurred flash of purple silk slips silently away; locked off, 100% SILENT of speech.
+- Continuity: master grey morning kitchen setup locking the brown earthenware rice jar subtly in the corner background (foreshadowing the memorial-day finale), revealing @Ngoan's betrayal of Tài and Diễm, and setting up Kim eavesdropping right outside the kitchen doorway next.
+- Incoming handoff: Morning transition after the midnight bedroom climax — opens quietly down inside the cool grey morning kitchen as @Ngoan shows @AnhLoc the corner of last night's thumbprinted paper.
+- Outgoing handoff: Settles on pale speechless @AnhLoc beside the kitchen stove as a blurred glimpse of purple silk slips quietly away outside the upper wooden doorway, cutting immediately to Kim outside that doorframe next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Ngoan stands left facing right toward @AnhLoc; @AnhLoc stands right facing left toward @Ngoan.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, silky quiet domestic treachery against timid spineless panic; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Down in the quiet grey overcast morning kitchen beside the clay stove, @Ngoan draws one folded corner of the thumbprinted sheet lightly out from her pale blue-grey pocket showing @AnhLoc the small red mark and starts whispering smoothly at 0.4s in her slow sweet 38-year-old voice.
+- 1–2s (Second 2, Shot 1): @Ngoan murmurs serenely that she already has the signed paper right here.
+- 2–3s (Second 3, Shot 1): @Ngoan adds calmly that it is under his name — his name alone — watching his face steadily.
+- 3–4s (Second 4, Shot 1): @Ngoan holds the folded paper corner calmly as she reaches the final soft words emphasizing his name alone.
+- 4–5s (Second 5, Shot 1): @Ngoan finishes her soft disclosure cleanly by 4.2s while @AnhLoc stares down at the tiny crimson thumbprint in stunned pale silence before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Close-up on pale @AnhLoc blinking rapidly behind his thin metal-rimmed glasses, lowering his voice in timid panic starting at 5.2s in his thin hesitant 40-year-old tenor.
+- 6–7s (Second 7, Shot 2): @AnhLoc whispers nervously that doing this means cheating eldest brother Tài as well.
+- 7–8s (Second 8, Shot 2): @AnhLoc finishes cleanly by 7.3s and swallows awkwardly with wide uneasy eyes, waiting for his wife's reaction before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Close-up on @Ngoan smoothly sliding the folded thumbprinted paper deep back into her pale blue-grey side pocket, answering effortlessly at 8.3s in her slow calm 38-year-old voice.
+- 9–10s (Second 10, Shot 3): @Ngoan reminds him smoothly without raising her voice by a decibel that Tài and Diễm deceived them first.
+- 10–11s (Second 11, Shot 3): @Ngoan drops the calm secret neatly: sister Diễm already pocketed holding-place money behind everyone's backs.
+- 11–12s (Second 12, Shot 3): @Ngoan holds her serene cool gaze as she nears the quiet close of her counter-justification.
+- 12–13s (Second 13, Shot 3): @Ngoan finishes her chilly quiet revelation cleanly by 12.4s, closing her lips into a tiny serene half-smile and resting her bead-braceleted left hand peacefully over her pocket in silence before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — medium shot past frozen pale @AnhLoc looking up toward the narrow shadowed wooden kitchen doorway steps behind them.
+- 14–15s (Second 15, Shot 4): Just outside the shadowed wooden doorframe at the top of the steps, a quiet blurred edge of purple silk fabric slips silently out of sight. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three hushed turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.2s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, Northern Hà Nội accent, speaking slowly and softly, unhurried, hushed confidential tone): "Em có giấy rồi. Đứng tên anh. Một mình anh thôi."
+- Turn 2, 5.2–7.3s, spoken on camera by @AnhLoc (Vietnamese man of 40, soft thin hesitant tenor, timid quiet nervous tone that trails off, Northern Hà Nội accent, speaking at a natural, even conversational pace, hushed and alarmed): "Thế là lừa cả anh Tài rồi."
+- Turn 3, 8.3–12.4s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, Northern Hà Nội accent, speaking slowly and softly, unhurried, silky and cool): "Anh chị lừa mình trước. Chị Diễm nhận tiền giữ chỗ rồi."
+- Pacing: @Ngoan's quiet unveiling (0.4–4.2s, silent 4.2–5.2s), @AnhLoc's timid nervous alarm (5.2–7.3s, silent 7.3–8.3s), @Ngoan's silky counter-justification (8.3–12.4s), then silent eavesdropper tease at the kitchen steps (12.4–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between unnervingly calm slow 38yo @Ngoan and nervous thin hesitant 40yo @AnhLoc.
+- All speech is over by 12.4s. From 12.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft crisp paper corner sliding from pale cotton pocket and tucking back smoothly, quiet overcast morning village kitchen stillness, faint distant rustle of silk outside the upper wooden doorway at 14.2s. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable words on the thumbprinted sheet, religious statues or shrines near @Ngoan, @Ngoan raising her voice, bright sunny light, theatrical grimacing, exaggerated shocked faces, blurry faces on principal actors, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 8s, 13s, jump cuts, extra people in sharp focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

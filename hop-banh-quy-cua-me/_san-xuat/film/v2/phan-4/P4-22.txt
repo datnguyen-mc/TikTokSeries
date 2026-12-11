@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 8s, 13s; continues immediately inside the exact same noon memorial-feast main room as Bà Hậu gently closes Kim's small black notebook on the table, reminding her eldest daughter calmly that when the children needed money she sold land right away without anyone telling her to wait for prices to rise and without keeping any ledger, leaving Kim staring down silently biting her lip, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, 85mm tabletop macro (Shot 1) and tight MCU/two-shot strictly across head-left and center-right (Shots 2–4), 180-degree rule: @BaHau strictly SCREEN-LEFT facing right; @ChiKim strictly SCREEN-RIGHT (center-right) facing left then dropping eyes straight down.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) (behind @BaHau in Shot 2) and Bối cảnh · Gian giữa ngày giỗ (Plate C) + attached previous frame (Shots 1, 3, 4). Blurred seated sleeves of Tài/Diễm and Lộc/Ngoan occupy surrounding edges; ZERO empty chairs, ZERO alcohol, ZERO portrait photo.
+[CAST PRESENCE & WARDROBE LOCK]: @BaHau in BH3 (plum-red velvet áo dài, black velvet headband, EMPTY EARLOBES, weak right arm still, moving ONLY functional LEFT hand); @ChiKim in KI2 (dark emerald-green velvet áo dài, heavy thin gold bangles on both wrists, standing subdued at center-right).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @ChiKim's small black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) lies OPEN flat on dark wood before @BaHau's left hand beside open dusty blue tin and yellowed 4-box diagram. Action: @BaHau folds the black notebook cover softly shut with her functional LEFT hand and speaks gently without bitterness. PROP_END (15.0s): closed small black leatherette notebook resting quietly beside open dusty blue tin while subdued @ChiKim bites her lip looking down.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, aching quiet maternal tenderness cutting straight to the heart, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the dark wooden feast table and closed black notebook.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front with modest dishes (ZERO alcohol), open dusty plain solid-blue metal tin, yellowed four-box diagram, and Kim's small black notebook lying open flat where Nết just set it right in front of Bà Hậu at the left head of the table, softly blurred relatives listening in complete hush.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @BaHau = Bà Hậu, 72, small dignified grandmother seated upright at the left head of the feast table; deeply wrinkled face, gentle aching wisdom in her dark eyes, freshly wrapped black velvet headband (khăn vấn), NO earrings (empty earlobes clearly visible); wearing her traditional plum-red velvet áo dài over black satin trousers, moving only her functional LEFT hand steadily while her weak resting right arm rests still.
+- @ChiKim = Kim, 48, heavy-set eldest daughter standing subdued across the feast table at center-right; square face pale and humbled, thin pencilled eyebrows, sharp calculation softened by sudden quiet remorse, short permed dark hair, many thin gold bangles resting heavy on both wrists; wearing her dark emerald-green velvet áo dài.
+Softly blurred relatives watch silently in the background without drawing focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–3s: 85mm macro insert on the dark wooden tabletop (Gian giữa nhà bà Hậu) — @BaHau (plum-red velvet áo dài)'s wrinkled LEFT hand reaches gently over the open small black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) resting on the wood and folds its black cover softly shut without slamming or scorn; locked off, 100% SILENT of speech.
+- Shot 2, 3–8s: 65mm close-up at the left head of the table (Gian giữa nhà bà Hậu) — lifting her clear calm gaze gently right onto @ChiKim at center-right, @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) speaks slowly reminding her that back when the elder children needed help, mother sold land immediately without hesitation; locked off.
+- Shot 3, 8–13s: 50mm medium two-shot across the dark feast table (Gian giữa nhà bà Hậu) — @BaHau (plum-red velvet áo dài, empty earlobes) (head-left) continues gently across to silent humbled @ChiKim (dark emerald-green velvet áo dài, gold bangles) (center-right) that nobody told mother back then to wait for land prices to rise, and mother never kept a ledger either; locked off.
+- Shot 4, 13–15s: 65mm close-up at center-right along the feast table (Gian giữa nhà bà Hậu) — @ChiKim (dark emerald-green velvet áo dài, thin gold bangles) stares straight down at the dark wooden tabletop biting her lower lip tightly to hold back tears, her gold-bangled hands resting completely motionless on the wood; locked off, 100% SILENT of speech.
+- Continuity: picks up directly after Nết laid the open black notebook flat before @BaHau and stepped back; softens the confrontation from legal exposure into deep maternal heartbreak leading straight to the four silver baby bracelets.
+- Incoming handoff: Continues directly at 0–1s inside the hushed noon main room as the open black notebook lies gently set down in front of @BaHau's left hand on the dark wooden table.
+- Outgoing handoff: Settles cleanly on subdued silent @ChiKim staring down biting her lip beside her heavy gold bangles right before mother reaches to the bottom of the dusty blue tin.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau at head-left facing right toward @ChiKim; @ChiKim at center-right facing left before dropping her eyes straight down to the table.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, gentle quiet maternal logic breaking through decades of defensive pride; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Total silence — macro insert over the dark feast table (Gian giữa nhà bà Hậu); @BaHau's wrinkled LEFT fingers touch the right edge of the open small black leatherette notebook softly.
+- 1–2s (Second 2, Shot 1): Without anger or slam, @BaHau gently folds the black leatherette cover cleanly shut over the pages.
+- 2–3s (Second 3, Shot 1): @BaHau rests her wrinkled left fingertips calmly atop the closed black notebook for one quiet beat before the cut.
+- 3–4s (Second 4, CUT to Shot 2): Close-up on @BaHau (plum-red velvet áo dài, freshly wrapped black velvet headband, empty earlobes clearly visible) at head-left — she gazes warmly yet steadily right across at @ChiKim and begins speaking slowly at 3.3s in her weathered 72-year-old voice.
+- 4–5s (Second 5, Shot 2): @BaHau recalls quietly that back when the elder children needed help.
+- 5–6s (Second 6, Shot 2): @BaHau says plainly that mother sold the land right away without hesitation.
+- 6–7s (Second 7, Shot 2): @BaHau articulates the calm unhurried final syllables evenly without bitterness.
+- 7–8s (Second 8, Shot 2): @BaHau finishes her steady unhurried sentence cleanly by 7.2s and rests her weathered lips closed as soft devastating truth settles over the room before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Medium two-shot across the dark feast table (Gian giữa nhà bà Hậu) — @BaHau (head-left, plum-red velvet áo dài, empty earlobes) looks gently across at silent humbled @ChiKim (center-right, emerald-green velvet áo dài) and resumes speaking slowly at 8.3s in her weathered 72-year-old voice.
+- 9–10s (Second 10, Shot 3): @BaHau points out softly that back then nobody told mother to wait for the land to go up in value.
+- 10–11s (Second 11, Shot 3): @ChiKim's shoulders sag visibly across from her as her sharp eyes lower toward the tabletop.
+- 11–12s (Second 12, Shot 3): @BaHau adds gently that mother never wrote any of it down in a ledger either.
+- 12–13s (Second 13, Shot 3): @BaHau finishes cleanly by 12.4s and closes her weathered lips softly as breathless quiet stretches between mother and daughter before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — close-up on @ChiKim at center-right in her dark emerald-green velvet áo dài; staring straight down at the dark tabletop, she bites her lower lip tightly as quiet moisture gathers along her lower lashes.
+- 14–15s (Second 15, Shot 4): Her many thin gold bangles lie completely still against the dark timber with not a single clink or word left in her. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 3.3–7.2s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, quiet unhurried maternal memory): "Lúc các anh chị cần… mẹ bán ngay không do dự."
+- Turn 2, 8.3–12.4s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, gentle unbittered truth): "Không ai bảo mẹ… chờ đất lên. Mẹ cũng đâu… ghi sổ."
+- Pacing: quiet closing of the black notebook (0.0–3.3s), @BaHau's two unhurried tender sentences (3.3–7.2s and 8.3–12.4s), then silent aching remorse on @ChiKim (12.4–15.0s).
+- Throughout, only @BaHau moves the lips; @ChiKim stays completely silent; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), gentle weathered slow 72yo @BaHau.
+- All speech is over by 12.4s. From 12.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft padded thump of black leatherette notebook closing gently onto dark timber, quiet room hush, faint barely audible unsteady breath from Kim. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable writing on the black notebook, gold earrings on @BaHau (her earlobes MUST stay unadorned here), alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 3s, 8s, 13s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

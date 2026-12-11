@@ -1,61 +1,67 @@
-A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 11s; Part 1 cliffhanger connecting Diễm's upscale city spa and Tài's car on a city street, sound natural to each interior.
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 11s; daytime phone call connecting Diễm's bright modern Hanoi apartment living room and Tài's car on a city street, sound natural to each room.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A bright modern Hanoi living room window (Shots 1, 2, 4) cross-cutting to front-passenger city car interior (Shot 3), 180-degree rule: @Diem faces slightly SCREEN-LEFT in Shots 1, 2, 4; @AnhTai faces slightly SCREEN-RIGHT inside sedan in Shot 3.
+[SET & BACKGROUND LOCK]: Shots 1, 2, 4 set in a clean bright modern Hanoi apartment living room with plain cream walls (STRICTLY ZERO wall signs, ZERO lettering, ZERO posters, ZERO logos) and a bright daytime window with sheer white curtains. Shot 3 exact match to Bối cảnh · Nội thất ô tô của Tài (dark leather seats, unbranded dashboard ZERO car logos).
+[CAST PRESENCE & WARDROBE LOCK]: @Diem in DI1 (fitted wine-red dress, elegant makeup, long straight chestnut hair with SUNGLASSES KEPT PUSHED UP ON HEAD — NEVER lowered, glossy red nails, composed attentive expression); @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Diem seated at small clean table holding smartphone to ear; @AnhTai seated in passenger seat of moving sedan holding smartphone. Action: @Diem finishes hearing bridge news on phone ('Đất quê nhà mình sắp mở cầu lớn thật á?'), stands up briskly walking to bright window already connected calling @AnhTai ('Anh ơi, cuối tuần mình về thăm mẹ nhé.' → 'Tự nhiên lại về thăm mẹ à?' → 'Về sớm đi anh, không lại chậm mất.'). PROP_END (15.0s): @Diem lowering smartphone calmly beside bright daytime apartment window looking steadily ahead.
 
 [STYLE]
-Photorealistic documentary-grounded Vietnamese live-action urban family drama set in Hà Nội today; ARRI Alexa 35 look, crisp polished contemporary city realism contrasting sharply with the rustic village, natural skin texture with subtle makeup on Diễm and fine wrinkles on Tài, subtle 35mm film grain, shallow depth of field, restrained razor-sharp acting.
+Photorealistic documentary-grounded Vietnamese live-action urban family drama set in Hà Nội today; ARRI Alexa 35 look, unpolished contemporary city realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
 [LIGHTING]
-Cool clean bright recessed ceiling lighting inside an upscale contemporary city spa salon with soft specular reflections across a tall wall mirror and glass manicure table in Shots 1, 2 and 4; cool overcast daytime light through tinted sedan windows in Shot 3.
+Soft bright overcast daytime window light illuminating a tidy modern Hanoi living room in Shots 1, 2 and 4; cool overcast daylight through tinted sedan windows in Shot 3.
 
 [LOCATION]
-Shots 1, 2 and 4: an upscale modern city beauty spa interior — clean pale stone walls, sleek glass-topped manicure table holding a single small open red glass bottle of nail polish and neat cotton pads, and a tall frameless wall mirror beside the table (zero readable signs, brand logos or price menus). Shot 3: the quiet dark-leather interior of a modern city sedan paused smoothly at a daytime intersection, blurred urban traffic outside.
+Shots 1, 2 and 4: a clean bright modern Hanoi apartment living room with plain cream walls, simple glass coffee table, white sheer curtains over a large bright window overlooking blurred city buildings, zero readable signs or logos. Shot 3: dark leather interior of a modern sedan moving smoothly along a city street, blurred urban traffic outside the windscreen (match attached: Bối cảnh · Nội thất ô tô của Tài).
 
 [CHARACTERS]
 Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; each character is already in place at the first frame of their shot.
-- @Diem = Diễm, 42, eldest daughter-in-law, spa owner; slim, elegant heavy makeup, long straight chestnut-dyed hair, sunglasses pushed up on top of her head, long glossy red manicured nails; fitted wine-red dress, holding a sleek smartphone.
-- @AnhTai = Tài, 45, eldest son, businessman; broad and pot-bellied, fleshy face, side-parted slicked black hair; grey business suit with an open-collared white shirt and no tie, gold wristwatch, holding his smartphone casually to his ear inside his car.
+- @Diem = Diễm, 42, eldest daughter-in-law; slim, elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on top of her head, glossy red manicured nails; fitted wine-red dress, holding a smartphone.
+- @AnhTai = Tài, 45, eldest son, businessman; broad and pot-bellied, fleshy face, side-parted slicked black hair; grey business suit with open-collared white shirt and no tie, gold wristwatch, holding his smartphone to his ear inside his car.
 Nobody else appears in focus.
 
 [SHOT LIST — 4 shots, hard cuts only at the marked seconds]
-- Shot 1, 0–4s: 50mm medium shot at the glass manicure table inside the modern spa — @Diem (fitted wine-red dress, sunglasses pushed up on hair, red nails) holds her smartphone casually to her ear resting her manicured hand near a small open red nail polish bottle, snaps a brief impatient question, then freezes suddenly as Hưng's news lands on the other end; locked off.
-- Shot 2, 4–8s: 50mm medium shot beside the manicure table and tall wall mirror — @Diem (fitted wine-red dress, sunglasses pushed up on hair, red nails) stands up abruptly from her chair, accidentally brushing the small red nail polish bottle so it tips cleanly onto its side across the glass tabletop; stepping immediately toward the tall mirror, she dials her husband fast and tells him they are visiting mother this weekend; locked off.
-- Shot 3, 8–11s: 65mm close-up from the front passenger angle inside Tài's modern car — @AnhTai (grey business suit, open-collared white shirt, gold watch) raises one eyebrow in genuine surprise on the phone asking why they are suddenly visiting mother; locked off.
-- Shot 4, 11–15s: 85mm close-up framed cleanly through the tall spa mirror onto @Diem (fitted wine-red dress, sunglasses pushed up on hair, red nails)'s sharp calculating reflection — she delivers her icy parting line to her husband and holds a cold focused stare in silence; slow subtle push-in.
-- Continuity: immediate direct payoff to the land broker's phone call in the previous scene closing the sequence on a tense urban cliffhanger.
-- Incoming handoff: Cuts directly along the active phone line from Hưng's urgent call straight into @Diem's modern unbranded city spa, then cross-cuts to @AnhTai's city sedan.
-- Outgoing handoff: Settles on a slow push-in onto @Diem's cold unwavering reflection in the tall spa mirror in chilly silence — razor-sharp cliffhanger ending Part 1.
+- Shot 1, 0–4s: 50mm medium shot inside the bright modern Hanoi living room — @Diem (fitted wine-red dress, sunglasses pushed up on hair, red nails) holds her smartphone to her ear reacting with bright sudden surprise at the new bridge news, taps end-call at 2.6–3.0s, and stands up briskly from her chair; locked off.
+- Shot 2, 4–8s: 50mm medium shot beside the bright sheer-curtained living room window — @Diem (fitted wine-red dress, sunglasses pushed up on hair, red nails) stands poised holding her smartphone to her ear already connected on a new call to her husband, telling him briskly they are going back to visit mother this weekend; locked off.
+- Shot 3, 8–11s: 65mm close-up inside Tài's car — @AnhTai (grey business suit, open-collared white shirt, gold wristwatch) glances mildly sideways in genuine surprise on the phone asking why they are suddenly visiting mother; locked off.
+- Shot 4, 11–15s: 75mm close-up on @Diem (fitted wine-red dress, sunglasses pushed up on hair, red nails) standing by the bright daytime window — she speaks her decisive closing line into the phone, lowers the phone cleanly, and gazes steadily ahead in quiet silence; locked off.
+- Continuity: immediate direct continuation from Hưng's phone call at the village tea stall, bridging into the family weekend reunion in Part 2.
+- Incoming handoff: Cuts cleanly along the active phone line from Hưng's call at the village tea stall straight into @Diem's bright Hanoi living room, cross-cutting to @AnhTai's city sedan.
+- Outgoing handoff: Settles cleanly on @Diem lowering her phone beside the bright daytime window with a steady composed expression closing Part 1.
 - Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
-- Eyelines: @Diem faces slightly screen-left in Shots 1–2 and locks straight onto her own reflection in Shot 4; @AnhTai faces slightly screen-right inside his car in Shot 3.
+- Eyelines: @Diem faces slightly screen-left in Shots 1, 2 and 4; @AnhTai faces slightly screen-right inside his car in Shot 3.
 
 [TIMELINE — second by second]
-Restrained razor-sharp Vietnamese urban realism, sudden calculating greed without theatrical overacting; one clear physical action per second; clothing stays fully worn.
-- 0–1s (Second 1, Shot 1): Seated smoothly at the sleek glass manicure table beside a small open bottle of red nail polish, @Diem presses her smartphone to her ear and snaps fast in her bright sharp 42-year-old voice.
-- 1–2s (Second 2, Shot 1): @Diem finishes asking impatiently what news Hưng is calling about so urgently cleanly by 2.2s and closes her mouth.
-- 2–3s (Second 3, Shot 1): Listening to the other end of the line, @Diem's restless fingers freeze completely motionless beside the small red polish bottle.
-- 3–4s (Second 4, Shot 1): @Diem's dark eyes widen sharply with sudden greedy focus in silence before the cut.
-- 4–5s (Second 5, CUT to Shot 2): @Diem pushes up abruptly from her chair; her forearm brushes the small glass bottle of red nail polish cleanly onto its side across the glass table as a small glossy drop spreads slowly on the tabletop.
-- 5–6s (Second 6, Shot 2): Ignoring the tipped polish bottle completely, @Diem takes two brisk steps to the tall mirror wall, taps her husband's number and begins speaking rapidly in her crisp 42-year-old voice.
-- 6–7s (Second 7, Shot 2): @Diem tells @AnhTai briskly that they are going back to visit mother this weekend, finishing cleanly by 7.3s.
-- 7–8s (Second 8, Shot 2): @Diem holds the phone tightly to her ear gazing sharply into the mirror in silence before the cut.
-- 8–9s (Second 9, CUT to Shot 3): Inside his quiet dark-leather city car, @AnhTai pauses holding his smartphone to his ear, raising one brow mildly as he asks in his deep 45-year-old baritone.
-- 9–10s (Second 10, Shot 3): @AnhTai finishes asking why they are suddenly visiting mother cleanly by 10.4s and closes his mouth, waiting curiously.
-- 10–11s (Second 11, Shot 3): @AnhTai taps his gold-watched wrist once lightly against the leather armrest in silence before the cut.
-- 11–12s (Second 12, CUT to Shot 4): Slow subtle push-in onto @Diem's sharp composed face reflected in the tall frameless spa mirror — her red lips curve into a tiny cold smile as she starts speaking low and crisply in her 42-year-old voice.
-- 12–13s (Second 13, Shot 4): @Diem delivers her chilling warning to go back early before they lose their share, ending cleanly by 13.4s.
-- 13–14s (Second 14, Shot 4): @Diem closes her mouth cleanly, lowering the smartphone slowly from her ear while locking eyes with her own sharp reflection.
-- 14–15s (Second 15, Shot 4): The slow push-in rests on @Diem's cold unwavering eyes in the mirror in total tense silence. The sequence settles on this as its final frame.
+Restrained everyday Vietnamese urban realism, brisk decisive energy without melodrama; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Inside the bright modern Hanoi living room beside the simple glass coffee table, @Diem holds her smartphone to her ear and starts speaking quickly at 0.4s in her bright 42-year-old voice.
+- 1–2s (Second 2, Shot 1): @Diem asks in clipped surprise whether the new bridge is really opening near their hometown village.
+- 2–3s (Second 3, Shot 1): @Diem finishes her startled question cleanly by 2.5s, closes her mouth, and taps end-call neatly on her phone screen at 2.6–3.0s.
+- 3–4s (Second 4, Shot 1): @Diem stands up briskly from her chair, lifting her phone to dial her husband before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Standing beside the bright sheer-curtained apartment window with her new call already connected to @AnhTai, @Diem starts speaking fast at 4.5s in her crisp 42-year-old voice.
+- 5–6s (Second 6, Shot 2): @Diem tells @AnhTai briskly that they should go back to visit mother this weekend.
+- 6–7s (Second 7, Shot 2): @Diem finishes cleanly by 6.8s and closes her mouth while looking out past the bright window.
+- 7–8s (Second 8, Shot 2): @Diem holds the phone steadily to her ear listening quietly before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Inside his dark-leather city sedan, @AnhTai holds his smartphone to his ear and starts asking in genuine surprise at 8.4s in his deep 45-year-old baritone.
+- 9–10s (Second 10, Shot 3): @AnhTai asks why they are suddenly planning to visit mother this weekend.
+- 10–11s (Second 11, Shot 3): @AnhTai finishes cleanly by 10.4s, closes his mouth, and rests his gold-watched wrist lightly on the leather armrest in silence before the cut.
+- 11–12s (Second 12, CUT to Shot 4): Close-up on @Diem beside the bright living room window — she gives a brief composed smile and starts speaking low and crisply at 11.4s in her 42-year-old voice.
+- 12–13s (Second 13, Shot 4): @Diem urges @AnhTai firmly to head back early so they do not fall behind.
+- 13–14s (Second 14, Shot 4): @Diem finishes cleanly by 13.4s, closes her mouth cleanly, and lowers the smartphone slowly from her ear.
+- 14–15s (Second 15, Shot 4): @Diem stands calmly beside the bright daytime window gazing steadily ahead in quiet stillness. The sequence settles on this as its final frame.
 
 [AUDIO]
 - Dialogue in Vietnamese with exact lip-sync, four spoken turns in this order, each said exactly once (no subtitles):
-- Turn 1, 0.4–2.2s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, speaking quickly in short lively phrases, every word still clear, brisk and impatient): "Tin gì mà chú gọi gấp thế?"
-- Turn 2, 5.3–7.3s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, speaking quickly in short lively phrases, every word still clear, urgent and decisive): "Anh ơi, cuối tuần mình về thăm mẹ."
-- Turn 3, 8.4–10.4s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, speaking at a natural, even conversational pace, surprised and quizzical): "Tự nhiên lại về thăm mẹ à?"
-- Turn 4, 11.4–13.4s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, speaking at a natural, even conversational pace, low, cold and calculating): "Về sớm đi anh, kẻo mất phần."
-- Pacing: @Diem's impatient answer (0.4–2.2s), silent startled shock and tipped nail polish bottle (2.2–5.3s), @Diem's urgent weekend plan (5.3–7.3s, silent 7.3–8.4s), @AnhTai's puzzled question (8.4–10.4s, silent 10.4–11.4s), @Diem's icy cliffhanger line (11.4–13.4s), then 1.6 seconds of chilling silence (13.4–15.0s).
-- Throughout, only the on-screen speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
-- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp interplay between 42yo crisp @Diem and 45yo deep @AnhTai.
+- Turn 1, 0.4–2.8s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped delivery, speaking quickly in short lively phrases, every word still clear, startled): "Đất quê nhà mình sắp mở cầu lớn thật á?"
+- Turn 2, 4.5–6.8s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped delivery, speaking quickly in short lively phrases, every word still clear, brisk and decisive): "Anh ơi, cuối tuần mình về thăm mẹ nhé."
+- Turn 3, 8.4–10.4s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, speaking at a natural, even conversational pace, surprised): "Tự nhiên lại về thăm mẹ à?"
+- Turn 4, 11.4–13.4s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped delivery, speaking at a natural, even conversational pace, low and firm): "Về sớm đi anh, không lại chậm mất."
+- Pacing: @Diem's startled reaction (0.4–2.5s), quiet pause and cut to window (2.5–4.5s), @Diem calling @AnhTai (4.5–6.8s, silent 6.8–8.4s), @AnhTai's surprised reply (8.4–10.4s, silent 10.4–11.4s), @Diem's decisive final line (11.4–13.4s), then quiet stillness (13.4–15.0s).
+- Throughout, only the on-screen speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), clear contrast between 42yo bright @Diem and 45yo deep @AnhTai.
 - All speech is over by 13.4s. From 13.4s to 15.0s nobody says a word.
 - Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
-- SFX: subtle spa air-conditioning hum, sharp clink of small glass nail polish bottle tipping onto glass tabletop at 4.5s, quick crisp high-heel steps on stone tile, muffled car cabin hum and distant city traffic (8–11s), quiet tense indoor stillness (11–15s). Ambience matches each room cleanly to 15.0s. No music.
+- SFX: quiet modern apartment room tone (0–8s & 11–15s), soft phone screen tap at 2.8s, muffled luxury car cabin hum and distant city traffic (8–11s). Ambience matches each location cleanly to 15.0s. No music.
 
 [AVOID]
-On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), spa salon signs, brand names on polish bottle or phone, shattering glass or excessive spilling mess, theatrical grimacing, exaggerated villainous cackling or melodrama, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 11s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), sunglasses worn over eyes, readable signs or car logos, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 11s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

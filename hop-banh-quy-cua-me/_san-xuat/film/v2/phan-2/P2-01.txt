@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 7s, 12s; crisp late-October morning outside Bà Hậu's old Red River village gate and front veranda as three city sedans pack the narrow lane, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A narrow village lane outside open iron gate (Shots 1, 3–4) and far-right outer veranda steps (Shot 2), 180-degree rule: three dark sedans parked left-to-right along lane; @AnhTai and @Diem face SCREEN-RIGHT toward house veranda; @BaXoan stands outside gate looking SCREEN-RIGHT into courtyard.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Cổng và ngõ, Bối cảnh · Sân gạch nhìn ra cổng sắt (Plate B), and Bối cảnh · Hiên nhà bà Hậu in crisp late-October morning sun. Gift bags pile STRICTLY on far-right outer brick veranda steps leaving shaded left veranda open for wheelchair next. Strictly NO car brand logos, NO shop signs or text.
+[CAST PRESENCE & WARDROBE LOCK]: @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch, spinning unmarked car key fob); @Diem in DI1 (fitted wine-red dress, sunglasses pushed up on chestnut hair, glossy red nails, red high heels, BRIGHT UNCOVERED SMILING FACE — ZERO tissue over nose); @BaXoan in XO1 (faded floral bà ba blouse, black trousers, bamboo hand fan).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): three sleek unbranded dark sedans packed bumper-to-bumper along lane; @Diem carries bright colorful gift bags in both empty hands; empty blue-tarp motorbike repair corner to left. Action: @Diem stacks colorful gift bags onto far-right outer brick veranda steps as @AnhTai directs; @BaXoan leans by gatepost mocking the sudden crowd of cars. PROP_END (15.0s): colorful gift bags piled high on far-right outer veranda steps while @BaXoan fans calmly outside open iron gate.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism with stark contrast between dusty ochre village walls and glossy urban cars, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Bright crisp late-October morning sunlight filtering slantwise across the narrow concrete village lane, red-brick courtyard, and ochre veranda walls; crisp metallic reflections on three dark city sedans and glossy colorful gift bags; natural open daylight with soft tree shadows.
+
+[LOCATION]
+Two adjoining exterior spots of the old three-bay village house: (1) The narrow concrete village lane right outside the open iron gate (Bối cảnh · Cổng và ngõ), packed bumper-to-bumper with three sleek dark urban sedans with plain unmarked grilles and blank plates, the modest blue-tarpaulin motorbike repair corner sitting empty to the left; (2) The far-right outer red-brick veranda steps (Bối cảnh · Hiên nhà bà Hậu) directly inside the gate where colorful glossy gift bags, fruit hampers and milk boxes are being stacked high, leaving the shaded left veranda completely open ahead for Bà Hậu's wheelchair. Match the attached location images (Bối cảnh · Cổng và ngõ; Bối cảnh · Hiên nhà bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; every character is already in place in the natural village sunlight.
+- @AnhTai = Tài, 45, eldest son, construction company director; broad and pot-bellied, fleshy face, side-parted slicked black hair, loud confident smile; grey business suit with open-collared white shirt and no tie, gold wristwatch, polished black shoes, car key fob spinning on one finger (no brand logo).
+- @Diem = Diễm, 42, eldest daughter-in-law, spa owner; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on her head, long glossy red manicured nails, bright uncovered smiling face; fitted wine-red dress, cream designer-style handbag with plain clasp, red high heels, both hands occupied carrying colorful gift bags.
+- @BaXoan = Bà Xoan, 60, lively village tea-stall neighbor standing just outside the open iron gate; round sunburnt face with deep laugh lines, short grey-streaked hair, quick amused knowing eyes; faded floral cotton bà ba blouse, black trousers, holding a worn bamboo hand fan.
+Other distant relatives unloading bags remain softly out of focus in the wide shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–3s: 28mm wide establishing shot down the narrow concrete village lane (Bối cảnh · Cổng và ngõ) — three sleek dark city sedans are parked bumper-to-bumper packing the entire lane outside the open iron gate while @AnhTai (grey business suit, open white collar) and @Diem (fitted wine-red dress, sunglasses on head, bright uncovered face) walk smoothly past the gate carrying colorful gift bags toward the courtyard; locked off, 100% SILENT of speech.
+- Shot 2, 3–7s: 45mm medium shot on the sunlit far-right outer brick veranda steps (Bối cảnh · Hiên nhà bà Hậu) — @Diem (fitted wine-red dress, red high heels, glossy red manicured nails, uncovered smiling face) sets two bright colorful gift bags onto an already crowded pile of fruit baskets and gift boxes stacked along the far-right outer veranda steps while @AnhTai (grey business suit, gold wristwatch, car key fob on finger) gestures briskly toward the steps as he directs her loudly before turning toward the shaded left veranda; locked off.
+- Shot 3, 7–12s: 50mm medium-close shot right outside the open iron gate along the crowded concrete lane (Bối cảnh · Cổng và ngõ) — @BaXoan (faded floral bà ba blouse, black trousers, bamboo hand fan) leans calmly beside the gatepost eyeing the line of three parked city sedans and speaking dryly with quick rural sarcasm; locked off.
+- Shot 4, 12–15s: 75mm close-up on @BaXoan (faded floral bà ba blouse, bamboo hand fan) standing outside the open iron gate, gently fanning her chin with slow amused eyes as she watches the noisy bustle inside the brick courtyard in knowing silence; locked off, 100% SILENT of speech.
+- Continuity: opens the first-weekend late-October morning one month after Bà Hậu's hospital stay; establishes the three parked city cars crowding the village lane, the colorful gift bags piled strictly along the far-right outer brick veranda steps, and Diễm arriving brightly with an uncovered smiling face.
+- Incoming handoff: New chapter opening in crisp late-October morning sunlight — establishes three city sedans packing the narrow concrete village lane outside Bà Hậu's open iron gate and gift bags piling onto the brick veranda.
+- Outgoing handoff: Settles on @BaXoan fanning calmly outside the iron gate looking in toward the sunlit front veranda, leading smoothly onto the veranda arrival inside.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — cars line the lane left-to-right toward the open iron gate; @AnhTai and @Diem face right toward the house veranda; @BaXoan stands outside the gate looking right into the courtyard.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, crisp satirical village contrast between flashy sudden generosity and neighborhood memory; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Total silence of speech — wide morning view down the narrow concrete village lane showing three sleek dark city sedans parked tightly bumper-to-bumper outside the open iron gate.
+- 1–2s (Second 2, Shot 1): @AnhTai in his grey suit and @Diem in her wine-red dress carry glossy colorful gift bags briskly through the open iron gate toward the red-brick courtyard.
+- 2–3s (Second 3, Shot 1): Sunlight glints off car hoods and bright ribbons as the narrow village lane looks completely choked by urban vehicles before the cut.
+- 3–4s (Second 4, CUT to Shot 2): On the sunlit far-right outer brick veranda steps of the old three-bay house, @Diem sets bright colorful gift bags neatly onto the growing heap of gift hampers while @AnhTai spins his car key fob and starts speaking loudly from 3.3s in his 45-year-old deep baritone.
+- 4–5s (Second 5, Shot 2): @AnhTai points briskly with his chin toward the far-right outer veranda steps, pleased with the flashy display of gifts piled beside the walkway.
+- 5–6s (Second 6, Shot 2): @Diem smooths her wine-red dress with empty red-manicured fingers and a bright bare uncovered smile while @AnhTai boasts briskly that the whole family is present today.
+- 6–7s (Second 7, Shot 2): @AnhTai finishes his brisk instruction cleanly by 6.4s, closes his mouth with a smug grin, and turns his gaze toward the shaded left veranda before the cut.
+- 7–8s (Second 8, CUT to Shot 3): Just outside the open iron gate beside the parked sedans, @BaXoan in her faded floral bà ba blouse rests one hand lightly on her hip, eyes sweeping down the three cars as she begins speaking crisply in her 60-year-old raspy village voice.
+- 8–9s (Second 9, Shot 3): @BaXoan gives one small dry flutter of her bamboo hand fan toward the glossy sedan bumpers while remarking aloud that not a single car showed up during the hospital stay.
+- 9–10s (Second 10, Shot 3): @BaXoan shifts her amused sharp eyes back toward the crowded courtyard veranda, pointing subtly with her chin at the packed lane.
+- 10–11s (Second 11, Shot 3): @BaXoan delivers her dry biting contrast about the narrow village lane suddenly overflowing with city cars today.
+- 11–12s (Second 12, Shot 3): @BaXoan lands her sharp final word cleanly by 11.1s and closes her mouth with a dry knowing half-smile as a car door clicks shut faintly in the background before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — close-up on @BaXoan outside the open iron gate, sunburnt cheeks creased with wry laugh lines, fanning herself slowly with her bamboo fan.
+- 13–14s (Second 14, Shot 4): @BaXoan's quick amused eyes watch quietly toward the sunlit veranda where the flashy family reunion begins.
+- 14–15s (Second 15, Shot 4): Soft morning sunlight warms @BaXoan's unfooled face as she gives one tiny knowing blink. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 3.3–6.4s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, speaking at a natural, even conversational pace, brisk and showy): "Xếp hết quà lên bậc hiên đi, nay về đủ mặt."
+- Turn 2, 7.4–11.1s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, quick sharp teasing rural Northern Hà Nội accent, speaking at a natural, even conversational pace, dry and pointed): "Lúc nằm viện không thấy cái xe nào. Giờ thì kín ngõ."
+- Pacing: silent establishing of three city cars packing the lane (0.0–3.3s), @AnhTai ordering gifts stacked on veranda (3.3–6.4s, silent beat 6.4–7.4s), @BaXoan's crisp sarcastic observation outside the gate (7.4–11.1s), then quiet knowing silence (11.1–15.0s).
+- Throughout, only the active speaker moves the lips; @Diem stays silent in this sequence; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between booming 45yo @AnhTai and raspy folksy 60yo @BaXoan.
+- All speech is over by 11.1s. From 11.1s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: muted thud of car doors closing along the lane, rustling glossy paper gift bags set onto brick steps, faint metal key fob clink, soft swish of bamboo hand fan, morning village sparrows. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable car license plates or car brand badges, readable gift bag logos, @Diem holding a tissue or covering her nose, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 3s, 7s, 12s, jump cuts, extra people crowding the foreground, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

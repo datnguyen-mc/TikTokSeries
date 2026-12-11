@@ -103,7 +103,12 @@ def check_file(path: str) -> tuple[list[str], list[str]]:
                 if e_t > b - 0.25:
                     warns.append(f"Turn {tnum} ghi mốc hết {e_t}s quá sát mốc cắt {b}s (nên chừa >= 0.4s)")
                 break
-    if turns and not (22 <= total_syll <= 54):
+    is_solitary_whisper = (
+        len(turns) == 1
+        and total_syll <= 8
+        and any(k in turns[0][3].lower() for k in ("whisper", "hushed", "faint"))
+    )
+    if turns and not is_solitary_whisper and not (22 <= total_syll <= 54):
         warns.append(f"Tổng số âm tiết = {total_syll} (khuyến nghị 24–30 âm tiết cho clip có đoạn lặng dài, 34–52 âm tiết cho clip đối thoại)")
 
     # 5. Character tag anti-burn safeguard in AVOID

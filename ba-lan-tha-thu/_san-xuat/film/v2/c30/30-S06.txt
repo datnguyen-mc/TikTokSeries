@@ -7,7 +7,7 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @CoXuyen (Cô Xuyến, a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder): exact outfit/face/voice of attached 'Cô Xuyến · Áo bông'.
 - @BacKhach (Bác khách quen, a grey-haired 60-year-old Vietnamese man in a dark flat cap): exact outfit/face/voice of attached 'Bác khách quen · Áo nâu'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] 50mm two-shot at a low table, CoXuyen standing on the left with a bowl, BacKhach seated on the right, locked off.
 

@@ -2,11 +2,11 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
 
-[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described.
+[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described. Axis: simmering stockpot LEFT, stainless prep table & stacked bowls RIGHT, curtained doorway back-right.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @CoXuyen (Cô Xuyến, a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder): exact outfit/face/voice of attached 'Cô Xuyến · Áo hoa tạp dề'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] 50mm medium shot at the sink, locked off. Eyeline: CoXuyen looks toward screen-right, at the person just off camera, never into the lens.
 

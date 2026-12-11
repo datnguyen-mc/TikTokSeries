@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 12s; cold November drizzle afternoon on the front veranda of Bà Hậu's house as Tài coldly banishes Nghĩa and Nết out to the garden shed and forbids them from entering mother's bedroom, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A rainy front veranda corridor axis, 180-degree rule: @AnhTai stands dry strictly SCREEN-RIGHT under tiled veranda eaves looking left; @Nghia and @Net stand wet strictly SCREEN-LEFT on damp brick edge facing right, then looking at each other in Shot 4.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Hiên nhà bà Hậu and Bối cảnh · Hiên nhà góc cửa sổ buồng (Plate B) in cold overcast November afternoon drizzle: weathered ochre wall, dark round lim-wood pillars, dripping clay roof eaves, damp red bricks glistening outside. Strictly NO bright sun, NO summer dry courtyard.
+[CAST PRESENCE & WARDROBE LOCK]: @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch, kept dry under eaves); @Nghia in NG1 (faded blue denim work jacket with mended left shoulder patch darkened by drizzle, ten grease-blackened fingertips, worn canvas shoes); @Net in NE1 (faded navy-blue tiny-flower shirt darkened at shoulders, plain black trousers, carrying folded clear plastic raincoat and conical palm-leaf hat over her arm ready for next clip).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Nghia's dented red metal toolbox and rolled reed sleeping mat already stacked outside on wet veranda brick edge; @Net holds damp cloth bundle plus FOLDED CLEAR PLASTIC RAINCOAT AND CONICAL PALM-LEAF HAT (nón lá) visibly over her arm. Action: @AnhTai banishes them to garden shed; @Nghia calmly lifts heavy dented red toolbox in rain and murmurs for @Net to come along. PROP_END (15.0s): @Nghia holding dented red toolbox beside @Net carrying cloth bundle, folded clear raincoat, and conical hat turning toward rear garden passage.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in rainy village realism, chilly misty grey November afternoon tones, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Muted cold grey rainy November afternoon daylight filtering through heavy cloud mist; wet red courtyard bricks glisten darkly while soft flat daylight illuminates the sheltered tiled veranda under the dripping eaves.
+
+[LOCATION]
+The front veranda and wet brick edge of Bà Hậu's old three-bay village house in cold afternoon drizzle: ochre walls, dark wooden pillars, tiled roof eaves dripping thin streams of rainwater, damp red courtyard bricks glistening outside, and Nghĩa's dented red metal toolbox plus a rolled reed sleeping mat already stacked outside on the wet veranda edge in the falling drizzle. Match the attached location image (Bối cảnh · Hiên nhà bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all three characters are already in place in the first frame.
+- @AnhTai = Tài, 45, eldest son standing dry under the tiled veranda eaves on the RIGHT; broad and pot-bellied, fleshy face, side-parted slicked black hair, cold patronizing composure; grey business suit with open-collared white shirt and no tie, gold wristwatch, polished black shoes.
+- @Nghia = Nghĩa, 34, youngest son standing quietly on the damp brick edge on the LEFT in fine cold drizzle; thin, dark tanned skin, short untidy black hair, ten fingertips stained black with engine grease; faded blue denim work jacket with mended patch on left shoulder over grey T-shirt, dark grease-stained work trousers, worn canvas shoes.
+- @Net = Nết, 30, gentle youngest daughter-in-law standing silently beside @Nghia holding her damp faded cloth bundle close to herself with her folded clear plastic raincoat and a conical palm-leaf hat (nón lá) tucked over her arm; slim, sun-browned skin, round face, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers darkened by drizzle at the shoulders, plain black trousers, plastic sandals.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot across the dripping front veranda (Hiên nhà) in grey November drizzle — @AnhTai (grey business suit, open-collared white shirt) stands dry under the eaves looking coldly down at @Nghia (faded blue denim work jacket) and @Net (faded navy-blue tiny-flower shirt, holding her cloth bundle with folded clear plastic raincoat and conical palm-leaf hat over her arm) on the wet brick step, pronouncing their banishment to the garden shed; locked off.
+- Shot 2, 5–9s: 65mm medium close-up under the dripping veranda eaves (Hiên nhà) — @AnhTai (grey business suit, gold wristwatch) gestures once coldly toward the misty back garden, ordering them to move their belongings out immediately and forbidding them from entering mother's bedroom; locked off.
+- Shot 3, 9–12s: 50mm medium-low shot on the wet red-brick veranda edge (Hiên nhà) — @Nghia's dented red metal toolbox sits stacked outside in the falling drizzle beside a rolled sleeping mat; @Nghia (faded blue denim work jacket, grease-blackened fingers) steps calmly into the rain, grips the cold wet metal handle and lifts his heavy red toolbox without a single word of protest; locked off, 100% SILENT of speech.
+- Shot 4, 12–15s: 65mm medium two-shot in cold fine November rain outside the eaves (Sân gạch) — @Nghia (faded blue denim work jacket, holding red toolbox) glances softly at @Net (faded navy-blue tiny-flower shirt, holding her cloth bundle plus folded clear plastic raincoat and conical palm-leaf hat over her arm) and murmurs quietly for her to come along; locked off.
+- Continuity: master cold November afternoon rain setup; establishes Nghĩa's dented red metal toolbox moved outside into the drizzle, @Net carrying her folded clear plastic raincoat and conical palm-leaf hat over her arm ready to put on in the garden rain, and the strict ban forbidding the youngest couple from entering mother's bedroom.
+- Incoming handoff: Afternoon cold-rain time jump after the courtyard confrontation — opens cleanly on the grey misty veranda as @AnhTai delivers the household sentence banishing the youngest couple to the garden shed.
+- Outgoing handoff: Settles on @Nghia holding his heavy red metal toolbox beside @Net carrying her cloth bundle, folded clear plastic raincoat and conical palm-leaf hat in the cold drizzle, turning calmly toward the side passage leading to the rear garden path.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @AnhTai stands dry right looking left down at @Nghia and @Net; @Nghia and @Net stand wet left looking right, then toward each other in Shot 4.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, cold family expulsion against silent dignified endurance; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Under the dripping tiled eaves in grey November drizzle, @AnhTai stands dry in his grey business suit looking coldly down at @Nghia and @Net on the wet brick step and begins speaking firmly at 0.4s in his heavy 45-year-old baritone.
+- 1–2s (Second 2, Shot 1): @AnhTai states condescendingly that out of respect for mother he will not make a bigger scene.
+- 2–3s (Second 3, Shot 1): @AnhTai decrees coldly that from today onward the youngest couple will live out in the garden shed.
+- 3–4s (Second 4, Shot 1): @AnhTai holds his cold unyielding stare while @Nghia and @Net stand completely silent in the cold mist.
+- 4–5s (Second 5, Shot 1): @AnhTai finishes cleanly by 4.2s as fine cold drizzle drips evenly from the eaves between the dry porch and the wet bricks before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium close-up on @AnhTai lifting his wristwatch hand once coldly toward the back garden and starting to speak sharply at 5.3s in his deep commanding 45-year-old baritone.
+- 6–7s (Second 7, Shot 2): @AnhTai orders them briskly to haul all their things outside immediately.
+- 7–8s (Second 8, Shot 2): @AnhTai lays down his strict cold ban forbidding them from setting foot inside mother's bedroom.
+- 8–9s (Second 9, Shot 2): @AnhTai finishes cleanly by 8.3s, snaps his mouth shut and turns slightly back toward the warm dry house interior in silence before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Total silence — medium-low shot on the rain-darkened veranda edge where @Nghia's dented red metal toolbox and rolled reed mat sit wet in the drizzle.
+- 10–11s (Second 11, Shot 3): @Nghia bends steadily in his faded blue denim work jacket, wrapping his grease-stained fingers around the damp metal handle of the red toolbox.
+- 11–12s (Second 12, Shot 3): @Nghia hoists the heavy red metal toolbox cleanly off the wet bricks and tucks the rolled mat firmly beneath his other arm before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Medium close-up in the cold drizzle on @Nghia glancing gently toward @Net's rain-dappled face and beginning to murmur softly at 12.3s in his quiet husky 34-year-old baritone.
+- 13–14s (Second 14, Shot 4): @Nghia tells @Net gently to come along and say nothing more, his low voice calm and steady.
+- 14–15s (Second 15, Shot 4): @Nghia finishes cleanly by 14.1s as @Net gives one tiny silent nod clutching her cloth bundle with her folded clear plastic raincoat and conical palm-leaf hat tucked over her arm, both turning steadily toward the rear garden passage. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.2s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, Northern Hà Nội accent, speaking at a natural, even conversational pace, cold and final): "Nể mẹ, anh không làm to chuyện. Từ nay ra lán vườn ở."
+- Turn 2, 5.3–8.3s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, Northern Hà Nội accent, speaking at a natural, even conversational pace, stern and unforgiving): "Dọn hết đồ ra ngoài. Cấm bước vào buồng mẹ."
+- Turn 3, 12.3–14.1s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, Northern Hà Nội accent, speaking at a natural, even conversational pace, gentle and resigned): "Đi em. Đừng nói gì nữa."
+- Pacing: @AnhTai's cold banishment decree (0.4–4.2s, silent 4.2–5.3s), his strict bedroom ban (5.3–8.3s), silent lifting of the wet red metal toolbox (8.3–12.3s), then @Nghia's quiet tender murmur to his wife (12.3–14.1s, silent 14.1–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; @Net stays completely silent; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), stark contrast between booming heavy 45yo @AnhTai and quiet husky 34yo @Nghia.
+- All speech is over by 14.1s. From 14.1s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: steady cold November drizzle pattering on tile eaves and wet courtyard bricks, water dripping steadily off roof edge, metallic clunk and handle rattle of heavy red toolbox lifted off brick, wet canvas shoes stepping on damp courtyard. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), sunny dry weather, physical pushing or throwing of belongings, theatrical grimacing, exaggerated weeping or melodrama, clean unstained fingers on @Nghia, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 12s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

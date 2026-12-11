@@ -1,5 +1,11 @@
 A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 12s; late quiet night inside the exact same bedroom corner as the previous scene, sound and action continuous across the cuts.
 
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, exact match to attached warm amber night bedroom frame (headboard REAR-LEFT, feet FRONT-RIGHT — locking @Net on right beside @BaHau's functional LEFT hand!), 180-degree rule: @BaHau strictly SCREEN-LEFT on wooden bed facing gently right; @Net strictly SCREEN-RIGHT on low wooden stool facing left.
+[SET & BACKGROUND LOCK]: Exact match to attached previous warm amber night bedroom frame and Bối cảnh · Buồng mẹ đêm cửa sổ vườn (Plate B): dark wooden four-poster bed, tucked white mosquito net, wooden-barred rear window on back wall, low wooden stool beside near-right bed edge, warm tungsten bedside lamp. Anatomy anti-bug lock: because @Net sleeps at right bed edge, @BaHau MUST lift strictly her functional LEFT hand (NEVER weak right arm!).
+[CAST PRESENCE & WARDROBE LOCK]: @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin, dozing tiredly onto folded forearms along right bed edge); @BaHau in BH1 (faded brown traditional blouse, black velvet headband, SMALL GOLD STUD EARRINGS IN BOTH EARS, weak limp RIGHT arm completely motionless along far-left wall, functional weathered LEFT hand rising gently in Shot 4).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): thin cotton quilt over @BaHau's torso; water glass on small bedside table. Action: @Net tucks quilt neatly over @BaHau's shoulder murmuring why calling her 'mẹ' means everything (orphan since age nine), folds arms along right bed edge and drifts off asleep; @BaHau slowly raises ONLY her weathered functional LEFT hand gently stroking @Net's dark hair once with deep maternal tenderness. PROP_END (15.0s): @BaHau's frail weathered LEFT hand resting lovingly on sleeping @Net's dark hair in warm night stillness.
+
 [STYLE]
 Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in domestic realism identical to the attached previous bedroom frame, intimate warm low-lit nighttime atmosphere, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
@@ -7,7 +13,7 @@ Photorealistic documentary-grounded Vietnamese live-action rural family drama se
 Warm dim amber glow from the bedside wall bulb identical to the attached previous bedroom frame, deep peaceful village darkness outside the wooden-barred window.
 
 [LOCATION]
-The exact same left-bay bedroom corner of Bà Hậu's village house from the attached previous saved frame: old dark-wood bed with tucked white mosquito net, thin cotton quilt, wooden bedside table with water glass, wooden-barred window on the rear wall, low wooden stool beside the bed edge. Match the attached previous bedroom frame identically.
+The exact same left-bay bedroom corner of Bà Hậu's village house from the attached previous saved frame: old dark-wood bed with headboard set against the back-left wall and feet angled toward front-right (so @BaHau's weak limp RIGHT arm lies along the far-left side and her functional LEFT arm lies along the near-right edge closest to @Net), tucked white mosquito net, thin cotton quilt, wooden bedside table with water glass, wooden-barred window on the rear wall, low wooden stool beside the bed edge. Match the attached previous bedroom frame identically.
 
 [CHARACTERS]
 Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the dark-wood bed, tucked white mosquito net, warm amber light and wall from the attached previous saved frame; only the two characters below are in the room.
@@ -18,7 +24,7 @@ Nobody else appears in the shot.
 [SHOT LIST — 4 shots, hard cuts only at the marked seconds]
 - Shot 1, 0–5s: 50mm warm medium two-shot matching the exact previous bedroom axis — @Net (faded navy-blue tiny-flower shirt, black trousers) (right) gently pulls the edge of the cotton quilt neatly over @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings)'s shoulder (left) and whispers softly about making lotus-seed porridge tomorrow; locked off.
 - Shot 2, 5–9s: 65mm close-up of @Net (faded navy-blue tiny-flower shirt, black trousers) folding her arms softly along the wooden bed edge and resting her cheek gently down onto her forearm, eyes heavy with peaceful tiredness as she murmurs why calling Bà Hậu "mother" means everything to her; locked off.
-- Shot 3, 9–12s: 50mm quiet two-shot beside the wooden bed — @Net (faded navy-blue tiny-flower shirt, black trousers)'s eyes close smoothly as she drifts off to sleep resting her head beside the bed edge, while on the pillow @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings)'s lucid dark eyes soften warmly looking down at @Net's dark hair; locked off, 100% SILENT of speech.
+- Shot 3, 9–12s: 50mm quiet two-shot beside the wooden bed — @Net (faded navy-blue tiny-flower shirt, black trousers) closes her eyes resting tiredly against her forearm, drifting off in quiet exhaustion beside the bed edge, while on the pillow @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings)'s lucid dark eyes soften warmly looking down at @Net's dark hair; locked off, 100% SILENT of speech.
 - Shot 4, 12–15s: 65mm slow subtle push-in onto the two women — @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings)'s weathered LEFT hand rises slowly off the cotton quilt (weak right arm still at her side) and gently strokes @Net (faded navy-blue tiny-flower shirt, black trousers)'s dark hair once with deep quiet maternal tenderness; 100% SILENT of speech.
 - Continuity: continues seamlessly from the attached previous bedroom frame (exact wooden bed, white mosquito net, warm amber light, brown blouse with gold earrings); locks @BaHau using strictly her functional LEFT hand while her right arm stays weak.
 - Incoming handoff: Returns at night to the exact attached warm tungsten-lit bedroom frame (same left wooden bed, tucked white mosquito net, wooden-barred window, @BaHau's brown blouse and gold earrings).
@@ -28,16 +34,16 @@ Nobody else appears in the shot.
 
 [TIMELINE — second by second]
 Restrained everyday Vietnamese realism, profound quiet filial love between two women in the stillness of night; one clear physical action per second; clothing stays fully worn.
-- 0–1s (Second 1, Shot 1): In the warm dim amber glow of the exact previous bedroom, @Net gently smooths the cotton quilt edge neatly up to @BaHau's shoulder and starts whispering warmly in her tired soft 30-year-old voice.
+- 0–1s (Second 1, Shot 1): In the warm dim amber glow of the exact previous bedroom, @Net gently smooths the cotton quilt edge neatly up to @BaHau's shoulder and starts whispering warmly at 0.4s in her tired soft 30-year-old voice.
 - 1–2s (Second 2, Shot 1): @Net speaks slowly and soothingly, encouraging mother to sleep early tonight while @BaHau listens silently with warm clear eyes.
 - 2–3s (Second 3, Shot 1): @Net promises softly to cook lotus-seed porridge for mother tomorrow morning.
-- 3–4s (Second 4, Shot 1): @Net finishes cleanly by 4.1s and closes her mouth with a gentle exhausted half-smile.
-- 4–5s (Second 5, Shot 1): @Net folds her forearm softly along the edge of the wooden bedframe in quiet silence before the cut.
-- 5–6s (Second 6, CUT to Shot 2): Close-up on @Net resting her cheek lightly onto her forearm at the bed edge, blinking sleepily as she starts murmuring softly in her quiet heartfelt 30-year-old voice.
-- 6–7s (Second 7, Shot 2): @Net whispers gently that she lost her own mother young and only got to call someone mother again after marrying into this home.
-- 7–8s (Second 8, Shot 2): @Net finishes her quiet heartfelt confession cleanly by 8.3s, her eyelids growing peacefully heavy.
-- 8–9s (Second 9, Shot 2): @Net closes her mouth with a tiny soft exhale as sleep begins to take her before the cut.
-- 9–10s (Second 10, CUT to Shot 3): Total silence — medium two-shot in the dim amber room: @Net's eyes close completely as she sleeps soundly with her head resting on her arm by the bed edge.
+- 3–4s (Second 4, Shot 1): @Net reaches the quiet tender close of her promise with a tired loving gaze.
+- 4–5s (Second 5, Shot 1): @Net finishes cleanly by 4.1s, closes her mouth with a gentle exhausted half-smile, and folds her forearm softly along the edge of the wooden bedframe in silence before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Close-up on @Net resting her cheek lightly onto her forearm at the bed edge, blinking sleepily as she starts murmuring softly at 5.2s in her quiet heartfelt 30-year-old voice.
+- 6–7s (Second 7, Shot 2): @Net whispers gently that she lost her own mother young.
+- 7–8s (Second 8, Shot 2): @Net adds softly that only after marrying into this home did she get to call someone mother again, eyelids growing peacefully heavy.
+- 8–9s (Second 9, Shot 2): @Net finishes her quiet heartfelt confession cleanly by 8.3s, closes her mouth with a tiny soft exhale, and lets her gaze soften in deep fatigue before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Total silence — medium two-shot in the dim amber room: @Net closes her eyes resting tiredly against her forearm, drifting off in quiet exhaustion beside the bed edge.
 - 10–11s (Second 11, Shot 3): On the pillow, @BaHau stays awake and still, her deeply wrinkled face softening with unspoken emotion as she gazes down at @Net's tired sleeping head.
 - 11–12s (Second 12, Shot 3): @BaHau shifts her functional LEFT shoulder subtly beneath the cotton quilt in quiet silence before the cut.
 - 12–13s (Second 13, CUT to Shot 4): Slow subtle push-in — @BaHau's frail weathered LEFT hand lifts gently from the quilt and comes to rest softly on @Net's dark hair near her low ponytail.

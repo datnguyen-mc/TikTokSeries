@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 13s; overcast cold November morning on the front veranda and red-brick courtyard of Bà Hậu's house as Diễm storms out raising a loud false alarm about the missing gold earrings, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A overcast veranda doorway axis, 180-degree rule: @Diem stands SCREEN-LEFT-CENTER on brick veranda step facing right toward @ChiKim and @AnhTai emerging from doorway at SCREEN-RIGHT, then pivots gaze SCREEN-LEFT toward hand-pump well in Shot 4.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Hiên nhà bà Hậu and Bối cảnh · Sân gạch nhìn ra cổng sắt (Plate B) under cold flat overcast November morning light. Background shows weathered ochre veranda wall, dark wooden lattice doorway, damp red-brick courtyard, and distant well/clothesline. Strictly NO bright sunny glare, NO empty misplaced furniture.
+[CAST PRESENCE & WARDROBE LOCK]: @Diem in DI1 (fitted wine-red dress, sunglasses pushed up on chestnut hair, glossy red nails, red high heels, cream designer-style handbag with brass clasp slung on arm); @ChiKim in KI1 (loose purple silk blouse and wide trousers, gold bangles, black leather handbag, small black leatherette notebook); @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Diem carries brass-clasp cream handbag (with the removed gold earrings already tucked beforehand in Nết's washed jacket hanging on courtyard clothesline); @ChiKim holds small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim). Action: @Diem storms out raising staged missing-earrings alarm; @ChiKim and @AnhTai rush onto veranda. PROP_END (15.0s): @Diem glaring calculatingly down-left toward the courtyard hand-pump well.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism, flat grey overcast November morning light, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat overcast grey November morning daylight spreading evenly across the damp red-brick courtyard, ochre house walls, dark wooden lattice veranda doors and tall pomelo tree; no harsh sunlight, authentic chilly Northern winter-onset atmosphere.
+
+[LOCATION]
+The front veranda and red-brick courtyard of Bà Hậu's old three-bay village house on an overcast November morning: weathered ochre walls, dark wooden lattice doorway opening from the main room onto the tiled veranda, low brick step down to the red-brick courtyard, clothesline, hand-pump well off-left and tall pomelo tree at the corner. Match the attached location images (Bối cảnh · Hiên nhà bà Hậu and Bối cảnh · Sân gạch nhà bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; characters are already positioned naturally in the morning house and veranda.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on her head, long glossy red manicured nails; fitted wine-red dress, cream designer-style handbag with a small brass clasp and no logo slung on her arm, red high heels.
+- @ChiKim = Kim, 48, eldest daughter; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, black leather handbag, small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) tucked in one hand.
+- @AnhTai = Tài, 45, eldest son; broad and pot-bellied, fleshy face, side-parted slicked black hair; grey business suit with open-collared white shirt and no tie, gold wristwatch, polished black shoes.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 35mm medium-wide across the overcast November front veranda and red-brick courtyard (Hiên nhà / Sân gạch) — @Diem (fitted wine-red dress, cream handbag, red heels) strides swiftly out of the open wooden lattice doorway onto the front brick step, halting sharply and shouting loudly in staged alarm across the courtyard; locked off.
+- Shot 2, 5–9s: 50mm medium two-shot at the wooden veranda doorway (Hiên nhà) — @ChiKim (loose purple silk blouse, gold bangles, small black notebook) and @AnhTai (grey business suit, open-collared white shirt) hurry out onto the veranda looking startled and alert; @ChiKim steps half a pace forward questioning @Diem sharply; locked off.
+- Shot 3, 9–13s: 65mm medium close-up on the front veranda (Hiên nhà) — @AnhTai (grey business suit, gold wristwatch) steps past the wooden pillar onto the brick edge with commanding irritation, asking loudly whether she searched properly since no outsiders enter the house; locked off.
+- Shot 4, 13–15s: 65mm close-up on @Diem (fitted wine-red dress, sunglasses pushed up on head, glossy red nails) standing on the veranda step as her sharp calculating eyes turn deliberately left toward the courtyard well off-screen in tense silence; locked off, 100% SILENT of speech.
+- Continuity: master overcast November morning courtyard setup locking flat grey chill lighting, damp red bricks, veranda doorway axis and exact outfits for @Diem, @ChiKim and @AnhTai.
+- Incoming handoff: Morning transition after the late-night earring removal — opens cleanly on the grey overcast November veranda as @Diem bursts out of the house doorway to stage the missing-earrings uproar.
+- Outgoing handoff: Settles on @Diem standing on the veranda step fixing her sharp calculating eyes down-left toward the courtyard hand-pump well, priming her direct accusation toward the well next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Diem stands center-left on the veranda step turning back toward @ChiKim and @AnhTai emerging from the doorway right, then pivoting her gaze left toward the well in Shot 4.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, crisp staged panic vs startled family suspicion; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): On the chilly overcast November morning veranda, @Diem strides swiftly through the open wooden lattice doorway onto the front brick step and begins calling out loudly in her bright sharp 42-year-old voice.
+- 1–2s (Second 2, Shot 1): @Diem halts sharply on the veranda edge, gripping her cream handbag strap as she cries out loudly to the whole household.
+- 2–3s (Second 3, Shot 1): @Diem asks shrilly where mother's gold earrings have vanished to, projecting her voice clearly across the red-brick courtyard.
+- 3–4s (Second 4, Shot 1): @Diem finishes her staged alarm cleanly by 3.9s and snaps her mouth shut, glancing back toward the house doorway.
+- 4–5s (Second 5, Shot 1): Footsteps hurry inside the dark main room behind the lattice doors as @Diem holds her tense expectant stance before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium two-shot at the veranda doorway — @ChiKim (purple silk blouse, gold bangles, black notebook) and @AnhTai (grey business suit) step quickly out onto the veranda looking startled; @ChiKim starts speaking briskly at 5.3s in her firm 48-year-old alto.
+- 6–7s (Second 7, Shot 2): @ChiKim steps closer to the veranda edge, thin gold bangles clinking softly as she asks sharply if the earrings are truly gone.
+- 7–8s (Second 8, Shot 2): @ChiKim points out crisply that mother was still wearing them just last night, narrowing her calculating eyes.
+- 8–9s (Second 9, Shot 2): @ChiKim finishes cleanly by 8.2s and closes her mouth with tight calculating suspicion while @AnhTai steps forward beside her before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Medium close-up on @AnhTai in his grey business suit stepping firmly to the brick step edge and beginning to speak loudly at 9.3s in his deep commanding 45-year-old baritone.
+- 10–11s (Second 11, Shot 3): @AnhTai checks his posture authoritatively, asking whether she already searched carefully inside mother's bedroom.
+- 11–12s (Second 12, Shot 3): @AnhTai adds heavily that this house has no outside guests, holding his stern commanding tone.
+- 12–13s (Second 13, Shot 3): @AnhTai finishes his last word cleanly by 12.4s and closes his mouth with a stern demanding glance toward @Diem before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — close-up on @Diem in her wine-red dress, glossy red nails gripping the brass clasp of her cream handbag cleanly as her sharp eyes swing deliberately left toward the courtyard well.
+- 14–15s (Second 15, Shot 4): @Diem draws a tiny crisp breath ready to aim her accusation down across the red bricks. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.9s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, loud and staged-alarmed): "Ối giời ơi cả nhà ơi! Khuyên vàng của mẹ đâu mất rồi!"
+- Turn 2, 5.3–8.2s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, Northern Hà Nội accent, speaking at a natural, even conversational pace, sharp and alert): "Mất thật hả mợ? Tối qua vẫn còn đeo mà!"
+- Turn 3, 9.3–12.4s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, Northern Hà Nội accent, speaking at a natural, even conversational pace, loud and authoritative): "Tìm kỹ trong buồng chưa? Nhà này làm gì có khách!"
+- Pacing: @Diem's loud courtyard alarm (0.4–3.9s, silent 3.9–5.3s), @ChiKim's brisk startled question (5.3–8.2s, silent 8.2–9.3s), @AnhTai's heavy booming question (9.3–12.4s), then silent calculating pivot by @Diem (12.4–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), clear contrast between bright 42yo @Diem, firm 48yo alto @ChiKim and deep booming 45yo baritone @AnhTai.
+- All speech is over by 12.4s. From 12.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: crisp red high-heel clicks onto veranda brick, hurried indoor footsteps emerging onto tile, light clink of thin gold bangles, chilly overcast morning village breeze and distant rooster. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), bright sunny summer weather, theatrical grimacing, exaggerated screaming or arm-flailing melodrama, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -2,11 +2,11 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
 
-[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Phòng khách', NEVER its daytime brightness.
+[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. Warm evening indoor lamp lighting with dark evening sky visible through the windows; match attached 'Bối cảnh · Phòng khách' room layout. Axis: wooden sofa LEFT, low table centre (bare except listed props), glass cabinet RIGHT, dark stairs behind; dark night outside, warm ceiling lamp.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: a plain white paper envelope with nothing written on it (Đạo cụ · Phong bì trắng).
 
@@ -14,7 +14,7 @@ Each named person appears once. Background people stay distant and blurred.
 
 [PREV STEP] 5 seconds earlier (14-S08, same space & light): the cook off camera takes the child off camera's hand and a small overnight bag and leads her down the stairs without looking back; the child off c.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Phong half rises from the sofa, then sinks back; the empty white envelope lies on the table in front of him.
+[ACTION] Left alone in the warm-lit evening living room with dark night outside the window, Phong sits slumped on the carved wooden sofa staring down at the single flat white envelope lying on the completely bare low wooden table (no dinner plates or food trays on the table); he leans forward onto his knees, exhales heavily and sits back in silence.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 
@@ -24,4 +24,4 @@ Each named person appears once. Background people stay distant and blurred.
 
 [SOUND] a wall clock ticking, a television murmuring next door; a door closing downstairs. No music.
 
-[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

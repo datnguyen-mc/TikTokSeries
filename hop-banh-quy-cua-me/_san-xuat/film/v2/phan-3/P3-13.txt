@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 13s; continues immediately beside the tall pomelo tree in the damp morning garden as Nghĩa plants himself right in front of the trunk to protect his late father's tree and Diễm offers an icy bargain tied to signing away his claim, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A damp morning garden axis beside tall pomelo trunk, 180-degree rule: @Nghia strictly SCREEN-LEFT shielding pomelo trunk facing right; @Diem strictly SCREEN-RIGHT on brick border facing left before turning toward @Hung near brick wall at far-right.
+[SET & BACKGROUND LOCK]: Exact match to attached previous damp morning garden frame and Bối cảnh · Vườn sau và cây bưởi. Newly driven bright red-topped wooden survey stake MUST remain visibly standing in the damp mustard row behind them; overcast November sky; weathered ochre brick corner wall receding toward secluded corner right.
+[CAST PRESENCE & WARDROBE LOCK]: @Nghia in NG1 (faded blue denim work jacket with mended left shoulder patch, ALL TEN FINGERTIPS STAINED BLACK WITH ENGINE GREASE, dark trousers, worn canvas shoes); @Diem in DI1 (fitted wine-red dress, sunglasses pushed up, glossy red nails, brass-clasp cream handbag, red high heels); @Hung in HG1 (loud floral shirt, beige trousers, black leather clutch, measuring tape on belt).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): bright red-topped survey stake driven upright in wet mustard bed behind; @Nghia strides in from left pressing grease-stained palm onto rough wet pomelo bark. Action: @Nghia defends father's tree; @Diem ties tree survival to signing non-dispute paper, then ignores his question and signals subtly to @Hung. PROP_END (15.0s): @Diem turning smoothly away from pomelo tree signaling @Hung to step privately into secluded corner behind trunk.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism identical to the attached previous damp morning garden frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat damp overcast grey November morning daylight identical to the attached previous morning garden frame filtering through the tall pomelo tree canopy across the wet soil, red-topped survey stake and brick garden wall.
+
+[LOCATION]
+The exact same damp overcast back vegetable garden from the attached previous garden frame: gnarled trunk of the tall fruit-laden pomelo tree at center-left, neat rain-wet mustard beds with the newly driven bright red-topped wooden survey stake visible behind, and the weathered ochre brick garden wall receding toward a quiet side corner at right. Match the attached previous morning garden frame identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the tall pomelo tree, wet mustard beds, red-topped stake and overcast grey garden light from the attached previous frame.
+- @Nghia = Nghĩa, 34, youngest son stepping firmly right in front of the gnarled pomelo tree trunk at LEFT; thin, dark tanned skin, short untidy black hair, honest pained eyes, all ten fingertips stained black with engine grease; faded blue denim work jacket with mended left shoulder patch over grey T-shirt, dark grease-stained trousers, worn canvas shoes.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law standing coolly on the brick path edge at RIGHT; slim, heavy elegant makeup, long chestnut-dyed hair, sunglasses pushed up on her head, glossy red manicured nails; fitted wine-red dress, cream designer-style handbag with brass clasp slung on her forearm, red high heels.
+- @Hung = Hưng, 35, slick land broker standing quietly a few paces back near the brick garden wall watching silently; wiry, buzz-cut hair, loud short-sleeved floral shirt, beige trousers, black leather clutch tucked under one arm, yellow measuring tape clipped to his belt.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot beside the gnarled trunk of the tall pomelo tree (Vườn sau và cây bưởi) with the red-topped wooden stake standing in the mustard bed behind — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-blackened fingers) steps briskly in from left and plants himself squarely in front of the pomelo trunk with one palm steady against the bark, declaring plainly that his father planted this tree the year he was born; locked off.
+- Shot 2, 5–9s: 65mm medium close-up on the brick garden path (Vườn sau và cây bưởi) — @Diem (fitted wine-red dress, sunglasses pushed up on head, cream handbag) pauses coolly, tilts her chin slightly and snaps her icy bargain tying the tree's survival to @Nghia signing a non-dispute paper; locked off.
+- Shot 3, 9–13s: 65mm close-up beside the pomelo tree trunk (Vườn sau và cây bưởi) — @Nghia (faded blue denim work jacket, grease-stained fingers pressing quietly against the rough wet bark) stares straight at @Diem with quiet stunned hurt, asking plainly how she can sell land that belongs to mother; locked off.
+- Shot 4, 13–15s: 50mm medium-wide across the damp garden path (Vườn sau và cây bưởi) — ignoring his question completely, @Diem (fitted wine-red dress, cream handbag) turns smoothly away from the tree and flicks a quick subtle glance at @Hung (loud floral shirt, leather clutch) waiting near the weathered brick wall to follow her into the quiet secluded corner behind the tree; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached previous damp morning garden frame (exact pomelo tree trunk, wet mustard rows with red-topped survey stake, overcast light); establishes the emotional tie of the pomelo tree and introduces the non-dispute paper pressure.
+- Incoming handoff: Continues immediately as @Nghia arrives from the tin-roofed shed off-left straight up to the tall pomelo tree trunk while @Hung steps back quietly toward the brick wall.
+- Outgoing handoff: Settles on @Diem signaling subtly to @Hung near the weathered brick wall to step privately into the quiet side corner behind the pomelo tree for their secret deposit exchange next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Nghia stands left in front of the pomelo trunk facing right toward @Diem; @Diem stands right facing left toward @Nghia, then glancing right toward @Hung in Shot 4.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet fierce filial memory vs cold transactional coercion; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Striding quickly in from the garden path at left, @Nghia plants himself steadily in front of the gnarled pomelo trunk resting his grease-blackened palm firmly against the wet bark and starting to speak low at 0.5s in his husky 34-year-old baritone.
+- 1–2s (Second 2, Shot 1): @Nghia states plainly and steadily that father planted this pomelo tree the year he was born.
+- 2–3s (Second 3, Shot 1): @Nghia adds firmly that nobody is allowed to chop it down, keeping his tone low and completely steady.
+- 3–4s (Second 4, Shot 1): @Nghia finishes cleanly by 3.9s and closes his mouth, standing immovable against the trunk.
+- 4–5s (Second 5, Shot 1): Raindrops tremble lightly on the dark green pomelo leaves overhead in tense silence before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium close-up on @Diem standing dry on the brick path edge in her wine-red dress, tilting her chin coolly and starting to speak sharply at 5.2s in her fast clipped 42-year-old voice.
+- 6–7s (Second 7, Shot 2): @Diem lays down her icy deal cleanly: sign the non-dispute land paper first.
+- 7–8s (Second 8, Shot 2): @Diem adds crisply that once he signs she will spare the pomelo tree for him.
+- 8–9s (Second 9, Shot 2): @Diem finishes cleanly by 8.4s and closes her mouth with a cold confident smirk before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Close-up on @Nghia beside the rough bark, his grease-stained fingers pressing quietly harder against the tree as he starts speaking at 9.4s in his quiet plain 34-year-old baritone.
+- 10–11s (Second 11, Shot 3): @Nghia asks honestly and painfully how she can sell land that belongs to mother.
+- 11–12s (Second 12, Shot 3): @Nghia finishes cleanly by 11.6s, holding his steady hurt gaze without yelling.
+- 12–13s (Second 13, Shot 3): Silence hangs heavy across the wet garden rows as @Nghia waits for an answer that never comes before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — medium-wide: @Diem brushes off the question completely, pivoting cleanly right toward the secluded weathered brick garden wall.
+- 14–15s (Second 15, Shot 4): @Diem flicks one sharp subtle nod at @Hung holding his black leather clutch, and both step smoothly toward the quiet hidden wall corner out of @Nghia's line of sight. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.5–3.9s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, Northern Hà Nội accent, speaking at a natural, even conversational pace, steady and resolute): "Cây này bố trồng năm em sinh. Không ai được chặt hết."
+- Turn 2, 5.2–8.4s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, icy and transactional): "Chú ký giấy không tranh chấp đi thì chị để cây lại cho."
+- Turn 3, 9.4–11.6s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, Northern Hà Nội accent, speaking at a natural, even conversational pace, quiet and stunned): "Đất của mẹ, sao chị lại bán?"
+- Pacing: @Nghia protecting father's pomelo tree (0.5–3.9s, silent 3.9–5.2s), @Diem's icy signature ultimatum (5.2–8.4s, silent 8.4–9.4s), @Nghia's plain stunned question (9.4–11.6s), then silent conspiratorial retreat toward the brick wall corner (11.6–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; @Hung stays silent; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between quiet husky 34yo @Nghia and fast clipped icy 42yo @Diem.
+- All speech is over by 11.6s. From 11.6s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: damp canvas shoes halting by the tree trunk, light rustle of wet pomelo leaves in chilly morning air, red heels clicking cleanly along the brick garden border toward the wall. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), physical contact or pushing, clean unstained fingers on @Nghia, sunny dry weather, theatrical grimacing, exaggerated shouting or melodrama, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

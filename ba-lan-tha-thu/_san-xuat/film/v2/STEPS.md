@@ -31,7 +31,7 @@
 | `02-S05` · Giản dị quá | 02-06 | 6s | 18 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Trà · Váy trắng, Bối cảnh · Quán phở | Thanh Trà: Ôi em xin lỗi chị ạ. Tại trông chị giản dị quá. |
 | `02-S06` · Cô Xuyến nghe | 02-07 | 5s | 15 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Cô Xuyến · Áo hoa tạp dề, Bối cảnh · Bếp quán |  |
 | `02-S07` · Vợ anh hiền lắm · Ngon xỉu | 02-08, 02-09 | 10s | 30 | REF-02-S05-END | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Trà · Váy trắng, Đạo cụ · Chân máy đèn tròn, Bối cảnh · Quán phở, REF-02-S05-END (Video clip trước) | Phong: Vợ anh đấy. Hiền lắm, chỉ biết bếp núc. / Thanh Trà: Dạ, em quý chị quá ạ. / Thanh Trà: Ngon xỉu luôn cả nhà ơi! |
-| `02-S08` · Nhận làm chị gái · Qua vai Thảo | 02-10, 02-11 | 7s | 21 | REF-02-S05-END | cut (0.0s / l_cut_bridge 0.25s) | Trà · Váy trắng, Thảo · Tạp dề bếp, Bối cảnh · Quán phở, REF-02-S05-END (Video clip trước) | Thanh Trà: Chị cho em nhận làm chị gái nhé. / Thảo: Ừ… em ăn đi kẻo nguội. |
+| `02-S08` · Nhận làm chị gái · Qua vai Thảo | 02-10, 02-11 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Trà · Váy trắng, Thảo · Tạp dề bếp, Bối cảnh · Quán phở | Thanh Trà: Chị cho em nhận làm chị gái nhé. / Thảo: Ừ… em ăn đi kẻo nguội. |
 | `02-S09` · Phong nhìn lại | 02-12 | 5s | 15 | REF-02-S03-END | dissolve (0.4s / crossfade 0.4s) | Phong · Sơ mi trắng, Bối cảnh · Quán phở, REF-02-S03-END (Video clip trước) |  |
 | `02-S10` · Mắt để đâu · Buông rèm | 02-13, 02-14 | 8s | 24 | REF-02-S06-END | dip_to_black (0.6s / fade 0.5s) | Cô Xuyến · Áo hoa tạp dề, Thảo · Tạp dề bếp, Bối cảnh · Bếp quán, REF-02-S06-END (Video clip trước) | Cô Xuyến: Phụ bếp cơ đấy. Mắt để đâu không biết. / Thảo: Thôi cô. Người ta lỡ lời. |
 
@@ -60,7 +60,7 @@
 | `04-S01` · Mang cơm cho bố | 04-01 | 8s | 24 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Cốm · Đồ ở nhà, Thảo · Đồ ở nhà, Đạo cụ · Cặp lồng inox, Bối cảnh · Phòng khách | Cốm: Mẹ mang cơm cho bố ạ? / Thảo: Ừ. Bố quay clip, chắc chưa ăn. |
 | `04-S02` · Phố đêm · Ánh đèn trong quán | 04-02, 04-03 | 7s | 21 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Thảo · Đồ ở nhà, Đạo cụ · Cặp lồng inox, Bối cảnh · Trước cửa quán |  |
 | `04-S03` · Qua ô kính · Tay trên cán muôi (+1) | 04-04, 04-05, 04-06 | 12s | 42 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Phong · Sơ mi trắng, Trà · Váy trắng, Đạo cụ · Tạp dề nâu, Đạo cụ · Chân máy trống, Bối cảnh · Quán phở |  |
-| `04-S04` · Mặt Thảo sau kính | 04-07 | 5s | 15 | REF-04-S02-END | dissolve (0.4s / crossfade 0.4s) | Thảo · Đồ ở nhà, Bối cảnh · Trước cửa quán, REF-04-S02-END (Video clip trước) |  |
+| `04-S04` · Mặt Thảo sau kính | 04-07 | 5s | 15 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Thảo · Đồ ở nhà, Bối cảnh · Trước cửa quán |  |
 | `04-S05` · Anh dạy em nấu · Tựa đầu | 04-08, 04-09 | 8s | 24 | REF-04-S03-END | dissolve (0.4s / crossfade 0.4s) | Trà · Váy trắng, Phong · Sơ mi trắng, Đạo cụ · Tạp dề nâu, Bối cảnh · Quán phở, REF-04-S03-END (Video clip trước) | Thanh Trà: Anh dạy em nấu đi. Em vụng lắm ạ. / Phong: Vụng thế này thì anh dạy cả đời. |
 | `04-S06` · Cặp lồng · Không vào, không đi | 04-10, 04-11 | 9s | 27 | REF-04-S04-END | dip_to_black (0.6s / fade 0.5s) | Thảo · Đồ ở nhà, Đạo cụ · Cặp lồng inox, Bối cảnh · Trước cửa quán, REF-04-S04-END (Video clip trước) |  |
 
@@ -74,7 +74,7 @@
 | `05-S03` · Em nghĩ đi đâu | 05-04 | 5s | 15 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Bối cảnh · Quán phở | Phong: Em nghĩ đi đâu thế. Quay clip thôi mà. |
 | `05-S04` · Máy quay đâu · Chân máy vẫn trống | 05-05, 05-06 | 5s | 15 | REF-05-S01-END | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Đạo cụ · Chân máy trống, Bối cảnh · Quán phở, REF-05-S01-END (Video clip trước) | Thảo: Máy quay đâu? |
 | `05-S05` · Im lặng | 05-07 | 5s | 15 | REF-05-S03-END | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Trà · Váy trắng, Bối cảnh · Quán phở, REF-05-S03-END (Video clip trước) |  |
-| `05-S06` · Tại em hết · Thảo không nhận (+1) | 05-08, 05-09, 05-10 | 5s | 15 | REF-05-S04-END | cut (0.0s / l_cut_bridge 0.25s) | Trà · Váy trắng, Thảo · Đồ ở nhà, Đạo cụ · Tạp dề nâu, Bối cảnh · Quán phở, REF-05-S04-END (Video clip trước) | Thanh Trà: Tại em hết. Chị đừng trách anh. |
+| `05-S06` · Tại em hết · Thảo không nhận (+1) | 05-08, 05-09, 05-10 | 5s | 15 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Trà · Váy trắng, Thảo · Đồ ở nhà, Đạo cụ · Tạp dề nâu, Bối cảnh · Quán phở | Thanh Trà: Tại em hết. Chị đừng trách anh. |
 | `05-S07` · Một giây · Chạy theo Trà (+1) | 05-11, 05-12, 05-13 | 12s | 42 | REF-05-S04-END | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Thảo · Đồ ở nhà, Đạo cụ · Cặp lồng inox, Đạo cụ · Tạp dề nâu, Bối cảnh · Quán phở, REF-05-S04-END (Video clip trước) |  |
 | `05-S08` · Tắt đèn | 05-14 | 5s | 15 | REF-05-S04-END | dip_to_black (0.6s / fade 0.5s) | Thảo · Đồ ở nhà, Bối cảnh · Quán phở, REF-05-S04-END (Video clip trước) |  |
 
@@ -83,11 +83,11 @@
 
 | Step | Gồm shot gốc | Giây | Tín dụng | Clip trước đính kèm | Chuyển ra | Thành phần (tổng ≤ 7) | Thoại |
 |---|---|---:|---:|---|---|---|---|
-| `06-S01` · Cái muôi trên vách · Thảo ngồi | 06-01, 06-02 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Đạo cụ · Muôi cán gỗ, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành |  |
-| `06-S02` · Con kể · Bố mày còn hơn | 06-03, 06-04 | 10s | 30 | REF-06-S01-END | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Bà Lành · Áo cánh mận, Đạo cụ · Muôi cán gỗ, Bối cảnh · Nhà bà Lành, REF-06-S01-END (Video clip trước) | Thảo: Anh ấy chạy theo cô ta, mẹ ạ. Không nhìn con. / Bà Lành: Bố mày ngày xưa còn hơn. Mẹ biết hết. |
+| `06-S01` · Cái muôi trên vách · Thảo ngồi | 06-01, 06-02 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành |  |
+| `06-S02` · Con kể · Bố mày còn hơn | 06-03, 06-04 | 10s | 30 | REF-06-S01-END | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Bà Lành · Áo cánh mận, Bối cảnh · Nhà bà Lành, REF-06-S01-END (Video clip trước) | Thảo: Anh ấy chạy theo cô ta, mẹ ạ. Không nhìn con. / Bà Lành: Bố mày ngày xưa còn hơn. Mẹ biết hết. |
 | `06-S03` · Chín điều lành | 06-05 | 6s | 18 | REF-06-S02-END | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành, REF-06-S02-END (Video clip trước) | Bà Lành: Mẹ nhịn, nhà mới còn. / Bà Lành: Một điều nhịn, chín điều lành. |
 | `06-S04` · Ham vui thôi · Bàn thờ (+1) | 06-06, 06-07, 06-08 | 10s | 30 | REF-06-S03-END | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành, REF-06-S03-END (Video clip trước) | Bà Lành: Đàn ông nó ham vui thôi. Rồi nó về. / Thảo: Con sợ con Cốm biết, mẹ ạ. / Thảo: Thế mẹ có lành không? |
-| `06-S05` · Bà quay đi · Treo muôi (+1) | 06-09, 06-10, 06-11 | 12s | 42 | REF-06-S04-END | dissolve (0.4s / crossfade 0.4s) | Bà Lành · Áo cánh mận, Đạo cụ · Muôi cán gỗ, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành, REF-06-S04-END (Video clip trước) |  |
+| `06-S05` · Bà quay đi · Treo muôi (+1) | 06-09, 06-10, 06-11 | 12s | 42 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành |  |
 | `06-S06` · Bố mua hoa | 06-12 | 6s | 18 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Cốm · Đồ ở nhà, Bối cảnh · Phòng khách | Cốm: Mẹ ơi bố về rồi. Bố mua hoa to lắm! |
 | `06-S07` · Thảo nghe | 06-13 | 5s | 15 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành |  |
 
@@ -98,11 +98,11 @@
 |---|---|---:|---:|---|---|---|---|
 | `07-S01` · Bó hồng · Con vỗ tay nhé | 07-01, 07-02 | 9s | 27 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Đạo cụ · Bó hồng đỏ, Cốm · Đồ ở nhà, Bối cảnh · Phòng khách | Phong: Cốm giúp bố nhé. Mẹ về là con vỗ tay. / Cốm: Bố lại làm mẹ buồn à? |
 | `07-S02` · Thảo về · Quỳ một gối | 07-03, 07-04 | 9s | 27 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Phong · Sơ mi trắng, Đạo cụ · Bó hồng đỏ, Bối cảnh · Phòng khách |  |
-| `07-S03` · Anh thề · Vỗ tay | 07-05, 07-06 | 6s | 18 | REF-07-S01-END | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Đạo cụ · Bó hồng đỏ, Cốm · Đồ ở nhà, Bối cảnh · Phòng khách, REF-07-S01-END (Video clip trước) | Phong: Anh sai. Anh thề. Lần cuối. / Cốm: Mẹ nhận đi mẹ! |
+| `07-S03` · Anh thề · Vỗ tay | 07-05, 07-06 | 6s | 18 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Đạo cụ · Bó hồng đỏ, Cốm · Đồ ở nhà, Thảo · Đồ ở nhà, Bối cảnh · Phòng khách | Phong: Anh sai. Anh thề. Lần cuối. / Cốm: Mẹ nhận đi mẹ! |
 | `07-S04` · Thảo nhìn con · Có gì không | 07-07, 07-08 | 9s | 27 | REF-07-S02-END | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Phong · Sơ mi trắng, Bối cảnh · Phòng khách, REF-07-S02-END (Video clip trước) | Thảo: Anh với cô ấy… có gì không? / Phong: Không có gì. Anh thề trên đầu anh. |
 | `07-S05` · Nhận hoa | 07-09 | 5s | 15 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Đạo cụ · Bó hồng đỏ, Bối cảnh · Phòng khách |  |
 | `07-S06` · Lần này thôi nhé · Vợ anh là nhất | 07-10, 07-11 | 5s | 15 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Đạo cụ · Bó hồng đỏ, Phong · Sơ mi trắng, Bối cảnh · Phòng khách | Thảo: Lần này thôi nhé. / Phong: Vợ anh là nhất. |
-| `07-S07` · Đi ăn kem | 07-12 | 5s | 15 | REF-07-S03-END | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Cốm · Đồ ở nhà, Bối cảnh · Phòng khách, REF-07-S03-END (Video clip trước) | Phong: Tối nay cả nhà đi ăn kem! |
+| `07-S07` · Đi ăn kem | 07-12 | 5s | 15 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Sơ mi trắng, Cốm · Đồ ở nhà, Bối cảnh · Phòng khách | Phong: Tối nay cả nhà đi ăn kem! |
 | `07-S08` · Thảo và bó hoa | 07-13 | 5s | 15 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Thảo · Đồ ở nhà, Đạo cụ · Bó hồng đỏ, Bối cảnh · Phòng khách |  |
 
 ## Cảnh 08 · Gửi nhầm
@@ -182,7 +182,7 @@
 | `13-S02` · Thảo ở cửa bếp · Em đến xin lỗi (+1) | 13-03, 13-04, 13-05 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Tạp dề bếp, Trà · Váy trắng, Bối cảnh · Quán phở | Thanh Trà: Chị ơi. Em đến xin lỗi chị ạ. |
 | `13-S03` · Chị mắng em đi | 13-06 | 6s | 18 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Trà · Váy trắng, Bối cảnh · Quán phở | Thanh Trà: Chị mắng em đi ạ. / Thanh Trà: Em có lỗi với chị. |
 | `13-S04` · Thảo đứng yên | 13-07 | 5s | 15 | BL2-13-S03 | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Tạp dề bếp, Bối cảnh · Quán phở, BL2-13-S03 (Video clip trước) |  |
-| `13-S05` · Điện thoại giơ lên · Phong lao vào | 13-08, 13-09 | 7s | 21 | REF-13-S03-END | cut (0.0s / l_cut_bridge 0.25s) | Phong · Áo vest anh chủ, Trà · Váy trắng, Bối cảnh · Quán phở, REF-13-S03-END (Video clip trước) |  |
+| `13-S05` · Điện thoại giơ lên · Phong lao vào | 13-08, 13-09 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Áo vest anh chủ, Trà · Váy trắng, Bối cảnh · Quán phở |  |
 | `13-S06` · Em làm gì người ta | 13-10 | 5s | 15 | REF-13-S04-END | cut (0.0s / l_cut_bridge 0.25s) | Phong · Áo vest anh chủ, Thảo · Tạp dề bếp, Bối cảnh · Quán phở, REF-13-S04-END (Video clip trước) | Phong: Em làm gì người ta thế? |
 | `13-S07` · Em chưa nói gì · Bác khách quen | 13-11, 13-12 | 5s | 15 | REF-13-S04-END | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Tạp dề bếp, Bác khách quen · Áo nâu, Bối cảnh · Quán phở, REF-13-S04-END (Video clip trước) | Thảo: Em… em chưa nói gì cả. |
 | `13-S08` · Nhếch mép | 13-13 | 5s | 15 | REF-13-S05-END | dissolve (0.4s / crossfade 0.4s) | Trà · Váy trắng, Phong · Áo vest anh chủ, Bối cảnh · Quán phở, REF-13-S05-END (Video clip trước) |  |
@@ -198,7 +198,7 @@
 | `14-S03` · Hai triệu view | 14-05 | 5s | 15 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Trà · Đồ ngủ lụa, Bối cảnh · Phòng Trà | Thanh Trà: Hai triệu view. Thương em quá cơ. |
 | `14-S04` · Cổng trường · Mẹ tớ không làm gì ai (+1) | 14-06, 14-07, 14-08 | 9s | 27 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Cốm · Đồng phục, Bối cảnh · Cổng trường | 10-year-old schoolboy in a white uniform shirt and red neck scarf standing beside BeCom: Chuyện trên mạng về mẹ cậu có thật không? / Cốm: Mẹ tớ không làm gì ai cả. |
 | `14-S05` · Mở ngăn tủ · Phong bì lép | 14-09, 14-10 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Đạo cụ · Phong bì trắng, Bối cảnh · Phòng khách |  |
-| `14-S06` · Tiền học của con đâu · Phong im | 14-11, 14-12 | 6s | 18 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Phong · Áo vest anh chủ, Bối cảnh · Phòng khách | Thảo: Học phí kỳ này đâu anh? |
+| `14-S06` · Tiền học của con đâu · Phong im | 14-11, 14-12 | 6s | 18 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Phong · Áo vest anh chủ, Bối cảnh · Phòng khách | Thảo: Số tiền trong phong bì đâu rồi anh? |
 | `14-S07` · Anh đầu tư | 14-13 | 9s | 27 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Phong · Áo vest anh chủ, Bối cảnh · Phòng khách | Thảo: Anh đưa cho cô ấy rồi, đúng không? / Phong: Anh… anh đầu tư. Rồi anh lấy lại. |
 | `14-S08` · Dắt con đi | 14-14 | 5s | 15 | REF-14-S05-END | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Cốm · Đồ ở nhà, Bối cảnh · Phòng khách, REF-14-S05-END (Video clip trước) |  |
 | `14-S09` · Phong ngồi lại | 14-15 | 5s | 15 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Phong · Áo vest anh chủ, Đạo cụ · Phong bì trắng, Bối cảnh · Phòng khách |  |
@@ -228,7 +228,7 @@
 | `16-S05` · Vẫn rót · Quay lưng | 16-07, 16-08 | 7s | 21 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Thảo · Đồ ở nhà, Đạo cụ · Cốc nước ấm, Phong · Đồ ngủ, Bối cảnh · Phòng ngủ |  |
 | `16-S06` · Sáng ra còn nguyên | 16-09 | 5s | 15 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Đạo cụ · Cốc nước ấm, Bối cảnh · Phòng ngủ |  |
 | `16-S07` · Mình dừng nhé | 16-10 | 5s | 15 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Phong · Áo vest anh chủ, Bối cảnh · Quán phở | Phong: Mình dừng nhé em. Anh xin lỗi. |
-| `16-S08` · Em chúc anh chị · Chuyển mặt (+1) | 16-11, 16-12, 16-13 | 10s | 30 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Trà · Đồ ngủ lụa, Bối cảnh · Phòng Trà | Thanh Trà: Dạ. Em hiểu ạ. Em chúc anh chị hạnh phúc. / Thanh Trà: Chị hiền thật. Hiền thế thì em xin. |
+| `16-S08` · Em chúc anh chị · Chuyển mặt (+1) | 16-11, 16-12, 16-13 | 10s | 30 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Trà · Đồ ngủ lụa | Thanh Trà: Dạ. Em hiểu ạ. Em chúc anh chị hạnh phúc. / Thanh Trà: Chị hiền thật. Hiền thế thì em xin. |
 
 ## Cảnh 17 · Đường tắt
 *Một tháng sau, tháng Mười · Quán phở*
@@ -253,7 +253,7 @@
 |---|---|---:|---:|---|---|---|---|
 | `18-S01` · Thợ bếp mới · Em nghỉ đi (+1) | 18-01, 18-02, 18-03 | 10s | 30 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Áo vest anh chủ, Thảo · Tạp dề bếp, Đạo cụ · Nồi nước dùng, Bối cảnh · Bếp quán | Phong: Em nghỉ ở nhà chăm con đi. / Phong: Bếp để thợ làm. / Thảo: Bếp này em đứng mười hai năm, anh ạ. |
 | `18-S02` · Thay đổi · Cởi nút (+1) | 18-04, 18-05, 18-06 | 6s | 18 | REF-18-S01-END | cut (0.0s / l_cut_bridge 0.25s) | Phong · Áo vest anh chủ, Thảo · Tạp dề bếp, Đạo cụ · Nồi nước dùng, Bối cảnh · Bếp quán, REF-18-S01-END (Video clip trước) | Phong: Thì giờ thay đổi. Em phải hiểu cho anh. |
-| `18-S03` · Tắt bếp · Gấp tạp dề | 18-07, 18-08 | 9s | 27 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Tạp dề bếp, Đạo cụ · Nồi nước dùng, Đạo cụ · Tạp dề nâu, Bối cảnh · Bếp quán |  |
+| `18-S03` · Tắt bếp · Gấp tạp dề | 18-07, 18-08 | 9s | 27 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Tạp dề bếp, Đạo cụ · Nồi nước dùng, Bối cảnh · Bếp quán |  |
 | `18-S04` · Đuổi như đuổi người làm · Trà nhặt tạp dề (+1) | 18-09, 18-10, 18-11 | 5s | 15 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Cô Xuyến · Áo hoa tạp dề, Trà · Váy trắng, Đạo cụ · Tạp dề nâu, Bối cảnh · Bếp quán | Cô Xuyến: Mười hai năm. Đuổi như đuổi người làm. |
 | `18-S05` · Hợp với em không | 18-12 | 6s | 18 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Trà · Váy trắng, Phong · Áo vest anh chủ, Đạo cụ · Tạp dề nâu, Bối cảnh · Bếp quán | Thanh Trà: Hợp với em không anh? / Phong: Em mặc gì cũng đẹp. |
 | `18-S06` · Áo còn ấm | 18-13 | 5s | 15 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Cô Xuyến · Áo hoa tạp dề, Bối cảnh · Bếp quán | Cô Xuyến: Áo người ta còn ấm đã mặc. |
@@ -289,8 +289,8 @@
 
 | Step | Gồm shot gốc | Giây | Tín dụng | Clip trước đính kèm | Chuyển ra | Thành phần (tổng ≤ 7) | Thoại |
 |---|---|---:|---:|---|---|---|---|
-| `21-S01` · Khát · Ly trà nguội (+1) | 21-01, 21-02, 21-03 | 12s | 42 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Đồ ngủ, Đạo cụ · Ly trà của Trà, Trà · Đồ ngủ lụa, Bối cảnh · Phòng Trà |  |
-| `21-S02` · Nhớ cốc nước | 21-04 | 5s | 15 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Phong · Đồ ngủ, Bối cảnh · Phòng Trà |  |
+| `21-S01` · Khát · Ly trà nguội (+1) | 21-01, 21-02, 21-03 | 8s | 24 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Đồ ngủ, Đạo cụ · Ly trà của Trà, Bối cảnh · Phòng Trà |  |
+| `21-S02` · Nhớ cốc nước | 21-04 | 5s | 15 | REF-21-S01-END | dissolve (0.4s / crossfade 0.4s) | Phong · Đồ ngủ, Bối cảnh · Phòng Trà, REF-21-S01-END (Video clip trước) |  |
 | `21-S03` · Đau gập người | 21-05 | 5s | 15 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Phong · Áo vest anh chủ, Bối cảnh · Quán phở |  |
 | `21-S04` · Phòng bệnh · Trà ở cửa | 21-06, 21-07 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Áo bệnh nhân, Trà · Váy trắng, Bối cảnh · Phòng bệnh |  |
 | `21-S05` · Dị ứng mùi bệnh viện | 21-08 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Trà · Váy trắng, Bối cảnh · Phòng bệnh | Thanh Trà: Em dị ứng mùi bệnh viện ạ. / Thanh Trà: Em còn lịch quay. Anh cố nhé. |
@@ -324,7 +324,7 @@
 | `23-S03` · Nhìn rất lâu · Tắt bếp nhỏ | 23-07, 23-08 | 10s | 30 | REF-23-S01-END | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Bối cảnh · Bếp quán, REF-23-S01-END (Video clip trước) |  |
 | `23-S04` · Lần này thôi nhé (3) · Phong gục đầu | 23-09, 23-10 | 5s | 15 | REF-23-S03-END | dissolve (0.4s / crossfade 0.4s) | Thảo · Đồ ở nhà, Phong · Áo khoác nhàu, Bối cảnh · Bếp quán, REF-23-S03-END (Video clip trước) | Thảo: Lần này thôi nhé. |
 | `23-S05` · Bố về hẳn chưa · Không ngoéo tay | 23-11, 23-12 | 5s | 15 | — (mở cảnh/nhảy giờ) | dissolve (0.4s / crossfade 0.4s) | Cốm · Đồng phục, Phong · Áo khoác nhàu, Bối cảnh · Phòng khách | Cốm: Bố về hẳn chưa? / Phong: Về hẳn. Bố hứa. |
-| `23-S06` · Nhịn là nó về · Cái muôi trên vách | 23-13, 23-14 | 7s | 21 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Đạo cụ · Muôi cán gỗ, Bối cảnh · Nhà bà Lành | Bà Lành: Thấy chưa. Nhịn là nó về. / Thảo: Vâng. Nó về rồi, mẹ ạ. |
+| `23-S06` · Nhịn là nó về · Cái muôi trên vách | 23-13, 23-14 | 7s | 21 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành | Bà Lành: Thấy chưa. Nhịn là nó về. / Thảo: Vâng. Nó về rồi, mẹ ạ. |
 
 ## Cảnh 24 · Hai tuần yên
 *Tháng Chạp, hai tuần sau · Bếp quán · quán phở · cổng trường · phòng ngủ · phòng Trà*
@@ -348,9 +348,9 @@
 | `25-S01` · Ba cái bát · Búp bê quỳ | 25-01, 25-02 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Cốm · Đồ ở nhà, Đạo cụ · Hai búp bê, Bối cảnh · Phòng khách |  |
 | `25-S02` · Búp bê nói · Thảo nghe | 25-03, 25-04 | 5s | 15 | REF-25-S01-END | cut (0.0s / l_cut_bridge 0.25s) | Cốm · Đồ ở nhà, Đạo cụ · Hai búp bê, Thảo · Đồ ở nhà, Bối cảnh · Phòng khách, REF-25-S01-END (Video clip trước) | Cốm: Lần này thôi nhé. |
 | `25-S03` · Về muộn · Mùi trà nhài (+1) | 25-05, 25-06, 25-07 | 10s | 30 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Phong · Áo vest anh chủ, Thảo · Đồ ở nhà, Bối cảnh · Phòng khách | Phong: Anh ăn rồi. Anh đi bàn việc. / Thảo: Áo anh thơm mùi trà nhài. / Phong: Em lại nghĩ nhiều rồi. |
-| `25-S04` · Con cũng nói thế hả mẹ · Cái muôi rơi (+1) | 25-08, 25-09, 25-10 | 8s | 24 | REF-25-S02-END | cut (0.0s / l_cut_bridge 0.25s) | Cốm · Đồ ở nhà, Thảo · Đồ ở nhà, Đạo cụ · Hai búp bê, Bối cảnh · Phòng khách, REF-25-S02-END (Video clip trước) | Cốm: Mẹ ơi. Sau này chồng con có cô khác, / Cốm: con cũng nói thế hả mẹ? |
+| `25-S04` · Con cũng nói thế hả mẹ · Cái muôi rơi (+1) | 25-08, 25-09, 25-10 | 6s | 18 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Cốm · Đồ ở nhà, Thảo · Đồ ở nhà, Đạo cụ · Hai búp bê, Bối cảnh · Phòng khách | Cốm: Mẹ ơi. Sau này lớn lên, / Cốm: con cũng nói thế hả mẹ? |
 | `25-S05` · Cốm chờ · Con không được nói thế | 25-11, 25-12 | 5s | 15 | REF-25-S04-END | dissolve (0.4s / crossfade 0.4s) | Cốm · Đồ ở nhà, Đạo cụ · Hai búp bê, Thảo · Đồ ở nhà, Bối cảnh · Phòng khách, REF-25-S04-END (Video clip trước) | Thảo: Không. Con không được nói thế. |
-| `25-S06` · Đầu giường trống · Không nhận ra | 25-13, 25-14 | 10s | 30 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Phong · Đồ ngủ, Thảo · Đồ ở nhà, Bối cảnh · Phòng ngủ |  |
+| `25-S06` · Đầu giường trống · Không nhận ra | 25-13, 25-14 | 6s | 18 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Thảo · Đồ ở nhà, Bối cảnh · Phòng ngủ |  |
 
 ## Cảnh 26 · Mẹ sai rồi
 *Sáng hôm sau · Nhà bà Lành*
@@ -360,8 +360,8 @@
 | `26-S01` · Thảo đến · Con không nhịn nữa (+1) | 26-01, 26-02, 26-03 | 5s | 15 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Bà Lành · Áo cánh mận, Bối cảnh · Nhà bà Lành | Thảo: Mẹ. Con không nhịn nữa. |
 | `26-S02` · Con Cốm hỏi con · Nhìn bàn thờ | 26-04, 26-05 | 8s | 24 | REF-26-S01-END | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Đồ ở nhà, Bà Lành · Áo cánh mận, Bối cảnh · Nhà bà Lành, REF-26-S01-END (Video clip trước) | Thảo: Con Cốm hỏi con, mẹ ạ. / Thảo: Sau này chồng nó thế, nó có phải tha không. |
 | `26-S03` · Bốn mươi năm · Dạy con chịu đau (+1) | 26-06, 26-07, 26-08 | 9s | 27 | REF-26-S02-END | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành, REF-26-S02-END (Video clip trước) | Bà Lành: Mẹ nhịn bốn mươi năm. / Bà Lành: Mẹ tưởng mẹ giữ nhà. / Bà Lành: Hóa ra mẹ chỉ dạy con chịu đau. |
-| `26-S04` · Gỡ muôi · Đặt vào tay con | 26-09, 26-10 | 9s | 27 | REF-26-S03-END | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Đạo cụ · Muôi cán gỗ, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành, REF-26-S03-END (Video clip trước) |  |
-| `26-S05` · Mẹ sai rồi · Hai mẹ con | 26-11, 26-12 | 5s | 15 | REF-26-S04-END | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Đạo cụ · Muôi cán gỗ, Bối cảnh · Nhà bà Lành, REF-26-S04-END (Video clip trước) | Bà Lành: Mẹ sai rồi. / Bà Lành: Về đây với mẹ. |
+| `26-S04` · Gỡ muôi · Đặt vào tay con | 26-09, 26-10 | 7s | 21 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Đạo cụ · Muôi cán gỗ, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành |  |
+| `26-S05` · Mẹ sai rồi · Hai mẹ con | 26-11, 26-12 | 5s | 15 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành | Bà Lành: Mẹ sai rồi. / Bà Lành: Về đây với mẹ. |
 | `26-S06` · Nước dùng của nhà mình | 26-13 | 7s | 21 | REF-26-S05-END | dip_to_black (0.6s / fade 0.5s) | Bà Lành · Áo cánh mận, Thảo · Đồ ở nhà, Bối cảnh · Nhà bà Lành, REF-26-S05-END (Video clip trước) | Bà Lành: Nước dùng ấy là của nhà mình. Mang về. / Thảo: Vâng. |
 
 ## Cảnh 27 · Tờ đơn
@@ -426,4 +426,4 @@
 | `30-S10` · Rót cho mình · Tự uống | 30-15, 30-16 | 10s | 30 | — (mở cảnh/nhảy giờ) | cut (0.0s / l_cut_bridge 0.25s) | Thảo · Áo bông gánh phở, Đạo cụ · Cốc nước ấm, Bối cảnh · Đầu ngõ gánh phở |  |
 | `30-S11` · Toàn cảnh | 30-17 | 5s | 15 | — (mở cảnh/nhảy giờ) | dip_to_black (0.6s / fade 0.5s) | Bối cảnh · Đầu ngõ gánh phở |  |
 
-**Tổng kết V2:** **241 step** (gom từ 418 shot gốc · 93/241 step đính trực tiếp clip Video trước) · **1648 giây** (27.5 phút) · **~4,992 tín dụng Flow (x1)**.
+**Tổng kết V2:** **241 step** (gom từ 418 shot gốc · 84/241 step đính trực tiếp clip Video trước) · **1636 giây** (27.3 phút) · **~4,950 tín dụng Flow (x1)**.

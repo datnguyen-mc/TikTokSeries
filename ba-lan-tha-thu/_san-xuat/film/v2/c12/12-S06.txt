@@ -2,17 +2,17 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
 
-[PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. STRICTLY PITCH-BLACK NIGHTTIME — ZERO daylight, ZERO sunlit street or bright sky outside; windows/doors show pitch-black night darkness with only dim indoor practical bulb/lamp lighting as described. Match ONLY the architectural layout of attached 'Bối cảnh · Bếp quán', NEVER its daytime brightness.
+[PLACE] The same cramped shop kitchen at three in the morning: dark except for one bare warm bulb and the blue gas flame under the stockpot, the window black, steam catching the light. Late-night darkness outside every window and doorway, lit only by dim warm indoor practical lighting as described (no daylight or sunlit street outside). Match ONLY the architectural layout of attached 'Bối cảnh · Bếp quán', keeping the room in realistic night darkness. Axis: stockpot LEFT, prep table RIGHT; pitch-dark 3:00 AM window, one warm bulb + blue gas flame.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[CAMERA] 85mm close-up, locked off. Eyeline: Phong looks toward screen-right, at the person just off camera, never into the lens.
+[CAMERA] 85mm close-up of Phong standing in the dim 4:00 AM kitchen doorway wearing ONLY his creased white open-collar shirt with his navy blazer STILL DRAPED OVER HIS LEFT ARM (matching 12-S04 & 12-S05 exactly, blazer NOT worn on shoulders), locked off.
 
 [PREV STEP] 5 seconds earlier (12-S05, same space & light): Phong stops in the kitchen doorway, surprised to find her; the cook off camera stands in three-quarter profile at the stockpot so her face and lips.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Phong taps his own forehead, a little too theatrically.
+[ACTION] Wearing his creased white open-collar shirt with the navy blazer still draped over his arm (NOT on his shoulders), Phong taps his forehead with a sheepish theatrical grin apologising smoothly.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.4s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.4s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
 

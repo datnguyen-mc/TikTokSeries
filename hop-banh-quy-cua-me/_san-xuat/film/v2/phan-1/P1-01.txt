@@ -1,58 +1,64 @@
-A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 8s, 13s; one continuous peaceful autumn morning on the veranda of the old village house, sound continuous across the cuts.
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 8s, 13s; one continuous peaceful crisp late-autumn morning on the veranda of the old village house, sound continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A peaceful late-autumn veranda establishing push-in (Shot 1) and intimate two-shot/MCU (Shots 2–4), 180-degree rule: @Net strictly SCREEN-LEFT facing right; @BaHau strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Hiên nhà bà Hậu: weathered ochre plaster wall, dark round lim-wood pillars, closed dark wooden lattice doors behind, red-brick courtyard with tall pomelo tree visible across yard in Shot 1, thin river mist. Strictly NO cookie drawings or text on the plain solid-blue metal tin.
+[CAST PRESENCE & WARDROBE LOCK]: @BaHau in BH1 (faded brown traditional blouse with cloth buttons, loose black satin trousers, black velvet headband, SMALL GOLD STUD EARRINGS IN BOTH EARS, BOTH HANDS HEALTHY HERE before stroke); @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin, plastic sandals).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): completely plain faded solid-blue metal sewing tin (Đạo cụ · Hộp kim chỉ — zero cookie pictures/text) sitting OPEN on low bamboo stool beside @BaHau showing spools of thread, needles, buttons, thimble; folded spare dark-grey cotton work shirt on @BaHau's lap. Action: @BaHau stitches patch and places needle in tin; @Net sets steaming ceramic bowl of rice porridge with porcelain spoon on brick step; @BaHau taps blank blue metal lid lightly and closes it onto tin. PROP_END (15.0s): closed plain solid-blue metal tin beside steaming porridge bowl as @Net smiles softly in morning light.
 
 [STYLE]
-Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in realism, warm muted autumn daylight with thin morning mist, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in realism, warm muted late-autumn daylight with thin morning mist, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
 [LIGHTING]
-Early morning hazy autumn sunlight filtering through a tall pomelo tree and thin mist rising from the river beyond the garden; soft natural daylight falling across ochre-washed plaster walls, weathered red bricks and dark wooden lattice doors.
+Early crisp late-autumn morning sunlight filtering through a tall pomelo tree and thin mist rising from the river beyond the garden; soft natural daylight falling across ochre-washed plaster walls, weathered red bricks and dark wooden lattice doors.
 
 [LOCATION]
 The front veranda and low brick steps of an old three-bay tile-roofed village house in the Red River Delta: ochre-washed walls with subtle weather stains, dark wooden lattice doors, light moss in the red-brick joints, a low bamboo stool beside the brick step, and a tall pomelo tree visible across the red-brick courtyard. Match the attached location image (Bối cảnh · Hiên nhà bà Hậu).
 
 [CHARACTERS]
 Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, outfits and props only — never copy their grey studio backgrounds and never flash a reference card; characters are already in place in the very first frame.
-- @BaHau = Bà Hậu, 72, small dignified Vietnamese village grandmother sitting on the low brick veranda step; soft deeply wrinkled face, silver-white hair wrapped neatly in a black velvet headband (khăn vấn), small gold stud earrings in both ears; faded brown traditional blouse with cloth buttons, loose black satin trousers, plastic sandals; stitching a small patch onto the left shoulder of Nghĩa's folded faded blue denim mechanic jacket resting on her lap.
+- @BaHau = Bà Hậu, 72, small dignified Vietnamese village grandmother sitting on the low brick veranda step; soft deeply wrinkled face, silver-white hair wrapped neatly in a black velvet headband (khăn vấn), small gold stud earrings in both ears; faded brown traditional blouse with cloth buttons, loose black satin trousers, plastic sandals; stitching a small patch onto the left shoulder of a folded spare dark-grey cotton work shirt resting on her lap.
 - @Net = Nết, 30, gentle village daughter-in-law; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals.
 - Prop (attached: Đạo cụ · Hộp kim chỉ): an old round faded solid-blue painted metal tin with chipped rusted edges sitting open on the low bamboo stool beside @BaHau, completely plain solid blue metal lid and sides with NO drawings, NO illustrations and NO text, filled with spools of coloured thread, needles, buttons and a metal thimble.
 Nobody else appears in the shot.
 
 [SHOT LIST — 4 shots, hard cuts only at the marked seconds]
-- Shot 1, 0–3s: 35mm wide establishing shot from the garden path across the misty red-brick courtyard toward the three-bay veranda where @BaHau sits quietly mending the blue denim jacket beside the open solid-blue metal tin; very slow subtle push-in, 100% SILENT of speech.
+- Shot 1, 0–3s: 35mm wide establishing shot from the garden path across the misty red-brick courtyard toward the three-bay veranda where @BaHau sits quietly mending the folded spare dark-grey cotton work shirt beside the open solid-blue metal tin; very slow subtle push-in, 100% SILENT of speech.
 - Shot 2, 3–8s: 50mm medium two-shot on the brick veranda steps — @Net (left) crouches naturally to set a steaming ceramic bowl of rice porridge on the step beside @BaHau (right) sitting next to the open solid-blue tin of thread spools; locked off.
 - Shot 3, 8–13s: 85mm close-up of @BaHau (facing left toward @Net) holding the blank faded blue metal lid and tapping it lightly with her thimble finger before settling it onto the tin; gentle push-in.
 - Shot 4, 13–15s: 65mm close-up of @Net (facing right toward @BaHau) smiling softly in warm hazy morning light, mouth closed in peaceful silence; locked off.
-- Continuity: opening sequence locking the exact veranda layout, misty autumn daylight, @BaHau's brown blouse, black velvet headband, gold stud earrings, @Net's navy tiny-flower shirt and the plain solid-blue thread tin; characters are already in place in frame 1.
-- Incoming handoff: Opening sequence of the film — misty early-morning Red River Delta veranda; all characters already seated/positioned in frame 1.
+- Continuity: opening sequence locking the exact veranda layout, misty crisp late-autumn daylight, @BaHau's brown blouse, black velvet headband, gold stud earrings, @Net's navy tiny-flower shirt and the plain solid-blue thread tin; characters are already in place in frame 1.
+- Incoming handoff: Opening sequence of the film — crisp late-autumn early-morning Red River Delta veranda; all characters already seated/positioned in frame 1.
 - Outgoing handoff: Settles on @Net's warm silent morning smile on the sunlit brick veranda, matching morning light into the roadside repair stand right outside the gate.
 - Every cut preserves exact lighting, wardrobe, props and screen direction; every spoken line finishes cleanly at least 0.5s BEFORE each cut.
 - Eyelines: strict 180-degree rule — @Net on left looking right toward @BaHau; @BaHau on right looking left toward @Net.
 
 [TIMELINE — second by second]
 Restrained everyday Vietnamese realism, quiet domestic warmth and subtle natural micro-expressions; one clear physical action per second; clothing stays fully worn.
-- 0–1s (Second 1, Shot 1): Thin autumn morning mist drifts softly over the old three-bay tile-roofed village house and red-brick courtyard while @BaHau sits peacefully on the low veranda step.
-- 1–2s (Second 2, Shot 1): Slow subtle push-in shows @BaHau pulling a thread neatly through the mended shoulder patch on Nghĩa's faded blue denim work jacket resting across her lap.
+- 0–1s (Second 1, Shot 1): Thin crisp late-autumn morning mist drifts softly over the old three-bay tile-roofed village house and red-brick courtyard while @BaHau sits peacefully on the low veranda step.
+- 1–2s (Second 2, Shot 1): Slow subtle push-in shows @BaHau pulling a thread neatly through the mended shoulder patch on a folded spare dark-grey cotton work shirt resting across her lap.
 - 2–3s (Second 3, Shot 1): @BaHau sets the needle neatly into the open plain solid-blue metal tin beside her in quiet morning stillness.
 - 3–4s (Second 4, CUT to Shot 2): @Net crouches comfortably beside the low brick step setting down a steaming ceramic bowl of hot rice porridge, glancing into the open solid-blue tin of thread spools and starting to speak warmly.
 - 4–5s (Second 5, Shot 2): @Net keeps speaking gently as genuine wisps of steam rise from the porridge bowl, while @BaHau listens with crinkled eyes and closed mouth.
 - 5–6s (Second 6, Shot 2): @Net nudges a small porcelain spoon neatly beside the steaming bowl as she reminds @BaHau to eat while it is hot.
 - 6–7s (Second 7, Shot 2): @Net finishes her last word cleanly by 7.0s and closes her mouth with a fond everyday smile.
 - 7–8s (Second 8, Shot 2): A warm silent morning beat as @BaHau chuckles quietly without sound and picks up the blank faded blue metal lid.
-- 8–9s (Second 9, CUT to Shot 3): Close-up on @BaHau tapping the blank solid-blue tin lid lightly with her thimble finger and starting to speak slowly in her thin weathered 72-year-old voice.
-- 9–10s (Second 10, Shot 3): @BaHau continues speaking unhurriedly in a plain rural Northern cadence, deep-set dark eyes warm and knowing toward @Net off-left.
-- 10–11s (Second 11, Shot 3): @BaHau settles the blank blue metal lid gently down onto the tin rim as she reaches the end of her thought.
-- 11–12s (Second 12, Shot 3): @BaHau finishes her final word cleanly by 12.0s and closes her mouth with a gentle crinkled smile.
-- 12–13s (Second 13, Shot 3): @BaHau rests her wrinkled hand naturally on top of the plain blue metal tin in quiet silence before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Close-up on @BaHau tapping the blank solid-blue tin lid lightly with her thimble finger and starting to speak slowly at 8.2s in her thin weathered 72-year-old voice.
+- 9–10s (Second 10, Shot 3): @BaHau continues speaking unhurriedly in a plain rural Northern cadence, calling @Net warmly by name with deep-set dark eyes fond and knowing toward @Net off-left.
+- 10–11s (Second 11, Shot 3): @BaHau begins settling the blank blue metal lid gently down onto the tin rim as she tells @Net the precious box is kept somewhere else.
+- 11–12s (Second 12, Shot 3): @BaHau finishes lowering the blank blue lid neatly onto the tin while reaching her closing words unhurriedly.
+- 12–13s (Second 13, Shot 3): @BaHau finishes her final word cleanly by 12.3s, closes her mouth with a gentle crinkled smile, and rests her wrinkled hand naturally on top of the plain blue metal tin in quiet silence before the cut.
 - 13–14s (Second 14, CUT to Shot 4): Close-up on @Net looking affectionately toward @BaHau off-right, mouth closed, her eyes crinkling softly in the hazy morning light.
 - 14–15s (Second 15, Shot 4): @Net gives a tiny warm nod in peaceful morning silence. The sequence settles on this as its final frame.
 
 [AUDIO]
 - Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
 - Turn 1, 3.3–7.0s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, warm and teasing): "Hộp bánh toàn kim chỉ, mẹ nhỉ. Mẹ ăn cháo kẻo nguội ạ."
-- Turn 2, 8.3–12.0s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, speaking slowly and softly, unhurried, with a short natural pause between phrases, fond and warm): "Nhà nào chả thế. Hộp quý mẹ cất chỗ khác rồi."
-- Pacing: 0.0–3.3s silent misty morning ambience, then @Net speaks warmly (3.3–7.0s, silent 7.0–8.3s), then @BaHau answers slowly in a fragile 72-year-old voice (8.3–12.0s), then peaceful morning silence (12.0–15.0s).
+- Turn 2, 8.2–12.3s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, speaking slowly and softly, unhurried, with a short natural pause between phrases, fond and warm): "Nhà nào chả thế, Nết ạ. Hộp quý mẹ cất chỗ khác rồi."
+- Pacing: 0.0–3.3s silent misty morning ambience, then @Net speaks warmly (3.3–7.0s, silent 7.0–8.2s), then @BaHau answers slowly in a fragile 72-year-old voice (8.2–12.3s), then peaceful morning silence (12.3–15.0s).
 - Throughout, only the active speaker moves the lips while the other keeps mouth closed; zero voice bleed across any cut. No narrator and no other voices.
 - Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), clear natural tones, unmistakable age contrast between 30-year-old @Net and 72-year-old @BaHau.
-- All speech is over by 12.0s. From 12.0s to 15.0s nobody says a word.
+- All speech is over by 12.3s. From 12.3s to 15.0s nobody says a word.
 - Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
 - SFX: distant village rooster, soft morning sparrows, faint rustle of breeze in pomelo leaves, ceramic bowl set gently on red brick, light metal tap on tin lid. Ambience continues to 15.0s. No music.
 

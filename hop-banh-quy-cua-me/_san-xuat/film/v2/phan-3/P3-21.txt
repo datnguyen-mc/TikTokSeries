@@ -1,0 +1,66 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 13s; continues immediately outside the tin-roofed garden shed as red high heels click briskly along the damp garden path bringing Diễm straight in to snatch the freshly signed commitment sheet and stride back toward the house while Ngoan lingers calmly along the garden path rolling her brown wooden wrist beads and eyeing mother's rear bedroom window, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A shed toolbox (Shot 1) cutting to damp brick-edged garden path past pomelo tree (Shots 2–4), 180-degree rule: @Nghia stands quietly SCREEN-LEFT; @Diem strides in from SCREEN-RIGHT then marches OFF-SCREEN RIGHT back toward house past @Ngoan who looks right up toward rear bedroom window.
+[SET & BACKGROUND LOCK]: Exact match to attached signed-toolbox frame, Bối cảnh · Lán vườn, and Bối cảnh · Vườn sau và cây bưởi: red metal toolbox with freshly signed white paper on wooden crate (Shot 1), damp garden path past tall pomelo tree toward ochre rear house wall and wooden-barred rear bedroom window (Shots 2–4). Strictly NO text on paper or walls.
+[CAST PRESENCE & WARDROBE LOCK]: @Diem in DI1 (fitted wine-red dress, sunglasses pushed up, glossy red nails, red high heels, brass-clasp cream handbag slung on forearm); @Nghia in NG1 (faded blue denim work jacket, grease-stained fingers, silent in Shot 1); @Ngoan in NO1 (plain pale blue-grey blouse and trousers, low bun, BROWN WOODEN BEAD BRACELET CLEARLY VISIBLE ON LEFT WRIST).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): freshly signed typed white A4 non-dispute sheet resting on dented red metal toolbox lid. Action: @Diem clicks briskly in from right, snatches signed white sheet ('Xong thằng út'), folds it neatly into her brass-clasp cream handbag, and marches off-right past @Ngoan; @Ngoan rolls smooth brown wooden wrist beads eyeing mother's rear bedroom window. PROP_END (15.0s): signed non-dispute sheet locked inside @Diem's brass-clasp cream handbag; tight macro on @Ngoan's fingers rolling brown wooden beads in silence.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism identical to the attached previous damp garden-shed frame, cool overcast morning tension, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat overcast grey November morning daylight identical to the attached previous damp garden-shed frame across the tin shed, wet mustard beds, tall pomelo tree and weathered rear ochre wall of the house.
+
+[LOCATION]
+The exact same damp overcast morning back vegetable garden and tin-roofed shed from the attached signed-toolbox frame (Lán vườn / Vườn sau): Shot 1 right beside the tin-roofed garden shed and wooden crate holding Nghĩa's dented red metal toolbox with the freshly signed white A4 paper; Shots 2–4 along the brick-edged damp garden path leading past the tall pomelo tree back toward the rear of the house and mother's rear wooden-barred bedroom window facing strictly the rear garden and shed. Match the attached signed-toolbox garden-shed frame and location images (Bối cảnh · Lán vườn; Bối cảnh · Vườn sau và cây bưởi).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the damp overcast garden, red metal toolbox and brick garden path from the attached previous frame.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law striding briskly down the damp garden path from right in clicking red heels; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on her head, glossy long red manicured nails; fitted wine-red dress, cream designer-style handbag with brass clasp slung on her forearm, red high heels.
+- @Nghia = Nghĩa, 34, youngest son standing quietly left beside his dented red metal toolbox watching silently with lowered eyes; faded blue denim work jacket with mended left shoulder patch, ten grease-blackened fingertips, dark trousers.
+- @Ngoan = Ngoan, 38, soft-spoken second daughter-in-law lingering calmly along the brick garden path in Shots 2–4; plain makeup-free oval face, black hair in a neat low bun, serene knowing half-smile, brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse and matching trousers, flat cloth shoes.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot beside the dented red metal toolbox outside the tin-roofed garden shed (Lán vườn / Vườn sau) — opening immediately to crisp red high heels clicking swiftly down the damp garden path from right, @Diem (fitted wine-red dress, cream handbag with brass clasp, glossy red nails, red high heels) arrives straight at the toolbox, snatches the freshly signed typed white A4 paper briskly off the red steel lid, glances once at the ink with smug satisfaction and speaks clipped and sharp while @Nghia (faded blue denim work jacket) stands quietly left in silence; locked off.
+- Shot 2, 5–9s: 45mm medium-wide along the brick-edged damp garden path past the tall pomelo tree (Lán vườn / Vườn sau) — @Diem (fitted wine-red dress, red heels) folds the signed white sheet briskly into her brass-clasp cream handbag and strides confidently off-right toward the rear house path, passing right by @Ngoan (plain pale blue-grey long blouse, brown wooden bead bracelet) standing completely still beside the garden path; locked off, 100% SILENT of speech.
+- Shot 3, 9–13s: 65mm medium close-up along the damp garden path (Lán vườn / Vườn sau) — lingering alone, @Ngoan (plain pale blue-grey long blouse, low bun, serene cool half-smile) watches @Diem's back briefly before turning her calm gaze straight toward mother's rear wooden-barred bedroom window overlooking the garden, murmuring softly to herself about the one thumbprint that truly counts; locked off.
+- Shot 4, 13–15s: 85mm tight macro close-up along the damp garden path (Lán vườn / Vườn sau) on @Ngoan (plain pale blue-grey long blouse)'s calm fingers slowly rolling one smooth brown wooden wrist bead after another against her left sleeve in complete overcast stillness; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached signed-toolbox garden-shed frame; explains @Diem's brisk arrival along the garden path, locks the signed non-dispute paper into @Diem's brass-clasp cream handbag, and pivots suspense directly onto @Ngoan's midnight thumbprint scheme next.
+- Incoming handoff: Opens immediately with red high heels clicking briskly along the damp garden path right after @Nghia sets the blue ballpoint pen down beside the newly signed white sheet on the red metal toolbox lid.
+- Outgoing handoff: Settles on tight macro close-up of @Ngoan's calm fingers rolling her smooth brown wooden wrist beads in total silence, matching straight into her midnight bedside plot next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: in Shot 1 @Diem steps right-to-center looking down at the paper and right toward the house; in Shots 2–3 @Ngoan watches right after @Diem then lifts her calm eyes up-right toward the house bedroom window.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, loud smug arrogance outplayed silently by quiet patient calculation; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Opening immediately to red high heels clicking swiftly along the damp garden path from right, @Diem arrives beside the red metal toolbox outside the tin shed, snatches the freshly signed white A4 sheet cleanly off the red lid with red-nailed fingers and starts speaking crisply at 0.5s in her bright sharp 42-year-old voice.
+- 1–2s (Second 2, Shot 1): Checking the wet signature briskly with a smug flick of the paper, @Diem declares sharply that the youngest brother is finally done with.
+- 2–3s (Second 3, Shot 1): @Diem adds crisply that now only mother's part remains to settle, while @Nghia stands silently beside his toolbox without arguing.
+- 3–4s (Second 4, Shot 1): @Diem finishes cleanly by 3.9s and snaps her mouth shut, turning smoothly away from the shed.
+- 4–5s (Second 5, Shot 1): @Diem folds the signed white sheet once in half as she steps right onto the brick garden path before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Total silence — medium-wide along the wet garden path past the pomelo tree: @Diem slides the folded signed sheet briskly into her brass-clasp cream handbag as she strides cleanly past @Ngoan.
+- 6–7s (Second 7, Shot 2): Wearing her pale blue-grey blouse and serene half-smile, @Ngoan steps slightly aside without a word letting @Diem pass toward the house.
+- 7–8s (Second 8, Shot 2): @Diem's red high heels click briskly off-screen right toward the rear house path.
+- 8–9s (Second 9, Shot 2): Left alone along the damp garden path, @Ngoan remains motionless beside the green mustard rows before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Medium close-up on @Ngoan turning her calm unblinking eyes smoothly up toward mother's rear wooden-barred bedroom window overlooking the garden, beginning to murmur very softly at 9.3s in her slow sweet 38-year-old voice.
+- 10–11s (Second 11, Shot 3): Speaking barely above a whisper to herself, @Ngoan murmurs softly that a brother's signature is nothing compared to mother's thumbprint.
+- 11–12s (Second 12, Shot 3): @Ngoan holds her calm gaze fixed on the dark wooden window bars as she murmurs her final quiet words.
+- 12–13s (Second 13, Shot 3): @Ngoan finishes her chilling quiet thought cleanly by 12.4s, closing her lips into a tiny serene half-smile and lowering her gaze calmly toward her left wrist in silence before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — tight macro close-up on @Ngoan's calm slender fingers slowly turning one smooth brown wooden bead along her left wrist bracelet against her pale blue-grey cuff.
+- 14–15s (Second 15, Shot 4): One brown wooden bead clicks gently against the next in total chill morning silence. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.5–3.9s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, smug and hurried): "Xong thằng út rồi nhé. Bây giờ chỉ còn mỗi việc của mẹ thôi."
+- Turn 2, 9.3–12.4s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, Northern Hà Nội accent, speaking slowly and softly, unhurried, quiet private murmur): "Chữ ký ấy… đâu bằng dấu tay của mẹ."
+- Pacing: @Diem's brisk smug dismissal (0.5–3.9s), silent passage down the garden path (3.9–9.3s), @Ngoan's chilling soft private murmur (9.3–12.4s), then silent macro wooden-bead roll (12.4–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; @Nghia stays completely silent; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), chilling contrast between fast clipped 42yo @Diem and whisper-soft slow 38yo @Ngoan.
+- All speech is over by 12.4s. From 12.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: crisp red high-heel clicks arriving rapidly along the damp brick garden path (0–1s), crisp snap of paper snatched cleanly off red metal toolbox, brass clasp snap of cream handbag and brisk red-heel clicks fading right along the path (5–8s), damp morning garden stillness, soft subtle wooden click of brown wrist beads rolling smoothly between fingers (13–15s). Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable words on the signed paper, religious statues, shrines or incense near @Ngoan, @Ngoan raising her voice, theatrical grimacing, exaggerated villainous expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

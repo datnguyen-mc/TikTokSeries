@@ -1,0 +1,62 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; immediately behind the thin wooden partition inside the darkened left-bay bedroom, Bà Hậu lies wide awake on her side listening to every word as one single clear tear slides across the bridge of her nose onto the pillow and she breathes out three slow ultra-soft intimate whispered words to herself in the quiet dark, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, intimate bedroom medium and 85mm tight macro push-in right behind wooden partition wall, 180-degree rule: @BaHau lies strictly SCREEN-LEFT on white pillow facing SCREEN-RIGHT straight toward the thin dark wooden plank partition.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Buồng mẹ đêm cửa sổ vườn (Plate B) and Bối cảnh · Giường bà Hậu at night: darkened left-bay bedroom behind thin vertical dark wooden plank partition leaking one thin warm amber light sliver from the main room, tucked white mosquito net, white cotton pillow. Strictly ZERO religious items, ZERO other people.
+[CAST PRESENCE & WARDROBE LOCK]: @BaHau alone in BH4 (faded brown traditional blouse under thin grey cardigan, black velvet headband, COMPLETELY EMPTY EARLOBES with empty piercing holes clearly visible, thin quilt up to shoulder, eyes wide open dry and crystal clear in dim shadow).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @BaHau lying utterly motionless on her side facing partition as faint muffled low laughter fades beyond wood. Action: one single clear tear slides slowly across bridge of her nose onto white cotton pillow; alone in deep nocturnal hush she breathes out one ultra-soft intimate three-word bedroom whisper ('Mẹ… nghe… hết.') cleanly by 12.8s. PROP_END (15.0s): @BaHau's unflinching clear dark eyes and firmly closed lips in dim shadow.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in nocturnal intimate realism, deep poignant quiet shadow pierced only by one narrow seam of warm amber light from the main room beyond the partition, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Dark cool bedroom shadow lit only by a crisp-thin vertical sliver of warm tungsten light leaking through a narrow seam in the wooden partition wall from the main room, brushing gently across Bà Hậu's weathered cheek, bridge of her nose, empty earlobe and white cotton pillow.
+
+[LOCATION]
+Inside Bà Hậu's darkened left-bay bedroom corner right behind the dark wooden plank partition separating her bed from the evening main room: old dark-wood bed with tucked white mosquito net, white cotton pillow, folded cotton quilt, and the thin vertical wooden partition wall directly ahead on the RIGHT side of frame. Match the attached location image (Bối cảnh · Giường bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; Bà Hậu lies already in place on her side on the white cotton pillow in the very first frame.
+- @BaHau = Bà Hậu, 72, small dignified grandmother lying quietly on her side on the LEFT wooden bed facing RIGHT toward the wooden partition wall; soft deeply wrinkled face, silver-white hair wrapped in her black velvet headband (khăn vấn), completely EMPTY EARLOBES with empty piercing holes and NO gold earrings; faded brown traditional blouse under a thin grey cardigan, thin cotton quilt tucked calmly up to her shoulder; eyes wide open, dry and crystal clear in dim shadow; completely silent through Shots 1–2 before breathing out one ultra-soft intimate three-word bedroom whisper alone in Shot 3.
+Nobody else appears in the shot.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot inside the darkened left-bay bedroom (Giường bà Hậu) behind the thin wooden plank partition — a thin sliver of warm amber light leaks gently through a partition seam from the evening main room while very faint muffled unintelligible low laughter fades softly beyond the wood; on the left bed @BaHau (faded brown traditional blouse, thin grey cardigan, black velvet headband, empty earlobes with NO gold earrings) lies completely motionless on her side facing the partition, wide awake in dim shadow; locked off, 100% SILENT of speech.
+- Shot 2, 5–10s: 85mm tight close-up on @BaHau (faded brown blouse, thin grey cardigan, black velvet headband, empty earlobe clearly visible) resting her cheek on the white cotton pillow in the dim sliver of warm light — her lucid dark eyes stay wide open and unblinking as one single clear tear brims calmly over her lower lash and slides slowly straight across the bridge of her nose down onto the white pillow; locked off, 100% SILENT of speech.
+- Shot 3, 10–15s: 85mm tight macro close-up on @BaHau (thin grey cardigan collar, black velvet headband, empty earlobe)'s deeply wrinkled eyes and dry weathered lips in quiet dim shadow — alone behind the partition in deep nocturnal hush, she breathes out three slow, ultra-soft intimate whispered words to herself in her frail raspy elderly whisper, then closes her weathered lips firmly as her unwavering dark eyes stare steadily ahead; subtle slow push-in.
+- Continuity: establishes the devastating emotional turn of this scene — mother heard the entire land-division mockery through the thin partition; locks @BaHau's empty earlobes + thin grey cardigan, her fragile intimate whisper consistent with her secret vocal recovery, and her total lucid awareness.
+- Incoming handoff: Cuts directly across the dark wooden partition wall from uneasy Lộc looking left toward mother's bedroom straight onto @BaHau lying wide awake right behind that wall.
+- Outgoing handoff: Settles on @BaHau's unflinching clear dark eyes and firmly closed lips in dim shadow right after her ultra-soft three-word bedroom whisper, wrapping this scene cleanly before morning at the tin-roofed shed.
+- The single whispered turn finishes cleanly at least 2.2s BEFORE the end of Shot 3.
+- Eyelines: @BaHau lies left on the white pillow facing right straight toward the wooden plank partition wall.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, devastating quiet heartbreak turned into steel maternal clarity; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Inside the darkened left-bay bedroom behind the thin wooden partition wall, a narrow vertical sliver of warm golden light leaks softly from the main room while muffled distant laughter fades away beyond the wood.
+- 1–2s (Second 2, Shot 1): On the wooden bed under her thin cotton quilt, @BaHau lies completely still on her side wearing her thin grey cardigan and black velvet headband, her empty earlobe faintly lit in shadow.
+- 2–3s (Second 3, Shot 1): @BaHau's dark eyes stay wide open and completely awake staring straight at the dark plank partition.
+- 3–4s (Second 4, Shot 1): The distant muffled murmurs from the main room fade down into deep house hush.
+- 4–5s (Second 5, Shot 1): @BaHau stays utterly still on the white pillow in quiet dark stillness before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Tight close-up on @BaHau's weathered profile and empty earlobe resting on the white cotton pillow, her lucid dark eyes gleaming quietly in the faint warm light seam.
+- 6–7s (Second 7, Shot 2): Without any sob or tremor of her brow, one single crystal-clear tear wells smoothly at the corner of her upper eye.
+- 7–8s (Second 8, Shot 2): The single clear tear slips gently out and rolls slowly straight across the bridge of @BaHau's nose.
+- 8–9s (Second 9, Shot 2): The solitary tear glides quietly over her lower cheek and drops cleanly onto the white cotton pillowcase, darkening one tiny spot.
+- 9–10s (Second 10, Shot 2): @BaHau blinks once slowly in total composed silence before the cut.
+- 10–11s (Second 11, CUT to Shot 3): Subtle slow push-in onto @BaHau's dry weathered lips and steady eyes in quiet dim shadow — she draws one tiny composed breath and begins her ultra-soft intimate bedroom whisper at 10.2s in her frail raspy 72-year-old elderly voice, breathing out the first slow word barely above a sigh.
+- 11–12s (Second 12, Shot 3): Barely audible in the dark bedroom hush, @BaHau forms the second slow whispered word with calm aching clarity.
+- 12–13s (Second 13, Shot 3): @BaHau breathes out the third and final slow whispered word cleanly by 12.8s and lets her weathered lips settle firmly shut.
+- 13–14s (Second 14, Shot 3): Complete silence returns as @BaHau's sorrow hardens cleanly into calm iron clarity.
+- 14–15s (Second 15, Shot 3): @BaHau's clear dark eyes stare steadily into the dim shadow without blinking. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, one ultra-soft intimate bedroom whisper by @BaHau, said exactly once (no subtitles):
+- Turn 1, 10.2–12.8s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly and softly, ultra-soft intimate bedroom whisper barely above a breath): "Mẹ… nghe… hết."
+- Pacing: ten full seconds of silent nocturnal listening and solitary tear (0.0–10.2s), @BaHau's three slow ultra-soft whispered words alone in the dark (10.2–12.8s), then quiet steely silence to close (12.8–15.0s).
+- Throughout, only @BaHau whispers softly in Shot 3; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), frail weathered trembling 72-year-old whisper for @BaHau.
+- All speech is over by 12.8s. From 12.8s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: very faint muffled unintelligible low household laughter beyond the wooden partition fading out completely by 3.0s, deep quiet rural bedroom stillness, soft gentle distant village night crickets outside the rear window (3.0–15.0s). Ambience continues cleanly to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), loud or clear full-volume speech from @BaHau (must stay an ultra-soft fragile bedroom whisper), gold earrings on @BaHau's ears, loud weeping or sobbing, theatrical grimacing, exaggerated expressions, bright daylight inside the bedroom, blurry faces, distorted features, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 10s, jump cuts, extra people, face, headband or costume changes, repeated or echoed words, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

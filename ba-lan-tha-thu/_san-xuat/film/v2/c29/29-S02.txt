@@ -5,9 +5,9 @@ A single continuous 10-second shot, 16:9, one camera angle, no cuts.
 [PLACE] A narrow Hanoi alley outside the old house on a grey winter afternoon: mossy walls, tangled overhead wires, a tin awning over a wooden door, potted plants on the step, a low stool. Match attached 'Bối cảnh · Ngõ nhà bà Lành' layout; lighting as described.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
-- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Mặt mộc'.
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Áo bông gánh phở'.
-Each named person appears once. Background people stay distant and blurred.
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Mặt mộc'. [distinct 26-year-old face with dark-brown wavy hair and small dark beauty mark under outer eye corner]
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Áo bông gánh phở'. [plain bare 35-year-old face with NO beauty mark and low wooden-pin bun]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (Đạo cụ · Cốc nước ấm).
 
@@ -17,7 +17,7 @@ Each named person appears once. Background people stay distant and blurred.
 
 [PREV STEP] 5 seconds earlier (29-S01, same space & light): Grey afternoon: Tra, bare-faced under a dark hood, stands at the wooden door under the tin awning and knocks with one knuckle, glancing over her sh.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Tra clasps her hands in front of her chest; the words come out fast; then For once her face is blotchy and unlovely with real fear; then Thao goes inside for a moment and comes back with a plain glass of water on its small white saucer; she holds it out in both hands.
+[ACTION] Tra clasps her hands in front of her arms; the words come out fast; then For once her face is blotchy and unlovely with real fear; then Thao goes inside for a moment and comes back with a plain glass of water on its small white saucer; she holds it out in both hands.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–8.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.2s–10.0s: silent reaction & steady final hold (lips closed, props fixed).
 

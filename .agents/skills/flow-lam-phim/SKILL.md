@@ -14,7 +14,7 @@ description: >-
 
 Skill này chuẩn hóa toàn bộ vòng đời làm phim truyện người thật trên **Google Flow** (tham khảo cấu trúc đa góc máy của `cai-ket-cho-tieu-tam` kết hợp khóa giọng trên Flow, nối khung hình liên cảnh, luật tình tiết đời thực và dựng phim không chèn chữ).
 
-Đọc thêm bảng đối chiếu lỗi giả & mẫu giọng theo tuổi tại [references/realism-rules.md](./references/realism-rules.md) trước khi viết prompt.
+Đọc thêm bảng đối chiếu lỗi giả & mẫu giọng theo tuổi tại [references/realism-rules.md](./references/realism-rules.md) và quy chuẩn khóa trục không gian, bộ ảnh bối cảnh đa góc & trạng thái đạo cụ chống lỗi AI tại [references/continuity-and-set-lock.md](./references/continuity-and-set-lock.md) trước khi viết prompt.
 
 ---
 
@@ -65,8 +65,12 @@ Chi tiết đầy đủ xem tại [references/realism-rules.md](./references/rea
 4. **Cắt thoại SẠCH trước mốc cắt hình tối thiểu 0,5 giây:**
    - Mỗi lượt thoại của Shot `k` (kết thúc ở giây `T`) **bắt buộc kết thúc chậm nhất ở `T - 0.5s`** (tính theo tốc độ thực tế Omni: `normal` ≈ 3,6 âm tiết/s, `slow` ≈ 3,0 âm tiết/s, `fast` ≈ 4,2 âm tiết/s).
    - **Tuyệt đối không để giọng người A tràn qua mốc cắt sang cận mặt người B** (đặc biệt khi người B đang mấp máy môi im lặng, sẽ tạo lỗi giả như người B nhép theo giọng người A).
-5. **Khớp chặt không gian & hướng di chuyển:**
+5. **Khớp chặt không gian, hướng di chuyển & CẤM "bốc hơi / dịch chuyển tức thời" (Soi bằng mắt khán giả):**
    - Mọi hành động đi vào/rời phòng phải đi về hướng **cửa ra vào thực tế** (mô tả rõ vị trí cửa ở bên trái/phải khung hoặc đi khuất khỏi khung về phía hành lang), không đi thẳng vào cửa sổ hay tường.
+   - **Cấm quay lại cùng một khung rộng mà nhân vật vừa ngồi bỗng biến mất:** Nếu Shot trước quay nhân vật A ngồi ở một điểm (vd: gốc cây bưởi), Shot sau quay đạo cụ rơi (quả bưởi) **bắt buộc dùng cận macro sát đất** (không lộ lại khoảng trống nơi A vừa ngồi, hoặc để thấy gấu quần/dép của A trong khung).
+   - **Cấm gộp 2 góc ngoài trời na ná nhau cho 2 nhân vật ở 2 nơi khác nhau trong cùng 1 clip 15s:** Muốn cắt sang nhân vật B phản ứng (vd: Nết nghe tiếng gọi), phải chọn bối cảnh có kiến trúc & ánh sáng **khác hẳn** (hiên nhà cột gỗ / trong bếp củi tối) để AI không ghép nhầm nhân vật B vào đúng vị trí nhân vật A.
+   - **Khán giả nhận ra ngay nhân vật ở lần đầu xuất hiện:** Lần đầu mỗi nhân vật chính lên hình phải có chi tiết gắn quan hệ rõ ràng (gọi tên, bối cảnh liền kề cổng nhà, hoặc câu thoại xác định vai vế) — không cắt ngang sang nhân vật lạ im lặng khiến khán giả không biết là ai.
+   - **Mọi bối cảnh xuất hiện trong phim đều phải có ảnh tham chiếu gốc trên Flow (không để AI tự bịa phòng):** kể cả tiệm spa, hiệu vàng, phòng khách chung cư, nội thất ô tô, sân gửi xe, lán vườn, phòng công chứng — ảnh nền phải hoàn toàn **không chữ, không biển hiệu, không logo** để triệt tiêu 100% lỗi chữ AI ngược trên tường.
 6. **An toàn chính sách Google Flow nhưng vẫn chân thật:**
    - Không tả trực diện cảnh người già ngã gục/nằm bất động/tay lạnh, bạo lực tiếp xúc, hay con số tiền nong nhạy cảm cạnh người ốm; thay bằng chi tiết đời thực gián tiếp hợp lý (tựa tay vào cột hiên choáng váng, người thân đỡ ngồi xuống bậc thềm gọi xe, nói giảm *"ít quà"*, *"mỗi nhà góp một phần"*).
 

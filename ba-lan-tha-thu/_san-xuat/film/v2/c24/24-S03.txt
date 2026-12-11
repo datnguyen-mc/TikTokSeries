@@ -5,15 +5,15 @@ A single continuous 8-second shot, 16:9, one camera angle, no cuts.
 [PLACE] The gate of a Hanoi primary school in the afternoon: yellow walls, old trees, a green iron gate, parents waiting on scooters blurred in the background, no readable school sign. Match attached 'Bối cảnh · Cổng trường' layout; lighting as described.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
-- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo len'.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo len'. [no eyeglasses]
 - @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Đồng phục'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[CAMERA] Single unbroken 8-second continuous shot (50mm two-shot at the gate, BeCom on the left, Phong crouching on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+[CAMERA] 50mm medium close two-shot right outside the quiet green primary-school gate in soft morning light: BeCom (school uniform, red scarf, purple backpack, round glasses) standing on the left, Phong (navy wool sweater over white collar, NO eyeglasses) crouched down at eye level on the right so both faces and lips are large and clearly visible; locked off, zero cuts.
 
 [PREV STEP] 5 seconds earlier (24-S02, adjacent space): the old regular customer off camera, back at his usual table, tastes one spoonful, closes his eyes and nods slowly. Pick up the narrative momentum immediately in this space from 0.0s.
 
-[ACTION] Phong walks BeCom to the school gate carrying her purple backpack on one shoulder; she lets him; then At the gate BeCom takes her backpack and looks at him carefully; Phong crouches to her height.
+[ACTION] Crouched at eye level beside the school gate with face and lips clearly visible in front three-quarter view, Phong straightens BeCom's red scarf gently and speaks clearly and warmly to her in crisp Northern Hanoi Vietnamese (voice clear above soft distant street ambience); BeCom listens with quiet cautious hope and nods once.
 
 [TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–6.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 6.3s–8.0s: silent reaction & steady final hold (lips closed, props fixed).
 

@@ -6,7 +6,7 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @CoXuyen (Cô Xuyến, a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder): exact outfit/face/voice of attached 'Cô Xuyến · Áo bông'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] 50mm medium shot, locked off. Eyeline: CoXuyen looks down toward the table/prop in front of them, never into the camera lens.
 
@@ -16,7 +16,7 @@ Each named person appears once. Background people stay distant and blurred.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.2s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 28-S07 (Behind the counter the husband off camera holds his own phone at chest height; he looks from the phone to the woman in red...).
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 28-S07 (Behind the counter the husband off camera holds his own phone at arms height; he looks from the phone to the woman in red...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–1.7s, @CoXuyen (Hanoi accent; woman of 55 from Hanoi, loud dry crisp voice, fast and blunt, with sharp Hanoi comic timing): Ối giời ơi!

@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 8s, 12s; continues immediately on the exact same sunlit front veranda as Ngoan kneels to massage Bà Hậu's leg and Tài declares grandly beside the wheelchair, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A sunlit front veranda matching attached clean wide veranda frame identically, 180-degree rule: @BaHau in steel wheelchair strictly SCREEN-LEFT facing slightly right; kneeling @Ngoan and standing @AnhTai strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to attached clean wide veranda frame and Bối cảnh · Hiên nhà bà Hậu (colorful gift bags and Kim's fruit hamper on far-right steps, open wooden lattice doors behind). Kim and Diễm already cleared off-right (blurred bright city silhouettes faintly out of focus in distant courtyard edge). Strictly NO religious items or statues.
+[CAST PRESENCE & WARDROBE LOCK]: @BaHau in BH1 (faded brown blouse, black velvet headband, SMALL GOLD STUD EARRINGS IN BOTH EARS, weak right arm still on lap); @Ngoan in NO1 (plain pale blue-grey blouse and trousers, low bun, BROWN WOODEN BEAD BRACELET ON LEFT WRIST, serene half-smile); @AnhTai in TA1 (grey business suit, open-collared white shirt, car key fob).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @BaHau in steel wheelchair left; small plain red-and-gold bird's-nest gift box (zero readable text) resting beside @Ngoan's knee on brick step. Action: @Ngoan kneels gently massaging @BaHau's calf; @AnhTai steps forward declaring all elder children are back to care for mother. PROP_END (15.0s): bird's-nest box on veranda step; @BaHau calm and lucid seated left in wheelchair facing slightly right.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in realism matching the attached previous veranda frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Exact same bright crisp late-October morning sunlight across the front veranda steps, ochre walls, and open wooden lattice doors as the attached previous veranda frame; soft overhanging tile-roof shade over Bà Hậu's wheelchair.
+
+[LOCATION]
+The exact same sunlit front veranda of Bà Hậu's old three-bay village house (Bối cảnh · Hiên nhà bà Hậu) from the attached previous frame: colorful gift bags and wrapped fruit basket piled neatly along the far-right outer red-brick step, open tall wooden lattice doors behind, Bà Hậu seated in the steel wheelchair (Đạo cụ · Xe lăn) left-of-center facing slightly right. Match the attached previous veranda frame identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the veranda, gift bags and wheelchair from the attached previous frame.
+- @BaHau = Bà Hậu, 72, seated upright in the exact same steel wheelchair on the veranda left-of-center facing right; silver-white hair neatly in her black velvet headband (khăn vấn), small gold stud earrings in both ears; faded brown traditional blouse with cloth buttons, loose black satin trousers, plastic sandals; weak limp RIGHT arm resting naturally on her lap, functional LEFT hand resting calmly on her left lap; completely silent throughout.
+- @Ngoan = Ngoan, 38, second sister-in-law; plain makeup-free oval face, black hair in a neat low bun, serene gentle half-smile, brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse and matching trousers, flat cloth shoes; a small red-and-gold bird's-nest gift box (no readable text) rests beside her knee on the brick step.
+- @AnhTai = Tài, 45, eldest son; broad and pot-bellied, fleshy face, side-parted slicked black hair, loud confident smile; grey business suit with open-collared white shirt and no tie, gold wristwatch, polished black shoes, car key fob spinning casually on one finger (no brand logo).
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 45mm medium shot on the exact same sunlit front veranda (Bối cảnh · Hiên nhà bà Hậu) — @Ngoan (plain pale blue-grey blouse, brown wooden bead bracelet) kneels gently on the brick step to the right of the steel wheelchair, softly massaging @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings)'s calf while speaking smoothly with a serene half-smile; locked off.
+- Shot 2, 5–8s: 85mm close-up insert on the sunlit brick veranda beside the steel wheelchair footrest — @Ngoan (plain pale blue-grey blouse, brown wooden bead bracelet)'s gentle wooden-beaded hands knead @BaHau (loose black satin trousers)'s shin calmly next to the small plain bird's-nest box resting on the step; locked off, 100% SILENT of speech.
+- Shot 3, 8–12s: 45mm medium-wide shot on the sunlit veranda (Bối cảnh · Hiên nhà bà Hậu) — @Ngoan (plain pale blue-grey blouse) remains quietly kneeling low on the right step while @AnhTai (grey business suit, open white collar, car key fob) steps grandly forward from right beside @BaHau (faded brown traditional blouse, gold stud earrings)'s wheelchair, declaring expansively with one hand gesturing toward the veranda; locked off.
+- Shot 4, 12–15s: 75mm close-up on @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings) seated motionless in the steel wheelchair looking calmly forward, eyes lucid and dark in quiet silence; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached previous veranda frame (same steel wheelchair position, gift bags and fruit basket on brick steps, @BaHau's brown blouse and small gold earrings); Kim has already cleared off-right.
+- Incoming handoff: Continues directly from the cleared right side of @BaHau's wheelchair on the sunlit veranda as @Ngoan kneels politely down from right beside the footrest.
+- Outgoing handoff: Settles cleanly on @BaHau's calm lucid eyes seated in the steel wheelchair left-of-center facing slightly right on the veranda, preparing her quiet steady gaze toward Nết stepping beside her functional left armrest on the right next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau on left in steel wheelchair facing right; @Ngoan kneels right facing up-left; @AnhTai stands right facing left toward @BaHau.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, velvety performative meekness from Ngoan paired with Tài's booming self-importance; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly on the sunlit front veranda beside the steel wheelchair, @Ngoan in her pale blue-grey blouse kneels gracefully down from the right, placing her hands gently onto @BaHau's black-trousered lower leg and starting to speak very softly in her 38-year-old calm sweet voice.
+- 1–2s (Second 2, Shot 1): @Ngoan massages @BaHau's calf in slow even strokes while glancing softly at the small bird's-nest box sitting beside her knee on the brick step.
+- 2–3s (Second 3, Shot 1): @Ngoan looks up at @BaHau with her serene makeup-free half-smile, assuring mother gently that she brought bird's nest home for her recovery.
+- 3–4s (Second 4, Shot 1): @Ngoan holds her serene gentle half-smile while voicing her final soft comforting phrase.
+- 4–5s (Second 5, Shot 1): @Ngoan finishes her last word cleanly by 4.1s and closes her mouth, continuing to knead smoothly in quiet silence while @BaHau looks calmly down before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Total silence — tight close-up on @Ngoan's slender hands wearing the brown wooden bead bracelet pressing gently along @BaHau's black satin trouser leg near the steel footrest.
+- 6–7s (Second 7, Shot 2): Soft morning sunlight touches the smooth brown wooden beads and the neat gift box resting flat on the red brick step beside @Ngoan's knee.
+- 7–8s (Second 8, Shot 2): @Ngoan's fingers pause lightly on the ankle in quiet attentive stillness before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Medium-wide veranda shot — @AnhTai in his grey business suit steps smoothly into frame from the right beside @BaHau's wheelchair, spinning his car key fob once on his finger and starting to declare loudly in his 45-year-old commanding deep baritone.
+- 9–10s (Second 10, Shot 3): @AnhTai rests one broad hand casually on the back handle of the steel wheelchair, chest puffed slightly as he proclaims that the elder siblings are taking over mother's care from now on.
+- 10–11s (Second 11, Shot 3): @AnhTai sweeps a brief patronizing glance over the gift-heaped far-right veranda steps as he tells mother loudly to rest easy.
+- 11–12s (Second 12, Shot 3): @AnhTai finishes his last word cleanly by 11.4s and closes his mouth with a loud satisfied smile while @Ngoan bows her head demurely beside the footrest before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — close-up on @BaHau seated upright in the steel wheelchair, black velvet headband neat and small gold stud earrings catching morning light.
+- 13–14s (Second 14, Shot 4): @BaHau's sharp clear dark eyes shift quietly past the bustling right courtyard toward the quieter spot directly beside her functional left armrest, looking calmly for someone she trusts.
+- 14–15s (Second 15, Shot 4): @BaHau stays utterly composed and wordless as her gaze holds steady. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, speaking at a natural, even conversational pace, velvety and soft): "Con mua yến về cho mẹ rồi ạ. Mẹ cứ yên tâm nghỉ."
+- Turn 2, 8.3–11.4s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, speaking at a natural, even conversational pace, grand and booming): "Từ nay anh chị về lo cho mẹ, mẹ yên tâm."
+- Pacing: @Ngoan's soft kneeling speech (0.4–4.1s), silent wooden-beaded hand massage insert (4.1–8.3s), @AnhTai's grand declaration (8.3–11.4s), then quiet lucid stillness on @BaHau (11.4–15.0s).
+- Throughout, only the active speaker moves the lips; @BaHau stays completely silent throughout; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), stark contrast between ultra-soft 38yo @Ngoan and booming deep 45yo @AnhTai.
+- All speech is over by 11.4s. From 11.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: gentle fabric rustle of black satin trousers during massage, faint wooden click of bead bracelet, metallic spin of car key fob, light leather shoe step on red brick veranda, soft morning village breeze. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable text on gift box, religious icons, statues or prayer gestures, @Ngoan raising her voice, missing gold stud earrings on @BaHau, @BaHau speaking aloud, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face, headband or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

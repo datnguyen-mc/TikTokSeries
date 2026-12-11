@@ -1,19 +1,19 @@
 # Prompt dựng phim — Chồng Tôi Có Hai Nhà V5
 
-Tra mốc theo V4. Mỗi cảnh ghi diễn biến, thứ tự cú máy, hướng nhìn, trạng thái đạo cụ và giọng nói để đưa vào Flow theo từng cú.
+Mốc đầu đề là điểm vào chương, làm tròn theo caption. Dùng từng đoạn làm chỉ đạo nội dung cho cảnh. Đối chiếu mốc dựng thực tế của các cú thay thế trong [review V5](REVIEW_V5.md).
 
 ## Khóa nhân vật và âm thanh
 
 - Hạnh giữ kiểu tóc bob, dấu nhận diện trên mặt và tuổi từ frame tham chiếu của đúng cảnh. Đức giữ khuôn mặt, tóc ngắn và quần áo đang mặc. Thảo, Phong, bà Liên, Na, Bin và Quyên dùng đúng ảnh nhân vật cùng trang phục tại thời điểm đó.
 - 16:9, 720p, 24 fps. Mỗi cú có một hành động chính, cùng trục quay và ánh sáng qua các góc. Ảnh khung đầu xác lập hướng mắt, chân tay, vị trí đồ vật và độ cao máy.
-- Giọng Việt miền Bắc như các take đã khóa trong dự án. Mỗi câu chỉ có một người nói và một lượt phát âm. Cú phản ứng để nhân vật nghe và thở tự nhiên. Đặt lời dẫn nội tâm trên hình phù hợp với giọng ngoài khuôn.
+- Giọng Việt miền Bắc theo giọng tham chiếu trên Flow của từng nhân vật. Mỗi câu chỉ có một người nói và một lượt phát âm. Cú phản ứng để nhân vật nghe và thở tự nhiên. Đặt lời dẫn nội tâm trên hình phù hợp với giọng ngoài khuôn.
 - Đồ họa tiếng Việt như tin nhắn, sao kê, tên mẫu và kết quả 0% được ghép theo các mốc đọc sau khi chốt hình.
 
 ## Nội dung và chỉ đạo 30 phần
 
 ### P01 · Chiếc tất khủng long · 0.000 → 56.420s
 
-Mở bằng Hạnh phát hiện bức vẽ, giữ mắt trên tờ giấy, để lời tự hỏi vang trên hình cận nét bút. Buổi sáng ở bếp, Na nhìn túi áo rồi hỏi. Đức khựng một nhịp, rút tất xanh khủng long ra và đặt trên mép bàn cạnh rổ quả. Sau khi anh ra cửa, Hạnh mới nhặt từ đúng chỗ đó. Hạnh nói nhẹ và giữ lại nghi ngờ. Đức đáp thấp giọng, Na hỏi tự nhiên.
+Mở bằng Hạnh phát hiện bức vẽ, giữ mắt trên tờ giấy, để lời tự hỏi vang trên hình cận nét bút. Buổi sáng ở bếp, Na nhìn túi áo rồi hỏi. Đức khựng một nhịp, rút tất xanh khủng long ra và đặt trên mép bàn cạnh rổ quả. Đức nói thấp và liền ý “Của con anh lái máy xúc. Anh cầm hộ thôi.” Hạnh nhìn Đức, nói “Thế à? Anh tốt bụng thật.” rồi hạ nét cười. Giữ tất trong khung cận ở điểm đặt. Sau khi Đức ra cửa và Na nói xong, Hạnh mới nhặt từ đúng vị trí đó.
 
 ### P02 · Bảy mươi hai tháng · 56.420 → 112.830s
 
@@ -45,7 +45,7 @@ Thảo bước qua cửa kính rồi ôm Hạnh, Hạnh giữ người hơi cứ
 
 ### P09 · Sinh nhật Na · 448.120 → 522.620s
 
-Hạnh đội vương miện giấy cho Na, giữ nguyên chiếc bánh và số nến. Khi Bin chạy tới, Đức đón bằng hai tay trống. Món khủng long đồ chơi xuất phát từ thảm, cú tay Hạnh nhặt nối với lúc cô giữ nó trong đối thoại. Hạnh giấu bối rối, Na nhìn mẹ trước khi thổi nến.
+Hạnh đội vương miện giấy cho Na, giữ nguyên chiếc bánh và số nến. Bin chạy tới đúng một lần, ôm ngang eo Đức rồi đứng yên trong cái ôm. Giữ hai chân Bin trên sàn và diễn tiếp từ tư thế đã ôm khi đổi góc. Món khủng long đồ chơi xuất phát từ thảm, cú tay Hạnh nhặt nối với lúc cô giữ nó trong đối thoại. Hạnh giấu bối rối, Na nhìn mẹ trước khi thổi nến.
 
 ### P10 · Chiếc cốc ở bữa tiệc · 522.620 → 580.670s
 
@@ -130,3 +130,68 @@ Tờ thỏa thuận xuất hiện trên cùng bàn và bìa giấy ở góc ký.
 ### P30 · Đủ thật lòng · 1663.290 → 1720.480s
 
 Nhà mới ở tầng trệt nhìn ra đúng cổng sắt. Hạnh và bà Liên cùng nhìn theo Na ra gặp bố, giữ hướng ánh mắt từ cửa kính xuống sân. Hạnh nói câu kết khi cảm xúc đã lắng, giọng ấm và vừa đủ. Chốt bằng một nhịp nhìn giữa hai người và mờ dần cùng nhạc.
+
+## Chỉ đạo các take đã dùng trong V5
+
+| Take trong Flow | Hình và tiếng đã chọn |
+|---|---|
+| **Woman reacting in car** | Dùng khung Hạnh trong xe từ cảnh bức vẽ. Vai tựa ghế, mắt ở tờ giấy và hơi thở nhẹ. Cắt khi cô ngừng nhìn quét. Để lời tự hỏi có sẵn chạy ngoài khuôn. |
+| **Man glancing at jacket pocket** | Theo khung cuối lúc Na hỏi. Đức mặc sơ mi xanh nhạt, giữ áo khoác sẫm. Ánh mắt từ Na xuống túi rồi dừng. Hàm thả, môi khép. |
+| **Man placing sock on table** | Dùng khung tham chiếu **QC P01 · Tất xanh khủng long**. Cận thân và tay. Tất xanh nhỏ có hình khủng long xanh lá ló khỏi túi. Tay rút một lần, đưa xuống và thả tất cạnh rổ quả. Giữ tay áo sơ mi xanh nhạt, đồng hồ, nhẫn, vị trí cạnh bàn và ánh sáng bếp. |
+| **Woman picks up blue sock** | Dùng khung **QC P01 · Tất trên mép bàn**. Tất nằm nguyên chỗ từ đầu cú. Tay áo len kem của Hạnh vào khuôn, nhấc tất lên một lần rồi rút tay, rổ quả đứng yên. |
+| **Woman making decision by river** | Hạnh mặc áo khoác tối, quay góc ba phần tư. Mắt hướng ra đèn bờ sông, thở và giữ tư thế. Lời tự nhủ từ bản trước được giữ ngoài khuôn. |
+| **Woman absorbing DNA test results** | Khu tiếp nhận có ghế xanh và ánh đèn trắng. Hạnh mặc áo vest tối, giữ cùng phiếu bằng hai tay. Mắt dừng giữa trang, tay siết nhẹ ở mép dưới rồi buông bớt lực. |
+| **Man explains sock to daughter** | Lấy giọng Đức nói “Của con anh lái máy xúc. Anh cầm hộ thôi.” Đọc cụm “con anh lái máy xúc” thành một ý, nhấn nhẹ câu sau. Dùng lời này trên cận tay rút tất. |
+| **Hạnh answers Đức at breakfast** | Hạnh ngồi trong bếp, áo len kem, phía vai nhìn về Đức. Nói “Thế à? Anh tốt bụng thật.” với một nhịp giữa hai câu. Mắt giữ ở Đức, môi vừa dứt thì nét mặt lắng. |
+
+## Prompt 15 giây để tạo lại đoạn chiếc tất trong Flow
+
+Dùng **Omni 1.2 Flash → Video → Thành phần**, 16:9, 720p, 15 giây, hai biến thể. Chọn ảnh bếp theo đúng chiều máy, thẻ Hạnh, Đức và khung lưu chiếc tất. Tuổi bên dưới là tuổi diễn đề xuất. Preset gợi ý **Achird** cho Đức và **Achernar** cho Hạnh. Dùng cùng mô tả giọng bên dưới trong ô tùy chỉnh nhân vật. Giữ 16 âm tiết của hai câu, dành phần còn lại cho chiếc tất chạm bàn, phản ứng và khung nối.
+
+```text
+A 15-second photoreal live-action sequence of three shots, 16:9 widescreen, 24 fps, hard cuts only at 6s and 11s.
+
+[STYLE]
+Documentary-grounded Vietnamese family drama, natural skin texture, restrained ordinary movement.
+
+[LIGHTING]
+Warm morning window light matching the saved kitchen frames. Steady exposure across both directions.
+
+[LOCATION]
+Use the original kitchen plates. In the insert the fruit basket is screen-left and the nearest wooden edge is across the bottom. The reverse looks toward the kitchen cabinetry and the same window. Keep the standing and seated directions of the saved over-the-shoulder frame.
+
+[CHARACTERS]
+Hạnh, cream cable-knit sweater and same bob as her card, seated at the table, facing Đức. Đức, light blue rolled-sleeve shirt and dark jacket draped over his arm, wears the watch and ring visible in the hand reference. Keep faces, clothes and proportions from the cards.
+
+[SHOT LIST]
+- Incoming handoff: Đức holds the dark jacket, with one small blue dinosaur sock visible at the mouth of its pocket. Hạnh is seated across the table.
+- Shot 1, 0–6s: Tight chest-to-table insert in the reference kitchen, light-blue shirt and dark jacket on Đức's arm. Right eye-line established via the camera plate. Follow the single sock from pocket to wooden table.
+- Shot 2, 6–11s: Seated medium close-up of Hạnh in her cream sweater in the same kitchen. Keep the far shoulder of Đức's blue shirt on the same frame edge as the over-the-shoulder plate. Her eyes stay on Đức.
+- Shot 3, 11–15s: Tight insert from the fruit basket reference angle. Đức's blue sleeve and dark jacket leave the edge of frame. The sock stays flat next to the bowl.
+- Outgoing handoff: Save a clean frame of the settled sock, unchanged fruit basket and empty space above the table for Hạnh's cream-sleeved hand in the pickup clip.
+
+[TIMELINE]
+- 0–1s: One corner of the small blue sock peeks out of the dark coat pocket as Đức positions his fingers.
+- 1–2s: His fingers grasp the fabric once and begin to pull while he speaks.
+- 2–3s: The same sock clears the pocket, soft under its own weight.
+- 3–4s: His hand descends to the front edge of the wooden table beside the fruit bowl.
+- 4–5s: Cloth touches the table. He opens his fingers. The short line has finished.
+- 5–6s: His hand withdraws and the sock stays still.
+- 6–7s: CUT to Hạnh, cream cable-knit in the reference kitchen. She raises her eyes toward Đức, shoulders still.
+- 7–8s: Hạnh asks softly “Thế à?” with a level gaze.
+- 8–9s: She lets the question hang and begins the next phrase without lifting her chin.
+- 9–10s: She finishes “Anh tốt bụng thật.” and closes her lips.
+- 10–11s: A restrained trace of politeness leaves her face as she watches him.
+- 11–12s: CUT to the same kitchen table insert, sock by the bowl. Đức's blue sleeve and dark jacket begin leaving the edge.
+- 12–13s: The jacket clears the frame. Cloth and fruit remain still.
+- 13–14s: Camera holds the settled sock with enough room above for a reaching hand in the next clip.
+- 14–15s: Hold the framing on that same sock and bowl. Save this handoff frame.
+
+[AUDIO]
+- Turn 1, 0.8–4.0s, spoken on camera by Đức, a Vietnamese man of 38, quiet low husky baritone with restrained everyday phrasing, standard Northern Hà Nội accent: "Của con anh lái máy xúc. Anh cầm hộ thôi."
+- Turn 2, 7.0–9.9s, spoken on camera by Hạnh, a Vietnamese woman of 37, soft steady mezzo with guarded polite phrasing, standard Northern Hà Nội accent: "Thế à? Anh tốt bụng thật."
+Natural kitchen room tone, light cloth rustle, no score. Only the named speaker voices each line.
+
+[AVOID]
+Subtitles, character tags, logos, borders, extra pairs of socks, changed print or color, mirrored watch, repeated action, cutaway during the placement, staring into lens, voice of the next person before the cut, theatrical grimacing, exaggerated expressions, exaggerated smirk.
+```

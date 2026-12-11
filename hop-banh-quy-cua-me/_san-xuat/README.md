@@ -16,6 +16,8 @@ Sửa kịch bản trong `_tools/build_phim.py`, rồi chạy `python3 hop-banh-
 - Đôi khuyên vàng: có ở 01–14 và 30, mất ở 15–29 (bộ đồ BH4, BH3).
 - Xe máy của Nghĩa bán ở cảnh 02, từ đó chỉ có xe đạp.
 
-**Tiến độ:** đã viết Phần 1 (cảnh 01–06, 80 shot, bản 2 sau review). Phần 2–4 viết tiếp theo đợt.
+**Tiến độ:**
+- **Luồng chính `v2.5 Set-Lock` (Google Flow `Omni 1.2 Flash · 15s đa góc máy`, chuẩn phát hành 25–30 phút):** **Đã hoàn thiện 100% 30/30 cảnh · 112 clip × 15 giây = 28 phút 00 giây thô (~27 phút 12 giây dựng không title)** tại [`film/v2/INDEX_FULL_PHIM.md`](film/v2/INDEX_FULL_PHIM.md) — đạt **112/112 `PASS` (`0` lỗi, `0` cảnh báo)** trên cả `check_v2_prompt.py` lẫn [`_tools/audit_set_lock.py`](_tools/audit_set_lock.py), kèm đủ **32 tệp ảnh tham chiếu sạch 0 chữ** (bao gồm **8 ảnh bối cảnh đa góc `Plate B/C`**) gom sẵn trong [`refs/UPLOAD_TO_FLOW/`](refs/UPLOAD_TO_FLOW/) và script dựng [`_tools/ghep_v2_full.py`](_tools/ghep_v2_full.py). Hiện đã gen `P1-01` → `P1-04`, còn `108` clip để gen cuốn chiếu trên Flow.
+- **Luồng cũ `v1` (`build_phim.py`, shot ngắn 4–10s):** dừng lưu trữ ở Phần 1 (cảnh 01–06, 80 shot, ~5,5 phút).
 
 Khi đăng YouTube nhớ bật "Nội dung bị thay đổi hoặc tổng hợp: Có".

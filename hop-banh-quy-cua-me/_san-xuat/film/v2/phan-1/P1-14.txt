@@ -1,5 +1,11 @@
 A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 9s, 13s; continuous discharge-day morning along the pale-green district hospital corridor, sound continuous across the cuts.
 
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A discharge-day pale-green hospital corridor axis, 180-degree rule: unnamed 50yo male doctor and @Nghia strictly SCREEN-LEFT; @Diem and @ChiKim strictly SCREEN-RIGHT facing left toward @Nghia.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Hành lang bệnh viện huyện: pale peeling green walls, row of scuffed blue plastic waiting chairs along lower wall, scuffed grey tiles, overhead fluorescent tubes, distant bright glass exit doors off-right. Softly blurred edges of Ngoan/Lộc/Tài standing further down corridor keep full family present.
+[CAST PRESENCE & WARDROBE LOCK]: @Nghia in NG1 (faded blue denim work jacket with mended left shoulder patch, ten grease-blackened fingertips); @Diem in DI1 (fitted wine-red dress, SUNGLASSES KEPT PUSHED UP ON HAIR — NEVER lowered, glossy red nails, cream handbag); @ChiKim in KI1 (loose purple silk blouse, gold bangles, black leather handbag, holding closed small black leatherette notebook under arm). Unnamed 50yo male doctor in white coat (no fourth tag).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): doctor hands folded plain white hospital discharge slip to @Nghia; @ChiKim tucks closed black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) under arm. Action: doctor advises full-day home care; @Diem gives 'tầng mười tám' excuse; @ChiKim gives 'bố mẹ chồng' excuse; @Nghia stands quietly holding folded discharge slip. PROP_END (15.0s): @Nghia holding folded white discharge slip quietly against pale green wall glancing right toward Ngoan and Lộc.
+
 [STYLE]
 Photorealistic documentary-grounded Vietnamese live-action family drama set in a Red River Delta district hospital today; ARRI Alexa 35 look, unpolished lived-in clinical realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
@@ -34,12 +40,12 @@ Restrained everyday Vietnamese realism, swift practiced family excuses without c
 - 1–2s (Second 2, Shot 1): @Nghia accepts the folded paper respectfully with both grease-stained hands while listening attentively with mouth closed.
 - 2–3s (Second 3, Shot 1): The doctor finishes reminding the family that mother needs full-time care cleanly by 3.0s and nods gently.
 - 3–4s (Second 4, Shot 1): The doctor steps quietly out of frame left while @Nghia looks down briefly at the discharge paper before the cut.
-- 4–5s (Second 5, CUT to Shot 2): Along the exact same pale green corridor wall, @Diem shifts her cream handbag onto her forearm, raises one red-nailed hand slightly and jumps in fast in her sharp 42-year-old voice.
-- 5–6s (Second 6, Shot 2): @Diem declares briskly that her apartment is on the eighteenth floor so mother could never get around there.
-- 6–7s (Second 7, Shot 2): @Diem finishes her excuse cleanly by 7.2s and closes her mouth with a matter-of-fact dismissive glance.
-- 7–8s (Second 8, Shot 2): @Diem folds her arms lightly across her wine-red dress in cool silence.
+- 4–5s (Second 5, CUT to Shot 2): Along the exact same pale green corridor wall, @Diem shifts her cream handbag onto her forearm, raises one red-nailed hand slightly and jumps in fast at 4.4s in her sharp 42-year-old voice.
+- 5–6s (Second 6, Shot 2): @Diem declares briskly that her apartment is on the eighteenth floor.
+- 6–7s (Second 7, Shot 2): @Diem adds defensively that mother could never get around up there.
+- 7–8s (Second 8, Shot 2): @Diem finishes her excuse cleanly by 7.2s, closes her mouth with a matter-of-fact dismissive glance, and folds her arms lightly across her wine-red dress in cool silence.
 - 8–9s (Second 9, Shot 2): A brief defensive stillness hangs in the corridor before the cut.
-- 9–10s (Second 10, CUT to Shot 3): Beside the same pale green corridor wall, @ChiKim hugs her small black notebook closer to her purple silk blouse and speaks right up in her crisp 48-year-old alto.
+- 9–10s (Second 10, CUT to Shot 3): Beside the same pale green corridor wall, @ChiKim hugs her small black notebook closer to her purple silk blouse and speaks right up at 9.3s in her crisp 48-year-old alto.
 - 10–11s (Second 11, Shot 3): @ChiKim states briskly that she still has her own parents-in-law to take care of at home.
 - 11–12s (Second 12, Shot 3): @ChiKim finishes cleanly by 11.9s and closes her mouth firmly with a pragmatic nod.
 - 12–13s (Second 13, Shot 3): @ChiKim glances briskly sideways toward the rest of the family in silence before the cut.
@@ -59,4 +65,4 @@ Restrained everyday Vietnamese realism, swift practiced family excuses without c
 - SFX: crisp fold of hospital discharge paper, quiet clink of gold bangles, faint corridor fluorescent tube hum, distant muffled hospital hallway footsteps. Ambience continues to 15.0s. No music.
 
 [AVOID]
-On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable text on discharge paper or corridor signs, theatrical grimacing, exaggerated hand waving, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 9s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), sunglasses worn over eyes, readable text on discharge paper or corridor signs, theatrical grimacing, exaggerated hand waving, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 9s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

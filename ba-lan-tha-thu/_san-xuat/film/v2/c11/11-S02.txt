@@ -2,17 +2,17 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
 
-[PLACE] A primary-school hall during an evening performance: a small stage with red curtains, paper flowers and paper star lanterns for the Mid-Autumn festival, but no banner or lettering, rows of red plastic chairs filled with parents, warm stage light, the audience in half darkness. Match attached 'Bối cảnh · Hội trường' layout; lighting as described.
+[PLACE] A primary-school hall during an evening performance: a small stage with red curtains, paper flowers and paper star lanterns for the Mid-Autumn festival, but no banner or lettering, rows of red plastic chairs filled with parents, warm stage light, the audience in half darkness. Match attached 'Bối cảnh · Hội trường' layout; lighting as described. Axis & crowd: warm stage with plain red velvet curtain (paper flowers/stars only, no banners); dark rows of red chairs FILLED with blurred parents except ONE empty chair beside Thao.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[CAMERA] 85mm close-up, locked off.
+[CAMERA] 85mm close-up of Thao (bare face, NO eyeglasses) seated in the dim half-dark primary-school auditorium with blurred seated parents filling the rows of red plastic chairs behind her (NEVER an empty bright auditorium) and one empty red chair beside her, holding her phone to her ear in anxious silence, locked off.
 
 [PREV STEP] 5 seconds earlier (11-S01, same space & light): A row of little girls in pink dance dresses files onto the small stage under warm lights; in the dark hall parents raise their phones; then On stag.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Thao holds her phone low at her ear, listening to it ring out, her eyes never leaving the stage.
+[ACTION] Seated in the darkened hall surrounded by blurred parents watching the warm-lit stage off-screen left, Thao holds her phone anxiously to her ear listening to the unanswered ring, lowers it quietly with a sinking face, and glances briefly at the empty red chair beside her.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 

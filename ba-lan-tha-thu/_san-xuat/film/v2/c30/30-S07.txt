@@ -6,8 +6,8 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Áo ấm'.
-- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
-Each named person appears once. Background people stay distant and blurred.
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'. [no eyeglasses]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 9-second continuous shot (50mm two-shot, BeCom on the left, Phong on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 

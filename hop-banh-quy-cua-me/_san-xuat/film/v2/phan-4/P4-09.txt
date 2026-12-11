@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 13s; continues immediately inside the exact same noon memorial-feast main room as land broker Hưng stands up confused holding his clutch and Kim rises in emerald-green velvet flipping open her small black notebook to read out the exact dates of both sisters-in-law's secret schemes, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-B-COURTYARD reverse on right-front doorway (Shot 1) cutting to CAM-A tight MCU at center-right and left-center (Shots 2–4), 180-degree rule: @Hung at SCREEN-RIGHT-FRONT facing left; @ChiKim at CENTER-RIGHT facing left; @Diem at SCREEN-LEFT-CENTER facing right.
+[SET & BACKGROUND LOCK]: Shot 1 exact match to Bối cảnh · Gian giữa nhìn ngược ra sân (Plate B) — background behind @Hung MUST show ONLY open dark wooden lattice doors and sunlit blurred courtyard guests (ZERO ancestral altar behind him). Shots 2–4 exact match to Bối cảnh · Gian giữa ngày giỗ (Plate C) and attached previous frame with blurred shoulders occupying adjacent seats (NO empty chairs, NO alcohol).
+[CAST PRESENCE & WARDROBE LOCK]: @Hung in HG1 (loud short-sleeved floral shirt, beige trousers, thin gold chain, black leather clutch) near blurred floral shoulder of Bà Xoan; @ChiKim in KI2 (dark emerald-green velvet áo dài, many thin gold bangles on both wrists) beside blurred pale-blue checked shoulder of Lộc; @Diem in DI2 (bright red silk áo dài, glossy red nails) beside blurred grey-suit shoulder of Tài.
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): Ngoan's unfolded red-thumbprinted A4 sheet and Nghĩa's folded white sheet lie flat on dark tabletop; @Hung clutches black leather clutch; @ChiKim rises holding closed small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim). Action: @Hung demands who is selling; @ChiKim flips open black notebook reading out both dates aloud. PROP_END (15.0s): @ChiKim holding black notebook open at center-right while pale @Diem stares across frozen.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, crisp emerald-green velvet and bright red silk against warm old timber, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the long wooden feast table and curling altar incense.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front with modest dishes (ZERO alcohol), Ngoan's unfolded red-thumbprinted A4 sheet and Nghĩa's folded white sheet lying on the tabletop, Bà Hậu's wooden armchair at the left head, mother's wooden bed in the LEFT bay, kitchen doorway in the RIGHT bay, softly blurred relatives watching uneasily in the background.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @Hung = Hưng, 35, wiry sun-tanned land broker rising from a wooden stool near the open lattice doorway on the right-front side; buzz-cut hair, quick restless eyes, thin gold chain on neck; wearing his loud short-sleeved floral shirt, beige trousers, measuring tape on belt, clutching his black leather clutch bag firmly in one hand.
+- @ChiKim = Kim, 48, heavy-set eldest daughter rising crisply at center-right along the main feast table; square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; wearing her dark emerald-green velvet áo dài, holding her small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim).
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law standing frozen at left-center (immediately right of Bà Hậu's left-head chair); slim, heavy elegant makeup, chestnut hair with sunglasses pushed up, glossy red nails; wearing her bright red silk áo dài with gold pattern.
+Softly blurred relatives watch silently from the background without drawing focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot near the open lattice doorway of the main room (Gian giữa nhà bà Hậu) — @Hung (loud short-sleeved floral shirt, thin gold chain, black leather clutch bag) stands abruptly off his wooden stool glancing rapidly left and right across the arguing family, demanding briskly who in this house is actually selling him the land; locked off.
+- Shot 2, 5–9s: 45mm medium shot at center-right along the main feast table (Gian giữa nhà bà Hậu) — @ChiKim (dark emerald-green velvet áo dài, many thin gold bangles) rises decisively, flipping open her small black leatherette notebook with a crisp clink of bangles and reading aloud the date Diễm took the holding money; locked off.
+- Shot 3, 9–13s: 65mm close-up at center-right inside the main room (Gian giữa nhà bà Hậu) — @ChiKim (dark emerald-green velvet áo dài, gold bangles) runs her sharp gaze down the open black notebook page and reads crisply aloud the morning date she overheard Ngoan boasting to Lộc about holding a paper under his sole name; locked off.
+- Shot 4, 13–15s: 65mm close-up at left-center of the feast table (Gian giữa nhà bà Hậu) — @Diem (bright red silk áo dài with gold pattern) turns visibly pale beneath her heavy makeup, staring in stiff shock right toward @ChiKim's open black notebook; locked off, 100% SILENT of speech.
+- Continuity: continues directly from @Diem's guilty silence; brings @Hung's confusion and @ChiKim's meticulous black-notebook reckoning into the open feast room, faithfully reciting only what @ChiKim actually overheard on the morning of the twenty-first.
+- Incoming handoff: Continues immediately at 0–1s inside the exact same noon main room as @Hung jumps up beside the right-front doorway breaking the stunned pause.
+- Outgoing handoff: Settles cleanly on pale shocked @Diem at left-center staring right across the feast table at @ChiKim holding her black notebook open.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Hung on right-front glancing back and forth left; @ChiKim at center-right glancing left and right over her notebook; @Diem at left-center staring right toward @ChiKim.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, crisp sharp bookkeeping exposing tangled greed; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly inside the tense noon main room (Gian giữa nhà bà Hậu), @Hung in his loud floral shirt stands sharply up from his stool clutching his black leather bag and starts speaking briskly in his fast slick 35-year-old tenor.
+- 1–2s (Second 2, Shot 1): @Hung glances rapidly back and forth across the feast table in genuine irritation and confusion.
+- 2–3s (Second 3, Shot 1): @Hung asks bluntly who in this family is actually selling him the land.
+- 3–4s (Second 4, Shot 1): @Hung finishes cleanly by 3.5s, shutting his mouth sharply and shifting his black leather clutch tight beneath his arm waiting impatiently in silence.
+- 4–5s (Second 5, Shot 1): A crisp clink of gold bangles draws attention back toward center-right of the feast table before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium shot at center-right of the table (Gian giữa nhà bà Hậu) — @ChiKim in her dark emerald-green velvet áo dài rises straight up, flipping open her small thick black leatherette notebook and beginning to read briskly at 5.3s in her firm sharp 48-year-old alto.
+- 6–7s (Second 7, Shot 2): @ChiKim holds the open black notebook steady with thin gold bangles clinking cleanly on both wrists.
+- 7–8s (Second 8, Shot 2): @ChiKim reads crisply aloud that on the fourteenth, sister-in-law Diễm accepted the holding-deposit money.
+- 8–9s (Second 9, Shot 2): @ChiKim finishes cleanly by 8.2s, closes her mouth briefly, and drops her calculating eyes straight down to the next entry on the page before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Close-up on @ChiKim (dark emerald-green velvet áo dài, gold bangles) at center-right inside the main room — she lifts her sharp chin slightly and reads aloud the second entry briskly at 9.3s in her firm precise 48-year-old alto.
+- 10–11s (Second 11, Shot 3): @ChiKim announces clearly that on the morning of the twenty-first, sister-in-law Ngoan boasted to Lộc that she had a paper putting the land under his sole name.
+- 11–12s (Second 12, Shot 3): @ChiKim presses forward briskly through the final crisp words of the entry with cold precision.
+- 12–13s (Second 13, Shot 3): @ChiKim finishes her final syllable cleanly by 12.4s, snaps her sharp gaze up from the black notebook, and holds the open ledger righteously in tight silence before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — close-up on @Diem in her bright red silk áo dài on the left-center of the feast table; color drains from her cheeks as she stares stunned at @ChiKim's ledger.
+- 14–15s (Second 15, Shot 4): @Diem blinks rigidly without a single word to defend herself while softly blurred relatives stare in disbelief behind her. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.5s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, Northern Hà Nội accent, speaking quickly and briskly, puzzled irritation): "Ơ, thế rốt cuộc nhà này ai bán đất cho tôi?"
+- Turn 2, 5.3–8.2s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, Northern Hà Nội accent, speaking at a natural brisk ledger-reading pace): "Ngày mười bốn, mợ Diễm nhận tiền giữ chỗ."
+- Turn 3, 9.3–12.4s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, Northern Hà Nội accent, speaking quickly and crisply, sharp ledger-reading delivery): "Sáng hai mốt, mợ Ngoan khoe chú Lộc có giấy đứng tên riêng."
+- Pacing: @Hung's irritated confusion (0.4–3.5s), @ChiKim's sharp reading of date one (5.3–8.2s) and date two (9.3–12.4s), then @Diem's pale silent shock (12.4–15.0s).
+- Throughout, only the active speaker moves the lips; @Diem stays completely silent; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), fast slick 35yo @Hung vs crisp mature 48yo alto @ChiKim.
+- All speech is over by 12.4s. From 12.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: wooden stool legs scraping lightly on red brick, crisp clink of thin gold bangles, dry rustle of small notebook pages flipping open, low uneasy murmur fading into tense quiet across the room. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable writing inside Kim's black notebook, @ChiKim wearing her purple silk suit instead of her dark emerald-green velvet áo dài, alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry foreground faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

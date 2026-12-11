@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 11s; continues immediately inside the exact same morning main room beside Bà Hậu's LEFT bed as Diễm and Kim brazenly twist mother's refusal into false agreement and Diễm snaps down Nết's objection, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU outside wide-open left bedroom door in bright Sunday morning light (DO NOT attach frame with frozen Tài), 180-degree rule: @Diem and @ChiKim strictly SCREEN-LEFT-CENTER facing right; @Net strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) and Bối cảnh · Gian giữa nhà bà Hậu in identical Sunday morning sunlight: tucked white mosquito net of mother's bed at left edge, tall wooden cabinet with plain blue tin on top, blurred grey-suit shoulder of Tài seated near bed edge off-left and blurred pale blue-grey Ngoan/checked Lộc off-right maintaining full family presence.
+[CAST PRESENCE & WARDROBE LOCK]: @Diem in DI1 (fitted wine-red dress, sunglasses pushed up on chestnut hair, glossy red nails, red high heels); @ChiKim in KI1 (loose purple silk blouse, gold bangles, holding closed small black leatherette notebook); @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, small mole on chin, holding clean folded towel).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @ChiKim holds closed black leatherette notebook; @Net holds clean folded caregiving towel at right. Action: @Diem falsely translates mother's 'Ư… ư…' into 'mẹ bảo ừ'; @ChiKim backs lie ('mẹ gật đấy'); @Net speaks truthfully ('Mẹ lắc đầu mà chị'); @Diem snaps 'Thím là bác sĩ à?'. PROP_END (15.0s): @Diem holding icy dismissive glare right toward @Net.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in timber-house morning realism identical to the attached previous morning-bedroom frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Exact same crisp late-October morning daylight streaming through the left wooden-barred window and tall front lattice doors as the attached previous morning-bedroom frame; clean natural skin tones and vivid separation between wine-red dress, purple silk, and faded navy-blue tiny-flower cotton.
+
+[LOCATION]
+The exact same morning main room of Bà Hậu's old three-bay village house (Bối cảnh · Gian giữa nhà bà Hậu) right outside the WIDE OPEN dark wooden bedroom door of the wooden partition wall enclosing Bà Hậu's LEFT wooden bed (headboard against rear-left wall, feet toward front-right, tucked white mosquito net visible at left edge beside the rear wooden-barred window facing the sunlit rear garden), tall dark wooden cabinet with plain solid-blue sewing tin on top along the center-left timber wall, raised wooden platform and dark ancestral altar holding brass incense bowl and candlesticks behind center-right, open tall wooden lattice doors letting in bright morning daylight. Match the attached morning main-room lighting identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the sunlit morning main room and left bedroom bay from the attached previous frame.
+- @Diem = Diễm, 42, eldest daughter-in-law standing eagerly near the center-left side of the bed; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on her head, long glossy red manicured nails; fitted wine-red dress, red high heels.
+- @ChiKim = Kim, 48, eldest daughter standing briskly right beside @Diem; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, small black leatherette notebook tucked in her hand.
+- @Net = Nết, 30, gentle youngest daughter-in-law standing modestly on the right side holding a clean folded towel; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair tied in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers.
+No other people appear in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 50mm medium shot beside the LEFT wooden bed inside the exact same morning main room (Bối cảnh · Gian giữa nhà bà Hậu) — @Diem (fitted wine-red dress, glossy red manicured nails, sunglasses on head) jumps in with bright fake cheer, leaning forward and smoothly twisting mother's raspy refusal into an eager agreement; locked off.
+- Shot 2, 4–8s: 50mm medium close-up on @ChiKim (loose purple silk blouse, thin gold bangles, small black notebook) standing crisply beside @Diem inside the morning main room (Bối cảnh · Gian giữa nhà bà Hậu) — she lifts her chin decisively, looking around the room to lock in the blatant claim that mother nodded in agreement; locked off.
+- Shot 3, 8–11s: 65mm medium close-up on @Net (faded navy-blue tiny-flower shirt, black trousers, small chin mole) stepping half a pace gently forward from the right side of the main room — speaking clearly and respectfully without shouting, she points out truthfully that mother shook her head; locked off.
+- Shot 4, 11–15s: 65mm close-up on @Diem (fitted wine-red dress, sunglasses on head) whipping her sharp glance right onto @Net and snapping a biting sarcastic dismissal before holding an icy glare in taut silence; locked off.
+- Continuity: continues directly second-to-second from Bà Hậu's unmistakable double head-shake and "Ư… ư…"; delivers the infuriating "translation" sequence and sets up Nghĩa stepping firmly forward to defend mother immediately next.
+- Incoming handoff: Continues immediately beside the LEFT wooden bed in the morning main room right after Bà Hậu's raspy "Ư… ư…", as @Diem jumps cheerfully in from center-left to twist mother's words.
+- Outgoing handoff: Settles on @Diem's sharp dismissive glare right toward @Net, handing off immediately to Nghĩa stepping firmly forward beside mother's bed to stop them next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Diem and @ChiKim stand center-left looking across room/right toward @Net; @Net stands right looking left toward @Diem and @ChiKim.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, infuriating brazen gaslighting masked behind bright cheerful smiles and sharp urban sarcasm; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Immediately following mother's raspy refusal beside the LEFT wooden bed, @Diem in her wine-red dress leans eagerly in with a bright theatrical smile, clasping her red-manicured hands lightly and starting immediately in her 42-year-old fast bright voice.
+- 1–2s (Second 2, Shot 1): @Diem tilts her head brightly as if translating fondly, asking aloud what mother just said.
+- 2–3s (Second 3, Shot 1): @Diem cheerfully twists mother's refusal straight into false consent with a dazzling shameless smile.
+- 3–4s (Second 4, Shot 1): @Diem finishes her bright twist cleanly by 3.2s, closes her mouth smiling shamelessly, and sweeps a quick prompting glance right toward @ChiKim before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Medium close-up on @ChiKim in her purple silk blouse lifting her chin briskly beside @Diem, starting crisply from 4.3s in her 48-year-old firm sharp alto.
+- 5–6s (Second 6, Shot 2): @ChiKim declares loudly and decisively that mother definitely nodded in agreement, her thin gold bangles glinting as she gestures once cleanly.
+- 6–7s (Second 7, Shot 2): @ChiKim sweeps her calculating eyes across the gathered family insisting everyone saw it clearly.
+- 7–8s (Second 8, Shot 2): @ChiKim finishes her last crisp word cleanly by 7.1s, closes her mouth firmly, and gives one brisk satisfied nod as if the matter were already officially recorded before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Medium close-up on @Net standing on the right in her faded navy-blue tiny-flower shirt; she steps half a quiet pace forward holding her folded towel and begins speaking gently yet firmly from 8.3s in her clear 30-year-old voice.
+- 9–10s (Second 10, Shot 3): Keeping her voice polite and steady, @Net states the plain truth clearly that mother shook her head.
+- 10–11s (Second 11, Shot 3): @Net finishes her truthful quiet objection cleanly by 10.2s, closes her mouth, and holds calm honest eye contact left toward @Diem without flinching before the cut.
+- 11–12s (Second 12, CUT to Shot 4): Close-up on @Diem turning her head sharply right toward @Net with icy scorn, snapping immediately from 11.3s in her 42-year-old fast clipped voice.
+- 12–13s (Second 13, Shot 4): @Diem sarcastically asks whether @Net thinks she is a doctor and cuts her off sharply not to butt in.
+- 13–14s (Second 14, Shot 4): @Diem finishes her biting put-down cleanly by 13.3s, closes her mouth, and holds an icy contemptuous stare fixed right toward @Net in taut morning silence.
+- 14–15s (Second 15, Shot 4): Crisp morning daylight catches @Diem's sharp unrepentant expression as tension tightens across the room. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, four spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.3–3.2s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly and crisply, brightly fake-cheerful): "Mẹ bảo gì ấy nhỉ? À, mẹ bảo ừ đấy."
+- Turn 2, 4.3–7.1s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, speaking at a natural, even conversational pace, loud and authoritative): "Mẹ gật đấy, cả nhà thấy rõ nhé."
+- Turn 3, 8.3–10.2s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, gentle yet firm): "Mẹ lắc đầu mà chị."
+- Turn 4, 11.3–13.3s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly and crisply, cold and sarcastic): "Thím là bác sĩ à? Đừng xen vào."
+- Pacing: crisp four-beat rapid escalation — @Diem's shameless "translation" (0.3–3.2s), @ChiKim's loud backup (4.3–7.1s), @Net's quiet truthful objection (8.3–10.2s), @Diem's sharp sarcastic snap (11.3–13.3s), then 1.7s of taut silence (13.3–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), distinct bright fast 42yo @Diem, firm brisk 48yo alto @ChiKim, and gentle steady 30yo @Net.
+- All speech is over by 13.3s. From 13.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: crisp clink of thin gold bangles on @ChiKim's wrists, soft step of @Net's plastic sandals on tile, sharp click of @Diem's red high heel pivoting right, quiet morning air inside the timber main room. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), money numbers or currency amounts, portrait photo on ancestral altar, physical grabbing or pushing, theatrical grimacing, exaggerated screaming, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 11s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

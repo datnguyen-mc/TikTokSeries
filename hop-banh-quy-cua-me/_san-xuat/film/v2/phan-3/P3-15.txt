@@ -1,0 +1,58 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; immediately following the secret envelope exchange in the overcast morning garden, three crisp silent cuts reveal the three separate unseen witnesses watching from inside the house — Kim behind the kitchen doorframe, Ngoan behind a cracked rustic wooden rear shutter of Gian giữa with a plain cotton cloth curtain, and Bà Hậu beside her wooden-barred rear bedroom window — 100% pure silent suspense with zero spoken words.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, three clean tight silent interior witness close-ups (65mm, 65mm, 85mm) all peering diagonally outward toward the same damp morning rear garden corner.
+[SET & BACKGROUND LOCK]: Shot 1 exact match to Bối cảnh · Bếp dưới (dark wooden rear kitchen doorframe); Shot 2 exact match to rustic dim rear wall of Bối cảnh · Gian giữa nhà bà Hậu (cracked dark-wood rear shutter draped with plain faded cotton cloth curtain — STRICTLY ZERO modern glass window or sheer voile); Shot 3 exact match to Bối cảnh · Giường bà Hậu / Bối cảnh · Gian giữa góc buồng trái (Plate B) vertical wooden-barred rear window overlooking rear garden.
+[CAST PRESENCE & WARDROBE LOCK]: Shot 1 @ChiKim alone in KI1 (loose purple silk blouse, thin gold bangles); Shot 2 @Ngoan alone in NO1 (plain pale blue-grey blouse, low bun, BROWN WOODEN BEAD BRACELET ON LEFT WRIST holding cotton cloth edge); Shot 3 @BaHau alone in BH4 (faded brown blouse under thin grey cardigan, black velvet headband, COMPLETELY EMPTY EARLOBES with NO gold earrings, weak right arm resting quietly on lap).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @ChiKim holds open small thick black leatherette notebook and ballpoint pen (Đạo cụ · Sổ bìa đen của Kim) behind kitchen doorframe. Action: @ChiKim jots crisp unreadable note; @Ngoan smirks faintly behind cracked wooden rear shutter and lets cotton curtain drift shut; @BaHau sits completely motionless watching clear-eyed through dark wooden bedroom bars. PROP_END (15.0s): @BaHau's calm unblinking eyes behind vertical wooden bars in silent total awareness.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism matching the attached overcast morning house and garden light, taut quiet psychological framing through doorways, curtains and wooden window bars, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat damp overcast grey November morning daylight entering softly from the back vegetable garden through three shadowed indoor openings — the low kitchen doorway in Shot 1, the cracked rustic dark-wood rear shutter of Gian giữa draped with a plain cotton cloth curtain in Shot 2, and the dark wooden-barred rear bedroom window in Shot 3 — placing each witness in quiet half-shadow.
+
+[LOCATION]
+Three separate rustic interior vantage points of Bà Hậu's old three-bay village house all overlooking the overcast morning back vegetable garden and shed: Shot 1 inside the shadowed dark wooden kitchen doorframe (Bối cảnh · Bếp dưới); Shot 2 inside the dim rear wall of Gian giữa right behind a cracked rustic wooden rear shutter/door draped with a plain faded cotton cloth curtain (match Bối cảnh · Gian giữa nhà bà Hậu); Shot 3 inside Bà Hậu's dim left-bay bedroom right beside her vertical wooden-barred rear window facing strictly the rear vegetable garden and shed (Bối cảnh · Giường bà Hậu).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; each witness is already silently in place inside her own frame.
+- @ChiKim = Kim, 48, eldest daughter in Shot 1 standing quietly in half-shadow behind the dark wooden kitchen doorframe; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, holding her open small thick black leatherette notebook and ballpoint pen (Đạo cụ · Sổ bìa đen của Kim).
+- @Ngoan = Ngoan, 38, soft-spoken second daughter-in-law in Shot 2 standing calmly behind a cracked rustic wooden rear shutter/door of Gian giữa draped with a plain faded cotton cloth curtain overlooking the rear garden; plain makeup-free oval face, black hair in a neat low bun, tiny cool knowing half-smile, brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse.
+- @BaHau = Bà Hậu, 72, small dignified grandmother in Shot 3 seated completely still right beside her wooden-barred rear bedroom window looking out toward the rear vegetable garden; soft deeply wrinkled face, silver-white hair wrapped in her black velvet headband (khăn vấn), completely EMPTY EARLOBES with empty piercing holes and NO gold earrings; faded brown traditional blouse with cloth buttons under a thin grey cardigan, weak resting RIGHT arm resting quietly on her lap.
+Nobody else appears in any shot.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 65mm close-up tightly framed behind the dark wooden kitchen doorframe (Bếp dưới) looking diagonally out toward the bright grey garden — @ChiKim (loose purple silk blouse, thin gold bangles) watches sharply from the kitchen shadow, narrows her calculating eyes cleanly, flips open her small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) and jots one rapid decisive unreadable note with her ballpoint pen; locked off, 100% SILENT of speech.
+- Shot 2, 5–10s: 65mm close-up inside the dim rear edge of Gian giữa framed tightly behind a cracked rustic dark-wood rear shutter/door draped with a plain faded cotton cloth curtain (Gian giữa) — @Ngoan (plain pale blue-grey long blouse, low bun, brown wooden bead bracelet visible on her left fingers holding back one edge of the plain cotton cloth) peers calmly out through the narrow rustic wooden crack toward the back garden with a tiny cold knowing half-smile, then smoothly lets the plain cotton cloth drift shut across the cracked rustic wooden shutter; locked off, 100% SILENT of speech.
+- Shot 3, 10–15s: 85mm close-up inside the dim bedroom corner right beside the vertical wooden-barred rear window overlooking the rear vegetable garden and shed (Giường bà Hậu) — @BaHau (faded brown traditional blouse, thin grey cardigan, black velvet headband, completely EMPTY EARLOBES with NO gold earrings) sits completely motionless looking straight out through the dark wooden bars toward the back garden in calm, crystal-clear knowing stillness, blinking once slowly; subtle slow push-in, 100% SILENT of speech.
+- Continuity: pays off earlier setup — proves all three women independently witnessed the secret garden-wall deposit exchange through real rustic timber openings of the three-bay village house, setting up Kim's notebook reading, Ngoan's betrayal of Diễm, and Bà Hậu's total awareness; locks @BaHau's empty earlobes + thin grey cardigan.
+- Incoming handoff: Cuts directly from Diễm smugly patting her clasped cream handbag beside the garden wall straight inside the shadowed rear house openings overlooking that exact garden corner.
+- Outgoing handoff: Settles on @BaHau's unflinching clear dark eyes behind the vertical wooden bedroom bars in deep quiet knowing stillness, closing this scene cleanly before the evening family meeting.
+- 100% SILENT of speech throughout all 15 seconds.
+- Eyelines: all three witnesses peer silently outward through their respective openings toward the same overcast morning back garden.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, crisp Hitchcockian silent surveillance with zero overacting; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Inside the shadowed dark wooden kitchen doorway, @ChiKim stands motionless in her purple silk blouse peering sharply out toward the garden wall corner.
+- 1–2s (Second 2, Shot 1): @ChiKim's eyes narrow slightly in cool calculating comprehension, her expression completely restrained and composed.
+- 2–3s (Second 3, Shot 1): Keeping completely quiet, @ChiKim opens her small thick black leatherette notebook smoothly against her palm and unclips her ballpoint pen.
+- 3–4s (Second 4, Shot 1): @ChiKim jots one quick firm unreadable entry across the page recording what she just witnessed.
+- 4–5s (Second 5, Shot 1): @ChiKim clicks her pen softly shut and snaps the black notebook cover closed in silent satisfaction before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Inside the dim rear wall of Gian giữa overlooking the back garden, @Ngoan holds back one edge of the plain faded cotton cloth curtain draped over a cracked rustic dark-wood rear shutter gently with her bead-braceleted left hand.
+- 6–7s (Second 7, Shot 2): Peering calmly through the narrow rustic wooden shutter crack, @Ngoan watches the overcast back garden steadily with completely calm unblinking eyes.
+- 7–8s (Second 8, Shot 2): A tiny cool knowing half-smile touches the corners of @Ngoan's plain makeup-free lips without a sound.
+- 8–9s (Second 9, Shot 2): @Ngoan gently releases her fingers from the plain cotton cloth edge.
+- 9–10s (Second 10, Shot 2): The plain cotton cloth curtain drifts smoothly shut across the cracked rustic wooden shutter over her calm face in silent shadow before the cut.
+- 10–11s (Second 11, CUT to Shot 3): Slow subtle push-in inside the dim bedroom corner right beside the vertical wooden window bars — @BaHau sits completely upright in her thin grey cardigan over her brown blouse, black velvet headband neat and empty earlobes clearly visible.
+- 11–12s (Second 12, Shot 3): Grey overcast daylight through the wooden bars illuminates @BaHau's calm weathered face and crystal-clear dark eyes fixed steadily out on the garden.
+- 12–13s (Second 13, Shot 3): @BaHau's lips stay completely still and composed — zero anger, zero panic, pure lucid witness.
+- 13–14s (Second 14, Shot 3): @BaHau blinks slowly once, absorbing everything she just saw in total silence.
+- 14–15s (Second 15, Shot 3): Framed behind the dark vertical wooden window bars, @BaHau's clear knowing gaze holds unwaveringly in deep stillness. The sequence settles on this as its final frame.
+
+[AUDIO]
+- No spoken dialogue — 100% SILENT of speech throughout all 15 seconds (zero voices, zero whispers, zero narration, no subtitles).
+- SFX: tiny soft clink of thin gold bangles and crisp quiet scratch of ballpoint pen on paper inside kitchen shadow (2–4s), gentle rustle of plain cotton cloth curtain drifting back across rustic wood (8–9s), quiet overcast morning village stillness and faint breeze rustling outside the wooden bedroom window bars (10–15s). Ambience continues cleanly to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), modern glass windows, sheer synthetic curtains, readable writing on the black notebook, any spoken dialogue or whispers, gold earrings on @BaHau's ears, religious statues or shrines near @Ngoan, theatrical grimacing, exaggerated expressions or evil smirks, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 10s, jump cuts, extra people, extra or fused fingers, face, headband or costume changes, an off-screen narrator or voice-over.

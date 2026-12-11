@@ -38,7 +38,7 @@
    "reason": "Chuyển không gian liền mạch: từ bếp 3h sáng tầng 1 lên phòng ngủ tầng 2"
   },
   "prompt_file": "film/v2/c01/01-S01.txt",
-  "prompt_chars": 4105,
+  "prompt_chars": 4232,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -81,7 +81,7 @@
    "reason": "Bước nhảy thời gian 4 tiếng: từ phòng ngủ 3h sáng sang quán phở 7h sáng"
   },
   "prompt_file": "film/v2/c01/01-S02.txt",
-  "prompt_chars": 3885,
+  "prompt_chars": 4079,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -133,7 +133,7 @@
    "reason": "Nối mượt nhịp dẻo miệng của Phong từ quầy thu ngân sang bàn khách"
   },
   "prompt_file": "film/v2/c01/01-S03.txt",
-  "prompt_chars": 4434,
+  "prompt_chars": 4618,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -185,7 +185,7 @@
    "reason": "L-cut điện ảnh: giữ dư âm 'Nghề gia truyền mà em' cắt thẳng vào bếp thấy Thảo khựng tay"
   },
   "prompt_file": "film/v2/c01/01-S04.txt",
-  "prompt_chars": 4286,
+  "prompt_chars": 4470,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -247,7 +247,7 @@
    "reason": "Chuyển không gian mượt từ bếp ấm tĩnh sang cửa quán nắng rực đón Trà bước vào"
   },
   "prompt_file": "film/v2/c01/01-S05.txt",
-  "prompt_chars": 4311,
+  "prompt_chars": 4475,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -289,7 +289,7 @@
    "reason": "Cắt nối đúng khoảnh khắc đèn tròn vừa bật sáng sang cận mặt Trà mở đầu livestream"
   },
   "prompt_file": "film/v2/c01/01-S06.txt",
-  "prompt_chars": 4231,
+  "prompt_chars": 4415,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -344,7 +344,7 @@
    "reason": "Cắt đối góc phản ứng trong quán phở: từ Trà quay livestream sang Phong đứng sau quầy"
   },
   "prompt_file": "film/v2/c01/01-S07.txt",
-  "prompt_chars": 4686,
+  "prompt_chars": 4870,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -383,7 +383,7 @@
    "reason": "Khép nhịp treo Cảnh 01 · Ba giờ sáng, chuyển sang Cảnh 02 · Cô gái váy trắng"
   },
   "prompt_file": "film/v2/c01/01-S08.txt",
-  "prompt_chars": 3634,
+  "prompt_chars": 3818,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -438,7 +438,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c02/02-S01.txt",
-  "prompt_chars": 4075,
+  "prompt_chars": 4552,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -475,7 +475,7 @@
     "end": 3.0
    }
   ],
-  "prev_5s": "5 seconds earlier (02-S01, same space & light): Tra presents the husband off camera to her phone with both hands like a prize; the husband off camera straightens his collar, pleased. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (02-S01, same space & light): In the bustling sunlit 7:00 AM phở shop with blurred diners eating steaming phở bowls at the rear wooden tables, Tra stands on the right behind her.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–3.0s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.0s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S03 (the husband off camera chuckles and looks down into the till drawer; he does not correct her).",
   "transition_out": {
@@ -486,7 +486,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c02/02-S02.txt",
-  "prompt_chars": 3883,
+  "prompt_chars": 4426,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -524,7 +524,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c02/02-S03.txt",
-  "prompt_chars": 2960,
+  "prompt_chars": 3144,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -560,7 +560,7 @@
   ],
   "prev_5s": "5 seconds earlier (02-S03, same space & light): the husband off camera chuckles and looks down into the till drawer; he does not correct her. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–2.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 2.2s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S05 (the young woman in white off camera gasps and claps both hands to her cheeks, eyes huge with apology).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S05 (the young woman in white off camera (26, glossy dark-brown wavy hair, visible small dark beauty mark under outer eye corne...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -569,7 +569,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c02/02-S04.txt",
-  "prompt_chars": 3444,
+  "prompt_chars": 3653,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -620,7 +620,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_SANG → BEPQUAN)"
   },
   "prompt_file": "film/v2/c02/02-S05.txt",
-  "prompt_chars": 3549,
+  "prompt_chars": 4068,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -647,7 +647,7 @@
    "Bối cảnh · Bếp quán"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (02-S05, adjacent space): the young woman in white off camera gasps and claps both hands to her cheeks, eyes huge with apology. Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (02-S05, adjacent space): the young woman in white off camera (26, glossy dark-brown wavy hair, visible small dark beauty mark under outer eye corner) gasps with exaggerated.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 02-S07 (the husband off camera finally speaks up, waving a hand toward the kitchen as if introducing a piece of furniture; the you...).",
   "transition_out": {
@@ -658,7 +658,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN → QUAN_SANG)"
   },
   "prompt_file": "film/v2/c02/02-S06.txt",
-  "prompt_chars": 2763,
+  "prompt_chars": 2984,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -718,7 +718,7 @@
   ],
   "prev_5s": "5 seconds earlier (02-S06, adjacent space): the kitchen helper off camera, peeking through the kitchen curtain with a ladle in her fist, narrows her eyes, purses her lips and shakes her head. Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–8.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.2s–10.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S08 (Tra takes both of the cook off camera's work-roughened hands in hers and swings them a little like a schoolgirl; the cook...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S08 (In the sunlit phở shop with blurred diners at rear tables, Tra reaches across warmly holding the cook off camera's hands a...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -727,7 +727,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c02/02-S07.txt",
-  "prompt_chars": 4733,
+  "prompt_chars": 4925,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -744,7 +744,7 @@
   "duration_s": 7,
   "credits_x1": 21,
   "place": "QUAN_SANG",
-  "prev_clip_ref": "REF-02-S05-END",
+  "prev_clip_ref": null,
   "needs_save_frame": false,
   "refs": [
    "Trà · Váy trắng",
@@ -754,8 +754,7 @@
   "all_ingredients": [
    "Trà · Váy trắng",
    "Thảo · Tạp dề bếp",
-   "Bối cảnh · Quán phở",
-   "REF-02-S05-END (Video clip trước)"
+   "Bối cảnh · Quán phở"
   ],
   "lines": [
    {
@@ -782,7 +781,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c02/02-S08.txt",
-  "prompt_chars": 4402,
+  "prompt_chars": 4724,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -810,7 +809,7 @@
    "REF-02-S03-END (Video clip trước)"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (02-S08, same space & light): the young woman in white off camera takes both of the cook off camera's work-roughened hands in hers and swings them a little like a schoolgirl; th.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (02-S08, same space & light): In the sunlit phở shop with blurred diners at rear tables, the young woman in white off camera reaches across warmly holding the cook off camera's.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 02-S10 (the kitchen helper off camera flings her checked towel down on the prep table; the cook off camera keeps slicing spring on...).",
   "transition_out": {
@@ -821,7 +820,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_SANG → BEPQUAN)"
   },
   "prompt_file": "film/v2/c02/02-S09.txt",
-  "prompt_chars": 3275,
+  "prompt_chars": 3458,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -882,7 +881,7 @@
    "reason": "Kết Cảnh 02, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c02/02-S10.txt",
-  "prompt_chars": 4004,
+  "prompt_chars": 4168,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -925,7 +924,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S01.txt",
-  "prompt_chars": 3652,
+  "prompt_chars": 4217,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -973,7 +972,7 @@
     "end": 5.5
    }
   ],
-  "prev_5s": "5 seconds earlier (03-S01, same space & light): A queue of customers stretches out of the shop door along the pavement; inside every stool is taken; then Phong checks his hair in the back of a so.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (03-S01, same space & light): Every wooden table is packed with morning diners eating steaming phở bowls while a queue waits at the left street doorway; behind the left wooden c.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–5.5s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.5s–7.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 03-S03 (the young woman in white off camera skips up to Thao at the kitchen curtain and hugs her arm).",
   "transition_out": {
@@ -984,7 +983,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S02.txt",
-  "prompt_chars": 3771,
+  "prompt_chars": 3955,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1043,7 +1042,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S03.txt",
-  "prompt_chars": 3835,
+  "prompt_chars": 4196,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1098,7 +1097,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S04.txt",
-  "prompt_chars": 4234,
+  "prompt_chars": 4595,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1157,7 +1156,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S05.txt",
-  "prompt_chars": 3852,
+  "prompt_chars": 4097,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1202,7 +1201,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S06.txt",
-  "prompt_chars": 3545,
+  "prompt_chars": 3729,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1240,7 +1239,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S07.txt",
-  "prompt_chars": 3003,
+  "prompt_chars": 3187,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1294,7 +1293,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S08.txt",
-  "prompt_chars": 4164,
+  "prompt_chars": 4348,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1333,7 +1332,7 @@
   ],
   "prev_5s": "5 seconds earlier (03-S08, same space & light): Tra leans on the counter on both elbows, chin in her hands; the husband off camera leans to meet her halfway. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.4s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.4s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 03-S10 (Thao hesitates, glances toward her husband, who is already nodding, and nods too).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 03-S10 (Thao (35, bare face with NO beauty mark, low bun held by wooden hairpin, brown canvas apron) pauses wiping a table, looks...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -1342,7 +1341,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S09.txt",
-  "prompt_chars": 3914,
+  "prompt_chars": 4319,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1393,7 +1392,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c03/03-S10.txt",
-  "prompt_chars": 3486,
+  "prompt_chars": 3895,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1420,7 +1419,7 @@
    "Bối cảnh · Quán phở"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (03-S10, same space & light): the cook off camera hesitates, glances toward her husband, who is already nodding, and nods too. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (03-S10, same space & light): the cook off camera (35, bare face with NO beauty mark, low bun held by wooden hairpin, brown canvas apron) pauses wiping a table, looks quietly to.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final posture, eyeline and props completely steady for the final 1.2s (lips closed) to hand off cleanly into a 0.60s dip-to-black closing Scene 03.",
   "transition_out": {
@@ -1431,7 +1430,7 @@
    "reason": "Kết Cảnh 03, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c03/03-S11.txt",
-  "prompt_chars": 2879,
+  "prompt_chars": 3118,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1492,7 +1491,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHA_TOI → PHO_DEM)"
   },
   "prompt_file": "film/v2/c04/04-S01.txt",
-  "prompt_chars": 3744,
+  "prompt_chars": 4299,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1510,7 +1509,7 @@
   "credits_x1": 21,
   "place": "PHO_DEM",
   "prev_clip_ref": null,
-  "needs_save_frame": true,
+  "needs_save_frame": false,
   "refs": [
    "Thảo · Đồ ở nhà",
    "Đạo cụ · Cặp lồng inox",
@@ -1522,7 +1521,7 @@
    "Bối cảnh · Trước cửa quán"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (04-S01, adjacent space): Thao clicks the tiers of a stainless-steel lunch carrier shut; the child off camera looks up from her drawing. Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (04-S01, adjacent space): Under the warm evening ceiling lamp with pitch-dark night visible outside the living-room window, Thao (bare face, NO eyeglasses) clicks the latche.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 04-S03 (Inside the closed shop the husband off camera stands close behind the young woman in white off camera and ties a worn brow...).",
   "transition_out": {
@@ -1533,7 +1532,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (PHO_DEM → QUAN_DEM)"
   },
   "prompt_file": "film/v2/c04/04-S02.txt",
-  "prompt_chars": 3279,
+  "prompt_chars": 3349,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1570,7 +1569,7 @@
   "lines": [],
   "prev_5s": "5 seconds earlier (04-S02, adjacent space): the cook off camera walks along the quiet night street under the trees with the lunch carrier swinging gently from her hand, a soft tired smile on.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 04-S04 (the cook off camera's face on the far side of the glass: the small smile fades; her eyes move from the couple to the empty...).",
+  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 04-S04 (Holding the stainless-steel lunch carrier outside the dark shop window at night, the cook off camera's faint expectant exp...).",
   "transition_out": {
    "type": "dissolve",
    "video_s": 0.4,
@@ -1579,7 +1578,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_DEM → PHO_DEM)"
   },
   "prompt_file": "film/v2/c04/04-S03.txt",
-  "prompt_chars": 4163,
+  "prompt_chars": 4303,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1595,7 +1594,7 @@
   "duration_s": 5,
   "credits_x1": 15,
   "place": "PHO_DEM",
-  "prev_clip_ref": "REF-04-S02-END",
+  "prev_clip_ref": null,
   "needs_save_frame": true,
   "refs": [
    "Thảo · Đồ ở nhà",
@@ -1603,8 +1602,7 @@
   ],
   "all_ingredients": [
    "Thảo · Đồ ở nhà",
-   "Bối cảnh · Trước cửa quán",
-   "REF-04-S02-END (Video clip trước)"
+   "Bối cảnh · Trước cửa quán"
   ],
   "lines": [],
   "prev_5s": "5 seconds earlier (04-S03, adjacent space): Inside the closed shop the husband off camera stands close behind the young woman in white off camera and ties a worn brown apron around her waist.... Pick up the narrative momentum immediately in this space from 0.0s.",
@@ -1618,7 +1616,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (PHO_DEM → QUAN_DEM)"
   },
   "prompt_file": "film/v2/c04/04-S04.txt",
-  "prompt_chars": 3327,
+  "prompt_chars": 3296,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1670,7 +1668,7 @@
     "end": 6.6
    }
   ],
-  "prev_5s": "5 seconds earlier (04-S04, adjacent space): the cook off camera's face on the far side of the glass: the small smile fades; her eyes move from the couple to the empty tripod and back; she doe.... Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (04-S04, adjacent space): Holding the stainless-steel lunch carrier outside the dark shop window at night, the cook off camera's faint expectant expression freezes completel.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–6.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 6.6s–8.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 04-S06 (the cook off camera's fingers tighten on the folding handle of the lunch carrier until the knuckles pale; then the cook of...).",
   "transition_out": {
@@ -1681,7 +1679,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_DEM → PHO_DEM)"
   },
   "prompt_file": "film/v2/c04/04-S05.txt",
-  "prompt_chars": 4895,
+  "prompt_chars": 5034,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1723,7 +1721,7 @@
    "reason": "Kết Cảnh 04, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c04/04-S06.txt",
-  "prompt_chars": 3511,
+  "prompt_chars": 3540,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1763,7 +1761,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c05/05-S01.txt",
-  "prompt_chars": 3386,
+  "prompt_chars": 3526,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1819,7 +1817,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c05/05-S02.txt",
-  "prompt_chars": 4343,
+  "prompt_chars": 4483,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1870,7 +1868,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c05/05-S03.txt",
-  "prompt_chars": 3819,
+  "prompt_chars": 3959,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1919,7 +1917,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c05/05-S04.txt",
-  "prompt_chars": 4375,
+  "prompt_chars": 4515,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1951,7 +1949,7 @@
   "lines": [],
   "prev_5s": "5 seconds earlier (05-S04, same space & light): the cook off camera looks past both of them toward the corner of the room and asks quietly; then The dark tripod with its empty phone clamp stands.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 05-S06 (Tra unties the brown apron with trembling fingers and holds it out to the cook off camera in both hands like an offering...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 05-S06 (Under the dim night shop light, Tra (clearly 26 with glossy dark-brown wavy hair and small dark beauty mark) steps forward...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -1960,7 +1958,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c05/05-S05.txt",
-  "prompt_chars": 3833,
+  "prompt_chars": 3975,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -1978,7 +1976,7 @@
   "duration_s": 5,
   "credits_x1": 15,
   "place": "QUAN_DEM",
-  "prev_clip_ref": "REF-05-S04-END",
+  "prev_clip_ref": null,
   "needs_save_frame": false,
   "refs": [
    "Trà · Váy trắng",
@@ -1990,8 +1988,7 @@
    "Trà · Váy trắng",
    "Thảo · Đồ ở nhà",
    "Đạo cụ · Tạp dề nâu",
-   "Bối cảnh · Quán phở",
-   "REF-05-S04-END (Video clip trước)"
+   "Bối cảnh · Quán phở"
   ],
   "lines": [
    {
@@ -2018,7 +2015,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c05/05-S06.txt",
-  "prompt_chars": 4934,
+  "prompt_chars": 5065,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2054,7 +2051,7 @@
    "REF-05-S04-END (Video clip trước)"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (05-S06, same space & light): the young woman in white off camera unties the brown apron with trembling fingers and holds it out to Thao in both hands like an offering, one tear.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (05-S06, same space & light): Under the dim night shop light, the young woman in white off camera (clearly 26 with glossy dark-brown wavy hair and small dark beauty mark) steps.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 05-S08 (Thao switches off the last bulb; the shop goes dark except for the streetlamp through the glass, her outline standing still).",
   "transition_out": {
@@ -2065,7 +2062,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c05/05-S07.txt",
-  "prompt_chars": 4421,
+  "prompt_chars": 4560,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2104,7 +2101,7 @@
    "reason": "Kết Cảnh 05, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c05/05-S08.txt",
-  "prompt_chars": 3512,
+  "prompt_chars": 3652,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2125,20 +2122,18 @@
   "needs_save_frame": true,
   "refs": [
    "Bà Lành · Áo cánh mận",
-   "Đạo cụ · Muôi cán gỗ",
    "Thảo · Đồ ở nhà",
    "Bối cảnh · Nhà bà Lành"
   ],
   "all_ingredients": [
    "Bà Lành · Áo cánh mận",
-   "Đạo cụ · Muôi cán gỗ",
    "Thảo · Đồ ở nhà",
    "Bối cảnh · Nhà bà Lành"
   ],
   "lines": [],
   "prev_5s": "Opening step of Scene 06 (Sáng hôm sau · Nhà bà Lành · phòng khách), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 06-S02 (Thao speaks to the teacup in her hands; BaLanh listens without stopping her wiping; then BaLanh keeps wiping the ladle, no...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 06-S02 (Keeping the exact bare yellow plaster wall and single ladle from 06-S01 (no second ladle anywhere), Thao stares down at th...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -2147,7 +2142,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c06/06-S01.txt",
-  "prompt_chars": 3337,
+  "prompt_chars": 3865,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2169,13 +2164,11 @@
   "refs": [
    "Thảo · Đồ ở nhà",
    "Bà Lành · Áo cánh mận",
-   "Đạo cụ · Muôi cán gỗ",
    "Bối cảnh · Nhà bà Lành"
   ],
   "all_ingredients": [
    "Thảo · Đồ ở nhà",
    "Bà Lành · Áo cánh mận",
-   "Đạo cụ · Muôi cán gỗ",
    "Bối cảnh · Nhà bà Lành",
    "REF-06-S01-END (Video clip trước)"
   ],
@@ -2205,7 +2198,7 @@
     "end": 7.9
    }
   ],
-  "prev_5s": "5 seconds earlier (06-S01, same space & light): BaLanh takes an old wooden-handled ladle down from its nail on the wall and wipes it slowly with a cloth, though it is already clean; then Thao sit.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (06-S01, same space & light): In the quiet grey-lit old room with plain bare yellow plaster walls (no extra ladle on the wall), BaLanh stands calmly already holding ONE single o.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–7.9s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 7.9s–10.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 06-S03 (BaLanh says it the way one recites a prayer learned long ago).",
   "transition_out": {
@@ -2216,7 +2209,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c06/06-S02.txt",
-  "prompt_chars": 4266,
+  "prompt_chars": 4642,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2259,7 +2252,7 @@
     "end": 4.3
    }
   ],
-  "prev_5s": "5 seconds earlier (06-S02, same space & light): Thao speaks to the teacup in her hands; BaLanh listens without stopping her wiping; then BaLanh keeps wiping the ladle, not surprised at all. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (06-S02, same space & light): Keeping the exact bare yellow plaster wall and single ladle from 06-S01 (no second ladle anywhere), Thao stares down at the teacup in her hands spe.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.3s–6.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 06-S04 (BaLanh pats her daughter's knee with the back of her hand; Thao shakes her head; then The wooden altar shelf: an incense b...).",
   "transition_out": {
@@ -2270,7 +2263,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c06/06-S03.txt",
-  "prompt_chars": 3769,
+  "prompt_chars": 4169,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2289,7 +2282,7 @@
   "credits_x1": 30,
   "place": "NHAME",
   "prev_clip_ref": "REF-06-S03-END",
-  "needs_save_frame": true,
+  "needs_save_frame": false,
   "refs": [
    "Bà Lành · Áo cánh mận",
    "Thảo · Đồ ở nhà",
@@ -2329,7 +2322,7 @@
   ],
   "prev_5s": "5 seconds earlier (06-S03, same space & light): BaLanh says it the way one recites a prayer learned long ago. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–8.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.2s–10.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 06-S05 (BaLanh's hands stop on the ladle; she turns her face toward the altar so her daughter cannot see it; her jaw tightens; she...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 06-S05 (BaLanh does not answer; she quietly sets the single wooden-handled ladle down flat on the wooden table beside the teacup (...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -2338,7 +2331,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c06/06-S04.txt",
-  "prompt_chars": 4196,
+  "prompt_chars": 4606,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2356,20 +2349,17 @@
   "duration_s": 12,
   "credits_x1": 42,
   "place": "NHAME",
-  "prev_clip_ref": "REF-06-S04-END",
+  "prev_clip_ref": null,
   "needs_save_frame": false,
   "refs": [
    "Bà Lành · Áo cánh mận",
-   "Đạo cụ · Muôi cán gỗ",
    "Thảo · Đồ ở nhà",
    "Bối cảnh · Nhà bà Lành"
   ],
   "all_ingredients": [
    "Bà Lành · Áo cánh mận",
-   "Đạo cụ · Muôi cán gỗ",
    "Thảo · Đồ ở nhà",
-   "Bối cảnh · Nhà bà Lành",
-   "REF-06-S04-END (Video clip trước)"
+   "Bối cảnh · Nhà bà Lành"
   ],
   "lines": [],
   "prev_5s": "5 seconds earlier (06-S04, same space & light): BaLanh pats her daughter's knee with the back of her hand; Thao shakes her head; then The wooden altar shelf: an incense bowl with three burnt-down.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
@@ -2383,7 +2373,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHAME → NHA)"
   },
   "prompt_file": "film/v2/c06/06-S05.txt",
-  "prompt_chars": 3803,
+  "prompt_chars": 3725,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2423,7 +2413,7 @@
     "end": 4.1
    }
   ],
-  "prev_5s": "5 seconds earlier (06-S05, adjacent space): the elderly mother off camera's hands stop on the ladle; she turns her face toward the altar so her daughter cannot see it; her jaw tightens; she g.... Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (06-S05, adjacent space): the elderly mother off camera does not answer; she quietly sets the single wooden-handled ladle down flat on the wooden table beside the teacup (wh.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.1s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.1s–6.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 06-S07 (the cook off camera listens with the phone at her ear; her eyes close; the breath she has been holding goes out of her).",
   "transition_out": {
@@ -2434,7 +2424,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHA → NHAME)"
   },
   "prompt_file": "film/v2/c06/06-S06.txt",
-  "prompt_chars": 3141,
+  "prompt_chars": 3308,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2472,7 +2462,7 @@
    "reason": "Kết Cảnh 06, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c06/06-S07.txt",
-  "prompt_chars": 2619,
+  "prompt_chars": 2847,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2490,7 +2480,7 @@
   "credits_x1": 27,
   "place": "NHA",
   "prev_clip_ref": null,
-  "needs_save_frame": true,
+  "needs_save_frame": false,
   "refs": [
    "Phong · Sơ mi trắng",
    "Đạo cụ · Bó hồng đỏ",
@@ -2534,7 +2524,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c07/07-S01.txt",
-  "prompt_chars": 3870,
+  "prompt_chars": 4053,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2568,7 +2558,7 @@
   "lines": [],
   "prev_5s": "5 seconds earlier (07-S01, same space & light): A huge bouquet of red roses in kraft paper fills the frame; Phong's hand with the steel watch fusses with the cream ribbon; only his hand and sleev.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S03 (Phong looks up over the roses with shining eyes; then the child off camera claps her hands twice, a little late, looking f...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S03 (Kneeling on one knee on the left, Phong looks earnestly UP at standing Thao on the right (plain bare face, NO glasses) hol...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -2577,7 +2567,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c07/07-S02.txt",
-  "prompt_chars": 3415,
+  "prompt_chars": 3582,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2594,20 +2584,21 @@
   "duration_s": 6,
   "credits_x1": 18,
   "place": "NHA",
-  "prev_clip_ref": "REF-07-S01-END",
-  "needs_save_frame": true,
+  "prev_clip_ref": null,
+  "needs_save_frame": false,
   "refs": [
    "Phong · Sơ mi trắng",
    "Đạo cụ · Bó hồng đỏ",
    "Cốm · Đồ ở nhà",
+   "Thảo · Đồ ở nhà",
    "Bối cảnh · Phòng khách"
   ],
   "all_ingredients": [
    "Phong · Sơ mi trắng",
    "Đạo cụ · Bó hồng đỏ",
    "Cốm · Đồ ở nhà",
-   "Bối cảnh · Phòng khách",
-   "REF-07-S01-END (Video clip trước)"
+   "Thảo · Đồ ở nhà",
+   "Bối cảnh · Phòng khách"
   ],
   "lines": [
    {
@@ -2623,9 +2614,9 @@
     "end": 4.2
    }
   ],
-  "prev_5s": "5 seconds earlier (07-S02, same space & light): the cook off camera comes up the stairs into the living room and stops on the last step; then Phong drops onto one knee like a man proposing and ho.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (07-S02, same space & light): Thao comes up the stairs into the living room and stops on the last step; then Phong drops onto one knee like a man proposing and holds the roses u.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.2s–6.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S04 (the cook off camera looks at her daughter's hopeful face; something in her own face gives way; then the cook off camera as...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S04 (Thao looks at her daughter's hopeful face; something in her own face gives way; then Thao asks it quietly, looking down at...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -2634,7 +2625,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c07/07-S03.txt",
-  "prompt_chars": 3980,
+  "prompt_chars": 4609,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2690,7 +2681,7 @@
     "end": 7.2
    }
   ],
-  "prev_5s": "5 seconds earlier (07-S03, same space & light): Phong looks up over the roses with shining eyes; then the child off camera claps her hands twice, a little late, looking from one parent to the other. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (07-S03, same space & light): Kneeling on one knee on the left, Phong looks earnestly UP at standing Thao on the right (plain bare face, NO glasses) holding the red roses toward.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–7.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 7.2s–9.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S05 (Thao's hands, the pale burn scar visible on her left wrist, slowly take the bouquet).",
   "transition_out": {
@@ -2701,7 +2692,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c07/07-S04.txt",
-  "prompt_chars": 3950,
+  "prompt_chars": 4118,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2741,7 +2732,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c07/07-S05.txt",
-  "prompt_chars": 2793,
+  "prompt_chars": 2960,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2788,7 +2779,7 @@
   ],
   "prev_5s": "5 seconds earlier (07-S05, same space & light): Thao's hands, the pale burn scar visible on her left wrist, slowly take the bouquet. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.6s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S07 (Phong scoops the child off camera's schoolbag off the sofa and swings it onto his shoulder as if nothing had happened; the...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S07 (Beaming with easy relief and completely empty hands (no backpack or bag anywhere), Phong stands up briskly, claps his hand...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -2797,7 +2788,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c07/07-S06.txt",
-  "prompt_chars": 3666,
+  "prompt_chars": 3833,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2813,7 +2804,7 @@
   "duration_s": 5,
   "credits_x1": 15,
   "place": "NHA",
-  "prev_clip_ref": "REF-07-S03-END",
+  "prev_clip_ref": null,
   "needs_save_frame": false,
   "refs": [
    "Phong · Sơ mi trắng",
@@ -2823,8 +2814,7 @@
   "all_ingredients": [
    "Phong · Sơ mi trắng",
    "Cốm · Đồ ở nhà",
-   "Bối cảnh · Phòng khách",
-   "REF-07-S03-END (Video clip trước)"
+   "Bối cảnh · Phòng khách"
   ],
   "lines": [
    {
@@ -2845,7 +2835,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c07/07-S07.txt",
-  "prompt_chars": 3602,
+  "prompt_chars": 3772,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2874,7 +2864,7 @@
    "Bối cảnh · Phòng khách"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (07-S07, same space & light): the husband off camera scoops the child off camera's schoolbag off the sofa and swings it onto his shoulder as if nothing had happened; the child o.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (07-S07, same space & light): Beaming with easy relief and completely empty hands (no backpack or bag anywhere), the husband off camera stands up briskly, claps his hands once p.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final posture, eyeline and props completely steady for the final 1.2s (lips closed) to hand off cleanly into a 0.60s dip-to-black closing Scene 07.",
   "transition_out": {
@@ -2885,7 +2875,7 @@
    "reason": "Kết Cảnh 07, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c07/07-S08.txt",
-  "prompt_chars": 2683,
+  "prompt_chars": 2850,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2933,7 +2923,7 @@
   ],
   "prev_5s": "Opening step of Scene 08 (Đêm cùng ngày · Phòng ngủ · phòng Trà), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–5.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.3s–8.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 08-S02 (In her studio apartment the young woman in white off camera sits propped comfortably against the white pillows on the bed...).",
+  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 08-S02 (In her studio apartment the young woman in white off camera sits propped comfortably against the white pillows on the left...).",
   "transition_out": {
    "type": "dissolve",
    "video_s": 0.4,
@@ -2942,7 +2932,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NGU_DEM → PHONGTRA)"
   },
   "prompt_file": "film/v2/c08/08-S01.txt",
-  "prompt_chars": 3999,
+  "prompt_chars": 4337,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -2983,7 +2973,7 @@
     "end": 4.9
    }
   ],
-  "prev_5s": "5 seconds earlier (08-S01, adjacent space): In the quiet warm-lit bedroom in the late evening, red roses stand in a glass vase on the wardrobe shelf in the background; the husband off camera.... Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (08-S01, adjacent space): In the quiet warm-lit bedroom in the late evening, red roses stand in a glass vase on the far wardrobe shelf; the husband off camera rests propped.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–4.9s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.9s–7.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 08-S03 (the cook off camera sits on her edge of the bed in the dark; the phone in her hand lights up and buzzes; then the cook off...).",
   "transition_out": {
@@ -2994,7 +2984,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (PHONGTRA → NGU_DEM)"
   },
   "prompt_file": "film/v2/c08/08-S02.txt",
-  "prompt_chars": 3567,
+  "prompt_chars": 3863,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3023,9 +3013,9 @@
    "Bối cảnh · Phòng ngủ"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (08-S02, adjacent space): In her studio apartment the young woman in white off camera sits propped comfortably against the white pillows on the bed, scrolling her phone with.... Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (08-S02, adjacent space): In her studio apartment the young woman in white off camera sits propped comfortably against the white pillows on the left-centre of the bed (vanit.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 08-S04 (In the quiet warm-lit evening bedroom, the husband off camera rests peacefully asleep under the blanket on the left side o...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 08-S04 (In the quiet warm-lit evening bedroom, the husband off camera rests peacefully asleep under the blanket on the right side...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -3034,7 +3024,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c08/08-S03.txt",
-  "prompt_chars": 3082,
+  "prompt_chars": 3275,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3076,7 +3066,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NGU_DEM → PHONGTRA)"
   },
   "prompt_file": "film/v2/c08/08-S04.txt",
-  "prompt_chars": 3247,
+  "prompt_chars": 3462,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3104,7 +3094,7 @@
    "REF-08-S02-END (Video clip trước)"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (08-S04, adjacent space): In the quiet warm-lit evening bedroom, the husband off camera rests peacefully asleep under the blanket on the left side of the bed; the cook off c.... Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (08-S04, adjacent space): In the quiet warm-lit evening bedroom, the husband off camera rests peacefully asleep under the blanket on the right side of the bed; the cook off.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 08-S06 (Tra's face with no audience: dry-eyed, cold, bored; then one corner of her mouth lifts in a small private smirk).",
   "transition_out": {
@@ -3115,7 +3105,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c08/08-S05.txt",
-  "prompt_chars": 3039,
+  "prompt_chars": 3237,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3153,7 +3143,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c08/08-S06.txt",
-  "prompt_chars": 2644,
+  "prompt_chars": 2843,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3199,7 +3189,7 @@
    "reason": "Kết Cảnh 08, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c08/08-S07.txt",
-  "prompt_chars": 3479,
+  "prompt_chars": 3678,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3253,7 +3243,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c09/09-S01.txt",
-  "prompt_chars": 3972,
+  "prompt_chars": 4136,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3308,7 +3298,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_TRUA → BEPQUAN)"
   },
   "prompt_file": "film/v2/c09/09-S02.txt",
-  "prompt_chars": 3952,
+  "prompt_chars": 4293,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3364,7 +3354,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN → QUAN_TRUA)"
   },
   "prompt_file": "film/v2/c09/09-S03.txt",
-  "prompt_chars": 3963,
+  "prompt_chars": 4127,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3418,7 +3408,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c09/09-S04.txt",
-  "prompt_chars": 4049,
+  "prompt_chars": 4213,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3479,7 +3469,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c09/09-S05.txt",
-  "prompt_chars": 4304,
+  "prompt_chars": 4468,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3517,7 +3507,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_TRUA → BEPQUAN)"
   },
   "prompt_file": "film/v2/c09/09-S06.txt",
-  "prompt_chars": 2937,
+  "prompt_chars": 3101,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3582,7 +3572,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c09/09-S07.txt",
-  "prompt_chars": 3636,
+  "prompt_chars": 3861,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3637,7 +3627,7 @@
    "reason": "Kết Cảnh 09, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c09/09-S08.txt",
-  "prompt_chars": 3741,
+  "prompt_chars": 3966,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3679,7 +3669,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHA → PHONGTRA_NGAY)"
   },
   "prompt_file": "film/v2/c10/10-S01.txt",
-  "prompt_chars": 3058,
+  "prompt_chars": 3225,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3736,7 +3726,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (PHONGTRA_NGAY → NHA)"
   },
   "prompt_file": "film/v2/c10/10-S02.txt",
-  "prompt_chars": 3315,
+  "prompt_chars": 3512,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3780,7 +3770,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c10/10-S03.txt",
-  "prompt_chars": 3422,
+  "prompt_chars": 3589,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3847,7 +3837,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c10/10-S04.txt",
-  "prompt_chars": 4099,
+  "prompt_chars": 4266,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3902,7 +3892,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c10/10-S05.txt",
-  "prompt_chars": 3903,
+  "prompt_chars": 4070,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -3963,7 +3953,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c10/10-S06.txt",
-  "prompt_chars": 4135,
+  "prompt_chars": 4318,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4001,7 +3991,7 @@
    "reason": "Kết Cảnh 10, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c10/10-S07.txt",
-  "prompt_chars": 2705,
+  "prompt_chars": 2872,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4034,7 +4024,7 @@
   "lines": [],
   "prev_5s": "Opening step of Scene 11 (Tối thứ Bảy, đêm hội Trung thu ở trường · Hội trường trường học · nhà gỗ trên núi), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–8.8s: core continuous silent action at feature-film cadence | 8.8s–10.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 11-S02 (Thao holds her phone low at her ear, listening to it ring out, her eyes never leaving the stage).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 11-S02 (Seated in the darkened hall surrounded by blurred parents watching the warm-lit stage off-screen left, Thao holds her phon...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -4043,7 +4033,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c11/11-S01.txt",
-  "prompt_chars": 3423,
+  "prompt_chars": 3756,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4081,7 +4071,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (HOITRUONG → NHAGO)"
   },
   "prompt_file": "film/v2/c11/11-S02.txt",
-  "prompt_chars": 2680,
+  "prompt_chars": 3384,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4109,7 +4099,7 @@
    "Bối cảnh · Hiên nhà gỗ"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (11-S02, adjacent space): the cook off camera holds her phone low at her ear, listening to it ring out, her eyes never leaving the stage. Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (11-S02, adjacent space): Seated in the darkened hall surrounded by blurred parents watching the warm-lit stage off-screen left, the cook off camera holds her phone anxiousl.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 11-S04 (the young woman in white off camera hugs her own bare arms as if cold and leans her head on his shoulder, watching the fog...).",
   "transition_out": {
@@ -4120,7 +4110,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c11/11-S03.txt",
-  "prompt_chars": 2849,
+  "prompt_chars": 2889,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4175,7 +4165,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c11/11-S04.txt",
-  "prompt_chars": 3892,
+  "prompt_chars": 3951,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4235,7 +4225,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHAGO → HOITRUONG)"
   },
   "prompt_file": "film/v2/c11/11-S05.txt",
-  "prompt_chars": 3776,
+  "prompt_chars": 3835,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4276,7 +4266,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c11/11-S06.txt",
-  "prompt_chars": 3648,
+  "prompt_chars": 3951,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4312,7 +4302,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (HOITRUONG → NHAGO)"
   },
   "prompt_file": "film/v2/c11/11-S07.txt",
-  "prompt_chars": 3110,
+  "prompt_chars": 3169,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4353,7 +4343,7 @@
    "reason": "Kết Cảnh 11, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c11/11-S08.txt",
-  "prompt_chars": 2995,
+  "prompt_chars": 3054,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4393,7 +4383,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN_3H → NHAGO)"
   },
   "prompt_file": "film/v2/c12/12-S01.txt",
-  "prompt_chars": 2981,
+  "prompt_chars": 3108,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4444,7 +4434,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHAGO → BEPQUAN_3H)"
   },
   "prompt_file": "film/v2/c12/12-S02.txt",
-  "prompt_chars": 3270,
+  "prompt_chars": 3329,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4478,7 +4468,7 @@
   "lines": [],
   "prev_5s": "5 seconds earlier (12-S02, adjacent space): Deep in the night the young woman in white off camera sits alone on the dark veranda, the lantern turned low, recording a voice message in a whispe.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 12-S04 (The metal shutter rattles halfway up; the husband off camera ducks in from the grey pre-dawn street, blazer over his arm...).",
+  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 12-S04 (In dark 4:00 AM pre-dawn outside the half-raised shutter (dark empty night street behind, zero sunlight), the husband off...).",
   "transition_out": {
    "type": "dissolve",
    "video_s": 0.4,
@@ -4487,7 +4477,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN_3H → QUAN_DEM)"
   },
   "prompt_file": "film/v2/c12/12-S03.txt",
-  "prompt_chars": 3914,
+  "prompt_chars": 4042,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4526,7 +4516,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_DEM → BEPQUAN_3H)"
   },
   "prompt_file": "film/v2/c12/12-S04.txt",
-  "prompt_chars": 3699,
+  "prompt_chars": 4154,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4583,9 +4573,9 @@
     "end": 7.3
    }
   ],
-  "prev_5s": "5 seconds earlier (12-S04, adjacent space): The metal shutter rattles halfway up; Phong ducks in from the grey pre-dawn street, blazer over his arm, his white shirt creased; then On the white.... Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (12-S04, adjacent space): In dark 4:00 AM pre-dawn outside the half-raised shutter (dark empty night street behind, zero sunlight), Phong ducks quietly into the dim shop car.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–7.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 7.3s–9.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 12-S06 (Phong taps his own forehead, a little too theatrically).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 12-S06 (Wearing his creased white open-collar shirt with the navy blazer still draped over his arm (NOT on his shoulders), Phong t...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -4594,7 +4584,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c12/12-S05.txt",
-  "prompt_chars": 4287,
+  "prompt_chars": 4485,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4651,7 +4641,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c12/12-S06.txt",
-  "prompt_chars": 3471,
+  "prompt_chars": 3860,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4690,7 +4680,7 @@
     "end": 3.0
    }
   ],
-  "prev_5s": "5 seconds earlier (12-S06, same space & light): Phong taps his own forehead, a little too theatrically. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (12-S06, same space & light): Wearing his creased white open-collar shirt with the navy blazer still draped over his arm (NOT on his shoulders), Phong taps his forehead with a s.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–3.0s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.0s–6.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 12-S08 (Thao turns back to the stockpot and goes on skimming as if no one were there; behind her, out of focus, Phong stands in th...).",
   "transition_out": {
@@ -4701,7 +4691,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c12/12-S07.txt",
-  "prompt_chars": 3970,
+  "prompt_chars": 4235,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4744,7 +4734,7 @@
    "reason": "Kết Cảnh 12, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c12/12-S08.txt",
-  "prompt_chars": 3613,
+  "prompt_chars": 3961,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4785,7 +4775,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c13/13-S01.txt",
-  "prompt_chars": 3521,
+  "prompt_chars": 3705,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4840,7 +4830,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c13/13-S02.txt",
-  "prompt_chars": 4237,
+  "prompt_chars": 4598,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4891,7 +4881,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c13/13-S03.txt",
-  "prompt_chars": 3817,
+  "prompt_chars": 4001,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4930,7 +4920,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c13/13-S04.txt",
-  "prompt_chars": 3185,
+  "prompt_chars": 3369,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -4947,7 +4937,7 @@
   "duration_s": 7,
   "credits_x1": 21,
   "place": "QUAN_SANG",
-  "prev_clip_ref": "REF-13-S03-END",
+  "prev_clip_ref": null,
   "needs_save_frame": true,
   "refs": [
    "Phong · Áo vest anh chủ",
@@ -4957,8 +4947,7 @@
   "all_ingredients": [
    "Phong · Áo vest anh chủ",
    "Trà · Váy trắng",
-   "Bối cảnh · Quán phở",
-   "REF-13-S03-END (Video clip trước)"
+   "Bối cảnh · Quán phở"
   ],
   "lines": [],
   "prev_5s": "5 seconds earlier (13-S04, same space & light): the cook off camera stands frozen with the ladle in her hand; she has not said one word; her eyes move helplessly around the room. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
@@ -4972,7 +4961,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c13/13-S05.txt",
-  "prompt_chars": 3834,
+  "prompt_chars": 4036,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5009,7 +4998,7 @@
     "end": 2.5
    }
   ],
-  "prev_5s": "5 seconds earlier (13-S05, same space & light): All around the bright morning phở shop, seated diners lift their phones and point them toward the centre aisle (phones seen strictly from behind, s.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (13-S05, same space & light): All around the crowded morning phở shop, 6–8 seated diners visibly lift their smartphones pointing toward the centre aisle filming the scene (phone.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–2.5s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 2.5s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 13-S07 (Thao can barely get the words out; then the old regular customer off camera, an old regular at his usual table, lowers his...).",
   "transition_out": {
@@ -5020,7 +5009,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c13/13-S06.txt",
-  "prompt_chars": 3914,
+  "prompt_chars": 4098,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5069,7 +5058,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c13/13-S07.txt",
-  "prompt_chars": 4027,
+  "prompt_chars": 4211,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5110,7 +5099,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_SANG → BEPQUAN)"
   },
   "prompt_file": "film/v2/c13/13-S08.txt",
-  "prompt_chars": 3563,
+  "prompt_chars": 3747,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5155,7 +5144,7 @@
    "reason": "Kết Cảnh 13, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c13/13-S09.txt",
-  "prompt_chars": 3223,
+  "prompt_chars": 3387,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5208,7 +5197,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_VANG → BEPQUAN)"
   },
   "prompt_file": "film/v2/c14/14-S01.txt",
-  "prompt_chars": 4053,
+  "prompt_chars": 4224,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5273,7 +5262,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN → PHONGTRA_NGAY)"
   },
   "prompt_file": "film/v2/c14/14-S02.txt",
-  "prompt_chars": 3645,
+  "prompt_chars": 3809,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5324,7 +5313,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (PHONGTRA_NGAY → CONGTRUONG)"
   },
   "prompt_file": "film/v2/c14/14-S03.txt",
-  "prompt_chars": 3369,
+  "prompt_chars": 3566,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5377,7 +5366,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (CONGTRUONG → NHA_TOI)"
   },
   "prompt_file": "film/v2/c14/14-S04.txt",
-  "prompt_chars": 3662,
+  "prompt_chars": 3721,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5409,7 +5398,7 @@
   "lines": [],
   "prev_5s": "5 seconds earlier (14-S04, adjacent space): Walking out of the bright sunny primary-school gate after class carrying her purple backpack, the child off camera meets a curious classmate in a w.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 14-S06 (Under the warm ceiling lamp in the quiet evening living room, Thao stands calmly on the left by the low wooden table and a...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 14-S06 (Under the warm evening ceiling lamp in the quiet living room, Thao sits calmly on the left speaking softly in three-quarte...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -5418,7 +5407,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c14/14-S05.txt",
-  "prompt_chars": 3284,
+  "prompt_chars": 3462,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5450,13 +5439,13 @@
   "lines": [
    {
     "speaker": "TH2",
-    "text": "Học phí kỳ này đâu anh?",
+    "text": "Số tiền trong phong bì đâu rồi anh?",
     "start": 0.8,
-    "end": 2.5
+    "end": 3.1
    }
   ],
   "prev_5s": "Opening in the quiet evening living room under the warm ceiling lamp.",
-  "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–2.5s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 2.5s–6.0s: silent reaction & steady final hold (lips closed, props fixed).",
+  "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.1s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.1s–6.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 14-S07 (Under the warm ceiling lamp in the quiet evening living room, Thao stands calmly on the left speaking quietly in three-qua...).",
   "transition_out": {
    "type": "cut",
@@ -5466,7 +5455,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c14/14-S06.txt",
-  "prompt_chars": 3599,
+  "prompt_chars": 3688,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5514,7 +5503,7 @@
     "end": 7.3
    }
   ],
-  "prev_5s": "5 seconds earlier (14-S06, same space & light): Under the warm ceiling lamp in the quiet evening living room, Thao stands calmly on the left by the low wooden table and asks quietly in three-quar.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (14-S06, same space & light): Under the warm evening ceiling lamp in the quiet living room, Thao sits calmly on the left speaking softly in three-quarter front view; Phong sits.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–7.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 7.3s–9.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 14-S08 (Thao takes the child off camera's hand and a small overnight bag and leads her down the stairs without looking back; the c...).",
   "transition_out": {
@@ -5525,7 +5514,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c14/14-S07.txt",
-  "prompt_chars": 3967,
+  "prompt_chars": 3995,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5557,7 +5546,7 @@
   "lines": [],
   "prev_5s": "5 seconds earlier (14-S07, same space & light): Under the warm ceiling lamp in the quiet evening living room, Thao stands calmly on the left speaking quietly in three-quarter front view with lips.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 14-S09 (the husband off camera half rises from the sofa, then sinks back; the empty white envelope lies on the table in front of him).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 14-S09 (Left alone in the warm-lit evening living room with dark night outside the window, the husband off camera sits slumped on...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -5566,7 +5555,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c14/14-S08.txt",
-  "prompt_chars": 3490,
+  "prompt_chars": 3729,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5606,7 +5595,7 @@
    "reason": "Kết Cảnh 14, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c14/14-S09.txt",
-  "prompt_chars": 2935,
+  "prompt_chars": 3148,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5644,7 +5633,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c15/15-S01.txt",
-  "prompt_chars": 2853,
+  "prompt_chars": 3007,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5684,7 +5673,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c15/15-S02.txt",
-  "prompt_chars": 3050,
+  "prompt_chars": 3265,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5752,7 +5741,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHAME_DEM → BV)"
   },
   "prompt_file": "film/v2/c15/15-S03.txt",
-  "prompt_chars": 4376,
+  "prompt_chars": 4530,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5807,7 +5796,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c15/15-S04.txt",
-  "prompt_chars": 3762,
+  "prompt_chars": 3910,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5848,7 +5837,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c15/15-S05.txt",
-  "prompt_chars": 3217,
+  "prompt_chars": 3365,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5899,7 +5888,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c15/15-S06.txt",
-  "prompt_chars": 3225,
+  "prompt_chars": 3373,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -5947,7 +5936,7 @@
    "reason": "Kết Cảnh 15, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c15/15-S07.txt",
-  "prompt_chars": 3272,
+  "prompt_chars": 3481,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6000,7 +5989,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c16/16-S01.txt",
-  "prompt_chars": 3208,
+  "prompt_chars": 3375,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6057,7 +6046,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c16/16-S02.txt",
-  "prompt_chars": 3183,
+  "prompt_chars": 3350,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6107,7 +6096,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHA → BEPQUAN)"
   },
   "prompt_file": "film/v2/c16/16-S03.txt",
-  "prompt_chars": 3384,
+  "prompt_chars": 3551,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6158,7 +6147,7 @@
   ],
   "prev_5s": "5 seconds earlier (16-S03, adjacent space): Thao says it more quietly than the first time, looking at the table, not at him; then the husband off camera lays a thin white envelope on the tabl.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–8.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.2s–10.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 16-S05 (In the quiet warm-lit evening bedroom, Thao stands beside the small wooden bedside table and gently sets one clear glass o...).",
+  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 16-S05 (In the quiet warm-lit evening bedroom, Thao stands beside the small wooden bedside table on the left and gently sets one c...).",
   "transition_out": {
    "type": "dissolve",
    "video_s": 0.4,
@@ -6167,7 +6156,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN → NGU_DEM)"
   },
   "prompt_file": "film/v2/c16/16-S04.txt",
-  "prompt_chars": 3825,
+  "prompt_chars": 3989,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6210,7 +6199,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NGU_DEM → NGU_SANG)"
   },
   "prompt_file": "film/v2/c16/16-S05.txt",
-  "prompt_chars": 3320,
+  "prompt_chars": 3543,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6237,7 +6226,7 @@
    "Bối cảnh · Phòng ngủ"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (16-S05, adjacent space): In the quiet warm-lit evening bedroom, the cook off camera stands beside the small wooden bedside table and gently sets one clear glass of warm wat.... Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (16-S05, adjacent space): In the quiet warm-lit evening bedroom, the cook off camera stands beside the small wooden bedside table on the left and gently sets one clear glass.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 16-S07 (the husband off camera stands by the half-raised shutter at dawn, speaking low into his phone and rubbing his forehead).",
   "transition_out": {
@@ -6248,7 +6237,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NGU_SANG → QUAN_DEM)"
   },
   "prompt_file": "film/v2/c16/16-S06.txt",
-  "prompt_chars": 2463,
+  "prompt_chars": 2583,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6290,7 +6279,7 @@
   ],
   "prev_5s": "5 seconds earlier (16-S06, adjacent space): Grey dawn: the glass stands exactly where she left it, full to the same line, the water cold and still; behind it the bed is empty. Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.2s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 16-S08 (the young woman in white off camera answers in her sweetest trembling voice while her eyes stay completely dry and still...).",
+  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 16-S08 (Against the soft pastel wall and warm out-of-focus fairy lights (completely clear of any mirror or reflection behind her)...).",
   "transition_out": {
    "type": "dissolve",
    "video_s": 0.4,
@@ -6299,7 +6288,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_DEM → PHONGTRA)"
   },
   "prompt_file": "film/v2/c16/16-S07.txt",
-  "prompt_chars": 3821,
+  "prompt_chars": 3962,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6320,12 +6309,10 @@
   "prev_clip_ref": null,
   "needs_save_frame": false,
   "refs": [
-   "Trà · Đồ ngủ lụa",
-   "Bối cảnh · Phòng Trà"
+   "Trà · Đồ ngủ lụa"
   ],
   "all_ingredients": [
-   "Trà · Đồ ngủ lụa",
-   "Bối cảnh · Phòng Trà"
+   "Trà · Đồ ngủ lụa"
   ],
   "lines": [
    {
@@ -6364,7 +6351,7 @@
    "reason": "Kết Cảnh 16, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c16/16-S08.txt",
-  "prompt_chars": 3601,
+  "prompt_chars": 3920,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6395,7 +6382,7 @@
   "lines": [],
   "prev_5s": "Opening step of Scene 17 (Một tháng sau, tháng Mười · Quán phở), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 17-S02 (the young woman in white off camera steps in from the street in her white dress, and behind her the investor off camera in...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 17-S02 (Stepping in from the sunlit tree-lined street through the open front doorway on the LEFT (with the curtained kitchen doorw...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -6404,7 +6391,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S01.txt",
-  "prompt_chars": 3137,
+  "prompt_chars": 3382,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6444,7 +6431,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S02.txt",
-  "prompt_chars": 3266,
+  "prompt_chars": 4094,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6487,7 +6474,7 @@
     "end": 5.1
    }
   ],
-  "prev_5s": "5 seconds earlier (17-S02, same space & light): Tra steps in from the street in her white dress, and behind her the investor off camera in his grey suit with a leather folder; both walk straight.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (17-S02, same space & light): Stepping in from the sunlit tree-lined street through the open front doorway on the LEFT (with the curtained kitchen doorway untouched far behind o.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–5.1s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.1s–7.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 17-S04 (the investor off camera opens his leather folder on the counter and taps it; Phong leans in; then Phong's eyes light up; h...).",
   "transition_out": {
@@ -6498,7 +6485,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S03.txt",
-  "prompt_chars": 3829,
+  "prompt_chars": 3994,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6558,7 +6545,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S04.txt",
-  "prompt_chars": 3812,
+  "prompt_chars": 3992,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6619,7 +6606,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S05.txt",
-  "prompt_chars": 4007,
+  "prompt_chars": 4348,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6667,7 +6654,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S06.txt",
-  "prompt_chars": 3775,
+  "prompt_chars": 3939,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6721,7 +6708,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S07.txt",
-  "prompt_chars": 3774,
+  "prompt_chars": 3938,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6762,7 +6749,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S08.txt",
-  "prompt_chars": 3377,
+  "prompt_chars": 3557,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6816,7 +6803,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c17/17-S09.txt",
-  "prompt_chars": 3934,
+  "prompt_chars": 4275,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6854,7 +6841,7 @@
    "reason": "Kết Cảnh 17, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c17/17-S10.txt",
-  "prompt_chars": 2757,
+  "prompt_chars": 2921,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6917,7 +6904,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c18/18-S01.txt",
-  "prompt_chars": 4040,
+  "prompt_chars": 4204,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6966,7 +6953,7 @@
   ],
   "prev_5s": "5 seconds earlier (18-S01, same space & light): Two young men in white kitchen jackets, their faces turned away, unpack cartons of unmarked foil pouches onto the steel prep table; then Phong spea.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.8s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.8s–6.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 18-S03 (Thao's hand, the small pale burn scar on her wrist, turns the gas knob; only her hand and forearm are in frame; the blue f...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 18-S03 (Inside the morning shop kitchen, Thao calmly reaches down and twists the blue gas burner dial OFF beneath the tall simmeri...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -6975,7 +6962,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c18/18-S02.txt",
-  "prompt_chars": 4231,
+  "prompt_chars": 4395,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -6997,13 +6984,11 @@
   "refs": [
    "Thảo · Tạp dề bếp",
    "Đạo cụ · Nồi nước dùng",
-   "Đạo cụ · Tạp dề nâu",
    "Bối cảnh · Bếp quán"
   ],
   "all_ingredients": [
    "Thảo · Tạp dề bếp",
    "Đạo cụ · Nồi nước dùng",
-   "Đạo cụ · Tạp dề nâu",
    "Bối cảnh · Bếp quán"
   ],
   "lines": [],
@@ -7018,7 +7003,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c18/18-S03.txt",
-  "prompt_chars": 3497,
+  "prompt_chars": 3682,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7064,7 +7049,7 @@
     "end": 3.5
    }
   ],
-  "prev_5s": "5 seconds earlier (18-S03, same space & light): the cook off camera's hand, the small pale burn scar on her wrist, turns the gas knob; only her hand and forearm are in frame; the blue flame under.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (18-S03, same space & light): Inside the morning shop kitchen, the cook off camera calmly reaches down and twists the blue gas burner dial OFF beneath the tall simmering stockpo.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.5s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.5s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 18-S05 (Tra turns to him with the apron held against her dress like a girl trying on a gown; the husband off camera smiles, uneasy...).",
   "transition_out": {
@@ -7075,7 +7060,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c18/18-S04.txt",
-  "prompt_chars": 4062,
+  "prompt_chars": 4226,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7130,7 +7115,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c18/18-S05.txt",
-  "prompt_chars": 3877,
+  "prompt_chars": 4041,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7175,7 +7160,7 @@
    "reason": "Kết Cảnh 18, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c18/18-S06.txt",
-  "prompt_chars": 3261,
+  "prompt_chars": 3425,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7229,7 +7214,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c19/19-S01.txt",
-  "prompt_chars": 3446,
+  "prompt_chars": 3640,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7280,7 +7265,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c19/19-S02.txt",
-  "prompt_chars": 3239,
+  "prompt_chars": 3433,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7336,7 +7321,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c19/19-S03.txt",
-  "prompt_chars": 3739,
+  "prompt_chars": 3933,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7390,7 +7375,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NGU_DEM → NHA_TOI)"
   },
   "prompt_file": "film/v2/c19/19-S04.txt",
-  "prompt_chars": 3608,
+  "prompt_chars": 3802,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7439,7 +7424,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHA_TOI → NGU_DEM)"
   },
   "prompt_file": "film/v2/c19/19-S05.txt",
-  "prompt_chars": 3786,
+  "prompt_chars": 3980,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7480,7 +7465,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c19/19-S06.txt",
-  "prompt_chars": 3138,
+  "prompt_chars": 3332,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7521,7 +7506,7 @@
    "reason": "Kết Cảnh 19, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c19/19-S07.txt",
-  "prompt_chars": 3085,
+  "prompt_chars": 3279,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7578,7 +7563,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_TRUA → BEPQUAN)"
   },
   "prompt_file": "film/v2/c20/20-S01.txt",
-  "prompt_chars": 4244,
+  "prompt_chars": 4408,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7614,7 +7599,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN → QUAN_TRUA)"
   },
   "prompt_file": "film/v2/c20/20-S02.txt",
-  "prompt_chars": 2545,
+  "prompt_chars": 2650,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7663,7 +7648,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c20/20-S03.txt",
-  "prompt_chars": 3790,
+  "prompt_chars": 3961,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7716,7 +7701,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c20/20-S04.txt",
-  "prompt_chars": 3653,
+  "prompt_chars": 3817,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7771,7 +7756,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c20/20-S05.txt",
-  "prompt_chars": 4129,
+  "prompt_chars": 4293,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7826,7 +7811,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c20/20-S06.txt",
-  "prompt_chars": 4216,
+  "prompt_chars": 4380,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7866,7 +7851,7 @@
    "reason": "Kết Cảnh 20, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c20/20-S07.txt",
-  "prompt_chars": 2824,
+  "prompt_chars": 2929,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7881,26 +7866,24 @@
    "21-02",
    "21-03"
   ],
-  "duration_s": 12,
-  "credits_x1": 42,
+  "duration_s": 8,
+  "credits_x1": 24,
   "place": "PHONGTRA",
   "prev_clip_ref": null,
-  "needs_save_frame": false,
+  "needs_save_frame": true,
   "refs": [
    "Phong · Đồ ngủ",
    "Đạo cụ · Ly trà của Trà",
-   "Trà · Đồ ngủ lụa",
    "Bối cảnh · Phòng Trà"
   ],
   "all_ingredients": [
    "Phong · Đồ ngủ",
    "Đạo cụ · Ly trà của Trà",
-   "Trà · Đồ ngủ lụa",
    "Bối cảnh · Phòng Trà"
   ],
   "lines": [],
   "prev_5s": "Opening step of Scene 21 (Đêm → hôm sau · Phòng Trà · quán phở · bệnh viện), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.",
-  "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).",
+  "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–6.8s: core continuous silent action at feature-film cadence | 6.8s–8.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 21-S02 (Phong stares at the empty bedside shelf; for the first time something like homesickness crosses his face).",
   "transition_out": {
    "type": "cut",
@@ -7910,7 +7893,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c21/21-S01.txt",
-  "prompt_chars": 3480,
+  "prompt_chars": 3466,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7926,7 +7909,7 @@
   "duration_s": 5,
   "credits_x1": 15,
   "place": "PHONGTRA",
-  "prev_clip_ref": null,
+  "prev_clip_ref": "REF-21-S01-END",
   "needs_save_frame": false,
   "refs": [
    "Phong · Đồ ngủ",
@@ -7934,10 +7917,11 @@
   ],
   "all_ingredients": [
    "Phong · Đồ ngủ",
-   "Bối cảnh · Phòng Trà"
+   "Bối cảnh · Phòng Trà",
+   "REF-21-S01-END (Video clip trước)"
   ],
   "lines": [],
-  "prev_5s": "5 seconds earlier (21-S01, same space & light): Deep night in the studio apartment: Phong wakes on the white bed, throat dry, and gropes toward the bedside shelf without opening his eyes; then Ph.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (21-S01, same space & light): Late at night in the quiet studio apartment, Phong sits awake alone on the edge of the bed with a dry throat and reaches slowly toward the white be.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 21-S03 (Next day, behind the counter of the half-empty shop, Phong suddenly doubles over, one hand clamped to his stomach, the oth...).",
   "transition_out": {
@@ -7948,7 +7932,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (PHONGTRA → QUAN_VANG)"
   },
   "prompt_file": "film/v2/c21/21-S02.txt",
-  "prompt_chars": 2589,
+  "prompt_chars": 3101,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -7986,7 +7970,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_VANG → BV)"
   },
   "prompt_file": "film/v2/c21/21-S03.txt",
-  "prompt_chars": 2966,
+  "prompt_chars": 3137,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8027,7 +8011,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c21/21-S04.txt",
-  "prompt_chars": 3040,
+  "prompt_chars": 3188,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8084,7 +8068,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c21/21-S05.txt",
-  "prompt_chars": 3343,
+  "prompt_chars": 3491,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8140,7 +8124,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c21/21-S06.txt",
-  "prompt_chars": 4101,
+  "prompt_chars": 4249,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8183,7 +8167,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c21/21-S07.txt",
-  "prompt_chars": 3281,
+  "prompt_chars": 3429,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8226,7 +8210,7 @@
    "reason": "Kết Cảnh 21, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c21/21-S08.txt",
-  "prompt_chars": 3204,
+  "prompt_chars": 3352,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8267,7 +8251,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c22/22-S01.txt",
-  "prompt_chars": 2910,
+  "prompt_chars": 3058,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8312,7 +8296,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c22/22-S02.txt",
-  "prompt_chars": 3055,
+  "prompt_chars": 3203,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8357,7 +8341,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c22/22-S03.txt",
-  "prompt_chars": 3027,
+  "prompt_chars": 3175,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8405,7 +8389,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c22/22-S04.txt",
-  "prompt_chars": 3507,
+  "prompt_chars": 3655,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8466,7 +8450,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c22/22-S05.txt",
-  "prompt_chars": 4032,
+  "prompt_chars": 4180,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8521,7 +8505,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BV → BV_DEM)"
   },
   "prompt_file": "film/v2/c22/22-S06.txt",
-  "prompt_chars": 3834,
+  "prompt_chars": 3998,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8561,7 +8545,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c22/22-S07.txt",
-  "prompt_chars": 3078,
+  "prompt_chars": 3226,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8601,7 +8585,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c22/22-S08.txt",
-  "prompt_chars": 3037,
+  "prompt_chars": 3230,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8640,7 +8624,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c22/22-S09.txt",
-  "prompt_chars": 3001,
+  "prompt_chars": 3133,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8694,7 +8678,7 @@
    "reason": "Kết Cảnh 22, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c22/22-S10.txt",
-  "prompt_chars": 3791,
+  "prompt_chars": 3923,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8736,7 +8720,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c23/23-S01.txt",
-  "prompt_chars": 3393,
+  "prompt_chars": 3520,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8798,7 +8782,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c23/23-S02.txt",
-  "prompt_chars": 4243,
+  "prompt_chars": 4370,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8838,7 +8822,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c23/23-S03.txt",
-  "prompt_chars": 3424,
+  "prompt_chars": 3551,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8887,7 +8871,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN_3H → NHA)"
   },
   "prompt_file": "film/v2/c23/23-S04.txt",
-  "prompt_chars": 3871,
+  "prompt_chars": 3998,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8932,7 +8916,7 @@
   ],
   "prev_5s": "5 seconds earlier (23-S04, adjacent space): She says it to the stove, not to him; then Phong's shoulders drop with relief; he presses his forehead against the door frame. Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.6s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 23-S06 (the elderly mother off camera, home from hospital, nods over her tea with quiet satisfaction; the cook off camera answers...).",
+  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 23-S06 (the elderly mother off camera, home from hospital, nods gently over her teacup on the left with quiet relief; the cook off...).",
   "transition_out": {
    "type": "dissolve",
    "video_s": 0.4,
@@ -8941,7 +8925,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHA → NHAME)"
   },
   "prompt_file": "film/v2/c23/23-S05.txt",
-  "prompt_chars": 3577,
+  "prompt_chars": 3761,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -8963,13 +8947,11 @@
   "refs": [
    "Bà Lành · Áo cánh mận",
    "Thảo · Đồ ở nhà",
-   "Đạo cụ · Muôi cán gỗ",
    "Bối cảnh · Nhà bà Lành"
   ],
   "all_ingredients": [
    "Bà Lành · Áo cánh mận",
    "Thảo · Đồ ở nhà",
-   "Đạo cụ · Muôi cán gỗ",
    "Bối cảnh · Nhà bà Lành"
   ],
   "lines": [
@@ -8997,7 +8979,7 @@
    "reason": "Kết Cảnh 23, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c23/23-S06.txt",
-  "prompt_chars": 3759,
+  "prompt_chars": 3877,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9059,7 +9041,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (BEPQUAN → QUAN_SANG)"
   },
   "prompt_file": "film/v2/c24/24-S01.txt",
-  "prompt_chars": 3939,
+  "prompt_chars": 4103,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9095,7 +9077,7 @@
   ],
   "prev_5s": "5 seconds earlier (24-S01, adjacent space): the cook off camera is back at the big stockpot in her brown apron, ladling; steam fills the kitchen again; then the kitchen helper off camera ties.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–2.8s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 2.8s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 24-S03 (the husband off camera walks the child off camera to the school gate carrying her purple backpack on one shoulder; she let...).",
+  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 24-S03 (Crouched at eye level beside the school gate with face and lips clearly visible in front three-quarter view, the husband o...).",
   "transition_out": {
    "type": "dissolve",
    "video_s": 0.4,
@@ -9104,7 +9086,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_SANG → CONGTRUONG)"
   },
   "prompt_file": "film/v2/c24/24-S02.txt",
-  "prompt_chars": 3460,
+  "prompt_chars": 3644,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9164,7 +9146,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (CONGTRUONG → NGU_DEM)"
   },
   "prompt_file": "film/v2/c24/24-S03.txt",
-  "prompt_chars": 3480,
+  "prompt_chars": 3866,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9210,7 +9192,7 @@
     "end": 5.0
    }
   ],
-  "prev_5s": "5 seconds earlier (24-S03, adjacent space): Phong walks the child off camera to the school gate carrying her purple backpack on one shoulder; she lets him; then At the gate the child off came.... Pick up the narrative momentum immediately in this space from 0.0s.",
+  "prev_5s": "5 seconds earlier (24-S03, adjacent space): Crouched at eye level beside the school gate with face and lips clearly visible in front three-quarter view, Phong straightens the child off camera.... Pick up the narrative momentum immediately in this space from 0.0s.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–5.0s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.0s–7.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 24-S05 (the young woman in white off camera sits at her round lit mirror in silk pyjamas, a tissue box at her elbow, studying her...).",
   "transition_out": {
@@ -9221,7 +9203,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NGU_DEM → PHONGTRA)"
   },
   "prompt_file": "film/v2/c24/24-S04.txt",
-  "prompt_chars": 3997,
+  "prompt_chars": 4191,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9260,7 +9242,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c24/24-S05.txt",
-  "prompt_chars": 3037,
+  "prompt_chars": 3236,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9312,7 +9294,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c24/24-S06.txt",
-  "prompt_chars": 3664,
+  "prompt_chars": 3863,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9376,7 +9358,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (PHONGTRA → QUAN_DEM)"
   },
   "prompt_file": "film/v2/c24/24-S07.txt",
-  "prompt_chars": 3700,
+  "prompt_chars": 3899,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9428,7 +9410,7 @@
    "reason": "Kết Cảnh 24, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c24/24-S08.txt",
-  "prompt_chars": 3864,
+  "prompt_chars": 4004,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9471,7 +9453,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c25/25-S01.txt",
-  "prompt_chars": 3430,
+  "prompt_chars": 3669,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9489,7 +9471,7 @@
   "credits_x1": 15,
   "place": "NHA_TOI",
   "prev_clip_ref": "REF-25-S01-END",
-  "needs_save_frame": true,
+  "needs_save_frame": false,
   "refs": [
    "Cốm · Đồ ở nhà",
    "Đạo cụ · Hai búp bê",
@@ -9522,7 +9504,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c25/25-S02.txt",
-  "prompt_chars": 4137,
+  "prompt_chars": 4376,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9580,7 +9562,7 @@
   ],
   "prev_5s": "5 seconds earlier (25-S02, same space & light): She wiggles the girl doll as it speaks, copying her mother's tired voice exactly; then Thao, ladling soup at the low table, goes completely still. Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–8.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.2s–10.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 25-S04 (the child off camera looks up from the dolls in her lap, simply wanting to know; then A soup ladle slips from Thao's finge...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 25-S04 (Under the warm evening ceiling lamp, the child off camera (round glasses, yellow T-shirt, two braids) looks up calmly from...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -9589,7 +9571,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c25/25-S03.txt",
-  "prompt_chars": 4040,
+  "prompt_chars": 4218,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9604,10 +9586,10 @@
    "25-09",
    "25-10"
   ],
-  "duration_s": 8,
-  "credits_x1": 24,
+  "duration_s": 6,
+  "credits_x1": 18,
   "place": "NHA_TOI",
-  "prev_clip_ref": "REF-25-S02-END",
+  "prev_clip_ref": null,
   "needs_save_frame": true,
   "refs": [
    "Cốm · Đồ ở nhà",
@@ -9619,31 +9601,24 @@
    "Cốm · Đồ ở nhà",
    "Thảo · Đồ ở nhà",
    "Đạo cụ · Hai búp bê",
-   "Bối cảnh · Phòng khách",
-   "REF-25-S02-END (Video clip trước)"
+   "Bối cảnh · Phòng khách"
   ],
   "lines": [
    {
     "speaker": "CO2",
-    "text": "Mẹ ơi.",
+    "text": "Mẹ ơi. Sau này lớn lên,",
     "start": 0.8,
-    "end": 1.6
-   },
-   {
-    "speaker": "CO2",
-    "text": "Sau này chồng con có cô khác,",
-    "start": 2.0,
-    "end": 4.0
+    "end": 2.5
    },
    {
     "speaker": "CO2",
     "text": "con cũng nói thế hả mẹ?",
-    "start": 4.5,
-    "end": 6.2
+    "start": 2.9,
+    "end": 4.6
    }
   ],
-  "prev_5s": "5 seconds earlier (25-S03, same space & light): the husband off camera comes up the stairs late, in the navy blazer again, loosening his collar and avoiding the table; then the husband off camera.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
-  "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–6.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 6.2s–8.0s: silent reaction & steady final hold (lips closed, props fixed).",
+  "prev_5s": "In the quiet warm-lit evening living room, BeCom sits calmly on the woven mat holding her two small cloth dolls while Thao sits beside the low wooden dinner table.",
+  "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.6s–6.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 25-S05 (BeCom waits for the answer with the two dolls in her lap, calm and patient; then Thao kneels down to her daughter's height...).",
   "transition_out": {
    "type": "cut",
@@ -9653,7 +9628,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c25/25-S04.txt",
-  "prompt_chars": 4494,
+  "prompt_chars": 4168,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9693,9 +9668,9 @@
     "end": 3.3
    }
   ],
-  "prev_5s": "5 seconds earlier (25-S04, same space & light): BeCom looks up from the dolls in her lap, simply wanting to know; then A soup ladle slips from Thao's fingers, only her hand in frame, and clatters.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (25-S04, same space & light): Under the warm evening ceiling lamp, BeCom (round glasses, yellow T-shirt, two braids) looks up calmly from her two small cloth dolls and asks her.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–3.3s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.3s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 25-S06 (Night: the bedside table on his side is bare, no saucer and no glass, only a pale ring mark on the wood where a glass has...).",
+  "next_5s": "Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 25-S06 (In the quiet warm-lit evening bedroom, Thao stands calmly beside the small wooden bedside table on the left under the warm...).",
   "transition_out": {
    "type": "dissolve",
    "video_s": 0.4,
@@ -9704,7 +9679,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NHA_TOI → NGU_DEM)"
   },
   "prompt_file": "film/v2/c25/25-S05.txt",
-  "prompt_chars": 4152,
+  "prompt_chars": 4391,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9718,24 +9693,22 @@
    "25-13",
    "25-14"
   ],
-  "duration_s": 10,
-  "credits_x1": 30,
+  "duration_s": 6,
+  "credits_x1": 18,
   "place": "NGU_DEM",
   "prev_clip_ref": null,
   "needs_save_frame": false,
   "refs": [
-   "Phong · Đồ ngủ",
    "Thảo · Đồ ở nhà",
    "Bối cảnh · Phòng ngủ"
   ],
   "all_ingredients": [
-   "Phong · Đồ ngủ",
    "Thảo · Đồ ở nhà",
    "Bối cảnh · Phòng ngủ"
   ],
   "lines": [],
   "prev_5s": "5 seconds earlier (25-S05, adjacent space): the child off camera waits for the answer with the two dolls in her lap, calm and patient; then Thao kneels down to her daughter's height and gentl.... Pick up the narrative momentum immediately in this space from 0.0s.",
-  "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–8.8s: core continuous silent action at feature-film cadence | 8.8s–10.0s: quiet hold on final pose & fixed props (zero teleportation).",
+  "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–4.8s: core continuous silent action at feature-film cadence | 4.8s–6.0s: quiet hold on final pose & fixed props (zero teleportation).",
   "next_5s": "Hold final posture, eyeline and props completely steady for the final 1.2s (lips closed) to hand off cleanly into a 0.60s dip-to-black closing Scene 25.",
   "transition_out": {
    "type": "dip_to_black",
@@ -9745,7 +9718,7 @@
    "reason": "Kết Cảnh 25, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c25/25-S06.txt",
-  "prompt_chars": 3034,
+  "prompt_chars": 3262,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9794,7 +9767,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c26/26-S01.txt",
-  "prompt_chars": 3637,
+  "prompt_chars": 3865,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9849,7 +9822,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c26/26-S02.txt",
-  "prompt_chars": 4015,
+  "prompt_chars": 4243,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9868,7 +9841,7 @@
   "credits_x1": 27,
   "place": "NHAME",
   "prev_clip_ref": "REF-26-S02-END",
-  "needs_save_frame": true,
+  "needs_save_frame": false,
   "refs": [
    "Bà Lành · Áo cánh mận",
    "Thảo · Đồ ở nhà",
@@ -9902,7 +9875,7 @@
   ],
   "prev_5s": "5 seconds earlier (26-S02, same space & light): Thao comes to the table and tells her; BaLanh's hands lie still among the beans; then BaLanh slowly raises her eyes to the altar shelf with its inc.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–6.7s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 6.7s–9.0s: silent reaction & steady final hold (lips closed, props fixed).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 26-S04 (BaLanh's old hand with the jade bangle lifts the wooden-handled ladle off its nail by the loop of red string; then BaLanh...).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 26-S04 (In the quiet grey-lit room, BaLanh stands on the left holding the SINGLE old wooden-handled soup ladle with its red string...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -9911,7 +9884,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c26/26-S03.txt",
-  "prompt_chars": 4047,
+  "prompt_chars": 4276,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9925,11 +9898,11 @@
    "26-09",
    "26-10"
   ],
-  "duration_s": 9,
-  "credits_x1": 27,
+  "duration_s": 7,
+  "credits_x1": 21,
   "place": "NHAME",
-  "prev_clip_ref": "REF-26-S03-END",
-  "needs_save_frame": true,
+  "prev_clip_ref": null,
+  "needs_save_frame": false,
   "refs": [
    "Bà Lành · Áo cánh mận",
    "Đạo cụ · Muôi cán gỗ",
@@ -9940,13 +9913,12 @@
    "Bà Lành · Áo cánh mận",
    "Đạo cụ · Muôi cán gỗ",
    "Thảo · Đồ ở nhà",
-   "Bối cảnh · Nhà bà Lành",
-   "REF-26-S03-END (Video clip trước)"
+   "Bối cảnh · Nhà bà Lành"
   ],
   "lines": [],
   "prev_5s": "5 seconds earlier (26-S03, same space & light): BaLanh speaks to the altar, not to her daughter; then Now she turns and looks at her daughter; then Only now do Thao's eyes overflow; she has waite.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
-  "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).",
-  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 26-S05 (BaLanh says the three words she has never said in her life; then Thao stands one step from her mother with the ladle held...).",
+  "timed_beats": "0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).",
+  "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 26-S05 (In the quiet grey-lit room (plain bare yellow plaster wall behind with NO extra ladle on the wall), BaLanh stands on the l...).",
   "transition_out": {
    "type": "cut",
    "video_s": 0.0,
@@ -9955,7 +9927,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c26/26-S04.txt",
-  "prompt_chars": 3758,
+  "prompt_chars": 3824,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -9972,20 +9944,17 @@
   "duration_s": 5,
   "credits_x1": 15,
   "place": "NHAME",
-  "prev_clip_ref": "REF-26-S04-END",
+  "prev_clip_ref": null,
   "needs_save_frame": true,
   "refs": [
    "Bà Lành · Áo cánh mận",
    "Thảo · Đồ ở nhà",
-   "Đạo cụ · Muôi cán gỗ",
    "Bối cảnh · Nhà bà Lành"
   ],
   "all_ingredients": [
    "Bà Lành · Áo cánh mận",
    "Thảo · Đồ ở nhà",
-   "Đạo cụ · Muôi cán gỗ",
-   "Bối cảnh · Nhà bà Lành",
-   "REF-26-S04-END (Video clip trước)"
+   "Bối cảnh · Nhà bà Lành"
   ],
   "lines": [
    {
@@ -10001,7 +9970,7 @@
     "end": 3.2
    }
   ],
-  "prev_5s": "5 seconds earlier (26-S04, same space & light): BaLanh's old hand with the jade bangle lifts the wooden-handled ladle off its nail by the loop of red string; then BaLanh lays the ladle across her.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (26-S04, same space & light): In the quiet grey-lit room, BaLanh stands on the left holding the SINGLE old wooden-handled soup ladle with its red string loop in both hands and g.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.2s–5.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 26-S06 (BaLanh wipes her eyes with her sleeve and becomes practical; Thao nods).",
   "transition_out": {
@@ -10012,7 +9981,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c26/26-S05.txt",
-  "prompt_chars": 4184,
+  "prompt_chars": 4026,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10061,7 +10030,7 @@
     "end": 5.4
    }
   ],
-  "prev_5s": "5 seconds earlier (26-S05, same space & light): BaLanh says the three words she has never said in her life; then Thao stands one step from her mother with the ladle held against her chest, head b.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
+  "prev_5s": "5 seconds earlier (26-S05, same space & light): In the quiet grey-lit room (plain bare yellow plaster wall behind with NO extra ladle on the wall), BaLanh stands on the left speaking the three wo.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.",
   "timed_beats": "0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–5.4s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.4s–7.0s: silent reaction & steady final hold (lips closed, props fixed).",
   "next_5s": "Hold final posture, eyeline and props completely steady for the final 1.2s (lips closed) to hand off cleanly into a 0.60s dip-to-black closing Scene 26.",
   "transition_out": {
@@ -10072,7 +10041,7 @@
    "reason": "Kết Cảnh 26, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c26/26-S06.txt",
-  "prompt_chars": 3723,
+  "prompt_chars": 3951,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10113,7 +10082,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c27/27-S01.txt",
-  "prompt_chars": 3585,
+  "prompt_chars": 3768,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10161,7 +10130,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c27/27-S02.txt",
-  "prompt_chars": 4052,
+  "prompt_chars": 4235,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10211,7 +10180,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_MOI → BEPQUAN)"
   },
   "prompt_file": "film/v2/c27/27-S03.txt",
-  "prompt_chars": 3913,
+  "prompt_chars": 4096,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10262,7 +10231,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c27/27-S04.txt",
-  "prompt_chars": 3797,
+  "prompt_chars": 3961,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10316,7 +10285,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c27/27-S05.txt",
-  "prompt_chars": 3673,
+  "prompt_chars": 3837,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10370,7 +10339,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c27/27-S06.txt",
-  "prompt_chars": 3736,
+  "prompt_chars": 3900,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10431,7 +10400,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c27/27-S07.txt",
-  "prompt_chars": 3873,
+  "prompt_chars": 4213,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10469,7 +10438,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c27/27-S08.txt",
-  "prompt_chars": 2878,
+  "prompt_chars": 3042,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10509,7 +10478,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c27/27-S09.txt",
-  "prompt_chars": 3048,
+  "prompt_chars": 3212,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10554,7 +10523,7 @@
    "reason": "Kết Cảnh 27, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c27/27-S10.txt",
-  "prompt_chars": 3367,
+  "prompt_chars": 3531,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10611,7 +10580,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c28/28-S01.txt",
-  "prompt_chars": 4395,
+  "prompt_chars": 4578,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10668,7 +10637,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c28/28-S02.txt",
-  "prompt_chars": 4645,
+  "prompt_chars": 4828,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10706,7 +10675,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c28/28-S03.txt",
-  "prompt_chars": 3072,
+  "prompt_chars": 3196,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10766,7 +10735,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c28/28-S04.txt",
-  "prompt_chars": 4456,
+  "prompt_chars": 4639,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10821,7 +10790,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (QUAN_MOI → NGO_CHIEU)"
   },
   "prompt_file": "film/v2/c28/28-S05.txt",
-  "prompt_chars": 4616,
+  "prompt_chars": 4799,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10872,7 +10841,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NGO_CHIEU → QUAN_MOI)"
   },
   "prompt_file": "film/v2/c28/28-S06.txt",
-  "prompt_chars": 3142,
+  "prompt_chars": 3200,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10910,7 +10879,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c28/28-S07.txt",
-  "prompt_chars": 3091,
+  "prompt_chars": 3273,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -10960,7 +10929,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c28/28-S08.txt",
-  "prompt_chars": 4662,
+  "prompt_chars": 4851,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11020,7 +10989,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c28/28-S09.txt",
-  "prompt_chars": 4199,
+  "prompt_chars": 4389,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11059,7 +11028,7 @@
    "reason": "Kết Cảnh 28, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c28/28-S10.txt",
-  "prompt_chars": 3249,
+  "prompt_chars": 3432,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11100,7 +11069,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c29/29-S01.txt",
-  "prompt_chars": 3059,
+  "prompt_chars": 3294,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11164,7 +11133,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c29/29-S02.txt",
-  "prompt_chars": 4211,
+  "prompt_chars": 4446,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11222,7 +11191,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (NGO_CHIEU → NGO_MUA)"
   },
   "prompt_file": "film/v2/c29/29-S03.txt",
-  "prompt_chars": 4077,
+  "prompt_chars": 4312,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11264,7 +11233,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c29/29-S04.txt",
-  "prompt_chars": 3513,
+  "prompt_chars": 3549,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11320,7 +11289,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c29/29-S05.txt",
-  "prompt_chars": 4256,
+  "prompt_chars": 4285,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11381,7 +11350,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c29/29-S06.txt",
-  "prompt_chars": 4282,
+  "prompt_chars": 4318,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11423,7 +11392,7 @@
    "reason": "Kết Cảnh 29, chuyển sang cảnh tiếp theo"
   },
   "prompt_file": "film/v2/c29/29-S07.txt",
-  "prompt_chars": 3499,
+  "prompt_chars": 3535,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11464,7 +11433,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S01.txt",
-  "prompt_chars": 3129,
+  "prompt_chars": 3188,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11509,7 +11478,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S02.txt",
-  "prompt_chars": 3084,
+  "prompt_chars": 3143,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11560,7 +11529,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S03.txt",
-  "prompt_chars": 3130,
+  "prompt_chars": 3189,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11602,7 +11571,7 @@
    "reason": "Chuyển không gian trong cùng cảnh (TOA → DAUNGO)"
   },
   "prompt_file": "film/v2/c30/30-S04.txt",
-  "prompt_chars": 3170,
+  "prompt_chars": 3229,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11643,7 +11612,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S05.txt",
-  "prompt_chars": 3264,
+  "prompt_chars": 3323,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11702,7 +11671,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S06.txt",
-  "prompt_chars": 3602,
+  "prompt_chars": 3661,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11743,7 +11712,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S07.txt",
-  "prompt_chars": 3170,
+  "prompt_chars": 3245,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11796,7 +11765,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S08.txt",
-  "prompt_chars": 3546,
+  "prompt_chars": 3666,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11850,7 +11819,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S09.txt",
-  "prompt_chars": 3632,
+  "prompt_chars": 3691,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"
@@ -11891,7 +11860,7 @@
    "reason": "Cùng bối cảnh và mạch thời gian, cắt liên tục kèm cầu âm 0.25s"
   },
   "prompt_file": "film/v2/c30/30-S10.txt",
-  "prompt_chars": 3309,
+  "prompt_chars": 3368,
   "model": "omni_flash 1.2",
   "aspect": "16:9",
   "resolution": "720p"

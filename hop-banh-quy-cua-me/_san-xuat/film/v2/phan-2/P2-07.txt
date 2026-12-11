@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 12s; continues immediately inside the exact same midday main room as Nết gently speaks up for mother's health and Diễm snaps her down coldly, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight medium/MCU beside center wheelchair avoiding frozen Kim (DO NOT attach frame with standing Kim), 180-degree rule: @Diem strictly SCREEN-LEFT facing right; @BaHau center-left in wheelchair; @Net stepping from SCREEN-RIGHT kitchen-doorway edge facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa nhà bà Hậu (Plate A) and Bối cảnh · Gian giữa nhìn ngược ra sân (Plate B) in identical midday light: open flat right kitchen doorway behind @Net, small low wooden side table neatly beside right-front edge of raised wooden platform, softly blurred purple silk and pale blue-grey sleeves off-edge maintaining group presence without freezing a fourth tag.
+[CAST PRESENCE & WARDROBE LOCK]: @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin); @Diem in DI1 (fitted wine-red dress, sunglasses pushed up, glossy red nails, red high heels); @BaHau in BH1 (faded brown blouse, black velvet headband, SMALL GOLD STUD EARRINGS IN BOTH EARS, weak right arm still on lap).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Net carries small clean clear glass of warm water forward from right doorway toward @BaHau's wheelchair. Action: @Net politely notes doctor's warning against travel; @Diem snaps 'Ở đây ai hỏi thím?'; @Net sets warm water glass neatly down onto small low wooden side table beside platform with quiet dignity. PROP_END (15.0s): warm water glass resting cleanly on low wooden side table; @BaHau fixing calm unforgiving gaze left onto @Diem.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in timber-house domestic realism identical to the attached previous main-room frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Exact same soft midday late-October daylight entering through the tall open wooden lattice doors of the main room as the attached previous main-room frame; calm natural modeling across weathered timber pillars, wine-red dress, navy-blue cotton shirt, and faded brown blouse.
+
+[LOCATION]
+The exact same main room of Bà Hậu's old three-bay village house (Bối cảnh · Gian giữa nhà bà Hậu) from the attached previous frame: dark lacquered ancestral altar holding brass incense bowl and candlesticks behind the raised wooden platform (phản) center rear, tall dark wooden cabinet with plain solid-blue sewing tin on top along the center-left timber wall, wooden partition wall with its dark wooden bedroom door standing WIDE OPEN revealing mother's wooden bed with tucked white mosquito net in the LEFT bay, a small low wooden side table standing neatly beside the right-front edge of the raised wooden platform, open doorway down two brick steps to the low kitchen on the RIGHT separate from the far right-rear side bedroom doorway, and steel wheelchair (Đạo cụ · Xe lăn) centered in front of the platform. Match the attached previous main-room frame identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and steel wheelchair from the attached previous frame.
+- @Net = Nết, 30, gentle youngest daughter-in-law stepping quietly forward from the right kitchen-doorway side toward the wheelchair; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair tied in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, carrying a small clean glass of warm water.
+- @Diem = Diễm, 42, eldest daughter-in-law standing on the left side of the wheelchair; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on her head, long glossy red manicured nails; fitted wine-red dress, red high heels.
+- @BaHau = Bà Hậu, 72, seated quietly upright in the steel wheelchair center-left facing right; deeply wrinkled dignified face, clear dark eyes, silver-white hair neatly wrapped in her black velvet headband (khăn vấn), small gold stud earrings in both ears; faded brown traditional blouse with cloth buttons, loose black satin trousers; weak limp RIGHT arm resting on her lap; completely silent throughout.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 45mm medium shot inside the exact same midday main room (Bối cảnh · Gian giữa nhà bà Hậu, open kitchen doorway behind right) — @Net (faded navy-blue tiny-flower shirt, black trousers) steps gently forward from the right holding a clean glass of warm water beside @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings)'s steel wheelchair and speaks up politely about the doctor's advice; locked off.
+- Shot 2, 5–9s: 50mm medium close-up on @Diem (fitted wine-red dress, sunglasses pushed up on hair, red manicured nails) standing left of the wheelchair inside the main room (Bối cảnh · Gian giữa nhà bà Hậu) — she turns sharply right toward @Net with icy urban condescension and snaps her signature dismissive put-down; locked off.
+- Shot 3, 9–12s: 75mm close-up on @Net (faded navy-blue tiny-flower shirt, small chin mole) beside mother's wheelchair — she pauses half a beat with quiet unshaken dignity, lowering her gaze briefly as she sets the warm glass of water neatly down onto the small low wooden side table beside the platform without arguing or retreating from beside mother's wheelchair; locked off, 100% SILENT of speech.
+- Shot 4, 12–15s: 75mm close-up on @BaHau (faded brown traditional blouse, black velvet headband, gold stud earrings) seated motionless in the steel wheelchair looking steadily left toward @Diem with calm unforgiving dark eyes; locked off, 100% SILENT of speech.
+- Continuity: continues directly from the attached previous main-room frame (same locked three-bay layout, steel wheelchair, outfits); delivers Diễm's signature sharp line ("Ở đây ai hỏi thím?") while establishing Nết's quiet steadfast dignity.
+- Incoming handoff: Continues immediately inside the midday main room beside @BaHau's steel wheelchair as @Net steps respectfully in from the right kitchen-doorway edge with warm water.
+- Outgoing handoff: Settles on @BaHau's steady quiet gaze fixed on @Diem inside the main room, setting up Tài's authoritative decree across the room next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Diem on left facing right toward @Net; @Net on right facing left toward @Diem and @BaHau; @BaHau center-left watching @Diem silently.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet humble care confronting sharp urban dismissal without melodrama; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Inside the sunlit main room, @Net in her faded navy-blue tiny-flower shirt steps softly forward from the right kitchen doorway holding a small glass of warm water, pausing respectfully beside @BaHau's wheelchair and starting to speak gently in her 30-year-old clear warm voice.
+- 1–2s (Second 2, Shot 1): @Net addresses the older siblings politely, keeping her tone completely respectful and unhurried.
+- 2–3s (Second 3, Shot 1): @Net calmly reminds everyone that the doctor instructed mother cannot travel far yet.
+- 3–4s (Second 4, Shot 1): @Net finishes her polite sentence cleanly by 3.9s and closes her mouth, holding the warm water glass steadily at waist level.
+- 4–5s (Second 5, Shot 1): A brief still silence hangs beside the wheelchair as @Net waits calmly for a response before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium close-up on @Diem in her fitted wine-red dress turning briskly right toward @Net with cool disdain, immediately snapping out her sharp question in her 42-year-old bright clipped voice.
+- 6–7s (Second 7, Shot 2): @Diem lifts her chin slightly with crisp arrogance, cutting @Net off cleanly as she declares family decisions belong to the elders.
+- 7–8s (Second 8, Shot 2): @Diem snaps coolly that family matters belong strictly to the elders, her tone sharp and dismissive.
+- 8–9s (Second 9, Shot 2): @Diem finishes her final clipped word cleanly by 8.3s, closes her mouth with a cold glance down at @Net's faded cotton shirt, and turns her sharp face dismissively back toward center before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Total silence — close-up on @Net standing quietly beside the wheelchair, hands wrapped calmly around the warm water glass.
+- 10–11s (Second 11, Shot 3): @Net blinks slowly once, lowering her eyes briefly in quiet restraint without a flicker of anger or pleading as she reaches calmly down toward the small wooden side table.
+- 11–12s (Second 12, Shot 3): @Net sets the warm glass of water neatly onto the small low wooden side table beside the platform and folds her empty hands calmly, staying steadily beside @BaHau's wheelchair before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — close-up on @BaHau seated motionless in the steel wheelchair, black velvet headband neat and small gold stud earrings visible.
+- 13–14s (Second 14, Shot 4): @BaHau's dark deep-set eyes remain calmly locked left on @Diem, recording every sharp word without blinking.
+- 14–15s (Second 15, Shot 4): Midday village daylight rests across @BaHau's unmoving dignified face. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.9s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, polite and steady): "Thưa anh chị, bác sĩ dặn mẹ chưa đi xa được ạ."
+- Turn 2, 5.3–8.3s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly and crisply, cold and cutting): "Ở đây ai hỏi thím? Việc nhà này có người lớn lo."
+- Pacing: @Net's polite health reminder (0.4–3.9s), silent beat (3.9–5.3s), @Diem's sharp dismissive put-down (5.3–8.3s), then 6.7 seconds of quiet dignified silence on @Net and @BaHau (8.3–15.0s).
+- Throughout, only the active speaker moves the lips; @BaHau stays completely silent throughout; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), gentle clear 30yo @Net versus sharp bright clipped 42yo @Diem.
+- All speech is over by 8.3s. From 8.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft footsteps of plastic sandals on old floor tile, subtle click of red high heels turning sharply, soft clink of glass water cup set neatly onto wooden side table, faint daytime village birds outside the wooden lattice doors. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), portrait photo on the ancestral altar, money numbers or currency amounts, missing gold stud earrings on @BaHau, @BaHau speaking aloud, theatrical grimacing, exaggerated crying or yelling, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 12s, jump cuts, extra people in focus, extra or fused fingers, face, headband or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

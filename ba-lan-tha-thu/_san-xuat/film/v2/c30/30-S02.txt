@@ -6,7 +6,7 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] 85mm close-up in three-quarter front view, locked off. Eyeline: Phong looks ahead off-axis in three-quarter front view, never into the camera lens.
 

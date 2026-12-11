@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s, 13s; continues immediately in the exact same overcast red-brick courtyard with Nết's clothes scattered on the ground as Nết quietly denies taking anything, Kim holds up her black notebook with cold certainty, and Diễm smirks smugly before a familiar blue-jacketed figure enters the iron gate, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU courtyard standoff (Shots 1–3) opening to CAM-B reverse toward iron gate (Shot 4), 180-degree rule: @Net strictly SCREEN-LEFT facing right; @ChiKim and @Diem strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to attached spilled-clothes courtyard frame and Bối cảnh · Sân gạch nhìn ra cổng sắt (Plate B). Scattered folded shirts, small green oil bottle, and paper medical booklet MUST remain visible on damp red bricks throughout; Shot 4 looks strictly out toward the open iron gate with blurred village neighbors and a blurred slim blue-jacketed figure striding briskly in.
+[CAST PRESENCE & WARDROBE LOCK]: @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, small mole on chin); @ChiKim in KI1 (loose purple silk blouse, gold bangles); @Diem in DI1 (fitted wine-red dress, sunglasses pushed up, brass-clasp cream handbag tucked firmly under arm). Blurred village neighbors watch behind iron gate.
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): scattered shirts, green oil bottle, and medical booklet lie on center red bricks; gold earrings locked inside @Diem's cream handbag; @ChiKim carries small thick black leatherette notebook with ballpoint pen clipped (Đạo cụ · Sổ bìa đen của Kim). Action: @Net denies taking anything; @ChiKim lifts closed black notebook at mid-torso height ('Chị nói có sách, mách có chứng'); @Diem smirks; blurred blue-jacketed figure strides in through iron gate. PROP_END (15.0s): @Net isolated beside spilled clothes as blurred Nghĩa rushes through open gate.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism identical to the attached previous overcast courtyard frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat overcast grey November morning daylight identical to the attached previous courtyard frame across the red-brick courtyard, scattered garments, ochre house walls and iron gate.
+
+[LOCATION]
+The exact same overcast November red-brick courtyard of Bà Hậu's village house from the attached previous courtyard frame: Nết's scattered folded shirts, green medicated-oil bottle and paper medical booklet lying on the center red bricks, hand-pump well on the left, clothesline on the right, and the open iron gate behind with blurred out-of-focus village neighbors watching from the lane. Match the attached previous courtyard frame identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; match the overcast red bricks, scattered items on the bricks and iron gate from the attached previous courtyard frame; ZERO physical contact occurs between characters.
+- @Net = Nết, 30, gentle youngest daughter-in-law standing quietly on the LEFT beside her spilled belongings; slim, sun-browned skin, round face, calm hurt eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals.
+- @ChiKim = Kim, 48, eldest daughter stepping steadily onto the center-right bricks; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, holding up her small thick black leatherette notebook with ballpoint pen clipped to it (Đạo cụ · Sổ bìa đen của Kim).
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law standing smugly on the RIGHT with her cream designer-style handbag with brass clasp tucked firmly under her arm; slim, heavy elegant makeup, long chestnut-dyed hair, sunglasses pushed up on head, glossy red manicured nails; fitted wine-red dress, red high heels.
+Blurred out-of-focus neighbors remain behind the iron gate; in Shot 4 only, a blurred silhouette of a slim man in a faded blue work jacket enters briskly through the iron gate from the lane.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 65mm medium close-up in the overcast red-brick courtyard (Sân gạch) with the scattered clothes visible below — @Net (faded navy-blue tiny-flower shirt, black trousers) shakes her head slowly in quiet stunned disbelief, defending herself plainly and honestly without shouting; locked off.
+- Shot 2, 5–10s: 50mm medium shot across the red bricks (Sân gạch) — @ChiKim (loose purple silk blouse, gold bangles) steps calmly forward holding up her small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) at mid-torso height with cold finality, delivering her precise signature line; locked off.
+- Shot 3, 10–13s: 65mm close-up in the red-brick courtyard (Sân gạch) — @Diem (fitted wine-red dress, cream handbag tucked securely at hip, glossy red nails) gives a cool smug half-smirk, snapping dismissively that nobody can deny this in front of the whole village; locked off.
+- Shot 4, 13–15s: 45mm medium-wide across the damp red-brick courtyard looking toward the open iron gate (Sân gạch) — @Net (faded navy-blue tiny-flower shirt) stands small and silent beside her spilled clothes as a blurred slim man in a faded blue denim work jacket enters briskly through the iron gate behind; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached previous courtyard frame (same scattered shirts, oil bottle and medical booklet on the damp red bricks, same overcast light, @Diem clasping her cream handbag).
+- Incoming handoff: Continues directly from @Net staring silently down at her scattered clothes on the red bricks right after @Diem drops the earrings into her own handbag.
+- Outgoing handoff: Settles on @Net standing isolated beside her spilled belongings while the blurred blue-jacketed figure strides rapidly through the open iron gate toward her, setting up Nghĩa's arrival next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Net stands left looking right toward @ChiKim and @Diem; @ChiKim and @Diem stand right facing left toward @Net.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet sincere dignity against smug self-righteous piling on; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Standing untouched beside her scattered clothes on the overcast red bricks, @Net lifts her eyes steadily to her sisters-in-law, shakes her head slowly once and begins speaking softly at 0.4s in her clear 30-year-old voice.
+- 1–2s (Second 2, Shot 1): @Net states quietly and earnestly that she did not take mother's earrings.
+- 2–3s (Second 3, Shot 1): @Net repeats gently and firmly that she would never steal from mother, keeping her hands relaxed at her sides.
+- 3–4s (Second 4, Shot 1): @Net finishes speaking cleanly by 3.9s and closes her mouth with quiet honest steadiness.
+- 4–5s (Second 5, Shot 1): A brief tense hush settles over the red bricks as @Net holds her gaze without flinching before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium shot on @ChiKim stepping calmly forward in her loose purple silk blouse, lifting her small thick black leatherette notebook clearly with a soft clink of thin gold bangles and starting to speak crisply at 5.4s in her firm 48-year-old alto.
+- 6–7s (Second 7, Shot 2): @ChiKim speaks with cold methodical authority, stating her rule that she speaks with records and proof.
+- 7–8s (Second 8, Shot 2): @ChiKim tilts the closed black notebook slightly toward the scattered clothes on the bricks, declaring the evidence is completely clear.
+- 8–9s (Second 9, Shot 2): @ChiKim holds her cold sharp stare across the damp bricks as she delivers her final crisp words.
+- 9–10s (Second 10, Shot 2): @ChiKim finishes her final crisp word cleanly by 9.2s, lowers her notebook neatly to waist height and closes her mouth with a cold satisfied nod before the cut.
+- 10–11s (Second 11, CUT to Shot 3): Close-up on @Diem in her fitted wine-red dress resting one glossy red-nailed hand smugly over the brass clasp of her cream handbag and starting to speak briskly at 10.3s in her bright sharp 42-year-old voice.
+- 11–12s (Second 12, Shot 3): @Diem remarks sharply that there is no denying anything in front of the entire village.
+- 12–13s (Second 13, Shot 3): @Diem finishes cleanly by 12.3s and closes her mouth with a tiny cool smug smile before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — medium-wide across the damp red bricks: @Net stands quiet and alone beside her spilled garments as the open iron gate swings slightly wider behind.
+- 14–15s (Second 15, Shot 4): A blurred slim man in a faded blue work jacket strides quickly through the open iron gate straight into the courtyard. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.9s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Northern Hà Nội accent, speaking at a natural, even conversational pace, quiet and earnest): "Em không lấy của mẹ đâu chị. Em không bao giờ lấy."
+- Turn 2, 5.4–9.2s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, Northern Hà Nội accent, speaking at a natural, even conversational pace, cold and methodical): "Chị nói có sách, mách có chứng. Bằng chứng rành rành ra đấy."
+- Turn 3, 10.3–12.3s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, smug and cutting): "Chối thế nào được trước mặt cả làng!"
+- Pacing: @Net's quiet sincere denial (0.4–3.9s, silent 3.9–5.4s), @ChiKim's cold black-notebook verdict (5.4–9.2s, silent 9.2–10.3s), @Diem's smug jab (10.3–12.3s), then silent arrival through the iron gate (12.3–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), vivid distinction between gentle 30yo @Net, firm 48yo alto @ChiKim and fast clipped 42yo @Diem.
+- All speech is over by 12.3s. From 12.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft clink of thin gold bangles on @ChiKim's wrists, faint chilly courtyard wind, light creak of iron gate latch and brisk canvas-shoe footsteps stepping onto red bricks at 13.5s. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable writing on the black notebook, any physical touching or pushing, theatrical grimacing, exaggerated weeping or melodrama, blurry faces on principal actors, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 10s, 13s, jump cuts, extra people in sharp focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

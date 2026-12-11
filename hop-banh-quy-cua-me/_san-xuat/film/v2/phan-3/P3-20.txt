@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 12s; continues immediately outside the tin-roofed garden shed as Nết touches Nghĩa's arm gently saying they still have mother even without land, and Nghĩa carefully wipes engine grease off his fingertips onto his denim jacket hem before picking up the pen and signing his name cleanly on the sheet, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, private intimate two-shot and 85mm hand macros outside tin-roofed shed (DO NOT attach frame containing Tài), 180-degree rule: @Net strictly SCREEN-LEFT facing right-up toward @Nghia; @Nghia strictly SCREEN-RIGHT facing left then down at jacket hem and red toolbox lid.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Lán vườn and Bối cảnh · Vườn sau và cây bưởi under identical damp overcast morning light: wooden crate holding dented red metal toolbox outside low shed door, wet mustard beds and red-topped stake receding behind. Strictly ZERO Tài or other family visible — 100% private couple moment.
+[CAST PRESENCE & WARDROBE LOCK]: @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin, plastic sandals — dry shed doorway, no raincoat); @Nghia in NG1 (faded blue denim work jacket with mended left shoulder patch, ALL TEN FINGERTIPS PERMANENTLY STAINED DARK BLACK WITH ENGINE GREASE).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): unsigned typed white A4 commitment sheet and cheap blue ballpoint pen resting squarely on flat dented red metal toolbox lid. Action: @Net steadies @Nghia's arm ('Mình còn có mẹ'); @Nghia wipes grease-blackened fingertips repeatedly onto worn denim jacket hem, picks up blue pen, signs one neat unreadable signature at bottom of white sheet, and sets pen down beside it. PROP_END (15.0s): freshly signed white A4 commitment sheet and blue ballpoint pen resting cleanly on dented red metal toolbox lid.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism matching the damp overcast morning light outside the garden shed, quiet dignified emotional weight, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat overcast grey November morning daylight illuminating the weathered corrugated tin doorway, dented red metal toolbox and stark white paper outside the garden shed.
+
+[LOCATION]
+Private quiet space right outside the low doorway of the small corrugated tin-roofed shed at the back of the vegetable garden (Lán vườn / Vườn sau) now completely cleared of eldest brother Tài: wooden crate holding Nghĩa's dented red metal toolbox with the single typed white A4 sheet and blue ballpoint pen resting squarely on its flat red steel lid, wet green mustard rows stretching behind toward the house. Match the attached location images (Bối cảnh · Lán vườn; Bối cảnh · Vườn sau và cây bưởi).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; this moment outside the tin-roofed shed is completely private between @Net and @Nghia (Tài has already departed back toward the house).
+- @Net = Nết, 30, gentle youngest daughter-in-law stepping calmly out from the shed doorway to stand beside @Nghia on the LEFT; slim, sun-browned skin, round face, calm steady loving eyes, small mole on chin, black hair tied in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals.
+- @Nghia = Nghĩa, 34, youngest son standing on the RIGHT beside his dented red metal toolbox; thin, dark tanned skin, short untidy black hair, honest weary eyes, all ten fingertips permanently stained dark black with engine grease; faded blue denim work jacket with small mended patch on left shoulder over grey T-shirt, dark grease-stained work trousers, worn canvas shoes.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium two-shot beside the tin-roofed garden shed doorway (Lán vườn / Vườn sau) — in complete privacy after Tài departed toward the house, @Net (faded navy-blue tiny-flower shirt, black trousers) steps gently up beside @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers), places her hand softly on his denim forearm with calm unshaken resolve, and speaks softly about having mother even without land; locked off.
+- Shot 2, 5–9s: 65mm close-up beside the shed doorway (Lán vườn / Vườn sau) — @Nghia (faded blue denim work jacket) looks gently down into @Net's calm eyes, gives one small quiet nod and answers plainly that he will sign so they can go back inside to care for mother; locked off.
+- Shot 3, 9–12s: 85mm tight macro close-up at @Nghia (faded blue denim work jacket)'s hip outside the shed (Lán vườn / Vườn sau) — before daring to touch the clean white paper, @Nghia carefully rubs and wipes his grease-blackened fingertips repeatedly against the worn bottom hem of his faded blue denim work jacket so he will not smudge the sheet; locked off, 100% SILENT of speech.
+- Shot 4, 12–15s: 85mm close-up looking down onto the flat dented red metal toolbox lid (Lán vườn / Vườn sau) — @Nghia's wiped-yet-permanently-stained fingers pick up the cheap blue ballpoint pen and steadily write one neat unreadable signature across the bottom line of the typed white A4 paper while @Net stands silently beside him; locked off, 100% SILENT of speech.
+- Continuity: genuinely private moment between @Net and @Nghia after eldest brother Tài walked back toward the house; delivers "Mình không có đất cũng được anh ạ. Mình còn có mẹ." and directly pays back wiping grease-stained fingers before touching clean paper, leaving a clean signed-paper-on-red-toolbox frame for Diễm's arrival next.
+- Incoming handoff: Opens privately outside the tin-roofed shed right after @Nghia gazes across the garden toward frail Bà Hậu at the rear window, with Tài already gone and the typed white paper and blue pen waiting on the red metal toolbox lid.
+- Outgoing handoff: Settles on @Nghia setting the blue pen down beside his newly signed white A4 sheet on the red metal toolbox lid, just before red high heels click down the garden path as Diễm arrives next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Net stands left looking right-up gently at @Nghia; @Nghia stands right looking left at @Net, then down at his jacket hem and the paper on the red toolbox.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, heartbreakingly pure working-class love and quiet self-sacrifice; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Stepping gently out from the tin-roofed shed doorway beside @Nghia, @Net rests her warm sun-browned hand lightly onto his faded blue denim forearm and starts speaking softly at 0.4s in her clear 30-year-old voice.
+- 1–2s (Second 2, Shot 1): @Net speaks calmly and steadily, saying that it is alright if they have no land at all.
+- 2–3s (Second 3, Shot 1): @Net looks into her husband's eyes with quiet unshaken courage, adding softly that they still have mother.
+- 3–4s (Second 4, Shot 1): @Net finishes cleanly by 3.9s and holds her steady gentle gaze with mouth closed.
+- 4–5s (Second 5, Shot 1): @Net squeezes his denim sleeve lightly once in silent loving support before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Close-up on @Nghia letting out a small quiet exhale as his tense shoulders soften gently, beginning to answer at 5.3s in his low husky 34-year-old baritone.
+- 6–7s (Second 7, Shot 2): @Nghia nods plainly saying yes, he will sign.
+- 7–8s (Second 8, Shot 2): @Nghia adds quietly that once it is signed they can go right back inside to take care of mother.
+- 8–9s (Second 9, Shot 2): @Nghia finishes cleanly by 8.4s, closes his mouth with calm humble resolve and lowers his eyes toward his hands before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Total silence — tight macro close-up on @Nghia's dark grease-stained fingers pausing self-consciously over the clean white sheet.
+- 10–11s (Second 11, Shot 3): Carefully and humbly, @Nghia rubs all ten darkened fingertips back and forth along the worn lower hem of his faded blue denim jacket to wipe away any loose engine oil.
+- 11–12s (Second 12, Shot 3): @Nghia glances once at his wiped-yet-permanently-stained fingertips before reaching gently toward the ballpoint pen on the red toolbox before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — close-up looking down onto the dented red metal toolbox lid as @Nghia's weathered stained fingers pick up the blue ballpoint pen steadily.
+- 13–14s (Second 14, Shot 4): Pressing lightly with his left palm steadying the paper corner, @Nghia signs one careful neat unreadable name on the bottom line of the white sheet.
+- 14–15s (Second 15, Shot 4): @Nghia sets the blue ballpoint pen gently down beside the newly signed white sheet on the red toolbox lid. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two quiet tender turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.9s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Northern Hà Nội accent, speaking at a natural, even conversational pace, calm and deeply loving): "Mình không có đất cũng được anh ạ. Mình còn có mẹ."
+- Turn 2, 5.3–8.4s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, Northern Hà Nội accent, speaking at a natural, even conversational pace, quiet and decided): "Ừ, anh ký. Xong rồi mình vào chăm mẹ em nhé."
+- Pacing: @Net's selfless quiet resolve (0.4–3.9s, silent 3.9–5.3s), @Nghia's plain gentle agreement (5.3–8.4s), then six and a half silent poignant seconds (8.4–15.0s) as he wipes engine grease onto his jacket hem and signs cleanly on the red toolbox.
+- Throughout, only the active on-screen speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), heartfelt intimate contrast between warm 30yo @Net and quiet husky 34yo @Nghia.
+- All speech is over by 8.4s. From 8.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: soft rustle of denim fabric as @Nghia rubs his fingertips clean against his jacket hem (10–11s), faint plastic click of ballpoint pen lifting off steel toolbox, quiet scratch of ballpoint ink signing across paper, soft tap of pen laid down on red metal, chilly overcast morning garden breeze. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable words or legible name on the signed paper, clean spotless unstained fingers on @Nghia, theatrical grimacing, exaggerated crying or melodrama, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 12s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

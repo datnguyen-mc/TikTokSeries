@@ -1,0 +1,63 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 9s, 12s; misty early weekday morning at the modest village open-air market as Nết sits beside her completely untouched basket of fresh mustard greens and endures a passing villager's cruel gossip in quiet dignity, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A misty early weekday-morning open-air village market curb, 180-degree rule: unnamed village shopper stands strictly SCREEN-LEFT facing down-right and exits cleanly OFF-SCREEN LEFT down market lane; @Net sits strictly SCREEN-RIGHT looking up-left then lowering eyes down.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Chợ sớm làng quê in cool pearly dawn mist: damp narrow concrete village lane, plain weathered blue/grey canvas tarps with ZERO text, ZERO banners, ZERO shop signs, background villagers wearing light cotton rural clothes matching mild late-October morning.
+[CAST PRESENCE & WARDROBE LOCK]: @Net alone as tagged lead in NE1 (faded navy-blue tiny-flower shirt, black trousers, plastic sandals, low ponytail, small mole on chin, conical palm-leaf hat nón lá resting neatly beside her knee). One unnamed 52yo village shopper in dark floral cotton rural blouse carrying woven plastic basket (no second tag).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): wide woven bamboo tray (mẹt) piled completely full and UNSOLD with neat dewy bundles of fresh green garden mustard greens in front of @Net; nón lá resting beside her knee. Action: @Net politely offers fresh bunch; shopper scoffs 'Bỏ đói mẹ chồng mà bán rau cho ai' and departs off-left; @Net lowers eyes in stoic hurt. PROP_END (15.0s): @Net's sun-browned hand resting silently beside completely full unsold basket of fresh mustard greens.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, authentic damp early-morning country market realism, cool misty dawn palette contrasting fresh dewy green leaves against muted wet concrete, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Soft cool overcast misty dawn daylight of a late-October Red River village morning; diffused pearly light hanging over damp concrete ground, low canvas market canopies, woven bamboo baskets, and sparkling tiny dew drops on fresh garden mustard greens.
+
+[LOCATION]
+A modest rural morning open-air village market set along a narrow damp concrete village lane: plain weathered canvas tarps, plain weathered mossy brick lane walls, simple bamboo produce trays lined along the curb, neighbors in light cotton shirts and plain rural blouses browsing softly in background blur. Seated quietly on a tiny low wooden stool along the right curb sits Nết behind a wide woven bamboo basket (mẹt) piled completely full and untouched with neat freshly tied bundles of dewy green garden mustard greens, her conical palm-leaf hat (nón lá) resting cleanly beside her knee. Match the attached location image (Bối cảnh · Chợ sớm làng quê).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; every person is already in place at the misty morning village market.
+- @Net = Nết, 30, gentle village daughter-in-law seated humbly on a tiny wooden stool beside her untouched bamboo basket of fresh mustard greens; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair tied in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals, conical palm-leaf hat (nón lá) resting right beside her knee.
+One unnamed middle-aged village woman shopper (52, wearing a modest dark floral cotton rural blouse and dark trousers, carrying a woven plastic market basket on her arm) walks past along the left lane edge, pauses briefly beside @Net's greens to scoff, and walks steadily off-screen left down the market lane; other marketgoers in light cotton shirts and rural blouses remain softly blurred in the background.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 45mm medium shot at the misty early-morning village market curb — @Net (faded navy-blue tiny-flower shirt, black trousers, conical palm-leaf hat beside her knee) sits beside her completely full untouched woven bamboo basket of fresh dewy mustard greens, looking up with a gentle hopeful smile to offer a neat fresh bunch politely to a middle-aged village shopper pausing on the left; locked off.
+- Shot 2, 4–9s: 50mm medium shot angled toward the unnamed middle-aged village woman shopper (modest dark floral cotton rural blouse, plastic market basket on arm) standing left over @Net (faded navy-blue tiny-flower shirt)'s untouched bamboo basket — the shopper glances dismissively down at the greens, curls her lip lightly, scoffs out the cruel neighborhood rumor aloud, and turns cleanly left down the market lane; locked off.
+- Shot 3, 9–12s: 75mm close-up on @Net (faded navy-blue tiny-flower shirt, small chin mole) seated quietly on her low stool at the misty village market — her gentle smile fades steadily into quiet hurt; remaining completely silent and composed, she simply lowers her dark eyes calmly toward her lap as the shopper's silhouette moves off-screen left behind her; locked off, 100% SILENT of speech.
+- Shot 4, 12–15s: 65mm high-angle medium close-up on @Net (faded navy-blue tiny-flower shirt)'s sun-browned hand resting quietly beside the completely full, unsold bamboo basket of fresh dewy green mustard greens on the damp market lane while indifferent morning footsteps pass behind; locked off, 100% SILENT of speech.
+- Continuity: immediate painful consequence on the following weekday morning after Ngoan's Sunday village-lane watery-porridge slander; establishes Nết's quiet stoic endurance and her prized garden mustard greens left unsold.
+- Incoming handoff: Misty weekday dawn transition from Ngoan's afternoon village-lane gossip straight into the damp early-morning village market where the rumor has already poisoned the neighborhood against @Net.
+- Outgoing handoff: Settles silently on @Net's completely full unsold basket of fresh mustard greens in cool weekday dawn mist, closing the market sequence cleanly before cutting ahead to the following weekend evening in the red-brick courtyard next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — village shopper stands left facing down-right toward @Net and exits cleanly OFF-SCREEN LEFT along the concrete market lane; @Net sits right looking up-left then lowering her gaze quietly down.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet heartache of undeserved rural gossip absorbed with silent dignified restraint; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): In the cool misty dawn of the rural open-air market, @Net in her faded navy-blue tiny-flower shirt straightens one fresh bundle on her completely untouched bamboo basket of green mustard greens, glancing hopefully up-left at a pausing villager and beginning politely in her warm 30-year-old voice.
+- 1–2s (Second 2, Shot 1): @Net lifts one crisp dewy green bundle slightly with sun-browned hands, inviting the older woman kindly to buy some freshly picked garden greens.
+- 2–3s (Second 3, Shot 1): @Net keeps a modest hopeful smile as she politely tells the older shopper how fresh the garden greens are.
+- 3–4s (Second 4, Shot 1): @Net finishes her gentle polite offer cleanly by 3.3s and closes her mouth while the village shopper standing left stares coolly down at the basket without reaching for the greens before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Medium shot on the unnamed 52-year-old village shopper in her dark floral cotton rural blouse gripping her woven plastic market basket on her left arm; glancing disdainfully down at the greens, she begins scoffing crisply from 4.3s in a sharp raspy rural voice.
+- 5–6s (Second 6, Shot 2): Dismissing the greens coldly with a slight wave of her hand, the shopper repeats the unfair neighborhood rumor aloud accusing @Net of skimping on meals for her mother-in-law.
+- 6–7s (Second 7, Shot 2): The shopper asks scathingly who would dare buy vegetables from someone like that, her voice sharp and loud enough for nearby stalls to hear.
+- 7–8s (Second 8, Shot 2): The shopper curls her lip scornfully as she delivers the stinging end of her dismissal.
+- 8–9s (Second 9, Shot 2): The shopper finishes her cruel remark cleanly by 8.3s, snaps her mouth shut, pivots briskly left, and steps steadily past the bamboo basket down the wet market lane before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Total silence — close-up on @Net seated quietly on her tiny wooden stool in the misty morning air; her gentle smile fades steadily away as the cruel words land.
+- 10–11s (Second 11, Shot 3): Saying not one word in anger or self-defense, @Net blinks quietly once and lowers her dark eyes calmly toward her knees while the shopper exits off-screen left in soft background blur.
+- 11–12s (Second 12, Shot 3): @Net sets the fresh bundle of mustard greens gently back down onto the untouched pile before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — high-angle medium close-up framing @Net's quiet sun-browned hand resting beside the entire untouched basket of crisp dewy mustard greens.
+- 13–14s (Second 14, Shot 4): Misty morning light catches tiny water beads clinging to the unsold green leaves while passing neighbors' feet walk indifferently by along the damp concrete lane.
+- 14–15s (Second 15, Shot 4): Quiet dignified stillness wraps around @Net and her untouched basket of greens. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.3s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, modest and polite): "Bác mua hộ cháu mớ cải vườn tươi lắm ạ."
+- Turn 2, 4.3–8.3s, spoken on camera by the unnamed middle-aged village shopper (older Vietnamese village woman of 52, sharp raspy gossipy rural voice, brisk scornful Northern Hà Nội accent, speaking at a natural, even conversational pace, scoffing and blunt): "Thôi khỏi. Bỏ đói mẹ chồng mà còn bày đặt bán rau cho ai."
+- Pacing: @Net's gentle polite market offer (0.4–3.3s), the shopper's blunt cruel scoff (4.3–8.3s), followed by a 6.7-second completely silent sequence of quiet stoic endurance beside the untouched greens (8.3–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), warm modest 30yo @Net versus sharp raspy 52yo village shopper.
+- All speech is over by 8.3s. From 8.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: crisp rustle of fresh wet mustard green leaves set gently onto woven bamboo basket, damp plastic sandal footsteps walking past on concrete lane, soft muffled morning rural market chatter in the distance, faint bicycle bell far away. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable market banners or signs, @Net shouting back or weeping loudly, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 9s, 12s, jump cuts, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

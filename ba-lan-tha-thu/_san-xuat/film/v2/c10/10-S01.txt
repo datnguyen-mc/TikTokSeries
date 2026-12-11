@@ -2,11 +2,11 @@ A single continuous 10-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
 
-[PLACE] The small living room upstairs from the shop: a carved wooden sofa set with a low table, a glass-door cabinet with drawers against the wall, a staircase with an iron banister coming up at the back, a window to the street; soft afternoon daylight. Match attached 'Bối cảnh · Phòng khách' layout; lighting as described.
+[PLACE] The small living room upstairs from the shop: a carved wooden sofa set with a low table, a glass-door cabinet with drawers against the wall, a staircase with an iron banister coming up at the back, a window to the street; soft afternoon daylight. Match attached 'Bối cảnh · Phòng khách' layout; lighting as described. Axis: sunlit window & wooden sofa LEFT, low table centre, glass cabinet RIGHT, iron-banister stairs behind.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: a plain white paper envelope with nothing written on it (Đạo cụ · Phong bì trắng).
 

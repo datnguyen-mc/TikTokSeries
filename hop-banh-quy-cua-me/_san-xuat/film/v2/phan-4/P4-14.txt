@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 11s, 13s; continues immediately inside the exact same noon memorial-feast main room as Tài leans forward desperately blaming everything on his wife and Bà Hậu looks straight at her eldest son to deliver her heaviest blow — not to blame his wife, because she is a daughter-in-law while he was born of her own flesh, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU shot-reverse-shot between head-left and left-center along the feast table, 180-degree rule: @BaHau strictly SCREEN-LEFT facing right toward @AnhTai; @AnhTai strictly SCREEN-LEFT-CENTER leaning left toward @BaHau.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa ngày giỗ (Plate C) + attached previous frame (Shots 1, 3) and Bối cảnh · Gian giữa góc buồng trái (Plate B) behind @BaHau (Shots 2, 4). Blurred bright red silk sleeve of Diễm sits directly beside @AnhTai; blurred emerald-green Kim and seated relatives behind; strictly NO empty banquet chairs, NO alcohol, NO portrait photo.
+[CAST PRESENCE & WARDROBE LOCK]: @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch, starting standing and slumping heavily seated into wooden chair in Shot 3); @BaHau in BH3 (plum-red velvet áo dài, black velvet headband, EMPTY EARLOBES with NO gold earrings, bamboo cane beside left knee).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): returned pair of small yellow-gold stud earrings remains clearly visible on dark tabletop beside @BaHau's left hand; Nghĩa's folded white sheet lies at left-center; @AnhTai stands leaning frantically left. Action: @AnhTai blames his wife; @BaHau delivers her quiet blow ('Còn anh… tôi đẻ ra'); @AnhTai collapses heavily down into his wooden chair. PROP_END (15.0s): @AnhTai slumped seated in his wooden chair at left-center under @BaHau's unblinking heartbroken gaze.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, stark heartbreaking maternal gravity versus cowardly bluster, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the dark wooden feast table and curling altar incense.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front with modest dishes (ZERO alcohol) and the returned gold stud earrings resting visibly near @BaHau's left hand on the dark wood, mother's wooden armchair at the left head of the table, softly blurred relatives frozen in heavy silence.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @AnhTai = Tài, 45, broad pot-bellied eldest son standing at left-center (immediately right of Bà Hậu's head-left chair) leaning desperately left across the table edge; fleshy face slicked with nervous sweat, side-parted slicked black hair, arrogant confidence suddenly collapsed into frantic pleading; wearing his grey business suit with open-collared white shirt and no tie, gold wristwatch.
+- @BaHau = Bà Hậu, 72, small dignified grandmother seated upright in her wooden armchair at the left head of the feast table; deeply wrinkled face, clear aching dark eyes, freshly wrapped black velvet headband (khăn vấn), NO earrings (empty earlobes clearly visible); wearing her traditional plum-red velvet áo dài over black satin trousers, smooth bamboo cane resting steady against her left side.
+Softly blurred relatives sit completely silent in the background without drawing focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot at left-center along the main feast table (Gian giữa nhà bà Hậu) — @AnhTai (grey business suit, open-collared white shirt, gold wristwatch) leans urgently left toward his mother at the head of the table, speaking rapidly in a flustered defensive rush trying to blame everything solely on his wife; locked off.
+- Shot 2, 5–11s: 65mm close-up at the left head of the table inside the main room (Gian giữa nhà bà Hậu) — @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) fixes her calm devastating dark eyes squarely right onto her eldest son, speaking slowly in deliberate short clusters telling him never to blame his wife because she is only a daughter-in-law while he is the son she gave birth to; locked off.
+- Shot 3, 11–13s: 65mm reverse close-up at left-center beside the feast table (Gian giữa nhà bà Hậu) — @AnhTai (grey business suit, open-collared white shirt) freezes mid-breath as the quiet truth drains every ounce of bluster from his fleshy face, and he visibly slumps heavily down into his wooden chair in stunned defeat; locked off, 100% SILENT of speech.
+- Shot 4, 13–15s: 85mm tight close-up at the left head of the table (Gian giữa nhà bà Hậu) — @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) does not blink or soften her steady heartbroken gaze on her eldest son; locked off, 100% SILENT of speech.
+- Continuity: continues directly from the scattered wooden beads; pivots the moral reckoning squarely onto the eldest son himself and lands @AnhTai slumped heavily into his wooden chair at Shot 3 so his seated posture matches seamlessly next.
+- Incoming handoff: Continues immediately at 0–1s inside the exact same silent noon main room as flustered @AnhTai breaks the silence leaning desperately left toward his mother.
+- Outgoing handoff: Settles cleanly on @BaHau's unwavering heartbroken eyes locked right onto her speechless eldest son now slumped down in his wooden chair at left-center.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @AnhTai at left-center (right of Bà Hậu) leaning left toward @BaHau; @BaHau at head-left looking straight right onto @AnhTai.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, cowardly panic collapsing under a mother's quiet plain devastation; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly inside the hushed main room (Gian giữa nhà bà Hậu), @AnhTai in his grey business suit leans awkwardly forward placing both palms on the table edge and starts speaking quickly in his flustered heavy 45-year-old baritone.
+- 1–2s (Second 2, Shot 1): @AnhTai insists hurriedly to mother that every single scheme was solely his wife's doing.
+- 2–3s (Second 3, Shot 1): @AnhTai pleads defensively that he truly knew nothing about any of it, his usual arrogant smile completely gone.
+- 3–4s (Second 4, Shot 1): @AnhTai finishes his hurried excuse cleanly by 3.9s and shuts his mouth looking anxiously left toward his mother.
+- 4–5s (Second 5, Shot 1): @AnhTai breathes shallowly waiting desperately for his mother to spare him before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Close-up on @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes clearly visible) at head-left — she holds her eldest son's gaze evenly and starts speaking slowly at 5.3s in her weathered 72-year-old voice.
+- 6–7s (Second 7, Shot 2): @BaHau tells him calmly in deliberate short clusters not to blame his wife.
+- 7–8s (Second 8, Shot 2): @BaHau states plainly that she is a daughter-in-law, pausing naturally for one quiet heavy beat.
+- 8–9s (Second 9, Shot 2): @BaHau delivers her heaviest quiet words — that as for him, she was the one who gave birth to him.
+- 9–10s (Second 10, Shot 2): @BaHau finishes her final soft syllable cleanly by 9.6s and gently closes her weathered lips.
+- 10–11s (Second 11, Shot 2): Complete devastating hush settles between mother and eldest son before the cut.
+- 11–12s (Second 12, CUT to Shot 3): Total silence — reverse close-up on @AnhTai at left-center in his grey business suit; his shoulders drop visibly as his defensive bluster collapses inside him and his palms slip off the table edge.
+- 12–13s (Second 13, Shot 3): @AnhTai blinks hard, swallowing dryly with color draining from his fleshy face, and slumps heavily down into his wooden chair in stunned silent defeat before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — tight close-up on @BaHau in her plum-red velvet áo dài and empty earlobes at the left head of the table; quiet deep grief flickers inside her calm dark eyes without a single shout.
+- 14–15s (Second 15, Shot 4): @BaHau keeps her steady gaze locked right onto her eldest son, unmoved and unblinking. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.9s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, Northern Hà Nội accent, speaking quickly and defensively, flustered frantic pleading): "Mẹ ơi, là tại vợ con làm cả. Con thật sự không biết gì."
+- Turn 2, 5.3–9.6s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, quiet devastating maternal gravity): "Đừng đổ… cho vợ. Nó là dâu. Còn anh… tôi đẻ ra."
+- Pacing: @AnhTai's frantic cowardly excuse (0.4–3.9s), @BaHau's slow breaking maternal truth (5.3–9.6s), then 5.4 full seconds of silent devastation between son and mother (9.6–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), defensive deep 45yo @AnhTai vs quiet aching slow 72yo @BaHau.
+- All speech is over by 9.6s. From 9.6s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: dull dry thump of Tài's palms leaning onto the wooden table edge, subtle creak of grey suit fabric and wooden chair taking his weight as he slumps down at 12.3s, absolute heavy pin-drop indoor silence across the room. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), gold earrings on @BaHau (her earlobes MUST stay unadorned here), alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 11s, 13s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

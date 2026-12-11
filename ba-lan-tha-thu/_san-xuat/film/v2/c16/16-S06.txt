@@ -2,7 +2,7 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
 
-[PLACE] The same modest bedroom at dawn: flat grey light through the thin curtains, the bed unmade, the small wooden bedside table at the left of the bed. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described.
+[PLACE] The same modest bedroom at dawn: flat grey light through the thin curtains, the bed unmade, the small wooden bedside table at the left of the bed. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described. Axis: wooden bedside table strictly LEFT of bed with ONLY ONE untouched glass of water on white saucer (no extra mugs).
 
 [CHARACTERS] No named characters; background people stay distant and blurred.
 
@@ -10,7 +10,7 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [CAMERA] 65mm close-up on the bedside table, locked off.
 
-[PREV STEP] 5 seconds earlier (16-S05, adjacent space): In the quiet warm-lit evening bedroom, the cook off camera stands beside the small wooden bedside table and gently sets one clear glass of warm wat.... Pick up the narrative momentum immediately in this space from 0.0s.
+[PREV STEP] 5 seconds earlier (16-S05, adjacent space): In the quiet warm-lit evening bedroom, the cook off camera stands beside the small wooden bedside table on the left and gently sets one clear glass.... Pick up the narrative momentum immediately in this space from 0.0s.
 
 [ACTION] Grey dawn: the glass stands exactly where she left it, full to the same line, the water cold and still; behind it the bed is empty.
 

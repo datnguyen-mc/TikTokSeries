@@ -34,23 +34,48 @@ os.makedirs(TMP_DIR, exist_ok=True)
 
 # Tinh chỉnh đầu/đuôi nhỏ cho từng clip cần cắt gọn (giây)
 CLIP_TRIMS = {
-    "01-S05": (1.40, 6.60),  # bỏ người đi qua cửa ở 1.3s đầu
+    "01-S05": (1.40, 6.50),  # bỏ người đi qua cửa ở 1.3s đầu
+    "03-S01": (0.25, 6.65),  # bỏ 1 khung đen đầu clip
+    "12-S05": (0.00, 7.45),  # cắt gọn tạp âm nhẹ sau 7.45s khi thoại đã dứt
+    "13-S07": (0.55, 4.35),  # bỏ 0.5s đầu bị viền letterbox đen dày
+    "16-S01": (0.55, 6.35),  # bỏ 0.5s đầu fade đen
+    "17-S05": (0.00, 6.50),  # cắt gọn cụm lặp "không có đường tắt" tại 6.64s–7.48s
 }
 
 # Lồng tiếng tin nhắn thoại lọc loa điện thoại đúng kịch bản (QUY_TAC_SAN_XUAT.md):
 # target_step -> (source_step, src_ss, src_dur, insert_at_s, volume)
 PHONE_VOICE_OVERLAYS = {
     "08-S03": ("08-S02", 0.00, 5.20, 2.50, 0.50),  # Thảo đưa điện thoại lên tai nghe tin nhắn "gửi nhầm" của Trà
+    "12-S03": ("12-S02", 1.00, 5.35, 1.20, 0.45),  # 3h sáng trong bếp: điện thoại tựa hũ gia vị phát tin nhắn thoại của Trà
 }
 
 
+def probe_streams(path):
+    """Trả về (video_dur, audio_dur) tính theo giây từ ffprobe từng luồng riêng biệt."""
+    out = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,duration", "-of", "csv=p=0", path],
+        text=True,
+    ).strip().splitlines()
+    v_dur = a_dur = None
+    for line in out:
+        parts = [x.strip() for x in line.split(",")]
+        if len(parts) >= 2 and parts[1] not in ("", "N/A"):
+            if parts[0] == "video":
+                v_dur = float(parts[1])
+            elif parts[0] == "audio":
+                a_dur = float(parts[1])
+    if v_dur is None:
+        v_dur = float(subprocess.check_output(
+            ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], text=True
+        ).strip())
+    if a_dur is None:
+        a_dur = v_dur
+    return v_dur, a_dur
+
+
 def probe_duration(path):
-    return float(
-        subprocess.check_output(
-            ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-            text=True,
-        ).strip()
-    )
+    v_dur, a_dur = probe_streams(path)
+    return min(v_dur, a_dur)
 
 
 def detect_clean_16x9_crop(src):
@@ -98,27 +123,39 @@ def prep_clip(tag, code, ss, dur, is_dialogue, fade_in=0.0, fade_out=0.0, apply_
     src = os.path.join(CLIPS_DIR, f"BL2-{code}.mp4")
     if not os.path.exists(src):
         raise FileNotFoundError(f"Thiếu clip Flow: {src}")
-    raw_dur = probe_duration(src)
-    use_dur = min(dur, max(0.5, raw_dur - ss))
-    dst = os.path.join(TMP_DIR, f"prep_{tag}_{code}.mp4")
+    raw_v_dur, _ = probe_streams(src)
+    # Làm tròn thời lượng về bội số chẵn của 1 khung hình 24fps và ép luồng audio khớp tuyệt đối độ dài video (chống xfade cụt video!)
+    raw_avail = max(0.5, raw_v_dur - ss)
+    use_frames = max(12, int(round(min(dur, raw_avail) * 24)))
+    use_dur = use_frames / 24.0
+    use_samples = use_frames * 2000  # 48000 Hz / 24 fps = chính xác 2000 mẫu/khung hình
+    dst = os.path.join(TMP_DIR, f"prep_{tag}_{code}.mov")
 
     vf = []
     crop_f = detect_clean_16x9_crop(src)
     if crop_f:
         vf.append(crop_f)
-    vf += ["scale=1280:720:flags=lanczos", "fps=24", "format=yuv420p", "setsar=1"]
+    vf += ["scale=1280:720:flags=lanczos", "fps=24", "format=yuv420p", "setsar=1", "tpad=stop_mode=clone:stop_duration=0.25", f"trim=end_frame={use_frames}", "setpts=PTS-STARTPTS"]
     if fade_in > 0:
         vf.append(f"fade=t=in:st=0:d={fade_in:.2f}")
     if fade_out > 0:
         vf.append(f"fade=t=out:st={max(0.0, use_dur - fade_out):.2f}:d={fade_out:.2f}")
 
     target_lufs = -16.0 if is_dialogue else -25.0
+    # Lưu ý quan trọng: loudnorm nội bộ upsample lên 192kHz và dịch PTS ~60ms,
+    # nên PHẢI aresample=48000 + asetpts=PTS-STARTPTS TRƯỚC apad/atrim theo đúng số mẫu (use_samples)!
     af_base = [
         "aresample=48000",
         "aformat=sample_fmts=fltp:channel_layouts=stereo",
         f"loudnorm=I={target_lufs:.1f}:TP=-1.5:LRA=11",
-        "afade=t=in:st=0:d=0.04",
-        f"afade=t=out:st={max(0.0, use_dur - 0.05):.3f}:d=0.05",
+        "aresample=48000",
+        "aformat=sample_fmts=fltp:channel_layouts=stereo",
+        "asetpts=PTS-STARTPTS",
+        f"apad=whole_len={use_samples}",
+        f"atrim=end_sample={use_samples}",
+        "asetpts=PTS-STARTPTS",
+        "afade=t=in:st=0:d=0.03",
+        f"afade=t=out:st={max(0.0, use_dur - 0.04):.3f}:d=0.04",
     ]
 
     ov = PHONE_VOICE_OVERLAYS.get(code) if apply_phone_overlay else None
@@ -134,18 +171,18 @@ def prep_clip(tag, code, ss, dur, is_dialogue, fade_in=0.0, fade_out=0.0, apply_
             f"afade=t=in:st=0:d=0.12,afade=t=out:st={max(0.0, o_dur - 0.15):.3f}:d=0.15,"
             f"volume={vol:.2f},adelay={delay_ms}|{delay_ms}[ph];"
             f"[base][ph]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,"
-            f"alimiter=limit=-1.5dB[aout]"
+            f"apad=whole_len={use_samples},atrim=end_sample={use_samples},asetpts=PTS-STARTPTS,alimiter=limit=-1.5dB[aout]"
         )
         subprocess.run(
             [
                 "ffmpeg", "-y", "-v", "error",
-                "-ss", f"{ss:.3f}", "-t", f"{use_dur:.3f}", "-i", src,
+                "-ss", f"{ss:.3f}", "-t", f"{use_dur + 0.30:.3f}", "-i", src,
                 "-i", ov_src,
                 "-vf", ",".join(vf),
                 "-filter_complex", fc,
                 "-map", "0:v", "-map", "[aout]",
                 "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", "-r", "24",
-                "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "224k",
+                "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2",
                 dst,
             ],
             check=True,
@@ -154,16 +191,18 @@ def prep_clip(tag, code, ss, dur, is_dialogue, fade_in=0.0, fade_out=0.0, apply_
         subprocess.run(
             [
                 "ffmpeg", "-y", "-v", "error",
-                "-ss", f"{ss:.3f}", "-t", f"{use_dur:.3f}", "-i", src,
+                "-ss", f"{ss:.3f}", "-t", f"{use_dur + 0.30:.3f}", "-i", src,
                 "-vf", ",".join(vf),
                 "-af", ",".join(af_base),
                 "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", "-r", "24",
-                "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "224k",
+                "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2",
                 dst,
             ],
             check=True,
         )
-    return dst, probe_duration(dst), crop_f
+    v_d, a_d = probe_streams(dst)
+    assert abs(v_d - a_d) < 0.005, f"Lệch A/V ở prep {code}: v={v_d:.4f}s vs a={a_d:.4f}s"
+    return dst, v_d, crop_f
 
 
 def stitch_with_transitions(items, out_mp4, master_loudnorm=True):
@@ -202,32 +241,30 @@ def stitch_with_transitions(items, out_mp4, master_loudnorm=True):
         out_a = f"ax{i}"
 
         if tr_type == "dissolve" and tr_dur > 0:
-            d = min(tr_dur, cur_len * 0.4, nxt_dur * 0.4)
-            offset = round(cur_len - d, 4)
-            fc.append(f"[{cur_v}][v{i+1}]xfade=transition=fade:duration={d:.3f}:offset={offset:.4f}[{out_v}]")
-            fc.append(f"[{cur_a}][a{i+1}]acrossfade=d={d:.3f}:c1=tri:c2=tri[{out_a}]")
+            # Khóa chính xác theo số khung hình 24fps (1 khung = 2000 mẫu ở 48kHz -> 0.000ms drift!)
+            k = max(4, int(round(min(tr_dur, cur_len * 0.35, nxt_dur * 0.35) * 24)))
+            d = k / 24.0
+            ns = k * 2000
+            offset = round((cur_len - d) * 24) / 24.0
+            fc.append(f"[{cur_v}][v{i+1}]xfade=transition=fade:duration={d:.6f}:offset={offset:.6f}[{out_v}]")
+            fc.append(f"[{cur_a}][a{i+1}]acrossfade=ns={ns}:c1=tri:c2=tri[{out_a}]")
             tr_desc = f"cross-dissolve {d:.2f}s"
             cur_len = offset + nxt_dur
         elif tr_type == "dip_to_black" and tr_dur > 0:
-            d = min(tr_dur, cur_len * 0.4, nxt_dur * 0.4)
-            offset = round(cur_len - d, 4)
-            fc.append(f"[{cur_v}][v{i+1}]xfade=transition=fadeblack:duration={d:.3f}:offset={offset:.4f}[{out_v}]")
-            fc.append(f"[{cur_a}][a{i+1}]acrossfade=d={d:.3f}:c1=qsin:c2=qsin[{out_a}]")
+            k = max(6, int(round(min(tr_dur, cur_len * 0.35, nxt_dur * 0.35) * 24)))
+            d = k / 24.0
+            ns = k * 2000
+            offset = round((cur_len - d) * 24) / 24.0
+            fc.append(f"[{cur_v}][v{i+1}]xfade=transition=fadeblack:duration={d:.6f}:offset={offset:.6f}[{out_v}]")
+            fc.append(f"[{cur_a}][a{i+1}]acrossfade=ns={ns}:c1=qsin:c2=qsin[{out_a}]")
             tr_desc = f"dip_to_black {d:.2f}s"
             cur_len = offset + nxt_dur
         else:
-            d = 0.08 if items[i].get("audio_bridge", True) else 0.0
-            if d > 0:
-                offset = round(cur_len - d, 4)
-                fc.append(f"[{cur_v}][v{i+1}]xfade=transition=fade:duration={d:.3f}:offset={offset:.4f}[{out_v}]")
-                fc.append(f"[{cur_a}][a{i+1}]acrossfade=d={d:.3f}:c1=tri:c2=tri[{out_a}]")
-                tr_desc = f"cut + bridge {d:.2f}s"
-                cur_len = offset + nxt_dur
-            else:
-                fc.append(f"[{cur_v}][v{i+1}]concat=n=2:v=1:a=0[{out_v}]")
-                fc.append(f"[{cur_a}][a{i+1}]concat=n=2:v=0:a=1[{out_a}]")
-                tr_desc = "hard cut"
-                cur_len = cur_len + nxt_dur
+            # Cắt liên tục chuẩn điện ảnh: ghép nối trực tiếp (concat) với micro-fade 30ms sẵn ở đầu/đuôi mỗi clip — đồng bộ 0.000ms tuyệt đối và KHÔNG BAO GIỜ cụt video!
+            fc.append(f"[{cur_v}][v{i+1}]concat=n=2:v=1:a=0[{out_v}]")
+            fc.append(f"[{cur_a}][a{i+1}]concat=n=2:v=0:a=1[{out_a}]")
+            tr_desc = "hard cut"
+            cur_len = cur_len + nxt_dur
 
         timeline[-1]["tr_out"] = tr_desc
         start_nxt = cur_len - nxt_dur
@@ -236,29 +273,36 @@ def stitch_with_transitions(items, out_mp4, master_loudnorm=True):
 
     timeline[-1]["tr_out"] = "end"
 
-    raw_out = out_mp4 if not master_loudnorm else os.path.join(TMP_DIR, f"raw_{os.path.basename(out_mp4)}")
+    raw_out = out_mp4 if not master_loudnorm else os.path.join(TMP_DIR, f"raw_{os.path.splitext(os.path.basename(out_mp4))[0]}.mov")
+    a_codec = ["-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2"]
     cmd += [
         "-filter_complex", ";".join(fc),
         "-map", f"[{cur_v}]", "-map", f"[{cur_a}]",
         "-c:v", "libx264", "-crf", "16" if not master_loudnorm else "17", "-pix_fmt", "yuv420p", "-r", "24",
-        "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "224k",
+        *a_codec,
         raw_out,
     ]
     subprocess.run(cmd, check=True)
 
     if master_loudnorm:
+        raw_v_d, raw_a_d = probe_streams(raw_out)
+        assert abs(raw_v_d - raw_a_d) < 0.20, f"LỖI A/V ở raw {raw_out}: v={raw_v_d:.4f}s vs a={raw_a_d:.4f}s"
+        tot_samples = int(round(raw_v_d * 24)) * 2000
         subprocess.run(
             [
                 "ffmpeg", "-y", "-v", "error", "-i", raw_out,
                 "-c:v", "copy",
-                "-af", "loudnorm=I=-14.5:TP=-1.5:LRA=11",
+                "-af", f"loudnorm=I=-14.5:TP=-1.5:LRA=11,aresample=48000,asetpts=PTS-STARTPTS,apad=whole_len={tot_samples},atrim=end_sample={tot_samples},asetpts=PTS-STARTPTS",
                 "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "224k",
                 "-movflags", "+faststart",
                 out_mp4,
             ],
             check=True,
         )
-    return timeline, probe_duration(out_mp4)
+    v_d, a_d = probe_streams(out_mp4)
+    assert abs(v_d - a_d) < 0.15, f"LỖI NGHIÊM TRỌNG lệch độ dài Video vs Audio tại {out_mp4}: video={v_d:.4f}s vs audio={a_d:.4f}s (expected ~{cur_len:.2f}s)"
+    assert abs(v_d - cur_len) < 0.35, f"LỖI NGHIÊM TRỌNG video bị cụt tại {out_mp4}: video={v_d:.4f}s vs expected={cur_len:.2f}s"
+    return timeline, v_d
 
 
 def build_cold_open_unit(steps_map, tag_prefix="co"):
@@ -273,7 +317,7 @@ def build_cold_open_unit(steps_map, tag_prefix="co"):
         fi = 0.35 if idx == 0 else 0.0
         p, d, _ = prep_clip(f"{tag_prefix}_{idx+1:02d}", code, ss, dur, len(st["lines"]) > 0, fade_in=fi, apply_phone_overlay=False)
         prepared.append(dict(code=code, label=label, path=p, dur=d, tr_type=tr_type, tr_dur=tr_dur, audio_bridge=True))
-    unit_mp4 = os.path.join(TMP_DIR, f"unit_{tag_prefix}.mp4")
+    unit_mp4 = os.path.join(TMP_DIR, f"unit_{tag_prefix}.mov")
     tl, tot = stitch_with_transitions(prepared, unit_mp4, master_loudnorm=False)
     return dict(label="Mở đầu · Tua trước (3 step)", path=unit_mp4, dur=tot, tr_type="dip_to_black", tr_dur=0.90, audio_bridge=True, sub_timeline=tl)
 
@@ -303,7 +347,7 @@ def build_scene_unit(sc_str, steps_list, is_first_of_film=False, is_last_of_film
             tr_dur=tr_dur,
             audio_bridge=True,
         ))
-    unit_mp4 = os.path.join(TMP_DIR, f"unit_c{sc_str}.mp4")
+    unit_mp4 = os.path.join(TMP_DIR, f"unit_c{sc_str}.mov")
     tl, tot = stitch_with_transitions(prepared, unit_mp4, master_loudnorm=False)
     last_tr = steps_list[-1]["transition_out"]
     return dict(
@@ -326,12 +370,13 @@ def build_range(mode):
         by_scene.setdefault(s["scene"], []).append(s)
 
     cfg = {
-        "pilot": (True,  ["01"], os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Mo_Dau_Canh01_V2.mp4")),
-        "phan1": (True,  [f"{i:02d}" for i in range(1, 9)],  os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Phan1_Canh01_08.mp4")),
-        "phan2": (False, [f"{i:02d}" for i in range(9, 17)], os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Phan2_Canh09_16.mp4")),
-        "phan3": (False, [f"{i:02d}" for i in range(17, 24)], os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Phan3_Canh17_23.mp4")),
-        "phan4": (False, [f"{i:02d}" for i in range(24, 31)], os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Phan4_5_Canh24_30.mp4")),
-        "full":  (True,  [f"{i:02d}" for i in range(1, 31)], os.path.join(FULL_DIR,    "Ba_lan_tha_thu_FULL_V2.mp4")),
+        "pilot":     (True,  ["01"], os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Mo_Dau_Canh01_V2.mp4")),
+        "phan1":     (True,  [f"{i:02d}" for i in range(1, 9)],   os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Phan1_Canh01_08.mp4")),
+        "phan2":     (False, [f"{i:02d}" for i in range(9, 17)],  os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Phan2_Canh09_16.mp4")),
+        "canh01_18": (True,  [f"{i:02d}" for i in range(1, 19)],  os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Canh01_18_Preview.mp4")),
+        "phan3":     (False, [f"{i:02d}" for i in range(17, 24)], os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Phan3_Canh17_23.mp4")),
+        "phan4":     (False, [f"{i:02d}" for i in range(24, 31)], os.path.join(PREVIEW_DIR, "Ba_lan_tha_thu_Phan4_5_Canh24_30.mp4")),
+        "full":      (True,  [f"{i:02d}" for i in range(1, 31)],  os.path.join(FULL_DIR,    "Ba_lan_tha_thu_FULL_V2.mp4")),
     }
     if mode not in cfg:
         print(f"Mode không hợp lệ: {mode}. Dùng: {', '.join(cfg)}")

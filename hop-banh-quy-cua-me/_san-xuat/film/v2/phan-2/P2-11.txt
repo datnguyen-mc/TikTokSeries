@@ -1,0 +1,64 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 8s, 12s; down two steps inside the dim warm low village kitchen on the exact same evening as Nghĩa and Nết share simple boiled mustard greens on a straw mat with quiet affection, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A intimate low village kitchen straw-mat circle, 180-degree rule: @Nghia seated cross-legged strictly SCREEN-LEFT facing right; @Net seated cross-legged strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Bếp dưới under warm amber hearth/bulb light: soot-darkened lime walls, clay wood stove and blackened pots behind, BIG GLAZED BROWN EARTHENWARE RICE JAR WITH WOODEN LID (Đạo cụ · Chum gạo) clearly planted in shadowed rear corner, woven straw mat on damp brick floor with round aluminum tray. Strictly NO main-room feast dishes, NO alcohol.
+[CAST PRESENCE & WARDROBE LOCK]: @Nghia in NG1 (faded blue denim work jacket with mended left shoulder patch over grey T-shirt, dark work trousers, ALL TEN FINGERTIPS PERMANENTLY STAINED BLACK WITH ENGINE GREASE); @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): humble aluminum tray on woven straw mat holding two plain white rice bowls, one plate of bright boiled garden mustard greens, tiny dipping-sauce dish; earthenware rice jar closed in rear corner. Action: @Nghia sets boiled mustard greens gently into @Net's bowl praising garden greens; @Net smiles reminding him of mother's porridge after dinner. PROP_END (15.0s): @Nghia and @Net eating peacefully side-by-side on straw mat with big earthenware rice jar visible behind.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in rustic kitchen realism, intimate warm amber glow against soot-darkened walls, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Single warm low-wattage tungsten bulb suspended above the low kitchen casting gentle golden-amber light across the woven straw mat, rustic clay wood stove, soot-dark pots, and big glazed brown earthenware rice jar in the rear corner; soft warm shadow around the edges.
+
+[LOCATION]
+The low kitchen of Bà Hậu's old village house (Bối cảnh · Bếp dưới), down two brick steps from the upper main room: soot-darkened lime walls, clay wood stove and modest gas ring along the rear wall, blackened aluminum pots, a big glazed brown earthenware rice jar with wooden lid (Đạo cụ · Chum gạo) standing clearly visible in the quiet rear corner, and a worn woven straw mat spread across the damp brick floor holding a simple round aluminum tray with two plain white rice bowls, one plate of bright boiled garden mustard greens, and a tiny dish of dipping sauce. Match the attached location image (Bối cảnh · Bếp dưới).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; both characters are already seated cross-legged on the straw mat in the warm low kitchen.
+- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic seated cross-legged on the LEFT side of the straw mat facing right; thin, dark tanned skin, short untidy black hair, shy honest gentle face, all ten fingertips permanently stained black with engine grease; faded blue denim work jacket with small mended patch on left shoulder over grey T-shirt, dark grease-stained work trousers, holding plain bamboo chopsticks and a porcelain rice bowl.
+- @Net = Nết, 30, gentle youngest daughter-in-law seated cross-legged on the RIGHT side of the straw mat facing left; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair tied in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, holding her white porcelain rice bowl.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–3s: 35mm medium-wide shot inside the dim warm low village kitchen (Bối cảnh · Bếp dưới, clay wood stove and big brown earthenware rice jar visible in rear corner) — @Nghia (faded blue denim work jacket, black grease-stained fingertips) and @Net (faded navy-blue tiny-flower shirt, black trousers) sit quietly facing each other on the woven straw mat around their humble aluminum dinner tray as @Nghia lifts a neat bunch of bright boiled mustard greens with chopsticks and sets it gently into @Net's rice bowl; locked off, 100% SILENT of speech.
+- Shot 2, 3–8s: 65mm close-up on @Nghia (faded blue denim work jacket, black grease-stained fingertips holding chopsticks) sitting on the left side of the straw mat in the warm low kitchen — his dark tanned honest face crinkles into a shy affectionate smile as he praises their sweet garden greens and urges his wife gently to eat more; locked off.
+- Shot 3, 8–12s: 65mm close-up on @Net (faded navy-blue tiny-flower shirt, small chin mole) sitting on the right side of the straw mat looking warmly back left at @Nghia — she smiles softly with quiet uncomplaining warmth and reminds him gently they still have mother's porridge to feed after dinner; locked off.
+- Shot 4, 12–15s: 45mm medium two-shot across the simple woven straw mat inside the warm low village kitchen (Bối cảnh · Bếp dưới, big brown earthenware rice jar resting steadily in the rear corner) — @Nghia (blue denim jacket) and @Net (navy-blue tiny-flower shirt) eat peacefully side-by-side in warm amber glow while faint distant clatter drifts softly from the upper main room; locked off, 100% SILENT of speech.
+- Continuity: continues directly down the two brick steps from Bà Hậu's gaze in the previous sequence; keeps Nghĩa's ten permanently grease-stained fingertips and plants the big glazed brown earthenware rice jar (chum gạo) naturally in the background corner for later payoff.
+- Incoming handoff: Cuts cleanly down the two kitchen steps from Bà Hậu's silent gaze into the humble warm amber glow of the low village kitchen where @Nghia and @Net eat simply on the straw mat.
+- Outgoing handoff: Settles peacefully on @Nghia and @Net sharing their simple garden greens in the warm low kitchen, creating stark contrast before cutting back up to Kim's cold ledger at the upper platform next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Nghia on left facing right toward @Net; @Net on right facing left toward @Nghia.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, tender uncomplaining working-class warmth and quiet spousal devotion in humble light; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Total silence of speech — medium-wide warm view inside the dim low kitchen showing the clay stove and big glazed brown earthenware rice jar behind @Nghia and @Net seated cross-legged on the woven straw mat.
+- 1–2s (Second 2, Shot 1): Using bamboo chopsticks held in his black grease-stained fingers, @Nghia picks a generous bunch of tender green boiled mustard greens from the center plate.
+- 2–3s (Second 3, Shot 1): @Nghia places the bright mustard greens neatly on top of the white rice inside @Net's porcelain bowl before the cut.
+- 3–4s (Second 4, CUT to Shot 2): Close-up on @Nghia seated on the left in his faded blue denim work jacket, smiling shyly across the tray and beginning to speak softly in his quiet 34-year-old husky baritone.
+- 4–5s (Second 5, Shot 2): @Nghia remarks warmly how sweet the mustard greens from their own garden taste tonight.
+- 5–6s (Second 6, Shot 2): @Nghia glances fondly at @Net's tired shoulders and gently urges her to eat more so she won't grow worn out.
+- 6–7s (Second 7, Shot 2): @Nghia smiles gently across the aluminum tray as he urges @Net softly to eat more so she keeps her strength up.
+- 7–8s (Second 8, Shot 2): @Nghia finishes his short plain sentence cleanly by 7.1s, closes his mouth, and takes a quiet modest bite of white rice in warm amber bulb light before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Close-up on @Net seated on the right in her faded navy-blue tiny-flower shirt, smiling softly back at her husband and starting to answer gently from 8.3s in her clear warm 30-year-old voice.
+- 9–10s (Second 10, Shot 3): @Net nods affectionately over her rice bowl, completely unbothered by being sent down to the kitchen.
+- 10–11s (Second 11, Shot 3): @Net notes softly that right after they finish eating, they still need to feed mother her warm blended porridge.
+- 11–12s (Second 12, Shot 3): @Net finishes her devoted reply cleanly by 11.2s, closes her mouth, and lifts a neat bite of garden mustard greens calmly in loving silence before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — medium two-shot across the woven straw mat in the warm amber kitchen, the big glazed brown earthenware rice jar standing peacefully in the corner behind them.
+- 13–14s (Second 14, Shot 4): @Nghia and @Net eat quietly and peacefully side-by-side without resentment or complaint.
+- 14–15s (Second 15, Shot 4): Warm amber bulb light wraps the humble kitchen in quiet dignity while faint muffled voices drift from the upper room. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 3.4–7.1s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, speaking at a natural, even conversational pace, shy and affectionate): "Rau vườn nhà mình ngọt nhỉ. Em ăn thêm đi cho đỡ mệt."
+- Turn 2, 8.3–11.2s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, speaking at a natural, even conversational pace, gentle and devoted): "Vâng, mình ăn xong còn bón cháo cho mẹ."
+- Pacing: silent tender gesture of picking mustard greens (0.0–3.4s), @Nghia's warm simple praise (3.4–7.1s), @Net's gentle devoted reply (8.3–11.2s), then peaceful warm kitchen silence (11.2–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), quiet husky 34yo @Nghia and warm clear 30yo @Net.
+- All speech is over by 11.2s. From 11.2s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: gentle click of bamboo chopsticks against plain porcelain rice bowls, soft rustle of woven straw mat, very faint muffled distant dinner clatter from the upper room, quiet village evening crickets outside the small kitchen window. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), rich banquet food on the low kitchen mat, clean spotless hands on @Nghia (must keep permanently grease-stained fingertips), theatrical grimacing, exaggerated weeping, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 3s, 8s, 12s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

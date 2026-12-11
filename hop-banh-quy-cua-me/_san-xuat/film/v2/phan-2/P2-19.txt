@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 8s, 12s; continues immediately inside the exact same morning main room as Lộc starts to speak up for mother, Ngoan calmly lays her wooden-beaded left hand onto his wrist, and Lộc swallows his protest trailing off weakly, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU and 85mm hand macro strictly beside center raised wooden platform (DO NOT attach left-bedroom frame), 180-degree rule: @AnhLoc strictly SCREEN-LEFT glancing left then right at @Ngoan; @Ngoan strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa nhà bà Hậu (Plate A) in bright Sunday morning light: center raised wooden platform (phản) edge in foreground, dark lacquered ancestral altar softly blurred behind, open wooden lattice doors right, softly blurred edge of family debate off-left maintaining full room presence.
+[CAST PRESENCE & WARDROBE LOCK]: @AnhLoc in LO1 (pale-blue checked shirt buttoned ALL THE WAY TO THE COLLAR, thin metal-rimmed glasses, grey trousers, nervous conflicted eyes); @Ngoan in NO1 (plain pale blue-grey blouse and trousers, low bun, BROWN WOODEN BEAD BRACELET CLEARLY VISIBLE ON LEFT WRIST, serene calm half-smile, soft unraised voice).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @AnhLoc's thin hand resting nervously on polished edge of raised wooden platform. Action: @AnhLoc opens mouth to object; @Ngoan smoothly lays her wooden-beaded LEFT hand atop his resting wrist silencing him effortlessly; @AnhLoc swallows silently and trails off 'Thì… tùy mọi người thôi ạ.' PROP_END (15.0s): downcast conflicted @AnhLoc behind thin glasses in capitulated silence.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in timber-house morning realism identical to the attached previous morning main-room frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Exact same crisp late-October morning daylight filtering through the tall open wooden lattice doors of the main room as the attached previous morning frame; clean highlight along Lộc's thin metal-rimmed glasses and Ngoan's brown wooden bead bracelet.
+
+[LOCATION]
+The exact same morning main room of Bà Hậu's old three-bay village house (Bối cảnh · Gian giữa nhà bà Hậu) right beside the edge of the center raised wooden platform (phản): dark lacquered ancestral altar holding brass incense bowl and candlesticks softly blurred behind, tall dark wooden cabinet with plain solid-blue sewing tin on top along the center-left timber wall, wooden partition wall with WIDE OPEN dark wooden bedroom door leading to mother's LEFT bed off-screen left, and tall open wooden lattice doors letting in bright morning daylight to the right. Match the attached location image (Bối cảnh · Gian giữa nhà bà Hậu) in the exact same morning daylight.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the sunlit morning main room from the attached previous frame.
+- @AnhLoc = Lộc, 40, second son, accountant standing uneasily on the LEFT side of the two-shot beside the raised wooden platform; thin, pale narrow face, thin metal-rimmed glasses, neat short hair, nervous conflicted eyes; pale-blue checked shirt buttoned all the way to the collar, grey trousers, resting one thin hand lightly on the wooden platform edge.
+- @Ngoan = Ngoan, 38, second sister-in-law standing calmly right beside @AnhLoc on the RIGHT; plain makeup-free oval face, black hair in a neat low bun, serene gentle half-smile, brown wooden bead bracelet clearly visible on her left wrist; loose plain pale blue-grey long blouse and matching trousers, flat cloth shoes.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 65mm medium close-up inside the exact same morning main room (Bối cảnh · Gian giữa nhà bà Hậu, dark ancestral altar blurred behind) — @AnhLoc (pale-blue checked shirt buttoned to collar, thin metal-rimmed glasses) shifts uncomfortably beside @Ngoan (plain pale blue-grey blouse), glances left toward mother's bed, parts his lips nervously, and begins voicing a hesitant objection to selling the land right now; locked off.
+- Shot 2, 5–8s: 85mm macro close-up on the polished edge of the raised wooden platform — @Ngoan (pale blue-grey sleeve)'s calm left hand wearing the brown wooden bead bracelet moves smoothly in and settles lightly yet unmistakably right on top of @AnhLoc (pale-blue checked cuff)'s resting wrist, silencing him without force; locked off, 100% SILENT of speech.
+- Shot 3, 8–12s: 75mm close-up on @Ngoan (plain pale blue-grey blouse, neat low bun, serene makeup-free oval face) looking gently sideways left at her husband with an unblinking calm half-smile as she murmurs smoothly that the eldest brother has already arranged everything; locked off.
+- Shot 4, 12–15s: 75mm close-up on @AnhLoc (pale-blue checked shirt buttoned to collar, thin metal-rimmed glasses) — he glances briefly at @Ngoan off-right, swallows once quietly, lowers his nervous eyes behind his thin glasses, and trails off weakly in soft capitulation; locked off.
+- Continuity: continues directly from the confrontation beside mother's bed in the morning main room; establishes Lộc's recurring moral weakness ("opening his mouth and shutting it again") and Ngoan's quiet silky control over her husband.
+- Incoming handoff: Continues immediately inside the morning main room beside the raised wooden platform as @AnhLoc nervously tries to speak up while @Ngoan stands silently beside him.
+- Outgoing handoff: Settles on @AnhLoc's downcast conflicted eyes behind his thin metal-rimmed glasses after trailing off weakly, closing the morning main-room confrontation cleanly before afternoon at Bà Xoan's tea stall next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @AnhLoc on left facing front-left toward the elders first, then glancing right at @Ngoan; @Ngoan on right looking calmly left at @AnhLoc.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, silent domestic control exerted through a single feather-light hand touch and an unraised velvety voice; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Inside the sunlit morning main room beside the raised wooden platform, @AnhLoc in his buttoned-to-the-collar pale-blue checked shirt adjusts his thin metal-rimmed glasses nervously, parts his lips, and starts speaking hesitantly in his soft thin 40-year-old tenor.
+- 1–2s (Second 2, Shot 1): Looking uneasily toward mother's bed off-left, @AnhLoc timidly suggests waiting until mother recovers more fully first.
+- 2–3s (Second 3, Shot 1): @AnhLoc hesitates slightly while proposing they hold off discussing the land until later.
+- 3–4s (Second 4, Shot 1): @AnhLoc hesitates uncertainly as his voice trails off while @Ngoan's left hand moves subtly beside his arm.
+- 4–5s (Second 5, Shot 1): @AnhLoc's timid protest falters and stops cleanly by 4.2s, freezing mid-breath as he feels the quiet touch arrive on his wrist before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Total silence — 85mm macro close-up on the wooden platform edge as @Ngoan's slender left hand wearing the brown wooden bead bracelet glides smoothly into frame.
+- 6–7s (Second 7, Shot 2): @Ngoan's fingers settle gently and firmly right across @AnhLoc's pale wrist beside the buttoned blue-checked cuff — completely unhurried, zero gripping or roughness.
+- 7–8s (Second 8, Shot 2): The smooth brown wooden beads rest quietly against @AnhLoc's wrist as his fingers relax flat onto the wood in silent submission before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Close-up on @Ngoan standing on the right in her pale blue-grey blouse, tilting her makeup-free oval face gently left toward her husband and starting to murmur smoothly in her 38-year-old very soft sweet voice.
+- 9–10s (Second 10, Shot 3): Keeping her calm serene half-smile perfectly undisturbed, @Ngoan smoothly reminds him that the eldest brother has already worked everything out.
+- 10–11s (Second 11, Shot 3): @Ngoan finishes her velvety quiet cue cleanly by 10.9s and closes her mouth, holding calm steady eye contact with her husband.
+- 11–12s (Second 12, Shot 3): A quiet suffocating stillness hangs between husband and wife before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Close-up on @AnhLoc behind his thin metal-rimmed glasses; he blinks nervously and gives one quiet audible swallow during the first half-second, then begins trailing off weakly from 12.5s in his soft thin 40-year-old tenor.
+- 13–14s (Second 14, Shot 4): @AnhLoc yields timidly to whatever everyone else decides, his eyes already darting down behind his thin frames.
+- 14–15s (Second 15, Shot 4): @AnhLoc finishes his faded weak surrender cleanly by 14.4s, closes his mouth, and lowers his troubled gaze straight down toward the floor tiles in quiet guilt. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.2s, spoken on camera by @AnhLoc (Vietnamese man of 40, soft thin hesitant tenor, timid quiet nervous tone that trails off, speaking slowly and softly, uncertain and timid): "Anh ơi, hay đợi mẹ khỏe rồi hẵng tính chuyện đất…"
+- Turn 2, 8.3–10.9s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, speaking slowly and softly, silky and calm): "Anh cả tính hết rồi anh ạ."
+- Turn 3, 12.5–14.4s, spoken on camera by @AnhLoc (Vietnamese man of 40, soft thin hesitant tenor, timid quiet nervous tone that trails off, speaking slowly and softly, defeated and fading): "Thì… tùy mọi người thôi ạ."
+- Pacing: @AnhLoc's timid half-finished protest (0.4–4.2s), silent wooden-beaded hand resting on wrist (4.2–8.3s), @Ngoan's velvety quiet check (8.3–10.9s), brief nervous swallow (12.0–12.5s), then @AnhLoc's fading surrender (12.5–14.4s) and downcast silence (14.4–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), thin timid 40yo tenor @AnhLoc and ultra-soft smooth 38yo @Ngoan.
+- All speech is over by 14.4s. From 14.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: tiny dry click of brown wooden beads settling gently onto sleeve fabric, faint nervous swallow, quiet morning village air drifting through the wooden lattice doors. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), @Ngoan pinching or grabbing aggressively, @Ngoan raising her voice, religious icons or prayer gestures, portrait photo on ancestral altar, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face, glasses or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

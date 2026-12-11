@@ -1,6 +1,6 @@
 # MÓN QUÀ KỶ NIỆM – caption đăng phim full
 
-File: `MON_QUA_KY_NIEM_full_V3.mp4` (24 phút 56 giây, 1280x720, 24 hình/giây, đồng bộ A/V 0,0000s, 100% giọng Nam Sài Gòn gốc Google Flow, khóa trục không gian sân khấu 180°, không thẻ chữ đen, âm thanh -16,0 LUFS, True Peak -1,6 dBFS).
+File: `MON_QUA_KY_NIEM_full_V6.mp4` (24 phút 58 giây, 1280x720 full-bleed, 24 hình/giây, đồng bộ A/V 0,0000s, 100% giọng Nam Sài Gòn gốc Google Flow — 0% TTS, bản Director's Final Cut 10/10 sạch 0 lỗi Mức 0 & 0 lỗi Mức 1 trọn 17 cảnh / 165 nhát cắt, không thẻ chữ đen, âm thanh -16,21 LUFS, True Peak -1,77 dBFS).
 
 > Phim làm bằng AI (Google Flow). Khi đăng, bật nhãn nội dung AI của từng nền tảng: YouTube là "Nội dung thay đổi hoặc tổng hợp", TikTok là "Nội dung do AI tạo", Facebook là "Thông tin AI".
 
@@ -22,21 +22,21 @@ Người bị phản bội mất một người. Kẻ phản bội mất cả m�
 ⏱ Mốc thời gian
 00:00 Mở đầu: đêm tiệc
 00:41 Bữa sáng không ai ăn
-02:15 Tờ hoá đơn
-03:33 Bữa tối nhà bà Lan
-05:48 Tin nhắn không ai mở
-07:01 Cuộc gọi
-08:02 Những con số
-09:48 Người gửi phong bì
-12:00 Bí mật của Ly
-13:10 Sau lưng
-14:50 Cơ hội cuối
+02:17 Tờ hoá đơn
+03:36 Bữa tối nhà bà Lan
+05:53 Tin nhắn không ai mở
+07:07 Cuộc gọi
+08:00 Những con số
+09:46 Người gửi phong bì
+11:58 Bí mật của Ly
+13:11 Sau lưng
+14:51 Cơ hội cuối
 16:51 Đêm trước tiệc
-18:07 Khách đến
-19:08 Món quà của Vy
-20:28 Món quà của Minh
-22:16 Phong bì đỏ
-23:46 Một năm sau
+18:08 Khách đến
+19:09 Món quà của Vy
+20:29 Món quà của Minh
+22:20 Phong bì đỏ
+23:50 Một năm sau
 
 Phim ngắn hư cấu, nhân vật và sự việc không có thật. Hình ảnh và giọng nói tạo bằng AI.
 

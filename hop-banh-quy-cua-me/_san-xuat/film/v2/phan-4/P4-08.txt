@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 9s, 13s; continues immediately inside the exact same noon memorial-feast main room as Diễm snaps furiously at Ngoan over the midnight thumbprint, Ngoan quietly exposes Diễm's secret holding-deposit money from Hưng, and Tài whips around stunned at his wife, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU/OTS alternating across the horizontal feast table, 180-degree rule: @Diem and @AnhTai strictly SCREEN-LEFT-CENTER facing right (in Shot 3 @AnhTai turns sideways onto @Diem); @Ngoan strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa ngày giỗ (Plate C) and attached previous frame. Use tight MCU/OTS framing so surrounding chairs remain visibly filled by blurred sleeves/shoulders (emerald-green Kim center-right, pale-blue checked Lộc beside @Ngoan, plum-red grandmother at far head-left). Strictly NO empty chairs, NO alcohol, NO portrait photo.
+[CAST PRESENCE & WARDROBE LOCK]: @Diem in DI2 (bright red silk áo dài, red nails, sunglasses pushed up); @Ngoan in NO1 (plain pale blue-grey blouse, low bun, BROWN WOODEN BEAD BRACELET INTACT ON LEFT WRIST, calm voice never raised); @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Ngoan holds unfolded red-thumbprinted A4 sheet (Đạo cụ · Tờ giấy dấu tay) at mid-torso height; Nghĩa's folded white sheet and open red ink pad remain on dark tabletop. Action: @Diem snaps at @Ngoan; @Ngoan softly exposes holding money and lays unfolded red-thumbprinted A4 sheet flat onto the dark wooden tabletop; @AnhTai whips round confronting caught-out @Diem. PROP_END (15.0s): red-thumbprinted A4 sheet lying flat on dark tabletop beside guilty silent @Diem.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, crisp daylight over dark timber and wooden table, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the long wooden feast table and curling altar incense.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front set with modest dishes (ZERO alcohol), open small round red ink pad, Nghĩa's folded white signed non-dispute sheet lying near Tài at left-center, Bà Hậu's wooden armchair at head-left, mother's wooden bed in the LEFT bay, kitchen doorway in the RIGHT bay, softly blurred relatives watching silently in the background.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law leaning angrily forward across the left-center of the feast table; slim, heavy elegant makeup, chestnut hair with sunglasses pushed up, long glossy red manicured nails; wearing her bright red silk áo dài with gold pattern.
+- @Ngoan = Ngoan, 38, soft-spoken second daughter-in-law standing poised on the right side of the feast table holding the thumbprinted A4 sheet (Đạo cụ · Tờ giấy dấu tay); plain makeup-free oval face, low bun, serene gentle half-smile, brown wooden bead bracelet on her left wrist; wearing her loose plain pale blue-grey long blouse and matching trousers.
+- @AnhTai = Tài, 45, broad pot-bellied eldest son standing right beside @Diem; fleshy face, slicked black hair; wearing his grey business suit with open-collared white shirt and no tie, gold wristwatch.
+Softly blurred relatives watch silently in the background without drawing focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 65mm close-up across the main feast table (Gian giữa nhà bà Hậu) — @Diem (bright red silk áo dài with gold pattern, red nails) leans forward snapping sharply toward @Ngoan off-right, her smooth city facade cracking with sharp hostility; locked off.
+- Shot 2, 4–9s: 65mm reverse close-up on the right side of the feast table (Gian giữa nhà bà Hậu) — @Ngoan (plain pale blue-grey blouse, low bun, smooth brown wooden wrist bead bracelet) holds the thumbprinted A4 sheet calmly at mid-torso level and answers smoothly without raising her voice by a single decibel, her serene half-smile intact, then calmly lays the unfolded thumbprinted A4 sheet flat down onto the dark wooden feast tabletop before the cut; locked off.
+- Shot 3, 9–13s: 50mm medium two-shot on the left-center of the feast table (Gian giữa nhà bà Hậu) — @AnhTai (grey business suit, open-collared white shirt) whips his head sharply toward @Diem (bright red silk áo dài) right beside him, demanding in his heavy deep baritone what holding-deposit money she took; locked off.
+- Shot 4, 13–15s: 85mm tight close-up beside the feast table (Gian giữa nhà bà Hậu) — @Diem (bright red silk áo dài, heavy makeup) freezes visibly caught off-guard, her eyes darting briefly down and aside with red lips pressed tightly shut in sudden guilty silence; locked off, 100% SILENT of speech.
+- Continuity: picks up directly from the stunned standoff over Ngoan's thumbprinted paper; ignites the mutual exposure between the two eldest daughters-in-law.
+- Incoming handoff: Continues immediately at 0–1s from the frozen standoff inside the exact same noon main room as @Diem breaks the silence snapping at @Ngoan.
+- Outgoing handoff: Settles cleanly on guilty caught-out @Diem falling silent right beside suspicious @AnhTai inside the noon main room.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Diem and @AnhTai left-center facing right; @Ngoan standing right facing left; in Shot 3 @AnhTai turns sharply left/sideways toward @Diem.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, icy polite counterattack breaking polished arrogance; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly from the frozen silence inside the main room (Gian giữa nhà bà Hậu), @Diem in her bright red silk áo dài plants her red-nailed fingertips onto the tabletop and snaps sharply in her bright clipped 42-year-old voice.
+- 1–2s (Second 2, Shot 1): @Diem demands sharply when @Ngoan took mother's thumbprint, her tone taut with open hostility.
+- 2–3s (Second 3, Shot 1): @Diem finishes her final sharp word cleanly by 2.3s, closes her mouth angrily, and glares hard across the feast table awaiting an answer.
+- 3–4s (Second 4, Shot 1): Tension vibrates across the hushed room as @Diem waits stiffly before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Reverse close-up on the right side of the feast table (Gian giữa nhà bà Hậu) — @Ngoan in her pale blue-grey blouse tilts her head politely with an unruffled half-smile and begins speaking very softly at 4.3s in her calm 38-year-old voice.
+- 5–6s (Second 6, Shot 2): Holding the unfolded thumbprinted A4 paper gently near mid-torso height, @Ngoan keeps her volume whisper-calm without a trace of anger.
+- 6–7s (Second 7, Shot 2): @Ngoan asks smoothly when her sister-in-law accepted the holding-deposit money from broker Hưng.
+- 7–8s (Second 8, Shot 2): @Ngoan delivers the polite final words evenly while lowering the unfolded A4 sheet toward the tabletop.
+- 8–9s (Second 9, Shot 2): @Ngoan finishes her gentle devastating question cleanly by 8.4s, calmly lays the unfolded thumbprinted A4 sheet flat onto the dark wooden feast tabletop freeing both hands, and blinks once serenely as quiet catches breath ripple behind her before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Medium two-shot at left-center of the feast table (Gian giữa nhà bà Hậu) — @AnhTai in his grey business suit snaps his head sharply toward @Diem right beside him and begins demanding loudly at 9.3s in his deep 45-year-old baritone.
+- 10–11s (Second 11, Shot 3): @AnhTai asks curtly what holding-deposit money and when she took money behind his back while @Diem stiffens silently beside him.
+- 11–12s (Second 12, Shot 3): @AnhTai finishes his sharp demand cleanly by 11.9s and clamps his jaw shut glaring hard at @Diem.
+- 12–13s (Second 13, Shot 3): @AnhTai waits tensely right beside @Diem's rigid shoulder before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — tight close-up on @Diem in her bright red silk áo dài; caught completely off-guard, her eyes flick nervously away from her husband's stare.
+- 14–15s (Second 15, Shot 4): @Diem swallows lightly, pressing her glossy red lips tightly together without a single excuse ready. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.3–2.3s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly and sharply, snapping accusation): "Mày lăn tay mẹ từ lúc nào?"
+- Turn 2, 4.3–8.4s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, Northern Hà Nội accent, speaking slowly and softly, eerily polite counterattack): "Thế chị nhận tiền giữ chỗ của cậu Hưng lúc nào ạ?"
+- Turn 3, 9.3–11.9s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, Northern Hà Nội accent, speaking at a natural stern forceful pace): "Tiền giữ chỗ nào? Em nhận tiền lúc nào?"
+- Pacing: @Diem's sharp snap (0.3–2.3s), @Ngoan's whisper-calm lethal counter as she lays the unfolded sheet flat on the table (4.3–8.4s), @AnhTai's stunned demand (9.3–11.9s), then @Diem's guilty silent freeze (11.9–15.0s).
+- Throughout, only the active speaker moves the lips; @Ngoan never raises her voice; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), distinct contrast among clipped 42yo @Diem, ultra-soft slow 38yo @Ngoan, and deep heavy 45yo @AnhTai.
+- All speech is over by 11.9s. From 11.9s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: slight tap of red nails on dark wood, light papery rustle as Ngoan lays the unfolded A4 sheet flat onto dark timber at 8.6s, faint hushed rustle of guests shifting softly in the courtyard, tense indoor quiet beneath midday air. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), @Ngoan raising her voice or yelling, physical pushing or hostile contact, alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry foreground faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 9s, 13s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

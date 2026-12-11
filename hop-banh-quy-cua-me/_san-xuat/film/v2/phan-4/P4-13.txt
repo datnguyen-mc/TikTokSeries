@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 6s, 11s, 13s; continues immediately inside the exact same noon memorial-feast main room as Bà Hậu turns her calm gaze onto Ngoan, exposes the midnight thumbprint while lifting her own thumb saying she was wide awake, and Ngoan's serene mask cracks slightly as her brown wooden bead bracelet slips off her trembling wrist and scatters quietly across the brick tiles, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-B-LEFT head-left MCU (Shots 1–2) cutting to tight MCU on right side of table (Shot 3) and 85mm floor insert under right side (Shot 4), 180-degree rule: @BaHau strictly SCREEN-LEFT facing right toward @Ngoan; @Ngoan strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) behind @BaHau (Shots 1–2) and Bối cảnh · Gian giữa ngày giỗ (Plate C) + attached previous frame (Shots 3–4, red square terracotta floor tiles beneath right side of table). Blurred shoulders of Lộc (pale-blue checked) and Kim (emerald-green velvet) sit adjacent to @Ngoan; strictly NO empty chairs, NO alcohol.
+[CAST PRESENCE & WARDROBE LOCK]: @BaHau in BH3 (plum-red velvet áo dài, black velvet headband, EMPTY EARLOBES with NO gold earrings, functional LEFT hand steady, weak right arm still in lap); @Ngoan in NO1 (plain pale blue-grey blouse and trousers, low bun, flat cloth shoes, smooth BROWN WOODEN BEAD BRACELET ON LEFT WRIST slipping and parting cleanly in Shot 4, voice never raised).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): returned pair of small yellow-gold flower stud earrings rests visibly on dark tabletop beside @BaHau's left hand; @Ngoan wears intact brown wooden bead bracelet on LEFT wrist; red-thumbprinted A4 sheet lies flat on table. Action: @BaHau raises clean weathered LEFT thumb ('Tôi thức.'); @Ngoan's wooden bead bracelet slips off her trembling LEFT wrist, cord parting so beads drop realistically onto terracotta tiles. PROP_END (15.0s): dark brown wooden beads scattered still on terracotta floor, leaving @Ngoan's LEFT WRIST UNADORNED permanently.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, crisp composed quiet psychological reckoning, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the dark wooden feast table and weathered red terracotta floor tiles below.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front with modest dishes (ZERO alcohol) and the returned small pair of yellow-gold flower stud earrings resting visibly right beside @BaHau's left hand on the dark tabletop, mother's wooden armchair at the left head of the table, red terracotta floor tiles clearly visible under the right side of the table, softly blurred relatives watching in total silence.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @BaHau = Bà Hậu, 72, small dignified grandmother seated upright at the left head of the feast table; deeply wrinkled face, piercing calm dark eyes, freshly wrapped black velvet headband (khăn vấn), NO earrings (empty earlobes clearly visible); wearing her traditional plum-red velvet áo dài over black satin trousers, her functional LEFT hand moving steadily while her weak resting right arm rests still in her lap.
+- @Ngoan = Ngoan, 38, soft-spoken second daughter-in-law standing rigid on the right side of the feast table (both hands free now that the thumbprinted sheet rests flat on the table); plain makeup-free oval face, black hair in a neat low bun, her usual serene half-smile cracking slightly for the very first time, smooth brown wooden wrist bead bracelet on her left wrist; wearing her loose plain pale blue-grey long blouse and matching trousers.
+Softly blurred relatives sit motionless in the background without drawing focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–6s: 50mm medium shot at the left head of the feast table inside the silent main room (Gian giữa nhà bà Hậu) — with the returned pair of small yellow-gold stud earrings resting visibly on the dark wood near her left hand, @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) shifts her steady dark gaze calmly right across the table onto @Ngoan, speaking slowly in deliberate short clusters naming how @Ngoan murmured quietly beside the bed about doing merit and then pressed mother's thumbprint that night; locked off.
+- Shot 2, 6–11s: 85mm close-up on @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) at head-left inside the main room (Gian giữa nhà bà Hậu) — @BaHau slowly raises her weathered LEFT thumb cleanly into frame, stating softly and unmistakably that she was wide awake and knew everything clearly as @Ngoan wiped her hand; locked off.
+- Shot 3, 11–13s: 65mm close-up on the right side of the feast table (Gian giữa nhà bà Hậu) — @Ngoan (plain pale blue-grey blouse, makeup-free oval face, low bun) never raises her voice or shouts, yet her serene half-smile slips away completely as her pale hands tremble slightly beside her waist; locked off, 100% SILENT of speech.
+- Shot 4, 13–15s: 85mm low insert aimed at the weathered red terracotta floor tiles beside @Ngoan's flat cloth shoes (Gian giữa nhà bà Hậu) — the smooth brown wooden wrist bead bracelet slips cleanly off @Ngoan (pale blue-grey blouse)'s trembling wrist, the stretched cord parting quietly so round dark brown wooden beads drop with realistic gravity, bounce barely a few centimeters, and scatter rolling softly across the red terracotta floor; locked off, 100% SILENT of speech.
+- Continuity: continues directly after the gold earrings are laid near @BaHau's left hand on the wooden table; pays off the midnight bedroom thumbprint cleanly without contradicting @BaHau's closed eyes during the wiping and cracks @Ngoan's false-saint composure with her snapped wooden wrist beads.
+- Incoming handoff: Continues immediately at 0–1s inside the exact same silent noon main room as @BaHau shifts her calm piercing gaze away from the returned gold earrings resting beside her left hand directly onto @Ngoan on the right.
+- Outgoing handoff: Settles cleanly on dark brown wooden beads rolling gently to a stop across the red terracotta floor tiles in total silence inside the main room.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau at head-left looking straight right toward @Ngoan; @Ngoan on the right facing left before dropping her eyes downward as her bracelet slips free.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet calm revelation unmasking pious hypocrisy with zero theatrical screaming; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly inside the hushed main room (Gian giữa nhà bà Hậu), @BaHau in her plum-red velvet áo dài and empty earlobes turns her steady dark gaze cleanly onto @Ngoan off-right and starts speaking slowly in her weathered 72-year-old voice.
+- 1–2s (Second 2, Shot 1): @BaHau addresses @Ngoan by name in a calm level elderly tone, pausing briefly between phrases.
+- 2–3s (Second 3, Shot 1): @BaHau recounts quietly how that night @Ngoan murmured softly beside the bed claiming she was doing good merit.
+- 3–4s (Second 4, Shot 1): @BaHau states plainly how @Ngoan then took hold of her hand and pressed her thumbprint onto the paper.
+- 4–5s (Second 5, Shot 1): @BaHau holds her level gaze steady as she nears the final calm words of her exposure.
+- 5–6s (Second 6, Shot 1): @BaHau finishes cleanly by 5.2s, closes her weathered lips calmly, and starts lifting her functional LEFT hand slowly upward before the cut.
+- 6–7s (Second 7, CUT to Shot 2): Tight close-up on @BaHau (plum-red velvet áo dài, empty earlobes) at head-left inside the main room — she raises her wrinkled LEFT thumb clearly into view near her collar and states slowly at 6.3s in her weathered 72-year-old voice that she was awake.
+- 7–8s (Second 8, Shot 2): @BaHau holds her weathered LEFT thumb steady in quiet plain dignity, adding slowly that when @Ngoan wiped her hand clean afterward.
+- 8–9s (Second 9, Shot 2): @BaHau states unmistakably that she knew everything clearly despite keeping her eyes shut.
+- 9–10s (Second 10, Shot 2): @BaHau finishes her final slow word cleanly by 9.8s and gently lowers her wrinkled LEFT thumb back down beside the gold earrings.
+- 10–11s (Second 11, Shot 2): @BaHau keeps her clear eyes unblinkingly fixed on @Ngoan off-right in total silence before the cut.
+- 11–12s (Second 12, CUT to Shot 3): Total silence — close-up on @Ngoan in her pale blue-grey blouse; her smooth serene half-smile vanishes completely as silent shock freezes her makeup-free oval face.
+- 12–13s (Second 13, Shot 3): Without uttering a sound, @Ngoan's fingers tremble involuntarily against the brown wooden bead bracelet looped around her left wrist before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — low insert onto the red-brick floor beside @Ngoan's flat cloth shoes; the wooden bead bracelet slips cleanly from her shaking hand, cord snapping softly as dark brown wooden beads drop cleanly under natural gravity.
+- 14–15s (Second 15, Shot 4): The wooden beads bounce only a few centimeters with realistic weight and roll softly across the red-brick tiles in completely quiet. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–5.2s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, quiet unwavering clarity): "Còn chị Ngoan. Đêm hôm ấy… chị nói làm phước… rồi lăn tay tôi."
+- Turn 2, 6.3–9.8s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, calm piercing truth): "Tôi thức. Chị lau tay… tôi biết… rõ hết."
+- Pacing: @BaHau's calm exposure (0.4–5.2s), her raised thumb and quiet "I was awake" (6.3–9.8s), then 5.2 full seconds of silent fracture and wooden wrist beads scattering across terracotta tiles (9.8–15.0s).
+- Throughout, only @BaHau moves the lips; @Ngoan stays completely mute throughout; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), weathered slow dignified 72yo @BaHau.
+- All speech is over by 9.8s. From 9.8s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: complete pin-drop room quiet, tiny dry snap of thin elastic cord breaking at 13.2s, soft hollow wooden clicks and gentle dry rolling of scattered brown beads skittering over red-brick floor tiles. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), gold earrings on @BaHau (her earlobes MUST stay unadorned here), rubber-ball bouncing physics on the wooden beads, @Ngoan shouting or raising her voice, religious icons or temple attire, alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 6s, 11s, 13s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

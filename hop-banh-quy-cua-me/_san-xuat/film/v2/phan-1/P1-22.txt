@@ -1,5 +1,11 @@
 A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 12s; bright crisp morning at Bà Xoan's roadside tea stall at the village lane mouth, sound and action continuous across the cuts.
 
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A shaded roadside tea stall at village lane mouth (Shots 1, 3–4) plus angled 50mm tabletop top-down map insert (Shot 2), 180-degree rule: @Hung strictly SCREEN-LEFT facing right; @BaXoan strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Quán nước bà Xoan: low weathered wooden table under large shade tree, scuffed blue plastic stools, plain red-cased thermos (NEVER black teapot), small glasses of amber green tea, unlabeled peanut candy jar, sunlit green vegetable garden and tall pomelo tree of Bà Hậu's house visible across narrow lane. Strictly ZERO readable text on map or stall.
+[CAST PRESENCE & WARDROBE LOCK]: @Hung in HG1 (loud short-sleeved floral shirt, beige trousers, buzz-cut hair, thin gold chain, black leather clutch under one arm, yellow measuring tape on belt); @BaXoan in XO1 (faded floral bà ba blouse, black trousers, bamboo hand fan tucked in waistband).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Hung dismounts ordinary unbranded scooter carrying folded paper planning map (Đạo cụ · Bản đồ quy hoạch — blue river band, colored land patches, dashed bridge line, ZERO readable text). Action: @Hung spreads planning map flat on wooden table tapping dashed bridge line pitching twenty million per square meter; @BaXoan pours green tea from red thermos, sets red thermos down firmly, and slides small glass of green tea politely off-screen left with skeptical amusement. PROP_END (15.0s): spread planning map, red thermos, and tea glass on low wooden table under shade tree.
+
 [STYLE]
 Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in roadside village realism, crisp natural autumn morning daylight under shade leaves, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
@@ -20,10 +26,10 @@ Nobody else appears in focus.
 - Shot 1, 0–4s: 35mm wide shot from across the lane at the shaded roadside tea stall — @Hung steps off his parked scooter, drops briskly onto a low blue plastic stool across from @BaXoan (faded floral bà ba blouse, black trousers) and spreads the folded paper planning map flat across the low wooden tea table; locked off, 100% SILENT of speech.
 - Shot 2, 4–8s: 50mm angled top-down shot of the spread planning map on the low wooden table — @Hung (loud short-sleeved floral shirt, beige trousers, black leather clutch)'s eager finger taps briskly along the dashed bridge line crossing the blue river band as he pitches the bridge news smoothly; locked off.
 - Shot 3, 8–12s: 50mm medium two-shot across the low wooden table — @BaXoan (faded floral bà ba blouse, black trousers) calmly pours steaming green tea from her red-cased thermos into a small glass while @Hung leans eagerly forward dropping the sky-high land price; locked off.
-- Shot 4, 12–15s: 65mm close-up of @BaXoan (faded floral bà ba blouse, black trousers) setting the red-cased thermos down firmly on the table, fixing @Hung with sharp skeptical amusement as she questions him briskly; locked off.
+- Shot 4, 12–15s: 65mm clean eye-level close-up of @BaXoan (faded floral bà ba blouse, black trousers) behind the wooden table (strictly NO top-down map overlay, NO double exposure, ONLY ONE red thermos sitting on the table — never duplicated!) looking off-left with sharp skeptical amusement as she questions him briskly and slides the small glass of green tea politely off-screen left; locked off.
 - Continuity: master tea-stall setup locking dappled tree light, wooden table with spread planning map, red thermos and lane view.
 - Incoming handoff: Next crisp morning at the village lane mouth under the big shade tree — establishes master roadside tea-stall frame with wooden table, red thermos, blue stools and spread planning map.
-- Outgoing handoff: Settles on @BaXoan sliding green tea across the table while @Hung's restless eyes lock onto the sunlit vegetable garden across the lane as he starts rising.
+- Outgoing handoff: Settles on a 65mm close-up of @BaXoan sliding the small glass of green tea off-screen left across the wooden table with sharp skeptical amusement.
 - Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
 - Eyelines: strict 180-degree rule — @Hung on left side of table facing right toward @BaXoan; @BaXoan on right side facing left toward @Hung.
 
@@ -43,7 +49,7 @@ Restrained everyday Vietnamese realism, slick eager real-estate hustle vs season
 - 11–12s (Second 12, Shot 3): @BaXoan finishes pouring the glass of green tea calmly without flinching before the cut.
 - 12–13s (Second 13, CUT to Shot 4): Close-up on @BaXoan setting her red-cased thermos down decisively on the wooden table, narrowing her amused sharp eyes at @Hung and asking briskly in her raspy 60-year-old village voice.
 - 13–14s (Second 14, Shot 4): @BaXoan finishes her short skeptical question cleanly by 13.5s and closes her mouth with dry amusement.
-- 14–15s (Second 15, Shot 4): @BaXoan slides the small glass of green tea politely across the wooden table toward @Hung, whose sharp restless eyes immediately dart across the sunlit lane toward the lush vegetable garden and pomelo tree as he starts rising from his stool. The sequence settles on this as its final frame.
+- 14–15s (Second 15, Shot 4): @BaXoan slides the small glass of green tea politely off-screen left across the wooden table, holding a sharp skeptical amused look in quiet morning stillness. The sequence settles on this as its final frame.
 
 [AUDIO]
 - Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
@@ -58,4 +64,4 @@ Restrained everyday Vietnamese realism, slick eager real-estate hustle vs season
 - SFX: metallic scooter kickstand click, crisp rustle of folding paper map opening onto wood, steaming green tea pouring cleanly into small glass, thermos set onto wooden table, morning village sparrows and rustling tree leaves. Ambience continues to 15.0s. No music.
 
 [AVOID]
-On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable printed words or numbers on the planning map, scooter brand logos, theatrical grimacing, exaggerated cartoon scheming, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), double exposure or transparent map ghost overlay over @BaXoan, duplicate red thermos, readable printed words or numbers on the planning map, scooter brand logos, theatrical grimacing, exaggerated cartoon scheming, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

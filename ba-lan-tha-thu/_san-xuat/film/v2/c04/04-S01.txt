@@ -2,20 +2,20 @@ A single continuous 8-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
 
-[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. Match attached 'Bối cảnh · Phòng khách' layout; lighting as described.
+[PLACE] The same small upstairs living room in the evening: the low table set for dinner, one warm ceiling light, the staircase with its iron banister dark at the back, a woven mat on the tiled floor. Warm evening indoor lamp lighting with dark evening sky visible through the windows; match attached 'Bối cảnh · Phòng khách' room layout. Axis: wooden sofa LEFT, low table centre (bare except listed props), glass cabinet RIGHT, dark stairs behind; dark night outside, warm ceiling lamp.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Đồ ở nhà'.
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'. [bare face without glasses — only BeCom wears round glasses]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: a three-tier stainless-steel stacked lunch carrier with a folding handle (Đạo cụ · Cặp lồng inox).
 
-[CAMERA] 50mm two-shot at the low table, BeCom on the left, Thao on the right closing the lunch carrier, locked off.
+[CAMERA] Single unbroken 8-second continuous shot (50mm two-shot at the low wooden table in the evening living room under one warm ceiling lamp, dark night sky visible outside the left window: BeCom in yellow shirt and round glasses sitting on the left drawing, Thao in cream blouse — bare face, NO glasses — kneeling/sitting on the right snapping shut the stainless-steel lunch carrier), locked off, zero cuts.
 
 [PREV STEP] Opening step of Scene 04 (Đêm, mấy hôm sau · Phòng khách · trước cửa quán · quán phở), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
 
-[ACTION] Thao clicks the tiers of a stainless-steel lunch carrier shut; BeCom looks up from her drawing.
+[ACTION] Under the warm evening ceiling lamp with pitch-dark night visible outside the living-room window, Thao (bare face, NO eyeglasses) clicks the latches of the three-tier stainless-steel lunch carrier shut; BeCom (round glasses, two braids) looks up curiously from her drawing and asks quietly, and Thao answers gently.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–6.0s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 6.0s–8.0s: silent reaction & steady final hold (lips closed, props fixed).
 
@@ -29,4 +29,4 @@ Silent (lips closed) before 0.8s and after 6.0s until 8.0s. Never repeat any phr
 
 [SOUND] a wall clock ticking, a television murmuring next door. No music.
 
-[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

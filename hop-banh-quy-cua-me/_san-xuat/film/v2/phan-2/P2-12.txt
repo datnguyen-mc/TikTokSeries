@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 8s, 12s; cutting immediately back up to the lavish evening upper platform in the main room as Kim snaps open her small black notebook to split the grocery bill four ways and record Nghĩa's share as debt, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU/two-shot strictly across upper evening feast platform matching attached clean Shot 1 feast frame, 180-degree rule: @ChiKim seated strictly SCREEN-RIGHT facing left; @AnhTai and @Diem seated strictly SCREEN-LEFT-CENTER facing right.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa buổi tối phản gỗ (Plate C) under warm overhead tungsten bulb: half-eaten feast platters plus ceramic teapot and tiny porcelain teacups (ZERO alcohol bottles/cups), shoes removed on tiled floor below platform, NO sunglasses on @Diem.
+[CAST PRESENCE & WARDROBE LOCK]: @ChiKim in KI1 (loose purple silk blouse, heavy thin gold bangles on both wrists, seated in socks on right edge of platform); @AnhTai in TA1 (unbuttoned grey suit jacket over white shirt, gold wristwatch, seated cross-legged in socks); @Diem in DI1 night-indoor (fitted wine-red dress, UNCOVERED HAIR ZERO SUNGLASSES, seated neatly in socks holding small porcelain teacup).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): half-eaten upper dinner platters and small porcelain teacups on platform; @ChiKim draws out her small thick black leatherette notebook with ballpoint pen (Đạo cụ · Sổ bìa đen của Kim). Action: @ChiKim flips black notebook open, logs four-way grocery split and youngest brother's unpaid debt with unreadable ledger strokes, clips pen shut; @AnhTai nods smugly while @Diem swirls teacup. PROP_END (15.0s): closed black notebook in @ChiKim's hand; smug silent @AnhTai and @Diem over messy feast plates.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in evening timber-house realism matching the attached previous main-room frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Exact same warm overhead tungsten bulb glowing over the half-eaten feast on the raised wooden platform in the center main room as the attached previous main-room frame; sharp clean highlights on Kim's thin gold bangles, black leatherette notebook, and tea cups.
+
+[LOCATION]
+The exact same evening main room of Bà Hậu's old three-bay village house (Bối cảnh · Gian giữa nhà bà Hậu) from the attached previous main-room frame: dark lacquered ancestral altar holding brass incense bowl and candlesticks behind center, raised wooden platform (phản) covered with half-finished platters of meat and shrimp plus green tea teapot and small porcelain cups cleared to one side (shoes and red high heels neatly removed on the tiled floor beside the base of the platform), tall dark wooden cabinet with plain solid-blue sewing tin on top along the center-left timber wall, wooden partition wall with its dark wooden bedroom door standing WIDE OPEN revealing mother's bed in the LEFT bay, and open kitchen steps doorway on the RIGHT separate from the far right-rear side bedroom doorway. Match the attached clean upper-feast frame and Bối cảnh · Gian giữa buổi tối phản gỗ (Plate C) identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the evening main room and wooden platform from the attached previous frame.
+- @ChiKim = Kim, 48, eldest daughter seated in socks squarely on the right edge of the high wooden platform; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, holding her small thick black leatherette notebook with ballpoint pen (Đạo cụ · Sổ bìa đen của Kim).
+- @AnhTai = Tài, 45, eldest son seated cross-legged in socks across the wooden platform left-of-center leaning comfortably back holding a small porcelain tea cup; broad and pot-bellied, fleshy face, side-parted slicked black hair; grey business suit jacket open over white shirt, gold wristwatch; completely silent throughout.
+- @Diem = Diễm, 42, eldest daughter-in-law seated neatly in socks beside @AnhTai on the wooden platform with her legs tucked gracefully sideways holding a small porcelain tea cup; slim, heavy elegant makeup, long straight chestnut-dyed hair loose over her shoulders, uncovered hair, long glossy red manicured nails; fitted wine-red dress; completely silent throughout.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium close-up at the high wooden platform inside the exact same evening main room (Bối cảnh · Gian giữa nhà bà Hậu, half-eaten feast dishes in foreground) — @ChiKim (loose purple silk blouse, thin gold bangles) pulls her small thick black leatherette notebook out cleanly, flips it open flat in her palm, clicks her ballpoint pen briskly, and announces she fronted today's grocery bill to split four ways; locked off.
+- Shot 2, 5–8s: 85mm tight macro close-up on @ChiKim (loose purple silk blouse, thin gold bangles)'s gold-bangled hand drawing crisp unreadable ledger strokes across a lined page of the small black leatherette notebook and snapping the ballpoint pen clipped onto the cover; locked off, 100% SILENT of speech.
+- Shot 3, 8–12s: 45mm medium two-shot across the wooden platform inside the evening main room (Bối cảnh · Gian giữa nhà bà Hậu) — @ChiKim (loose purple silk blouse, small black notebook closed cleanly in hand) looks squarely across at @AnhTai (grey business suit) and @Diem (fitted wine-red dress) as she briskly declares she has already logged the youngest brother's unpaid share as debt in her ledger; locked off.
+- Shot 4, 12–15s: 65mm medium close-up on @AnhTai (grey business suit) giving one smug casual nod and @Diem (fitted wine-red dress, glossy red manicured nails) swirling her porcelain tea cup with a cool satisfied half-smile over the messy dinner plates in silence; locked off, 100% SILENT of speech.
+- Continuity: matches the exact evening main-room feast and outfits from the previous upper-room scene; directly pays off Kim's habit of logging everything into her black ledger while Nghĩa and Nết didn't even get to sit at the upper feast.
+- Incoming handoff: Cuts cleanly back up from the humble low kitchen straight onto the abundant half-eaten upper feast platform where @ChiKim opens her black leatherette notebook.
+- Outgoing handoff: Settles on @AnhTai's smug nod and @Diem's cool satisfied smile over the feast table, closing the evening dinner chapter before deep night falls inside the main room next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @ChiKim seated right facing left toward @AnhTai and @Diem; @AnhTai and @Diem seated left-center facing right toward @ChiKim.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, petty sharp-tongued bookkeeping after excluding the youngest brother from the meal itself; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Back up on the brightly lit evening wooden platform amidst half-finished feast dishes, @ChiKim in her purple silk blouse flips open her small black leatherette notebook, clicks her ballpoint pen crisply, and starts speaking briskly in her 48-year-old firm alto.
+- 1–2s (Second 2, Shot 1): @ChiKim's thin gold bangles clink lightly as she announces cleanly that she paid for all of today's market groceries up front.
+- 2–3s (Second 3, Shot 1): @ChiKim sweeps a sharp calculating glance across the table while declaring the expense will be divided evenly four ways for clarity.
+- 3–4s (Second 4, Shot 1): @ChiKim finishes her final crisp word cleanly by 3.9s and closes her mouth, lowering her eyes directly to the lined notebook page.
+- 4–5s (Second 5, Shot 1): @ChiKim poises the ballpoint pen tip neatly onto the paper in brisk silence before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Total silence — 85mm close-up on @ChiKim's gold-bangled hand gliding the ballpoint pen neatly across two unreadable ledger entries inside the small black notebook.
+- 6–7s (Second 7, Shot 2): @ChiKim underlines a neat blurred figure cleanly with one decisive stroke and clicks the pen tip retracted.
+- 7–8s (Second 8, Shot 2): @ChiKim clips the pen smoothly to the spine and snaps the black leatherette cover shut cleanly before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Medium shot across the wooden platform — holding her shut black notebook firmly against her knee, @ChiKim looks up toward @AnhTai and @Diem and begins speaking crisply in her 48-year-old sharp alto.
+- 9–10s (Second 10, Shot 3): @ChiKim states matter-of-factly that she has already logged the youngest brother's share as debt inside her ledger.
+- 10–11s (Second 11, Shot 3): @ChiKim taps the shut black cover lightly once as she finishes announcing that the youngest brother's share is already logged in her ledger.
+- 11–12s (Second 12, Shot 3): @ChiKim finishes her final crisp word cleanly by 11.4s, closes her mouth with brisk unembarrassed efficiency, and tucks the black notebook cleanly beside her handbag before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — medium close-up on @AnhTai in his grey suit nodding once carelessly like the arrangement is completely fair.
+- 13–14s (Second 14, Shot 4): Beside him, @Diem lifts her small porcelain tea cup with glossy red manicured nails, letting a faint cold half-smile curve her lips.
+- 14–15s (Second 15, Shot 4): Warm evening bulb light gleams across the cluttered feast platters in smug indifference. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.9s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, speaking at a natural, even conversational pace, crisp and businesslike): "Tiền chợ hôm nay chị ứng hết. Chia tư cho rõ nhé."
+- Turn 2, 8.3–11.4s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, speaking at a natural, even conversational pace, matter-of-fact and sharp): "Phần cậu út thì chị ghi nợ sẵn vào sổ rồi."
+- Pacing: @ChiKim announcing the four-way grocery split (0.4–3.9s), silent close-up writing in the black notebook (3.9–8.3s), @ChiKim logging the youngest brother's debt (8.3–11.4s), then silent smug agreement from @AnhTai and @Diem (11.4–15.0s).
+- Throughout, only @ChiKim moves the lips during Turns 1–2; @AnhTai and @Diem stay completely silent throughout; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), firm brisk calculating 48yo alto @ChiKim.
+- All speech is over by 11.4s. From 11.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: crisp click of ballpoint pen, faint scratch of pen writing on lined paper, sharp clink of thin gold bangles, soft snap of black leatherette notebook closing, delicate clink of porcelain tea cup, faint night crickets outside. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), sunglasses on head, shoes or high heels worn up on the raised wooden platform, alcohol bottles, beer cans, wine glasses or liquor cups, readable writing or numbers inside the black notebook, money currency figures, portrait photo on ancestral altar, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

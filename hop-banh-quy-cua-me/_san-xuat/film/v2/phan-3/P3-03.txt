@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 12s; continues immediately in the exact same overcast November morning red-brick courtyard as Diễm pivots straight toward Nết by the well and demands a search of her belongings while inside Gian giữa through the open dark wooden bedroom door Bà Hậu lies propped on her pillows straining to grip the wooden bed rail with her left hand, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A overcast courtyard axis (Shots 1–3) cutting to CAM-B-LEFT interior bedroom doorway angle (Shot 4), 180-degree rule: @Diem at SCREEN-RIGHT facing left toward @Net; @Net by well at SCREEN-LEFT facing right; @BaHau inside left-bay bedroom facing right toward courtyard.
+[SET & BACKGROUND LOCK]: Shots 1–3 exact match to attached wide courtyard frame & Bối cảnh · Sân gạch nhà bà Hậu (overcast November bricks, well left, veranda right). Shot 4 exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) looking through open dark bedroom doorway onto @BaHau's wooden bed (ZERO kitchen doorway, ZERO altar centered behind).
+[CAST PRESENCE & WARDROBE LOCK]: @Diem in DI1 (fitted wine-red dress, sunglasses pushed up, brass-clasp cream handbag, red heels); @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin, plastic sandals); @BaHau in BH4 (faded brown blouse under thin grey cardigan, black velvet headband, COMPLETELY EMPTY EARLOBES with NO gold earrings, weak resting right arm still at side, functional LEFT hand gripping dark wooden bed rail).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Net holds plain plastic washbasin of rinsed laundry beside hand-pump well; @Diem holds brass-clasp cream handbag. Action: @Diem accuses @Net and orders search; inside bedroom @BaHau grips wooden bed rail with weathered LEFT hand trying to pull herself upright. PROP_END (15.0s): @BaHau straining silently against wooden bed rail inside dim doorway while outside @Diem heads into side doorway.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism identical to the attached previous overcast courtyard frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat overcast grey November morning daylight identical to the attached previous courtyard frame across the red-brick yard, hand-pump well and clothesline; cooler dim interior shadow framing Bà Hậu lying propped on her pillows inside the left-bay bedroom viewed from inside Gian giữa through the open dark wooden bedroom door in Shot 4.
+
+[LOCATION]
+Shots 1–3: the exact same overcast November red-brick courtyard of Bà Hậu's village house from the attached previous courtyard frame — low brick veranda step on the right, hand-pump well and laundry basin on the left, clothesline stretching along the yard wall, and side doorway opening off the house veranda. Shot 4: interior view from inside Gian giữa looking straight through the open dark-wood left-bay bedroom doorway onto Bà Hậu's wooden bed and pillows (Bối cảnh · Giường bà Hậu). Match the attached previous courtyard frame identically in Shots 1–3.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the overcast damp red bricks, ochre walls, veranda step and hand-pump well from the attached previous courtyard frame.
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law stepping down off the veranda step onto the red bricks; slim, heavy elegant makeup, long straight chestnut-dyed hair, sunglasses pushed up on head, glossy red manicured nails; fitted wine-red dress, cream handbag with brass clasp on her arm, red high heels.
+- @Net = Nết, 30, gentle youngest daughter-in-law standing quietly by the hand-pump well at LEFT holding a plain plastic washbasin of rinsed laundry; slim, sun-browned skin, round face, calm warm eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals.
+- @BaHau = Bà Hậu, 72, small dignified grandmother lying propped against white pillows on her wooden bed inside the dim left-bay bedroom (viewed from inside Gian giữa through the open dark wooden bedroom door in Shot 4); soft deeply wrinkled face, silver-white hair wrapped in her black velvet headband (khăn vấn), completely EMPTY EARLOBES with empty piercing holes and NO gold earrings; faded brown traditional blouse with cloth buttons under a thin grey cardigan, thin cotton quilt across her lap; weak resting RIGHT arm resting still at her side while her weathered functional LEFT hand reaches to grip the dark wooden bed rail trying to pull herself upright in silent distress.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot across the overcast red-brick courtyard (Sân gạch) — @Diem (fitted wine-red dress, cream handbag, red heels) steps down from the veranda brick step pivoting straight toward @Net (faded navy-blue tiny-flower shirt, black trousers) by the hand-pump well, pointing one glossy red-nailed finger sharply across the yard as she makes her pointed accusation; locked off.
+- Shot 2, 5–9s: 65mm medium close-up beside the hand-pump well (Sân gạch) — @Net (faded navy-blue tiny-flower shirt, small mole on chin) freezes holding her plastic washbasin close to her waist in quiet stunned hurt, answering softly and plainly; locked off.
+- Shot 3, 9–12s: 65mm close-up in the red-brick courtyard (Sân gạch) — @Diem (fitted wine-red dress, sunglasses pushed up on head, glossy red nails) snaps her chin up coldly and issues her sharp order to search Nết's belongings right now; locked off.
+- Shot 4, 12–15s: 85mm medium close-up looking from inside Gian giữa straight through the open dark wooden bedroom doorway onto @BaHau's wooden bed (Gian giữa / Giường bà Hậu) — @BaHau (faded brown traditional blouse, thin grey cardigan, black velvet headband, completely EMPTY EARLOBES with NO gold earrings) lies propped against her pillows straining to grip the dark wooden bed rail with her weathered functional LEFT hand (weak right arm still at her side) trying to pull herself up toward the courtyard commotion in silent helpless distress; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached previous overcast courtyard frame; locks @BaHau's permanent empty earlobes (NO gold earrings) and thin grey cardigan over her brown blouse, showing her beginning to pull herself up using her LEFT hand so she is not already sitting upright statically for a full minute.
+- Incoming handoff: Continues directly from @Diem turning her sharp gaze left from the veranda step toward the courtyard hand-pump well where @Net stands holding a washbasin.
+- Outgoing handoff: Settles on @BaHau lying propped on her pillows inside the dim left-bay bedroom gripping the wooden bed rail with her LEFT hand in silent distress, while outside @Diem heads into the side doorway to grab @Net's cloth caregiving bag next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Diem stands right facing left toward @Net by the well; @Net stands left facing right toward @Diem; @BaHau looks out from the bedroom doorway toward the courtyard.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, sharp public humiliation vs quiet stunned dignity; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Stepping straight down off the veranda step onto the overcast red bricks, @Diem pivots decisively left toward @Net at the well and begins speaking sharply at 0.4s in her bright clipped 42-year-old voice.
+- 1–2s (Second 2, Shot 1): @Diem points one glossy red-nailed finger straight across the courtyard asking who in this house changes mother's clothes.
+- 2–3s (Second 3, Shot 1): @Diem cuts in sharply asking who else could possibly be responsible, keeping a two-meter distance from @Net.
+- 3–4s (Second 4, Shot 1): @Diem presses her cold accusing stare across the yard as she nears the end of her loaded question.
+- 4–5s (Second 5, Shot 1): @Diem finishes her loaded question cleanly by 4.1s, lowers her pointing finger slightly and closes her mouth firmly watching @Net's stunned stillness across the damp bricks before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium close-up beside the hand-pump well — @Net grips the rim of her plastic laundry washbasin tightly with damp fingers, blinking in quiet shock as she starts answering softly at 5.3s in her clear 30-year-old voice.
+- 6–7s (Second 7, Shot 2): @Net asks gently what her sister-in-law means by saying that, keeping her tone completely respectful and bewildered.
+- 7–8s (Second 8, Shot 2): @Net states plainly that she knows nothing about any missing earrings, holding her honest eyes steady.
+- 8–9s (Second 9, Shot 2): @Net finishes cleanly by 8.2s, closes her mouth and sets the washbasin gently down onto the low brick kerb beside the well in quiet silence before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Close-up on @Diem in her wine-red dress lifting her chin icily and snapping her command at 9.3s in her fast clipped 42-year-old voice.
+- 10–11s (Second 11, Shot 3): @Diem barks sharply not to bother denying it and orders everyone to search Nết's things immediately.
+- 11–12s (Second 12, Shot 3): @Diem finishes cleanly by 11.5s, closes her mouth and strides briskly back toward the open side doorway of the house before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence — medium close-up looking from inside Gian giữa through the open dark wooden bedroom door onto @BaHau lying propped on her white pillows wearing her thin grey cardigan over her faded brown blouse, black velvet headband neat and completely empty earlobes with NO gold earrings clearly visible.
+- 13–14s (Second 14, Shot 4): Hearing the loud accusation outside, @BaHau widens her lucid dark eyes in quiet helpless distress and reaches her weathered functional LEFT hand firmly onto the dark wooden bed rail.
+- 14–15s (Second 15, Shot 4): Keeping her weak right arm still at her side, @BaHau tightens her LEFT fingers around the wooden rail straining carefully to pull herself up toward the open door in silent sorrow. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.1s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, accusing and sharp): "Trong nhà này ai là người thay áo cho mẹ? Còn ai vào đây nữa!"
+- Turn 2, 5.3–8.2s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Northern Hà Nội accent, speaking at a natural, even conversational pace, startled and sincere): "Chị nói thế là sao? Em không biết gì đâu."
+- Turn 3, 9.3–11.5s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, icy and commanding): "Không phải chối! Khám đồ con Nết ngay!"
+- Pacing: @Diem's pointed accusation (0.4–4.1s, silent 4.1–5.3s), @Net's quiet startled denial (5.3–8.2s, silent 8.2–9.3s), @Diem's clipped search command (9.3–11.5s), then silent helpless gaze from @BaHau in the doorway (11.5–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; @BaHau stays 100% silent throughout; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between fast clipped 42yo @Diem and gentle clear 30yo @Net.
+- All speech is over by 11.5s. From 11.5s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: red heels clicking crisply onto damp red brick, soft splash of water inside plastic washbasin, gentle thump of basin set onto stone kerb, chilly morning village air. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), gold earrings on @BaHau's ears, physical touching or pushing between @Diem and @Net, theatrical grimacing, exaggerated expressions, @BaHau speaking aloud, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 12s, jump cuts, extra people in focus, extra or fused fingers, face, headband or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -2,24 +2,24 @@ A single continuous 12-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
 
-[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described.
+[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described. Axis: wooden bedside table + warm lamp + ONLY ONE glass of water on white saucer strictly on LEFT of bed (no extra mugs); dark window.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 12-second continuous shot (50mm medium close-up framing both face and hands (50mm medium shot, locked off), locked off), subtly reframing as the beats unfold with zero cuts.
 
-[PREV STEP] 5 seconds earlier (08-S02, adjacent space): In her studio apartment the young woman in white off camera sits propped comfortably against the white pillows on the bed, scrolling her phone with.... Pick up the narrative momentum immediately in this space from 0.0s.
+[PREV STEP] 5 seconds earlier (08-S02, adjacent space): In her studio apartment the young woman in white off camera sits propped comfortably against the white pillows on the left-centre of the bed (vanit.... Pick up the narrative momentum immediately in this space from 0.0s.
 
 [ACTION] Thao sits on her edge of the bed in the dark; the phone in her hand lights up and buzzes; then Thao holds the phone to her ear and listens; then she lowers it and looks at the screen, its glow on one side of her face; her eyes stay on it; then Her thumb hovers; then she turns the phone face down on the blanket and covers it with her palm.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–10.8s: core continuous silent action at feature-film cadence | 10.8s–12.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 08-S04 (In the quiet warm-lit evening bedroom, the husband off camera rests peacefully asleep under the blanket on the left side o...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 08-S04 (In the quiet warm-lit evening bedroom, the husband off camera rests peacefully asleep under the blanket on the right side...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 
 [SOUND] a wall clock ticking, a fan on low, the street far below; a phone buzzing. No music.
 
-[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.

@@ -7,7 +7,7 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Sơ mi trắng'.
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo khoác nhàu'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 9-second continuous shot (65mm close-up on a folder resting on the wooden bench, Phong's hand from the left, Thao's hand from the right, the page seen at a flat angle, locked off), subtly reframing as the beats unfold with zero cuts.
 

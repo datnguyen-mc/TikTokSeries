@@ -1,23 +1,21 @@
-A single continuous 8-second shot, 16:9, one camera angle, no cuts.
+A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
 
-[PLACE] PITCH-BLACK LATE NIGHT (11:00 PM) — ZERO daylight, ZERO sunlight anywhere! The street outside the doorway is completely dark night; the metal roller shutter is half pulled down; inside the closed shop only two dim warm tungsten bulbs glow over the counter and stove corner, the rest in deep night shadow. A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; closed for the night, the metal shutter half down, only two warm bulbs on over the counter and stove corner, the rest in shadow. Match attached 'Bối cảnh · Quán phở' layout; lighting as described.
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; closed for the night, the metal shutter half down, only two warm bulbs on over the counter and stove corner, the rest in shadow. Late-night darkness outside every window and doorway, lit only by dim warm indoor practical lighting as described (no daylight or sunlit street outside). Match ONLY the architectural layout of attached 'Bối cảnh · Quán phở', keeping the room in realistic night darkness. Axis: half-lowered shutter + counter LEFT, kitchen RIGHT; zero diners; dark night outside, warm bulbs indoors.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
-- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'.
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
+- @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'. [distinct 26-year-old face with dark-brown wavy hair and small dark beauty mark under outer eye corner]
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'. [plain bare 35-year-old face with NO beauty mark and low wooden-pin bun]
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: a worn brown canvas bib apron with one front pocket and long cotton ties, without any print or lettering (Đạo cụ · Tạp dề nâu).
 
-[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-05-S05-END) strictly to lock the exact lighting, room layout, colours and character continuity in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
-
-[CAMERA] Single unbroken 8-second continuous shot (65mm close-up on the apron held out between the two women, Tra's hands on the left, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+[CAMERA] 50mm two-shot in the dim closed phở shop at night (warm bulb over stove corner, pitch-dark street outside half-lowered shutter on left): Tra (26, glossy dark-brown wavy hair, small beauty mark under outer eye corner, white puff-sleeve dress) on the left looking pleadingly at Thao (35, bare face with NO beauty mark, low bun with wooden hairpin, cream blouse) standing still on the right, locked off.
 
 [PREV STEP] 5 seconds earlier (05-S05, same space & light): the husband off camera draws a breath to answer and finds nothing; Tra lowers her wet eyes to the floor. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Tra unties the brown apron with trembling fingers and holds it out to Thao in both hands like an offering, one tear running exactly over the beauty mark under her right eye; then Thao does not take the apron; it hangs in Tra's outstretched hands between them; then Tra lays the brown apron down onto the wooden table between them, covers her face with both hands and runs straight out through the dark glass door behind her on the left while Thao remains standing still on the right (strictly ONE Thao in frame, ZERO camera cut).
+[ACTION] Under the dim night shop light, Tra (clearly 26 with glossy dark-brown wavy hair and small dark beauty mark) steps forward on the left clasping her hands with wet theatrical eyes pleading toward Thao; Thao (clearly 35, bare face without beauty mark, low bun) stands frozen on the right staring quietly without moving.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.2s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
 
@@ -26,8 +24,8 @@ Each named person appears once. Background people stay distant and blurred.
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–1.7s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Tại em hết.
 - 2.1s–3.2s, @Tra (same Hanoi voice): Chị đừng trách anh.
-Silent (lips closed) before 0.8s and after 3.2s until 8.0s. Never repeat any phrase. Never read directions aloud.
+Silent (lips closed) before 0.8s and after 3.2s until 5.0s. Never repeat any phrase. Never read directions aloud.
 
 [SOUND] a fridge humming, a gecko clicking, the street quiet outside; quick footsteps, the door swinging. No music.
 
-[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; any daylight or sunlit street outside; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.

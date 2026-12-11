@@ -2,12 +2,12 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cooler, cleaner tones with a hard white LED edge.
 
-[PLACE] A shared room in a public Hanoi hospital in daytime: metal-framed beds with pale-green sheets, an IV stand, a small steel bedside cabinet, a window with blinds, a doorway to a corridor; cold white light mixed with pale daylight. Match attached 'Bối cảnh · Phòng bệnh' layout; lighting as described.
+[PLACE] A shared room in a public Hanoi hospital in daytime: metal-framed beds with pale-green sheets, an IV stand, a small steel bedside cabinet, a window with blinds, a doorway to a corridor; cold white light mixed with pale daylight. Match attached 'Bối cảnh · Phòng bệnh' layout; lighting as described. Axis: hospital bed headboard fixed on LEFT, corridor doorway on RIGHT across every shot.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
 - @BaLanh (Bà Lành, a 62-year-old Vietnamese woman with grey hair in a low bun and a jade bangle): exact outfit/face/voice of attached 'Bà Lành · Áo bệnh nhân'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 9-second continuous shot (35mm medium-wide in strict profile, Phong kneeling at the bedside on the left, BaLanh propped up in the bed on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 

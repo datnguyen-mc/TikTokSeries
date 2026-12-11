@@ -2,17 +2,17 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: cold blue winter tones, deep shadows.
 
-[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; dressed for a launch party: a red ribbon across the doorway, gold and white balloons, flower stands with blank ribbons, hard white LED light and a glowing ring light; cold winter daylight outside. Match attached 'Bối cảnh · Quán phở khai trương' layout; lighting as described.
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; dressed for a launch party: a red ribbon across the doorway, gold and white balloons, flower stands with blank ribbons, hard white LED light and a glowing ring light; cold winter daylight outside. Match attached 'Bối cảnh · Quán phở khai trương' layout; lighting as described. Axis & crowd: red-ribbon street doorway + counter LEFT, kitchen RIGHT; 6–8 blurred guests; blank ribbons, no readable text.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] 85mm close-up, slow push-in.
 
 [PREV STEP] 5 seconds earlier (28-S06, adjacent space): the kitchen helper off camera sits on a low stool in the alley with a phone propped on her knee, rocking with laughter and tapping her knee. Pick up the narrative momentum immediately in this space from 0.0s.
 
-[ACTION] Behind the counter Phong holds his own phone at chest height; he looks from the phone to the woman in red across the room; his face empties.
+[ACTION] Behind the counter Phong holds his own phone at arms height; he looks from the phone to the woman in red across the room; his face empties.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 

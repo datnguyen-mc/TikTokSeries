@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 9s, 12s; continues immediately around the warm-lit evening tea table in the main room as Diễm smirks coolly delivering the cruel line dividing the land three ways and leaving mother as the youngest brother's share, Tài chuckles smugly, and Lộc refuses to laugh, turning uneasy eyes toward mother's partition, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU/two-shot strictly respecting the locked 5-person night seating map on phản gỗ, 180-degree rule: @Diem (FAR-RIGHT) and @AnhTai (CENTER-RIGHT) strictly SCREEN-RIGHT facing left; @AnhLoc (FAR-LEFT closest to closed bedroom partition) strictly SCREEN-LEFT turning uneasy gaze left straight onto mother's wooden partition.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa buổi tối phản gỗ (Plate C) under identical warm overhead tungsten light (DO NOT attach frame showing Kim/Ngoan standing/frozen — use tight MCU/two-shot framing showing blurred purple silk sleeve of Kim off-left of @AnhTai and blurred pale blue-grey sleeve of Ngoan right beside @AnhLoc at far-left so all 5 remain seated). Strictly NO sunglasses or high heels on @Diem at night indoors, NO alcohol.
+[CAST PRESENCE & WARDROBE LOCK]: @Diem in DI1 night-indoor variant (fitted wine-red dress, uncovered loose chestnut hair with ZERO sunglasses, in socks/socks on wooden platform, glossy red nails, seated FAR-RIGHT); @AnhTai in TA1 (grey business suit, seated CENTER-RIGHT beside @Diem); @AnhLoc in LO1 (pale-blue checked shirt buttoned all the way to collar, thin metal-rimmed glasses, seated FAR-LEFT beside mother's bedroom partition, completely serious — NEVER smiling).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): five tiny white porcelain teacups and ceramic teapot on low tray; @Diem holds tiny teacup at far-right. Action: @Diem sets teacup down delivering 'Đất thì chia ba. Mẹ thì phần chú út. Chú ấy có hiếu mà'; @AnhTai chuckles smugly; pale guilty @AnhLoc refuses to smile and turns nervous gaze straight left toward dark wooden partition. PROP_END (15.0s): @AnhLoc staring silently left at closed wooden bedroom partition.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in evening domestic realism matching the exact warm tungsten evening main room (Gian giữa), natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Warm overhead tungsten ceiling bulb matching the evening main room over the raised wooden platform (phản gỗ) and low tea table, keeping the wooden bedroom partition on the far-left edge dim and shadowed.
+
+[LOCATION]
+The exact same warm-lit evening main room of Bà Hậu's village house (Bối cảnh · Gian giữa nhà bà Hậu): dark lacquered ancestral altar centered behind (NO portrait photo), raised wooden platform (phản gỗ) with low tea table and tiny porcelain cups, dark wooden partition to mother's left-bay bedroom visible at the FAR-LEFT background edge. Match the attached nighttime location plate (Bối cảnh · Gian giữa buổi tối phản gỗ (Plate C)) and the locked five-person evening seating map (Tài center-right, Diễm far-right beside Tài, Kim center-left off-frame, Lộc + Ngoan far-left near mother's wooden bedroom partition — NEVER swapping seats).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; lock the exact evening seating map on phản gỗ (Tài center-right, Diễm far-right beside Tài, Lộc far-left right beside mother's wooden bedroom partition).
+- @Diem = Diễm, 42, glamorous eldest daughter-in-law seated right beside @AnhTai at FAR-RIGHT of the low tea table on phản gỗ; slim, heavy elegant makeup, long straight chestnut-dyed hair worn loose and uncovered, glossy long red manicured nails; fitted wine-red dress, in socks or in thin socks seated on the wooden platform.
+- @AnhTai = Tài, 45, eldest son seated at CENTER-RIGHT of the low tea table right beside @Diem; broad and pot-bellied, fleshy face, side-parted slicked black hair, smug satisfied amusement; grey business suit with open-collared white shirt and no tie, gold wristwatch.
+- @AnhLoc = Lộc, 40, second son seated quietly at the FAR-LEFT corner of the low tea table closest to mother's closed wooden bedroom partition (sharing the far-left partition side with his wife, never swapped); thin, pale narrow face, thin metal-rimmed glasses, neat short hair, uneasy guilty eyes; pale-blue checked shirt buttoned all the way to the collar, grey trousers; completely silent and does NOT smile or laugh.
+Nobody else appears in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 65mm medium close-up at far-right of the warm evening tea table (Gian giữa) — @Diem (fitted wine-red dress, glossy red nails, uncovered loose chestnut hair) sets her tiny porcelain teacup down with a cool smug lift of her eyebrow and retorts briskly that the youngest brother already has his share; locked off.
+- Shot 2, 4–9s: 50mm medium two-shot at center-right and far-right on the raised wooden platform (Gian giữa) — @Diem (fitted wine-red dress, uncovered loose chestnut hair) leans lightly forward delivering the film's chilling tagline splitting the land three ways and assigning mother as the youngest brother's share while @AnhTai (grey business suit, seated center-right right beside her) smirks approvingly; locked off.
+- Shot 3, 9–12s: 65mm medium close-up at center-right on @AnhTai (grey business suit, gold wristwatch) letting out a low smug chuckle around the table and casually endorsing his wife's cruel joke; locked off.
+- Shot 4, 12–15s: 65mm close-up at the FAR-LEFT corner of the tea table right beside mother's wooden bedroom partition (Gian giữa) — @AnhLoc (pale-blue checked shirt buttoned to collar, thin metal-rimmed glasses) does NOT laugh at all; his thin pale face tightens with uneasy guilt as his nervous eyes turn slowly left straight toward the closed dark wooden partition of mother's bedroom; locked off, 100% SILENT of speech.
+- Continuity: matches the exact evening main-room lighting and locked five-person seating map on phản gỗ (Tài center-right, Diễm far-right beside Tài, Kim center-left, Lộc + Ngoan far-left near mother's bedroom partition); delivers the film's viral central thesis ("Đất thì chia ba. Mẹ thì phần chú út. Chú ấy có hiếu mà.") and builds @AnhLoc's guilty silence.
+- Incoming handoff: Continues directly from @AnhTai (center-right) glancing smugly off-right toward @Diem right after Ngoan asks about the youngest brother's share.
+- Outgoing handoff: Settles on pale uneasy @AnhLoc (far-left) turning his quiet guilty gaze straight left toward the dark wooden bedroom partition, motivating the immediate cut right behind that partition onto mother lying awake next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Diem (far-right) and @AnhTai (center-right) face left across the tea table; @AnhLoc (far-left) sits right beside mother's partition turning his eyes left straight toward the closed wooden bedroom partition.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, chillingly casual cruelty spoken as polite dinner-table humor against one brother's quiet uneasy conscience; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): At the far-right corner of the warm tungsten-lit tea table on phản gỗ, @Diem (wine-red dress, uncovered loose chestnut hair) sets her tiny teacup down smoothly with red-nailed fingers and starts speaking coolly at 0.4s in her bright sharp 42-year-old voice.
+- 1–2s (Second 2, Shot 1): @Diem smirks slightly as she says crisply that the youngest brother already has his share after all.
+- 2–3s (Second 3, Shot 1): @Diem finishes her teasing opening line cleanly by 2.5s and holds a brief smug pause letting the table look at her.
+- 3–4s (Second 4, Shot 1): @Diem lifts her chin coolly in silence before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Medium two-shot with @AnhTai seated center-right right beside her — @Diem (far-right, uncovered loose chestnut hair) leans slightly forward resting her red-manicured fingers on the table edge and begins speaking cleanly at 4.3s in her fast clipped 42-year-old voice.
+- 5–6s (Second 6, Shot 2): @Diem delivers the cold division smoothly: the land gets split three ways, and mother goes to the youngest brother.
+- 6–7s (Second 7, Shot 2): Pausing half a beat with a sly curl of her lip, @Diem adds her cutting sarcastic jab about the youngest brother being so filial after all.
+- 7–8s (Second 8, Shot 2): @Diem finishes her cutting line cleanly by 7.9s and closes her mouth smoothly as @AnhTai nods beside her with self-satisfied amusement.
+- 8–9s (Second 9, Shot 2): Soft smug chuckles ripple lightly beside @Diem as she holds a cool triumphant lift of her chin in silence before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Medium close-up on @AnhTai seated center-right chuckling briefly in his grey business suit and starting to speak smoothly at 9.3s in his deep patronizing 45-year-old baritone.
+- 10–11s (Second 11, Shot 3): @AnhTai agrees heartily around the table that it could not be fairer than that.
+- 11–12s (Second 12, Shot 3): @AnhTai finishes cleanly by 11.1s and reaches casually for his teacup with a quiet smug snicker before the cut.
+- 12–13s (Second 13, CUT to Shot 4): Total silence of speech — close-up on pale @AnhLoc seated at the far-left end of the table in his pale-blue checked shirt and thin metal-rimmed glasses, completely unsmiling while low smug chuckles fade softly off-right.
+- 13–14s (Second 14, Shot 4): @AnhLoc swallows awkwardly, his thin fingers gripping his knees quietly under the table.
+- 14–15s (Second 15, Shot 4): @AnhLoc turns his uneasy nervous eyes slowly left straight toward the shadowed wooden partition separating the main room from mother's bedroom. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–2.5s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, cool and teasing): "Chú út có phần rồi đấy thôi."
+- Turn 2, 4.3–7.9s, spoken on camera by @Diem (Vietnamese woman of 42, bright sharp high-mid voice, fast clipped condescending delivery, impatient modern Northern Hà Nội accent, speaking quickly in short lively phrases, every word still clear, sly and cutting): "Đất thì chia ba. Mẹ thì phần chú út. Chú ấy có hiếu mà."
+- Turn 3, 9.3–11.1s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, Northern Hà Nội accent, speaking at a natural, even conversational pace, smug and amused): "Chuẩn quá rồi còn gì nữa!"
+- Pacing: @Diem's smug teaser (0.4–2.5s, silent 2.5–4.3s), her icy viral division punchline (4.3–7.9s, silent 7.9–9.3s), @AnhTai's smug endorsement (9.3–11.1s), then completely silent uneasy gaze from @AnhLoc toward mother's partition (11.1–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; @AnhLoc stays completely silent without laughing; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp smug contrast between bright clipped 42yo @Diem and heavy patronizing 45yo @AnhTai.
+- All speech is over by 11.1s. From 11.1s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: tiny porcelain teacup setting lightly on wooden tray, brief subdued smug chuckles fading down cleanly by 12.2s, faint quiet evening crickets outside in the silent last three seconds. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), sunglasses on head, high heels, portrait photo on ancestral altar, @AnhLoc laughing or smiling, alcohol bottles, theatrical grimacing, exaggerated villainous cackling, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 9s, 12s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

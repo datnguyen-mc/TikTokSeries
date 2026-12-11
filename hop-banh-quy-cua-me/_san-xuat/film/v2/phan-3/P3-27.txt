@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 13s; continues immediately right outside the kitchen doorframe as Kim finishes eavesdropping, jots briskly in her small black leatherette notebook, then strides straight out to the iron gate dialing land broker Hưng on her smartphone to make her own separate play, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight close-up outside dark kitchen doorframe inside Gian giữa (Shot 1) cutting to CAM-A/B exterior iron gate (Shots 2–4), 180-degree rule: @ChiKim glances left toward kitchen steps in Shot 1, then stands facing outward toward overcast village lane at iron gate in Shots 2–4.
+[SET & BACKGROUND LOCK]: Shot 1 exact match to right kitchen doorway jamb of Bối cảnh · Gian giữa nhà bà Hậu (flat floor, zero steps rising up). Shots 2–4 exact match to Bối cảnh · Cổng và ngõ / Bối cảnh · Sân gạch nhìn ra cổng sắt (Plate B) under damp grey November morning skies. Strictly ZERO readable text on notebook or phone screen.
+[CAST PRESENCE & WARDROBE LOCK]: @ChiKim alone in KI1 (heavy-set 48yo, loose purple silk blouse and wide trousers, many thin gold bangles on both wrists, black leather handbag slung at side).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @ChiKim holds open small thick black leatherette notebook with ballpoint pen (Đạo cụ · Sổ bìa đen của Kim) just outside kitchen doorframe. Action: @ChiKim scribbles one crisp unreadable note (recording Ngoan's boast of a paper solely under Lộc's name), strides to iron gate, reads Hưng's number from notebook, taps digits onto dark smartphone, tucks notebook cleanly into black leather handbag, and calls Hưng privately. PROP_END (15.0s): @ChiKim lowering dark smartphone beside iron gate with tight calculating satisfaction.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism matching the overcast grey November morning light, crisp calculating businesslike rhythm, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Shot 1 (0–4s): cool shadowed indoor grey morning light right beside the dark wooden kitchen doorframe inside the main room; Shots 2–4 (4–15s): flat overcast grey November morning outdoor daylight at the open iron gate overlooking the quiet concrete village lane.
+
+[LOCATION]
+Shot 1: right outside the dark wooden kitchen doorway jamb inside Bà Hậu's main room (Gian giữa). Shots 2–4: the iron gate of Bà Hậu's village house opening onto the quiet damp concrete village lane under overcast grey morning skies (match attached: Bối cảnh · Cổng và ngõ).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces, clothes and props only — never copy their grey studio backgrounds and never flash a reference card; Kim is already poised beside the dark wooden kitchen doorframe in the first frame.
+- @ChiKim = Kim, 48, eldest daughter, goldsmith-shop owner; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, black leather handbag slung at her side, holding her small thick black leatherette notebook with ballpoint pen (Đạo cụ · Sổ bìa đen của Kim) in Shots 1–2 and a plain dark smartphone in Shots 2–4.
+- Prop (attached: Đạo cụ · Sổ bìa đen của Kim): small thick black leatherette notebook with a ribbon marker and ballpoint pen clipped to it, zero readable writing.
+Nobody else appears in the shot.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 65mm close-up tightly framed right outside the dark wooden kitchen doorframe (Gian giữa) — @ChiKim (loose purple silk blouse, thin gold bangles) pulls back smoothly from listening by the jamb, her sharp calculating eyes gleaming as she opens her small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim), scribbles one crisp decisive unreadable note recording Ngoan's secret scheme to put the land solely in Lộc's name, and keeps the notebook tucked cleanly in hand as she heads for the front gate; locked off, 100% SILENT of speech.
+- Shot 2, 4–8s: 50mm medium shot at the open iron gate overlooking the damp grey village lane (Cổng và ngõ) — @ChiKim (loose purple silk blouse, gold bangles, black leather handbag) steps swiftly up beside the iron gate post, glances briskly down at Hưng's phone number already jotted inside her open small black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim), taps the digits cleanly onto her smartphone, tucks the notebook neatly into her handbag, lifts the phone to her ear and opens her brisk direct call to Hưng; locked off.
+- Shot 3, 8–13s: 65mm tight close-up at the open iron gate (Cổng và ngõ) — @ChiKim (loose purple silk blouse, thin pencilled eyebrows, thin gold bangles gleaming against her wrist holding the phone to her ear) drops her voice half a notch with crisp shrewd precision, asking plainly whether whoever holds title on the sale gets to keep the cash; locked off.
+- Shot 4, 13–15s: 65mm close-up on @ChiKim (loose purple silk blouse, gold bangles) standing by the iron gate listening silently to the answer on the line, a tight satisfied calculating lift touching the corner of her mouth as she lowers the smartphone cleanly from her ear; locked off, 100% SILENT of speech.
+- Continuity: continues directly from the glimpse of purple silk outside the kitchen steps; completes the triple-betrayal setup ("three scheming women, three papers, three separate paths") and prepares Kim's explosive notebook reading on death-anniversary day.
+- Incoming handoff: Cuts straight from the blurred purple silk slipping away outside the upper kitchen steps onto @ChiKim pulling cleanly back from the wooden kitchen doorframe with her black notebook open.
+- Outgoing handoff: Settles on @ChiKim lowering her smartphone beside the iron gate with tight calculating satisfaction, bridging straight into the wide veranda finale showing all three women scattering on three separate paths while mother practices walking with her bamboo cane.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: in Shot 1 @ChiKim glances toward the kitchen steps left before looking down at her notebook; in Shots 2–4 she faces slightly outward toward the overcast lane while speaking privately on her phone.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, crisp sharp businesswoman maneuvering behind closed doors; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Right outside the shadowed dark wooden kitchen doorframe, @ChiKim leans back smoothly after overhearing Ngoan's claim about having a paper putting the land solely in Lộc's name, eyes sharp and alert.
+- 1–2s (Second 2, Shot 1): Flipping open her small thick black leatherette notebook with a faint clink of thin gold bangles, @ChiKim clicks her ballpoint pen briskly.
+- 2–3s (Second 3, Shot 1): @ChiKim jots one rapid firm unreadable entry recording Ngoan's secret scheme to put the land solely in Lộc's name across the page.
+- 3–4s (Second 4, Shot 1): @ChiKim clicks her pen shut, leaves a ribbon marker inside the black notebook and strides briskly out toward the front iron gate carrying the notebook in hand before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Medium shot at the open iron gate in flat overcast grey morning light — @ChiKim steps crisply up beside the iron gate pillar, glances quickly down at Hưng's phone number already jotted inside her open small black leatherette notebook, taps the digits cleanly onto her smartphone and slips the notebook neatly into her black leather handbag.
+- 5–6s (Second 6, Shot 2): Lifting the smartphone to her ear and glancing once back over her shoulder toward the quiet house to ensure nobody is near, @ChiKim starts speaking briskly at 5.0s in her firm 48-year-old alto, greeting Hưng sharply by name.
+- 6–7s (Second 7, Shot 2): @ChiKim identifies herself crisply as the eldest sister calling while keeping her eyes alert along the grey lane.
+- 7–8s (Second 8, Shot 2): @ChiKim finishes her brisk greeting cleanly by 7.5s and pauses half a beat listening to Hưng's answer on the line before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Tight close-up on @ChiKim at the iron gate holding the smartphone firm with her gold-bangled wrist, starting to speak sharply and directly at 8.3s in her calculating 48-year-old alto.
+- 9–10s (Second 10, Shot 3): @ChiKim gets straight to business, asking Hưng bluntly about selling the land.
+- 10–11s (Second 11, Shot 3): @ChiKim asks with crisp composed precision: whoever's name stands on the ownership deed is the one who holds the money, right?
+- 11–12s (Second 12, Shot 3): @ChiKim presses her shrewd pointed tone cleanly to the end of her question.
+- 12–13s (Second 13, Shot 3): @ChiKim finishes her shrewd pointed question cleanly by 12.3s, snaps her mouth shut and holds her sharp dark eyes fixed silently down the grey village lane listening intently before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — close-up on @ChiKim listening calmly to confirmation on the line; one tiny cool satisfied lift touches the corner of her lips.
+- 14–15s (Second 15, Shot 4): @ChiKim lowers the smartphone cleanly from her ear and taps end-call with crisp decisive finality. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two crisp turns by @ChiKim in this order, each said exactly once (no subtitles):
+- Turn 1, 5.0–7.5s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, Northern Hà Nội accent, speaking at a natural, even conversational pace, brisk and direct): "Cậu Hưng đấy à? Chị là chị cả đây."
+- Turn 2, 8.3–12.3s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, Northern Hà Nội accent, speaking at a natural, even conversational pace, lowered and shrewdly pointed): "Này cậu, nếu bán, ai đứng tên thì người ấy cầm tiền đúng không?"
+- Pacing: silent notebook logging outside the kitchen doorframe and checking Hưng's number at the iron gate (0.0–5.0s), @ChiKim's brisk gate greeting (5.0–7.5s, silent 7.5–8.3s), her sharp ownership-and-money question (8.3–12.3s), then silent satisfied hang-up (12.3–15.0s).
+- Throughout, only @ChiKim speaks on camera (no audible voice from the phone earpiece); zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), crisp mature calculating 48-year-old alto for @ChiKim.
+- All speech is over by 12.3s. From 12.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: crisp ballpoint click and rapid pen scratch on paper, soft leatherette snap of notebook closing, thin gold bangles clinking softly as hand lifts smartphone, quiet overcast grey morning village lane air. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable writing in the black notebook or on the phone screen, audible phone earpiece voice, theatrical grimacing, exaggerated villainous expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 13s, jump cuts, extra people, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

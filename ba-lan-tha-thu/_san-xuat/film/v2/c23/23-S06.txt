@@ -2,20 +2,18 @@ A single continuous 7-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
 
-[PLACE] The small old kitchen-living room of a ground-floor house deep in a narrow Hanoi alley: yellowed lime walls, a wooden altar shelf holding only an incense bowl, a vase of yellow chrysanthemums and one old teacup (no portrait), a small table with two low stools, a nail in the wall beside a charcoal stove where an old ladle hangs, a door open onto the alley; grey morning light. Match attached 'Bối cảnh · Nhà bà Lành' layout; lighting as described.
+[PLACE] The small old kitchen-living room of a ground-floor house deep in a narrow Hanoi alley: yellowed lime walls, a wooden altar shelf holding only an incense bowl, a vase of yellow chrysanthemums and one old teacup (no portrait), a small table with two low stools, a nail in the wall beside a charcoal stove where an old ladle hangs, a door open onto the alley; grey morning light. Match attached 'Bối cảnh · Nhà bà Lành' layout; lighting as described. Axis: altar shelf LEFT (incense + yellow flowers only), plain bare yellow plaster wall centre (NO calendar, NO pictures, NO extra pans or wall ladle), alley door RIGHT.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @BaLanh (Bà Lành, a 62-year-old Vietnamese woman with grey hair in a low bun and a jade bangle): exact outfit/face/voice of attached 'Bà Lành · Áo cánh mận'.
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
-
-[PROPS] Match attached object(s) exactly: an old long soup ladle with a dented aluminium bowl and a dark worn wooden handle ending in a loop of red string (Đạo cụ · Muôi cán gỗ).
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [CAMERA] Single unbroken 7-second continuous shot (50mm two-shot, BaLanh on the left, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 
 [PREV STEP] 5 seconds earlier (23-S05, adjacent space): Morning: the child off camera eats a small bowl of phở before school; her father sits opposite, watching her eat as if it were a miracle, and holds.... Pick up the narrative momentum immediately in this space from 0.0s.
 
-[ACTION] BaLanh, home from hospital, nods over her tea with quiet satisfaction; Thao answers without any; then Thao's eyes rest on the old ladle hanging on its nail; she does not look relieved.
+[ACTION] BaLanh, home from hospital, nods gently over her teacup on the left with quiet relief; Thao answers calmly on the right without smiling, her eyes resting quietly on the single old wooden-handled ladle hanging on its nail on the plain yellow plaster wall.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.8s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.8s–7.0s: silent reaction & steady final hold (lips closed, props fixed).
 

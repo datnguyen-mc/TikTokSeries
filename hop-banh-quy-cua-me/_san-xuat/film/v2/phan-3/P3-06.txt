@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s, 13s; continues immediately in the exact same overcast red-brick courtyard as Nghĩa steps steadily in front of Nết to shield her and Tài delivers a cold ultimatum forcing him to choose between his wife and his mother, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight two-shot and OTS/MCU across damp courtyard bricks, 180-degree rule: @Nghia and @Net strictly SCREEN-LEFT facing right; @AnhTai strictly SCREEN-RIGHT facing left (ZERO physical pushing or pushing).
+[SET & BACKGROUND LOCK]: Exact match to attached spilled-clothes courtyard frame and Bối cảnh · Sân gạch nhìn ra cổng sắt (Plate B). Scattered shirts, green oil bottle, and paper medical booklet remain on damp bricks; softly blurred purple silk edge of Kim and wine-red edge of Diễm stand off-right behind @AnhTai so family onlookers do not evaporate; blurred neighbors peer behind iron gate.
+[CAST PRESENCE & WARDROBE LOCK]: @Nghia in NG1 (faded blue denim work jacket with small mended patch on left shoulder over grey T-shirt, dark grease-stained trousers, ALL TEN FINGERTIPS BLACK WITH ENGINE GREASE); @Net in NE1 (faded navy-blue tiny-flower shirt, black trousers, standing directly behind @Nghia's left shoulder); @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): scattered folded shirts, green oil bottle, and paper medical booklet still lying on center red bricks. Action: @Nghia steps calmly in front of @Net shielding her without touching anyone; @AnhTai delivers 'Mày chọn vợ hay chọn mẹ?'; @Net touches @Nghia's faded denim sleeve; faint strained sound from inside doorway turns @Nghia's head sharply right. PROP_END (15.0s): @Nghia turning silent resolute gaze right toward the dark bedroom doorway.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in village realism identical to the attached previous overcast courtyard frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Cool flat overcast grey November morning daylight identical to the attached previous courtyard frame across the damp red bricks, ochre house walls and open iron gate.
+
+[LOCATION]
+The exact same overcast November red-brick courtyard of Bà Hậu's village house from the attached previous courtyard frame: scattered worn shirts, green oil bottle and medical booklet still lying on the center red bricks, hand-pump well on the left, front veranda steps on the right, and blurred out-of-focus neighbors still peering quietly behind the iron gate in the distant background. Match the attached previous courtyard frame identically.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the overcast damp red bricks, scattered garments and veranda from the attached previous courtyard frame; ZERO physical pushing or contact between brothers.
+- @Nghia = Nghĩa, 34, youngest son, village repairman; thin, dark tanned skin, short untidy black hair, honest determined face, all ten fingertips permanently stained black with engine grease; faded blue denim work jacket with a small mended patch on the left shoulder over a grey T-shirt, dark grease-stained work trousers, worn canvas shoes.
+- @Net = Nết, 30, gentle youngest daughter-in-law standing directly behind @Nghia's left shoulder; slim, sun-browned skin, round face, worried eyes, small mole on chin, black hair in a low ponytail, no makeup; faded navy-blue cotton shirt with tiny white flowers, sleeves rolled to elbow, plain black trousers, plastic sandals.
+- @AnhTai = Tài, 45, eldest son stepping down from the veranda onto the RIGHT bricks; broad and pot-bellied, fleshy face, side-parted slicked black hair, stern patronizing expression; grey business suit with open-collared white shirt and no tie, gold wristwatch, polished black shoes.
+Blurred village neighbors remain far back behind the iron gate.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium two-shot in the overcast red-brick courtyard (Sân gạch) beside the scattered clothes — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-blackened fingers) steps steadily in from the left and plants himself calmly right in front of @Net (faded navy-blue tiny-flower shirt, black trousers) shielding her with quiet dignity, looking firmly right toward his older brother; locked off.
+- Shot 2, 5–9s: 65mm medium close-up on the right side of the red-brick courtyard (Sân gạch) — @AnhTai (grey business suit, open-collared white shirt, gold wristwatch) stands squarely facing left with heavy commanding sternness, snapping his cold ultimatum forcing @Nghia to choose between wife and mother; locked off.
+- Shot 3, 9–13s: 65mm over-the-shoulder close-up past @Nghia (faded blue denim work jacket)'s mended left shoulder onto @Net (faded navy-blue tiny-flower shirt, small mole on chin) gently touching his faded denim sleeve with quiet fear that he will clash with his brother, whispering urgently to calm him; locked off.
+- Shot 4, 13–15s: 85mm close-up of @Nghia (faded blue denim work jacket) standing completely still with quiet resolute jaw, his eyes shifting sharply toward the open wooden bedroom doorway off-right at a faint sound from inside the house; locked off, 100% SILENT of speech.
+- Continuity: continues seamlessly from the attached previous overcast courtyard frame; preserves @Nghia's mended left shoulder patch and ten grease-stained fingertips and plants the viral question "Mày chọn vợ hay chọn mẹ?".
+- Incoming handoff: Continues immediately as @Nghia finishes crossing from the iron gate straight into the courtyard right beside @Net and her spilled belongings.
+- Outgoing handoff: Settles on @Nghia glancing sharply toward the dark wooden bedroom doorway off-right as a faint strained sound draws attention toward mother's room next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Nghia and @Net stand left facing right toward @AnhTai; @AnhTai stands right facing left toward @Nghia.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, quiet working-class protective backbone vs cold elder-brother coercion; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Striding steadily across the overcast red bricks from left, @Nghia plants himself squarely in front of @Net shielding her peacefully, grease-blackened hands hanging steady at his sides, and starts speaking low and firm at 0.8s in his husky 34-year-old baritone.
+- 1–2s (Second 2, Shot 1): @Nghia declares plainly and steadily that his wife would never steal anything.
+- 2–3s (Second 3, Shot 1): @Nghia asks his older siblings quietly not to falsely accuse her, keeping his voice controlled and completely respectful.
+- 3–4s (Second 4, Shot 1): @Nghia holds his ground firmly without stepping closer as he brings his plain defense to a steady finish.
+- 4–5s (Second 5, Shot 1): @Nghia finishes speaking cleanly by 4.1s and closes his mouth, leaving a cold heavy beat across the red bricks as @Net watches anxiously from behind his shoulder before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium close-up on @AnhTai in his grey business suit standing squarely on the right bricks, gesturing briefly once toward the spilled garments as he starts speaking loudly at 5.2s in his deep commanding 45-year-old baritone.
+- 6–7s (Second 7, Shot 2): @AnhTai barks coldly that the proof is right before everyone's eyes.
+- 7–8s (Second 8, Shot 2): @AnhTai fixes a harsh patronizing stare on his youngest brother and snaps his blunt ultimatum: choose your wife or choose mother.
+- 8–9s (Second 9, Shot 2): @AnhTai finishes cleanly by 8.3s and shuts his mouth tight, folding his hands with heavy authority before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Over-the-shoulder close-up past @Nghia's faded blue denim shoulder onto @Net gently placing her fingertips on his sleeve, starting to whisper anxiously at 9.4s in her soft clear 30-year-old voice.
+- 10–11s (Second 11, Shot 3): @Net begs @Nghia quietly not to argue with his eldest brother lest mother grow upset.
+- 11–12s (Second 12, Shot 3): @Net lowers her voice softly in quiet devotion as she reaches the end of her anxious plea.
+- 12–13s (Second 13, Shot 3): @Net finishes cleanly by 12.1s and keeps her hand lightly on his denim cuff in tense silence before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — close-up on @Nghia holding his quiet steady jaw as a faint wooden creak sounds from the house veranda off-right.
+- 14–15s (Second 15, Shot 4): @Nghia's eyes dart immediately right toward the dark bedroom doorway in quiet alarm. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.8–4.1s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, Northern Hà Nội accent, speaking at a natural, even conversational pace, calm and steadfast): "Vợ em không bao giờ lấy. Anh chị đừng đổ oan."
+- Turn 2, 5.2–8.3s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, Northern Hà Nội accent, speaking at a natural, even conversational pace, cold and sharp): "Bằng chứng ngay trước mắt. Mày chọn vợ hay chọn mẹ?"
+- Turn 3, 9.4–12.1s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Northern Hà Nội accent, speaking at a natural, even conversational pace, hushed and pleading): "Anh ơi… đừng cãi anh cả kẻo mẹ buồn."
+- Pacing: @Nghia's calm shield of his wife (0.8–4.1s, silent 4.1–5.2s), @AnhTai's booming ultimatum (5.2–8.3s, silent 8.3–9.4s), @Net's quiet anxious plea (9.4–12.1s), then silent look toward the creaking bedroom door (12.1–15.0s).
+- Throughout, only the active on-screen speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between quiet husky 34yo @Nghia, heavy booming 45yo @AnhTai and soft clear 30yo @Net.
+- All speech is over by 12.1s. From 12.1s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: steady canvas-shoe steps stopping on damp red brick, faint rustle of denim sleeve, chilly November morning breeze, soft wooden bed creak faintly audible from inside the house at 13.4s. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), motorbike, physical pushing, grabbing or confrontation, clean unstained fingers on @Nghia, theatrical grimacing, exaggerated screaming or melodrama, blurry faces on principal actors, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 9s, 13s, jump cuts, extra people in sharp focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -1,0 +1,65 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 8s, 13s; continues immediately inside the exact same noon memorial-feast main room as Bà Hậu reaches into the very bottom of the dusty red-string blue metal tin, lifts out four tiny tarnished old silver baby bracelets tied with yellow, green, white, and red threads, lays them neatly in a row on the table telling her children she kept their first-month baby bracelets for nearly fifty years, and gently holds up the yellow-threaded one that belonged to Kim as a newborn, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, 85mm macro inside open blue tin (Shot 1) and tight MCU shot-reverse-shot between head-left and center-right (Shots 2–4), 180-degree rule: @BaHau strictly SCREEN-LEFT facing down onto tin and softly right toward @ChiKim; @ChiKim strictly SCREEN-RIGHT facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa ngày giỗ (Plate C) & Bối cảnh · Gian giữa góc buồng trái (Plate B) + attached previous frame. Tight MCU keeps blurred adjacent seated family shoulders in edge depth of field; ZERO empty chairs, ZERO alcohol, ZERO drawings or text on plain blue tin.
+[CAST PRESENCE & WARDROBE LOCK]: @BaHau in BH3 (plum-red velvet áo dài, black velvet headband, EMPTY EARLOBES, weak right arm still, lifting tiny bracelets strictly with functional LEFT hand); @ChiKim in KI2 (dark emerald-green velvet áo dài, many thin gold bangles on both wrists, standing subdued at center-right).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): open dusty plain solid-blue metal tin, yellowed 4-box diagram, and closed black leatherette notebook on dark tabletop before @BaHau. Action: @BaHau reaches LEFT hand to bottom of blue tin, lifts out four tiny tarnished silver baby bracelets tied with faded yellow, green, white, and red threads (Đạo cụ · Bốn vòng bạc), lays all four neatly in a row on wood, then lifts the YELLOW-threaded bracelet toward @ChiKim. PROP_END (15.0s): @BaHau holding yellow-threaded tiny silver baby bracelet toward quivering tear-rimmed @ChiKim, with the other three bracelets (green, white, red) lined on tabletop.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, delicate gleam of four tiny tarnished silver baby bracelets with faded colored threads resting on dark wood, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the dark wooden feast table, catching soft silver patina and tiny colored threads against dark timber.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front with modest dishes (ZERO alcohol), open dusty plain solid-blue metal tin, yellowed four-box diagram, and closed small black notebook resting before Bà Hậu at the left head of the table, softly blurred relatives watching in hushed stillness.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @BaHau = Bà Hậu, 72, small dignified grandmother seated upright at the left head of the feast table; deeply wrinkled face, soft deep maternal tenderness in her dark eyes, freshly wrapped black velvet headband (khăn vấn), NO earrings (empty earlobes clearly visible); wearing her traditional plum-red velvet áo dài over black satin trousers, working gently with her functional LEFT hand while her weak resting right arm rests still.
+- @ChiKim = Kim, 48, heavy-set eldest daughter standing quiet and subdued across the feast table at center-right; square face softened by sudden shock and rising emotion, thin pencilled eyebrows, short permed dark hair, heavy thin gold bangles on both wrists contrasting sharply with the tiny baby silver bracelet; wearing her dark emerald-green velvet áo dài.
+Softly blurred relatives watch silently in the background without drawing focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–3s: 85mm tight macro insert peering into the open dusty plain solid-blue metal tin on the dark tabletop (Gian giữa nhà bà Hậu) — @BaHau (plum-red velvet áo dài)'s weathered LEFT hand reaches gently to the very bottom of the plain tin and lifts out four tiny tarnished old silver baby bracelets, each tied with a short faded thread of a different color: yellow, green, white, and red (Đạo cụ · Bốn vòng bạc); locked off, 100% SILENT of speech.
+- Shot 2, 3–8s: 50mm medium shot at the left head of the feast table (Gian giữa nhà bà Hậu) — @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) places all four tiny silver baby bracelets gently side-by-side in a neat row on the dark wood right beside the yellowed diagram, stating slowly that these are their first-month baby bracelets kept by mother for nearly fifty years; locked off.
+- Shot 3, 8–13s: 65mm close-up on @BaHau (plum-red velvet áo dài, black velvet headband, empty earlobes with NO earrings) at head-left (Gian giữa nhà bà Hậu) — lifting the tiny tarnished silver bracelet tied with faded yellow thread tenderly between her wrinkled LEFT thumb and forefinger, @BaHau gazes softly right across at @ChiKim saying this yellow-threaded one belonged to Kim when she was first born; locked off.
+- Shot 4, 13–15s: 65mm reverse close-up at center-right along the feast table (Gian giữa nhà bà Hậu) — @ChiKim (dark emerald-green velvet áo dài, thin gold bangles) lifts her eyes straight left onto the tiny yellow-threaded silver baby bracelet in her mother's hand, her jaw quivering slightly in stunned overwhelming recognition; locked off, 100% SILENT of speech.
+- Continuity: picks up directly from @ChiKim biting her lip beside the closed black notebook; introduces the emotional centerpiece prop — the four tiny silver baby bracelets tied with colored threads kept for nearly fifty years (matching 48-year-old Kim's age).
+- Incoming handoff: Continues immediately at 0–1s inside the hushed noon main room as @BaHau reaches her weathered left hand down to the bottom of the open dusty blue tin.
+- Outgoing handoff: Settles cleanly on @ChiKim's quivering jaw and widening wet eyes locked onto the tiny yellow-threaded silver baby bracelet held softly toward her by mother.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @BaHau at head-left looking down at the tiny bracelets and warmly right at @ChiKim; @ChiKim at center-right staring left straight at the tiny yellow-threaded bracelet.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, tiny tarnished baby silver silently dwarfing adult greed and heavy gold bangles; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Total silence — macro insert into the open dusty plain solid-blue metal tin on the dark wooden table (Gian giữa nhà bà Hậu); @BaHau's weathered LEFT fingers reach gently to the very bottom of the tin.
+- 1–2s (Second 2, Shot 1): Her aged fingers lift out a small clinking cluster of four tiny tarnished old silver baby bracelets tied with faded yellow, green, white, and red threads (Đạo cụ · Bốn vòng bạc).
+- 2–3s (Second 3, Shot 1): The four tiny silver loops catch mild late-year midday daylight as @BaHau brings them gently out above the rim of the tin before the cut.
+- 3–4s (Second 4, CUT to Shot 2): Medium shot at head-left (Gian giữa nhà bà Hậu) — @BaHau in her plum-red velvet áo dài and empty earlobes sets the four tiny silver baby bracelets neatly side-by-side on the dark tabletop and begins speaking softly at 3.3s in her weathered 72-year-old voice.
+- 4–5s (Second 5, Shot 2): @BaHau names them plainly as the children's first-month baby bracelets, her wrinkled left fingers smoothing the four tiny colored threads neatly beside one another.
+- 5–6s (Second 6, Shot 2): @BaHau says gently that mother kept every single one of them safely for nearly fifty years.
+- 6–7s (Second 7, Shot 2): @BaHau holds her calm tender tone steadily through the closing words of her memory.
+- 7–8s (Second 8, Shot 2): @BaHau finishes her tender unhurried sentence cleanly by 7.4s and rests her weathered lips gently closed as deep hushed awe settles over the four miniature silver rings before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Close-up on @BaHau (plum-red velvet áo dài, empty earlobes) at head-left — her wrinkled LEFT fingertips gently pick up the tiny silver baby bracelet tied with faded yellow thread and she speaks softly at 8.3s in her weathered 72-year-old voice.
+- 9–10s (Second 10, Shot 3): Holding the tiny silver hoop softly toward @ChiKim off-right, @BaHau says this yellow-threaded one.
+- 10–11s (Second 11, Shot 3): @BaHau smiles faintly with deep aching love, saying it belonged to her eldest daughter Kim right when she was newly born.
+- 11–12s (Second 12, Shot 3): @BaHau extends the tiny silver hoop tenderly toward her daughter as she completes the warm closing syllable.
+- 12–13s (Second 13, Shot 3): @BaHau finishes cleanly by 12.4s, holding the tiny yellow-threaded silver bracelet gently forward in pin-drop tenderness before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — reverse close-up on @ChiKim at center-right in her dark emerald-green velvet áo dài; her eyes lift straight left onto the tiny tarnished silver loop tied with yellow thread.
+- 14–15s (Second 15, Shot 4): Her sharp jaw trembles softly and warm tears well bright along her lower eyelids in stunned silent recognition. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 3.3–7.4s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, quiet tender memory): "Vòng đầy tháng của chúng mày. Mẹ giữ… gần năm chục năm."
+- Turn 2, 8.3–12.4s, spoken on camera by @BaHau (old Vietnamese grandmother of 72, thin slightly raspy weathered elderly voice with a gentle tremble, slow plain unhurried cadence, warm Northern Hà Nội rural accent, speaking slowly in deliberate short segmented clusters with natural pauses, soft aching maternal warmth): "Chiếc chỉ vàng này… là của cái Kim… hồi mới đẻ đấy."
+- Pacing: silent unveiling of the four tiny silver baby bracelets (0.0–3.3s), @BaHau's gentle explanation (3.3–7.4s) and offering of the yellow-threaded bracelet (8.3–12.4s), then silent overwhelmed recognition on @ChiKim (12.4–15.0s).
+- Throughout, only @BaHau moves the lips; @ChiKim stays completely silent; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), soft weathered slow 72yo @BaHau.
+- All speech is over by 12.4s. From 12.4s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: tiny delicate silver clink of four miniature baby bracelets lifted gently from the metal tin, four soft crisp metallic taps as each small silver bracelet settles onto dark wood, absolute breathless indoor stillness. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), engraved letters or names on the tiny silver bracelets, cookie illustrations or patterns on the plain solid-blue metal tin, gold earrings on @BaHau (her earlobes MUST stay unadorned here), alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 3s, 8s, 13s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

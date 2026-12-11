@@ -2,19 +2,17 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: warm golden tones with a soft steam haze.
 
-[PLACE] The pavement outside the phở shop late at night: closed metal shutters along the street, the shop's own shutter half raised with warm light spilling through a glass door panel, old trees, one streetlamp, a parked scooter without badges. Match attached 'Bối cảnh · Trước cửa quán' layout; lighting as described.
+[PLACE] The pavement outside the phở shop late at night: closed metal shutters along the street, the shop's own shutter half raised with warm light spilling through a glass door panel, old trees, one streetlamp, a parked scooter without badges. Late-night darkness outside every window and doorway, lit only by dim warm indoor practical lighting as described (no daylight or sunlit street outside). Match ONLY the architectural layout of attached 'Bối cảnh · Trước cửa quán', keeping the room in realistic night darkness.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-04-S02-END) strictly to lock the exact lighting, room layout, colours and character continuity in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
-
-[CAMERA] 85mm close-up through the glass from inside, reflections of two figures drifting across her face, slow push-in.
+[CAMERA] 85mm close-up of Thao standing outside the dark night glass shop door looking in through the glass panel, warm light from inside catching her face, locked off. Eyeline: looking toward screen-right into the shop.
 
 [PREV STEP] 5 seconds earlier (04-S03, adjacent space): Inside the closed shop the husband off camera stands close behind the young woman in white off camera and ties a worn brown apron around her waist.... Pick up the narrative momentum immediately in this space from 0.0s.
 
-[ACTION] Thao's face seen through the glass door from inside: her small smile slowly fades; her eyes shift sideways across the dimly lit interior in quiet disbelief, unblinking. Keep the dark night street behind her completely empty with NO tripod or camera gear anywhere on the street.
+[ACTION] Holding the stainless-steel lunch carrier outside the dark shop window at night, Thao's faint expectant expression freezes completely — her smile vanishes instantly, her eyes widen in stunned silent hurt as she watches inside through the glass, lips parting slightly in disbelief without speaking.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 
@@ -24,4 +22,4 @@ Each named person appears once. Background people stay distant and blurred.
 
 [SOUND] crickets in the trees, a distant scooter, a moth tapping the lamp. No music.
 
-[AVOID] On-screen text, logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent.
+[AVOID] On-screen text, camera HUD or viewfinder overlays (no ARRI/ALEXA/fps/lens labels), logos, watermarks, subtitles, brand badges, legible signs/menus/papers/phone screens, chat bubbles; cuts or angle changes; replaying attached previous video clip or adding unlisted people from it; duplicate people, foreground passers-by, teleporting/duplicating props, distorted hands, face/hair/outfit drift, studio backdrop flashes; echoed words, narrator, music; Southern (giọng Nam) or Central (giọng Trung) Vietnamese accent. Any daylight, sunlit street, or bright daytime window outside.

@@ -2,19 +2,19 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
 
-[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described.
+[PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described. Axis: simmering stockpot LEFT, stainless prep table & stacked bowls RIGHT, curtained doorway back-right.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Tạp dề bếp'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[PROPS] Match attached object(s) exactly: a tall dented aluminium stockpot of clear simmering beef broth with marrow bones, charred ginger and onion, steam rising (Đạo cụ · Nồi nước dùng); a worn brown canvas bib apron with one front pocket and long cotton ties, without any print or lettering (Đạo cụ · Tạp dề nâu).
+[PROPS] Match attached object(s) exactly: a tall dented aluminium stockpot of clear simmering beef broth with marrow bones, charred ginger and onion, steam rising (Đạo cụ · Nồi nước dùng).
 
 [CAMERA] Single unbroken 9-second continuous shot (65mm close-up on the gas knob under the stockpot, locked off), subtly reframing as the beats unfold with zero cuts.
 
 [PREV STEP] 5 seconds earlier (18-S02, same space & light): the husband off camera does not quite look at her; then the husband off camera's fingers with the steel watch undo the knot of her apron strings hi.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Thao's hand, the small pale burn scar on her wrist, turns the gas knob; only her hand and forearm are in frame; the blue flame under the stockpot shrinks and goes out; then Thao lifts the loosened brown apron over her head, folds it carefully in four, lays it on the steel prep table and smooths it once with her palm.
+[ACTION] Inside the morning shop kitchen, Thao calmly reaches down and twists the blue gas burner dial OFF beneath the tall simmering stockpot so the flame goes out; then she smoothly lifts the neck loop of her SINGLE brown canvas apron over her head — revealing ONLY her plain grey short-sleeved T-shirt underneath (zero second apron worn on her body) — folds that single brown apron neatly into a square, and sets it gently down on the stainless prep table beside the bowls.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).
 

@@ -1,0 +1,63 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 11s; late afternoon at Bà Xoan's roadside village tea stall as Tài boasts smugly of coming back for filial devotion and Bà Xoan quietly drops a crisp composed reminder about the exact patch of ground under his stool, sound and action continuous across the cuts.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A late-afternoon roadside village tea stall under shade tree, 180-degree rule: @AnhTai strictly SCREEN-LEFT on low plastic stool facing right; @BaXoan strictly SCREEN-RIGHT pouring tea then sitting on red plastic stool facing left.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Quán nước bà Xoan: low worn wooden tea table holding plain red-cased thermos (NO black teapot), small glasses of amber green tea, clear unlabeled peanut candy jar, low plastic stools; across narrow lane in background stand Bà Hậu's green vegetable garden and tall pomelo tree. Strictly NO shop signs or text.
+[CAST PRESENCE & WARDROBE LOCK]: @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch, spinning unmarked car key fob on one finger); @BaXoan in XO1 (faded floral bà ba blouse, black trousers, bamboo hand fan tucked in waistband then drawn in Shot 3).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): @BaXoan standing right pouring amber green tea from plain red-cased thermos into small glass; @AnhTai spinning car key fob carelessly. Action: @AnhTai boasts smugly while lifting tea glass; @BaXoan sets red thermos down, sits on red stool, and gestures calmly with bamboo fan straight down at concrete patch beneath @AnhTai's stool reminding him how wide his family's land used to be; @AnhTai's spinning key fob stops still. PROP_END (15.0s): frozen awkward @AnhTai holding stopped car key fob across from @BaXoan.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in roadside tea-stall realism, golden late-afternoon village texture, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Warm golden late-afternoon late-October sunlight slanting obliquely beneath the wide spreading leaves of the roadside shade tree, dappling the low wooden tea table, glowing amber through glasses of fresh green tea, and casting soft long shadows across the village lane.
+
+[LOCATION]
+Bà Xoan's modest roadside village tea stall at the mouth of the concrete lane under a big leafy shade tree (Bối cảnh · Quán nước bà Xoan): low worn wooden table holding a red-cased thermos, small glasses of amber green tea, a clear jar of peanut candy (no readable labels), and low blue and red plastic stools; directly across the narrow lane in the sunlit background lie the green vegetable garden and tall pomelo tree of Bà Hậu's old house. Match the attached location image (Bối cảnh · Quán nước bà Xoan).
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; both characters are already in place at the sunlit afternoon roadside tea stall.
+- @AnhTai = Tài, 45, eldest son lounging smugly back on a low plastic stool on the LEFT side of the wooden tea table; broad and pot-bellied, fleshy face, side-parted slicked black hair, loud self-satisfied smile; grey business suit with open-collared white shirt and no tie, gold wristwatch, spinning his sleek car key fob carelessly on one finger (no brand logo).
+- @BaXoan = Bà Xoan, 60, lively village tea-stall owner standing calmly beside the right side of the low wooden table pouring green tea in Shot 1, then seated neatly on a low red plastic stool across the right side of the wooden table in Shot 3; round sunburnt face with deep laugh lines, short grey-streaked hair, quick sharp amused eyes; faded floral cotton bà ba blouse, black trousers, worn bamboo hand fan tucked in her waistband and red-cased thermos in hand.
+No other people appear in focus in this sequence.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 45mm medium two-shot at Bà Xoan's afternoon roadside tea stall (Bối cảnh · Quán nước bà Xoan, Bà Hậu's green garden and pomelo tree across the sunlit lane behind) — @AnhTai (grey business suit, open white collar, gold wristwatch, spinning car key fob lightly) lounges back smugly on a low blue plastic stool left, lifting a small glass of green tea as @BaXoan (faded floral bà ba blouse, black trousers) finishes pouring amber tea from a red-cased thermos on the right; @AnhTai speaks loudly right away at 0.5–4.0s boasting smugly that despite being busy he still came back to show filial devotion to mother; locked off.
+- Shot 2, 5–11s: 50mm medium close-up on @BaXoan (faded floral bà ba blouse, bamboo hand fan) seated neatly on her low red plastic stool across the right side of the wooden table after setting the red thermos down — she draws her bamboo fan calmly, gestures casually downward toward the concrete patch beneath @AnhTai's stool, and speaks clearly at 5.4–9.8s delivering her dry pointed reminder about how wide his family's original land used to reach; locked off.
+- Shot 3, 11–15s: 75mm close-up on @AnhTai (grey business suit, open white collar) seated at the tea table — his smug grin freezes stiffly as the car key fob spinning on his finger stops completely still in quiet awkward silence; locked off, 100% SILENT of speech.
+- Continuity: establishes the sunlit afternoon tea stall and directly plants the key fact that the land once stretched right up to where he is sitting — the very plot Tài sold in 2015 to open his company.
+- Incoming handoff: Afternoon exterior chapter under the shade tree — establishes @AnhTai lounging at @BaXoan's roadside tea stall right across from Bà Hậu's pomelo tree and garden.
+- Outgoing handoff: Settles on @AnhTai's frozen awkward expression holding his stopped car key fob across from @BaXoan at the tea table, continuing seamlessly into his stiff excuse and Ngoan's nearby rumor-spreading next.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @AnhTai on left facing right toward @BaXoan; @BaXoan on right facing left toward @AnhTai.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, pompous urban boasting casually punctured by sharp folksy village memory; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Golden late-afternoon medium two-shot at @BaXoan's roadside tea stall beneath the big shade tree; @BaXoan finishes pouring amber green tea from the red thermos as @AnhTai lounges back smugly on his blue plastic stool left, lifting his tea glass and starting immediately at 0.5s in his loud 45-year-old baritone.
+- 1–2s (Second 2, Shot 1): @AnhTai gestures breezily with his tea glass as he boasts smugly that he is terribly busy in the city yet still insists on coming home.
+- 2–3s (Second 3, Shot 1): @AnhTai squares his shoulders proudly, announcing smugly that he came back to show filial devotion to mother.
+- 3–4s (Second 4, Shot 1): @AnhTai finishes his smug boast cleanly by 4.0s and closes his mouth with a loud satisfied grin while @BaXoan sets the red thermos down.
+- 4–5s (Second 5, Shot 1): @AnhTai takes a breezy sip of green tea while spinning his car key fob on one finger in silence before the cut.
+- 5–6s (Second 6, CUT to Shot 2): Medium close-up on @BaXoan seated calmly on her red plastic stool across the right side of the wooden table beside the red thermos; her amused eyes narrow slightly as she starts speaking dryly from 5.4s in her 60-year-old raspy folksy voice.
+- 6–7s (Second 7, Shot 2): @BaXoan slips her bamboo hand fan lightly from her waistband and gives one casual slow wave straight down at the ground beneath @AnhTai's stool.
+- 7–8s (Second 8, Shot 2): @BaXoan remarks effortlessly that his family's original land used to reach all the way out to the exact spot beneath his stool.
+- 8–9s (Second 9, Shot 2): @BaXoan holds her dry unfooled gaze directly on @AnhTai as she delivers the crisp pointed end of her reminder.
+- 9–10s (Second 10, Shot 2): @BaXoan finishes her crisp composed reminder cleanly by 9.8s and closes her mouth with a dry rural smile.
+- 10–11s (Second 11, Shot 2): @BaXoan fans herself calmly once in silent amusement across the table before the cut.
+- 11–12s (Second 12, CUT to Shot 3): Total silence — close-up on @AnhTai lowering his small glass of green tea onto the wooden table, his self-satisfied grin tightening abruptly.
+- 12–13s (Second 13, Shot 3): His right index finger stops twirling the metal car key fob, letting the key drop still against his palm.
+- 13–14s (Second 14, Shot 3): @AnhTai blinks uneasily, his mouth staying completely shut as @BaXoan's dry words sink in.
+- 14–15s (Second 15, Shot 3): Golden afternoon light catches the brief uneasy flicker in @AnhTai's eyes as he tries to recover his poise. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.5–4.0s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, smug patronizing tone, clear steady natural conversational pace): "Tôi bận lắm, nhưng vẫn về báo hiếu mẹ đây bà."
+- Turn 2, 5.4–9.8s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, dry sharp rural Northern Hà Nội accent, clear steady natural conversational pace): "Đất nhà anh ngày xưa rộng đến tận chỗ anh ngồi đấy."
+- Pacing: @AnhTai's smug boast in Shot 1 (0.5–4.0s, ONLY @AnhTai speaks; NEVER give @BaXoan's line to @AnhTai), @BaXoan's crisp pointed reminder in Shot 2 (5.4–9.8s), then awkward silent freeze on @AnhTai in Shot 3 (9.8–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), loud patronizing 45yo male @AnhTai and raspy folksy 60yo female @BaXoan.
+- All speech is over by 9.8s. From 9.8s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: clear gentle pour of hot green tea into small glass, metallic spin then sudden stop of car key fob, light thud of red thermos set on worn wood, soft swish of bamboo fan, afternoon village breeze and distant motorbike passing on the main road. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable labels on candy jar or thermos, car brand logos on key fob, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 11s, jump cuts, extra people crowding the foreground, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

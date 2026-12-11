@@ -1,0 +1,67 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 6s, 9s, 13s; continues immediately inside the exact same noon memorial-feast main room as broker Hưng dismisses Ngoan's stealth thumbprint sheet amidst open family dispute as worthless scrap paper and demands double money back from Diễm, Tài snaps to divide the land by law, and Bà Xoan shoots straight back that their mother is sitting right there alive so whose inheritance is there to split, sound and action continuous across the cuts.
+
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A tight medium beside table edge (Shots 1–2, 4) alternating with CAM-B-COURTYARD reverse on right-front side table (Shot 3), 180-degree rule: @Hung and @BaXoan at SCREEN-RIGHT facing left; @AnhTai at SCREEN-LEFT-CENTER facing right before all eyes swing left in Shot 4.
+[SET & BACKGROUND LOCK]: Shot 3 exact match to Bối cảnh · Gian giữa nhìn ngược ra sân (Plate B) — background behind @BaXoan MUST show ONLY open dark wooden lattice doors and sunlit blurred courtyard guests (STRICTLY NO ancestral altar behind her). Shots 1, 2, 4 exact match to Bối cảnh · Gian giữa ngày giỗ (Plate C) + attached previous frame with blurred shoulders filling every adjacent seat (NO empty chairs, NO alcohol).
+[CAST PRESENCE & WARDROBE LOCK]: @Hung in HG1 (loud floral short-sleeved shirt, beige trousers, thin gold chain, black leather clutch); @AnhTai in TA1 (grey business suit, open-collared white shirt, seated slumped at left-center beside blurred bright red Diễm); @BaXoan in XO1 (faded floral bà ba blouse, black trousers, bamboo fan in waistband).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): Ngoan's unfolded red-thumbprinted A4 sheet (Đạo cụ · Tờ giấy dấu tay) lies flat on dark tabletop; Nghĩa's folded white sheet lies near @AnhTai; returned gold stud earrings rest beside Bà Hậu at head-left. Action: @Hung picks up red-thumbprinted sheet, dismisses it as worthless scrap paper, tosses it flat back down on tabletop demanding double back from Diễm; @AnhTai snaps about law; @BaXoan counters that mother is alive. PROP_END (15.0s): red-thumbprinted sheet lying back on dark tabletop as every face turns cleanly left toward head-left armchair.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism identical to the attached previous main-room frame, crisp grounded legal-and-moral clarity without lecturing, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the long wooden feast table and curling altar incense.
+
+[LOCATION]
+The exact same noon memorial-feast main room (Bối cảnh · Gian giữa nhà bà Hậu) matching the attached previous frame: long horizontal dark-wood memorial feast table centered in front of the rear ancestral altar matching Bối cảnh · Gian giữa ngày giỗ (Plate C) (incense bowl, candlesticks, green pomelos, ZERO portrait photo), long dark wooden feast table in front with modest dishes (ZERO alcohol), Ngoan's unfolded typed A4 thumbprint sheet (Đạo cụ · Tờ giấy dấu tay) lying flat on the tabletop where she placed it earlier, Nghĩa's folded white sheet near Tài at left-center, returned gold stud earrings beside Bà Hậu at head-left, open wooden lattice doors right beside the right-front side table, softly blurred relatives watching attentively in the background.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the main room and feast table from the attached previous frame.
+- @Hung = Hưng, 35, wiry sun-tanned land broker stepping briskly from right-front up to the edge of the feast table; buzz-cut hair, quick restless sharp eyes, thin gold chain on neck; wearing his loud short-sleeved floral shirt, beige trousers, measuring tape on belt, black leather clutch under one arm, picking up the thumbprinted A4 sheet (Đạo cụ · Tờ giấy dấu tay).
+- @AnhTai = Tài, 45, broad pot-bellied eldest son seated slumped at left-center beside the feast table (immediately right of Bà Hậu's head-left chair); fleshy face flushed with desperate frustration, slicked black hair; wearing his grey business suit with open-collared white shirt and no tie, gold wristwatch.
+- @BaXoan = Bà Xoan, 60, lively outspoken village neighbor seated at the right-front side table right by the open lattice doors; round sunburnt face with deep laugh lines, short grey-streaked hair, sharp amused eyes; wearing her faded floral cotton bà ba blouse, black trousers, bamboo hand fan tucked in her waistband.
+Softly blurred family members and relatives remain out of focus in the background without drawing focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–6s: 50mm medium shot beside the main feast table (Gian giữa nhà bà Hậu) — @Hung (loud short-sleeved floral shirt, thin gold chain, black leather clutch) picks up Ngoan's unfolded typed A4 sheet bearing the red thumbprint (Đạo cụ · Tờ giấy dấu tay) off the dark tabletop, inspects it shaking his head sharply in brisk salesman disgust that a stealth thumbprint amidst an open family brawl is worthless scrap paper, tosses it flat back onto the table, and demands double his money back from Diễm at left-center; locked off.
+- Shot 2, 6–9s: 65mm close-up at left-center beside the feast table (Gian giữa nhà bà Hậu) — cornered and desperate, @AnhTai (grey business suit, open-collared white shirt) jerks his chin up and snaps harshly to just divide the land according to the law; locked off.
+- Shot 3, 9–13s: 65mm close-up at the right-front side table near the open lattice doors (Gian giữa nhà bà Hậu) — @BaXoan (faded floral cotton bà ba blouse, black trousers) leans forward briskly shooting back with folksy crisp composed wit that the old mother is sitting right there alive and well so whose inheritance is there to divide; locked off.
+- Shot 4, 13–15s: 50mm medium shot across the main feast table (Gian giữa nhà bà Hậu) — @AnhTai (grey business suit) freezes mute again at left-center while @Hung (loud floral shirt) and the softly blurred relatives swing their eyes cleanly left toward the left head of the table awaiting their mother's response; locked off, 100% SILENT of speech.
+- Continuity: continues directly from @AnhTai's humiliated silence; delivers both legal truths naturally through @Hung (a stealth unnotarized thumbprint amid family dispute is worthless scrap paper, demanding double back) and @BaXoan (no inheritance exists while the owner lives) right before mother calls for the red-string tin.
+- Incoming handoff: Continues immediately at 0–1s inside the exact same silent noon main room as pragmatic @Hung steps from right-front to the table edge picking up the thumbprinted A4 sheet.
+- Outgoing handoff: Settles cleanly as @AnhTai goes speechless again at left-center and every face across the table turns cleanly left toward the head armchair awaiting their mother's reply.
+- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
+- Eyelines: strict 180-degree rule — @Hung standing right-front looking across left; @AnhTai at left-center looking right and left; @BaXoan at right-front side table facing left toward the feast table; in Shot 4 gazes turn cleanly left toward the left head of the table.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, sharp pragmatic broker realism colliding with desperate legal bluffing and instant village common sense; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Second 1, Shot 1): Continuing directly inside the tense noon main room (Gian giữa nhà bà Hậu), @Hung in his loud floral shirt reaches onto the tabletop, lifts the single red-thumbprinted A4 sheet briskly, and starts speaking fast in his slick 35-year-old tenor.
+- 1–2s (Second 2, Shot 1): Shaking his head dismissively, @Hung points out sharply that a stealth thumbprint with the whole family hostile contact like this is completely worthless scrap paper.
+- 2–3s (Second 3, Shot 1): @Hung drops the A4 sheet cleanly flat back onto the wooden tabletop and snaps his sharp gaze straight toward Diễm at left-center.
+- 3–4s (Second 4, Shot 1): @Hung demands crisply that sister Diễm pay him back double as agreed.
+- 4–5s (Second 5, Shot 1): @Hung finishes cleanly by 4.6s, pressing his lips hard shut and tucking his black leather clutch tightly under his arm in tense silence.
+- 5–6s (Second 6, Shot 1): Heavy panic ripples around the table as @AnhTai shifts sharply before the cut.
+- 6–7s (Second 7, CUT to Shot 2): Close-up on @AnhTai (grey business suit, open-collared white shirt) at left-center beside the feast table — cornered and flushed, he jerks his chin up snapping curtly at 6.3s in his heavy 45-year-old baritone.
+- 7–8s (Second 8, Shot 2): @AnhTai snaps defensively that then they should just divide the estate according to the law.
+- 8–9s (Second 9, Shot 2): @AnhTai finishes cleanly by 8.2s, clamping his jaw hard shut and glaring around defensively in brief tense silence before the cut.
+- 9–10s (Second 10, CUT to Shot 3): Close-up on @BaXoan (faded floral bà ba blouse) at the right-front side table near the open lattice doors — she leans forward immediately with sharp folksy scorn and shoots back quickly at 9.3s in her raspy loud 60-year-old voice.
+- 10–11s (Second 11, Shot 3): @BaXoan points out bluntly that the old lady is sitting right there alive and breathing in front of everybody.
+- 11–12s (Second 12, Shot 3): @BaXoan presses forward sharply asking whose inheritance there possibly is to split.
+- 12–13s (Second 13, Shot 3): @BaXoan finishes cleanly by 12.3s and snaps her mouth shut with a dry scoff as softly blurred relatives nod quietly in silent agreement behind her before the cut.
+- 13–14s (Second 14, CUT to Shot 4): Total silence — medium shot at the main feast table showing @AnhTai frozen speechless once more while @Hung lowers his gaze awkwardly.
+- 14–15s (Second 15, Shot 4): Every pair of eyes around the table swings cleanly left toward the head armchair as the room falls completely still awaiting their mother's words. The sequence settles on this as its final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.3–4.6s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, Northern Hà Nội accent, speaking quickly and crisply, cold pragmatic dismissal): "Lăn tay lén, nhà cãi nhau thế này thì giấy lộn hết! Chị Diễm, trả gấp đôi!"
+- Turn 2, 6.3–8.2s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, Northern Hà Nội accent, speaking at a natural curt frustrated snap): "Thì cứ chia theo pháp luật!"
+- Turn 3, 9.3–12.3s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, quick sharp teasing rural Northern Hà Nội accent, speaking quickly and sharply, biting village common sense): "Bà cụ còn sống sờ sờ, thừa kế của ai mà chia?"
+- Pacing: @Hung's rapid legal dismissal and repayment demand (0.3–4.6s), @AnhTai's desperate snap (6.3–8.2s), @BaXoan's instant knockout retort (9.3–12.3s), then tense turning silence toward mother (12.3–15.0s).
+- Throughout, only the active speaker moves the lips; zero voice overlap across any cut. No narrator and no other voices.
+- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast among fast 35yo @Hung, heavy 45yo @AnhTai, and raspy folksy 60yo @BaXoan.
+- All speech is over by 12.3s. From 12.3s to 15.0s nobody says a word.
+- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
+- SFX: dry crisp flick of A4 paper tossed flat onto dark wood, light scrape of Tai's chair shifting defensively, quiet rustle of clothes as everyone turns left toward the head of the table in hushed silence. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable words on the A4 sheet, alcohol bottles or liquor cups, portrait photo on the altar, theatrical grimacing, exaggerated expressions, blurry foreground faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 6s, 9s, 13s, jump cuts, extra people in foreground focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

@@ -1,5 +1,11 @@
 A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 12s; continues immediately from the previous scene across the village lane and at the exact same shaded tea stall, sound and action continuous across the cuts.
 
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, sunlit lane edge facing garden wall (Shot 1) cutting back to shaded tea stall (Shots 2–4), 180-degree rule: @Hung paces garden wall on SCREEN-LEFT then steps behind large tree trunk off-left; @BaXoan sits strictly SCREEN-RIGHT observing shrewdly left over bamboo fan.
+[SET & BACKGROUND LOCK]: Shot 1 exact match to Bối cảnh · Vườn sau và cây bưởi (low brick garden wall along concrete lane, lush mustard beds, tall fruit-laden pomelo tree). Shots 2–4 exact match to Bối cảnh · Quán nước bà Xoan (spread planning map, red-cased thermos, blue plastic stools, dappled tree shade, 100% full-bleed 16:9).
+[CAST PRESENCE & WARDROBE LOCK]: @Hung in HG1 (loud floral short-sleeved shirt, beige trousers, thin gold chain, black leather clutch under arm, measuring tape on belt, sleek smartphone); @BaXoan in XO1 (faded floral bà ba blouse, black trousers, waving woven bamboo hand fan slowly).
+[PROP & MOTION HANDOFF]: PROP_START (0.0s): spread planning map and red thermos on wooden tea table; @Hung clutches black leather clutch pacing along brick garden wall calculating 500 square meters = ten billion. Action: @BaXoan identifies plot as belonging to sick Bà Hậu, mother-in-law of city woman Diễm; @Hung returns across lane ALREADY holding connected smartphone to ear calling Diễm ('Em Hưng môi giới đây. Có tin lớn.') then slips behind big tree trunk to speak privately. PROP_END (15.0s): @Hung speaking urgently behind tree trunk while @BaXoan watches suspiciously over bamboo fan.
+
 [STYLE]
 Photorealistic documentary-grounded Vietnamese live-action rural family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in roadside village realism identical to the attached previous tea-stall frame, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
@@ -7,7 +13,7 @@ Photorealistic documentary-grounded Vietnamese live-action rural family drama se
 Crisp bright autumn morning sunlight across the vegetable garden and pomelo tree in Shot 1; dappled morning shade identical to the attached previous tea-stall frame in Shots 2–4.
 
 [LOCATION]
-Shot 1: the sunlit concrete lane edge looking straight across the low brick garden wall into Bà Hậu's lush vegetable garden of mustard greens and the tall pomelo tree heavy with green fruit (match attached: Bối cảnh · Vườn sau và cây bưởi). Shots 2–4: the exact same roadside tea stall under the large shade tree from the attached previous saved frame — low wooden table with spread paper map, red-cased thermos, small glasses of green tea, blue plastic stools. Match the attached previous tea-stall frame identically.
+Shot 1: the sunlit concrete lane edge looking straight across the low brick garden wall into Bà Hậu's lush vegetable garden of mustard greens and the tall pomelo tree heavy with green fruit (match attached: Bối cảnh · Vườn sau và cây bưởi). Shots 2–4: the roadside tea stall under the large shade tree — low wooden table with spread paper map, red-cased thermos, small glasses of green tea, blue plastic stools (match attached: Bối cảnh · Quán nước bà Xoan).
 
 [CHARACTERS]
 Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the tea stall, dappled shade light, wooden table and paper map from the attached previous saved frame.
@@ -16,9 +22,9 @@ Keep every face, hairstyle and outfit exactly consistent. Attached reference ima
 Nobody else appears in focus.
 
 [SHOT LIST — 4 shots, hard cuts only at the marked seconds]
-- Shot 1, 0–4s: 35mm wide shot from the lane edge facing Bà Hậu's sunlit vegetable garden and tall pomelo tree — @Hung (loud short-sleeved floral shirt, beige trousers, black leather clutch) walks four crisp measuring paces along the low brick fence eyeing the plot width with his clutch under his arm, calculating the huge value aloud; locked off.
-- Shot 2, 4–8s: 65mm medium close-up back at the exact same shaded tea stall from the previous scene — @BaXoan (faded floral bà ba blouse, black trousers) waves her bamboo fan slowly, glancing over toward the old house behind the garden as she casually reveals whose land it is; locked off.
-- Shot 3, 8–12s: 50mm medium shot beside the tea stall — @Hung (loud short-sleeved floral shirt, beige trousers, black leather clutch) stops short as an instant connection clicks in his sharp eyes, pulls his smartphone swiftly from his trousers and puts in an urgent call to Diễm; locked off.
+- Shot 1, 0–4s: 35mm wide shot from the lane edge facing Bà Hậu's sunlit vegetable garden and tall pomelo tree — @Hung (loud short-sleeved floral shirt, beige trousers, black leather clutch) walks briskly along the low brick wall eyeing the wide frontage and deep rectangular garden plot with his clutch under his arm, calculating the huge value aloud; locked off.
+- Shot 2, 4–8s: 65mm medium close-up back at the exact same shaded tea stall from the previous scene — @BaXoan (faded floral bà ba blouse, black trousers) waves her bamboo fan slowly, glancing over toward the old house behind the garden as she casually reveals the plot belongs to sick Bà Hậu, mother-in-law of city woman Diễm; locked off.
+- Shot 3, 8–12s: 50mm medium shot beside the tea stall — @Hung (loud short-sleeved floral shirt, beige trousers, black leather clutch) steps back across the lane ALREADY lifting his connected smartphone to his ear as the line picks up, speaking swiftly and urgently to Diễm; locked off.
 - Shot 4, 12–15s: 50mm medium-wide at the tea stall — @Hung steps quietly around the wide shade tree trunk turning half away to speak privately on his phone while in the foreground @BaXoan (faded floral bà ba blouse, black trousers) narrows her sharp eyes watching him over her bamboo fan in silence; locked off, 100% SILENT of speech.
 - Continuity: continues seamlessly from the attached previous tea-stall frame (same wooden table, paper map, red thermos, dappled shade light).
 - Incoming handoff: Continues immediately as @Hung crosses the narrow lane to pace beside the brick garden wall, then returns to the exact attached shaded tea-stall frame to dial Diễm.
@@ -28,18 +34,18 @@ Nobody else appears in focus.
 
 [TIMELINE — second by second]
 Restrained everyday Vietnamese realism, sharp broker opportunism and watchful rural instinct; one clear physical action per second; clothing stays fully worn.
-- 0–1s (Second 1, Shot 1): Along the sunlit lane border facing the lush rows of mustard greens and tall pomelo tree, @Hung takes brisk even paces estimating the frontage by eye and starts muttering excitedly in his smooth 35-year-old tenor.
-- 1–2s (Second 2, Shot 1): @Hung stops at the corner post eyeing the deep rectangular garden plot, clutching his black leather bag snugly under his arm.
+- 0–1s (Second 1, Shot 1): Along the sunlit lane border facing the lush rows of mustard greens and tall pomelo tree, @Hung walks briskly along the low brick wall eyeing the wide frontage and deep rectangular garden plot, starting to speak excitedly at 0.4s in his smooth 35-year-old tenor.
+- 1–2s (Second 2, Shot 1): @Hung stops near the corner post eyeing the deep rectangular garden plot, clutching his black leather bag snugly under his arm.
 - 2–3s (Second 3, Shot 1): @Hung calculates aloud that it is five hundred square metres worth ten billion, finishing cleanly by 3.0s.
-- 3–4s (Second 4, Shot 1): @Hung whistles softly under his breath in silent admiration of the prime corner plot before the cut.
-- 4–5s (Second 5, CUT to Shot 2): Back at the exact same shaded tea stall from the previous scene, @BaXoan fans herself unhurriedly with her bamboo fan, nodding once toward the old house roof behind the pomelo tree as she begins speaking dryly in her raspy 60-year-old voice.
-- 5–6s (Second 6, Shot 2): @BaXoan tells @Hung calmly that the garden belongs to the elderly grandmother currently sick inside.
-- 6–7s (Second 7, Shot 2): @BaXoan finishes her matter-of-fact remark cleanly by 7.2s and closes her mouth steadily.
-- 7–8s (Second 8, Shot 2): @BaXoan lifts her small glass of green tea calmly in silence before the cut.
-- 8–9s (Second 9, CUT to Shot 3): Beside the tea stall table, @Hung pauses for half a beat as a sharp business spark flashes across his restless eyes; he whips his smartphone smoothly from his beige trousers and taps a contact.
-- 9–10s (Second 10, Shot 3): Lifting the smartphone to his ear immediately, @Hung starts speaking fast and smoothly in his eager 35-year-old salesman tenor.
-- 10–11s (Second 11, Shot 3): @Hung greets Diễm briskly and announces he has huge news for her, finishing cleanly by 11.0s.
-- 11–12s (Second 12, Shot 3): @Hung closes his mouth momentarily waiting for Diễm to answer on the line before the cut.
+- 3–4s (Second 4, Shot 1): @Hung closes his mouth and whistles softly under his breath in silent admiration of the prime corner plot before the cut.
+- 4–5s (Second 5, CUT to Shot 2): Back at the exact same shaded tea stall from the previous scene, @BaXoan fans herself unhurriedly with her bamboo fan, nodding once toward the old house roof behind the pomelo tree as she begins speaking dryly at 4.3s in her raspy 60-year-old voice.
+- 5–6s (Second 6, Shot 2): @BaXoan tells @Hung calmly that the land belongs to sick Bà Hậu inside.
+- 6–7s (Second 7, Shot 2): @BaXoan adds matter-of-factly that she is the mother-in-law of Diễm up in the city.
+- 7–8s (Second 8, Shot 2): @BaXoan finishes her remark cleanly by 7.4s, closes her mouth steadily, and lifts her small glass of green tea calmly in silence before the cut.
+- 8–9s (Second 9, CUT to Shot 3): Stepping back across the lane beside the tea stall table, @Hung is ALREADY lifting his connected smartphone to his ear with a sharp business spark in his restless eyes and starts speaking fast at 8.5s in his eager 35-year-old salesman tenor.
+- 9–10s (Second 10, Shot 3): @Hung greets Diễm briskly and introduces himself smoothly as broker Hưng.
+- 10–11s (Second 11, Shot 3): @Hung lowers his voice eagerly as he tells her he has huge news.
+- 11–12s (Second 12, Shot 3): @Hung finishes cleanly by 11.3s and closes his mouth momentarily listening to Diễm on the line before the cut.
 - 12–13s (Second 13, CUT to Shot 4): Total silence of speech — medium-wide at the shaded tea stall: @Hung turns half away stepping two paces beside the big shade tree trunk to talk privately out of earshot.
 - 13–14s (Second 14, Shot 4): In the shaded foreground behind the wooden tea table, @BaXoan stops waving her bamboo fan and watches @Hung's back with sharp suspicious eyes.
 - 14–15s (Second 15, Shot 4): @BaXoan's shrewd expression hardens subtly as she senses trouble coming for the sick neighbor's land. The sequence settles on this as its final frame.
@@ -47,14 +53,14 @@ Restrained everyday Vietnamese realism, sharp broker opportunism and watchful ru
 [AUDIO]
 - Dialogue in Vietnamese with exact lip-sync, three spoken turns in this order, each said exactly once (no subtitles):
 - Turn 1, 0.4–3.0s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, speaking quickly in short lively phrases, every word still clear, excited and calculating): "Mảnh vườn kia rộng lắm. Năm trăm mét, chục tỷ."
-- Turn 2, 4.3–7.2s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, quick sharp teasing rural Northern Hà Nội accent, speaking at a natural, even conversational pace, calm and plain): "Đất ấy của bà cụ đang ốm bên trong đấy."
-- Turn 3, 8.4–11.0s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, speaking quickly in short lively phrases, every word still clear, urgent and smooth): "Chị Diễm ạ? Em Hưng đây. Có tin cực lớn."
-- Pacing: @Hung's eager valuation (0.4–3.0s, silent 3.0–4.3s), @BaXoan's calm clarification (4.3–7.2s, silent 7.2–8.4s), @Hung's immediate call to Diễm (8.4–11.0s), then suspicious silence over @BaXoan watching him (11.0–15.0s).
+- Turn 2, 4.3–7.4s, spoken on camera by @BaXoan (older Vietnamese village woman of 60, raspy loud folksy mature voice, quick sharp teasing rural Northern Hà Nội accent, speaking at a natural, even conversational pace, calm and plain): "Đất bà Hậu đang ốm, mẹ chồng cô Diễm trên phố."
+- Turn 3, 8.5–11.3s, spoken on camera by @Hung (Vietnamese man of 35, fast smooth slick salesman tenor, eager calculating tone, speaking quickly in short lively phrases, every word still clear, urgent and smooth): "Chị Diễm ạ? Em Hưng môi giới đây. Có tin lớn."
+- Pacing: @Hung's eager valuation (0.4–3.0s, silent 3.0–4.3s), @BaXoan's calm clarification linking sick Bà Hậu to Diễm (4.3–7.4s, silent 7.4–8.5s), @Hung's connected call to Diễm (8.5–11.3s), then suspicious silence over @BaXoan watching him (11.3–15.0s).
 - Throughout, only the active speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
 - Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), crisp contrast between 35yo slick fast @Hung and 60yo raspy rural @BaXoan.
-- All speech is over by 11.0s. From 11.0s to 15.0s nobody says a word.
+- All speech is over by 11.3s. From 11.3s to 15.0s nobody says a word.
 - Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
-- SFX: crisp footsteps pacing on concrete lane edge (0–3s), gentle rhythmic bamboo fan swish, faint smartphone tap, rustling morning leaves in the shade tree, distant village birds. Ambience continues to 15.0s. No music.
+- SFX: crisp footsteps walking briskly along concrete lane edge (0–3s), gentle rhythmic bamboo fan swish, rustling morning leaves in the shade tree, distant village birds. Ambience continues to 15.0s. No music.
 
 [AVOID]
 On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), readable text on the paper map, theatrical grimacing, exaggerated cartoon scheming, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 4s, 8s, 12s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.

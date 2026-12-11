@@ -2,18 +2,18 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
 
-[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; late morning, half the tables taken, flat bright daylight. Match attached 'Bối cảnh · Quán phở' layout; lighting as described.
+[PLACE] A small family-run phở shop on the ground floor of a narrow Hanoi tube house, open at the front onto a tree-lined street: a wooden cashier counter on the left near the entrance, six worn wooden tables with steel stools in the middle, and at the back on the right a doorway with a short faded cloth curtain leading to the kitchen; cream tiled walls, a slow wall fan, baskets of herbs and limes on the tables; no readable signboard, menu or price board anywhere; late morning, half the tables taken, flat bright daylight. Match attached 'Bối cảnh · Quán phở' layout; lighting as described. Spatial lock: sunlit street doorway + wooden cashier counter on LEFT, quiet post-scandal phở shop with only 1–2 sparse blurred diners at rear tables, curtained kitchen doorway on RIGHT.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Tra (Thanh Trà, a beautiful 26-year-old Vietnamese woman with a small beauty mark under the outer corner of her eye (matching the attached reference)): exact outfit/face/voice of attached 'Trà · Váy trắng'.
 - @DauTu (Nhà đầu tư, a stout 50-year-old Vietnamese man in rimless glasses): exact outfit/face/voice of attached 'Nhà đầu tư · Vest xám'.
-Each named person appears once. Background people stay distant and blurred.
+Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[CAMERA] 35mm medium-wide toward the bright doorway, Tra leading on the left, DauTu behind her on the right, locked off.
+[CAMERA] Single unbroken 5-second continuous shot (35mm medium-wide inside the quiet phở shop matching 17-S01's exact axis: open sunlit street doorway + wooden cashier counter on LEFT, curtained kitchen doorway closed at back-RIGHT): Tra in white dress and DauTu in shiny grey suit with rimless glasses and brown leather folder step IN THROUGH THE SUNLIT STREET DOORWAY ON THE LEFT (NEVER emerging from the back kitchen curtain) and walk directly right toward the cashier counter; locked off, zero cuts.
 
 [PREV STEP] 5 seconds earlier (17-S01, same space & light): A calm late morning: the cook off camera carries bowls out, the husband off camera works the till; they pass each other with a careful small nod, a.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Tra steps in from the street in her white dress, and behind her DauTu in his grey suit with a leather folder; both walk straight to the counter.
+[ACTION] Stepping in from the sunlit tree-lined street through the open front doorway on the LEFT (with the curtained kitchen doorway untouched far behind on the right), Tra leads confidently in her white dress followed immediately by DauTu in his grey suit holding his brown leather folder under his arm as both walk straight toward the wooden counter.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 

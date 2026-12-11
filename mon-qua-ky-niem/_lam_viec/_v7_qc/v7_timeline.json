@@ -1,0 +1,1623 @@
+{
+  "version": "V7",
+  "total_dur": 1458.292,
+  "video_dur": 1458.2917,
+  "audio_dur": 1458.2917,
+  "av_drift": 0.0,
+  "clip_count": 170,
+  "black_card_count": 0,
+  "master_lufs": -16.13,
+  "master_tp": -0.85,
+  "master_lra": 22.2,
+  "forensic": {
+    "decode_errors": 0,
+    "black_cards": 0,
+    "freezes": 0,
+    "dead_silences": 0,
+    "blacks_detail": [],
+    "freezes_detail": [],
+    "silences_detail": []
+  },
+  "scenes": {
+    "1": [
+      0.0,
+      40.083
+    ],
+    "2": [
+      39.383,
+      97.55
+    ],
+    "3": [
+      97.15,
+      177.15
+    ],
+    "4": [
+      176.65,
+      313.858
+    ],
+    "5": [
+      313.458,
+      387.458
+    ],
+    "6": [
+      386.958,
+      440.917
+    ],
+    "7": [
+      440.517,
+      546.725
+    ],
+    "8": [
+      546.225,
+      678.225
+    ],
+    "9": [
+      677.825,
+      751.825
+    ],
+    "10": [
+      751.325,
+      851.325
+    ],
+    "11": [
+      850.925,
+      971.717
+    ],
+    "12": [
+      971.217,
+      1048.133
+    ],
+    "13": [
+      1047.633,
+      1109.633
+    ],
+    "14": [
+      1109.283,
+      1189.283
+    ],
+    "15": [
+      1188.933,
+      1300.767
+    ],
+    "16": [
+      1300.367,
+      1390.95
+    ],
+    "17": [
+      1390.25,
+      1458.25
+    ]
+  },
+  "timeline": [
+    {
+      "cid": "S01-CO01_S14-C02",
+      "orig_cid": "S14-C02",
+      "scene": 1,
+      "start": 0.0,
+      "end": 6.167,
+      "dur": 6.167,
+      "action": "v7_cold_open (Vy stage vow: 'Mười năm và anh ấy vẫn là người đàn ông duy nhất')"
+    },
+    {
+      "cid": "S01-CO02_S01-C03",
+      "orig_cid": "S01-C03",
+      "scene": 1,
+      "start": 6.167,
+      "end": 8.75,
+      "dur": 2.583,
+      "action": "v7_cold_open (Bà Lan icy stare beside Bé Ly in gold ballroom)"
+    },
+    {
+      "cid": "S01-CO03_S14-C08",
+      "orig_cid": "S14-C08",
+      "scene": 1,
+      "start": 8.75,
+      "end": 12.25,
+      "dur": 3.5,
+      "action": "v7_cold_open (Huy smirking raising glass — left-wrist watch glint)"
+    },
+    {
+      "cid": "S01-CO04_S01-C05",
+      "orig_cid": "S01-C05",
+      "scene": 1,
+      "start": 12.25,
+      "end": 19.958,
+      "dur": 7.708,
+      "action": "v7_cold_open (Minh calm promise: 'Hôm nay tôi có một món quà cho vợ tôi')"
+    },
+    {
+      "cid": "S01-CO05_S15-C01",
+      "orig_cid": "S15-C01",
+      "scene": 1,
+      "start": 19.958,
+      "end": 24.375,
+      "dur": 4.417,
+      "action": "v7_cold_open (Minh places mysterious plain red envelope into Vy hands)"
+    },
+    {
+      "cid": "S01-CO06_S15-C02",
+      "orig_cid": "S15-C02",
+      "scene": 1,
+      "start": 24.375,
+      "end": 28.583,
+      "dur": 4.208,
+      "action": "v7_cold_open (Minh whisper: 'Em mở sau, khi chỉ còn một mình')"
+    },
+    {
+      "cid": "S01-CO07_S15-C10",
+      "orig_cid": "S15-C10",
+      "scene": 1,
+      "start": 28.583,
+      "end": 31.083,
+      "dur": 2.5,
+      "action": "v7_cold_open (Dead silence: Vy frozen in pale shock gripping red envelope)"
+    },
+    {
+      "cid": "S01-CO08_S16-C02",
+      "orig_cid": "S16-C02",
+      "scene": 1,
+      "start": 31.083,
+      "end": 36.75,
+      "dur": 5.667,
+      "action": "v7_cold_open (SMASH CUT corridor: 'Anh điên rồi hả?! Trước mặt 200 người!')"
+    },
+    {
+      "cid": "S01-CO09_S16-C04",
+      "orig_cid": "S16-C04",
+      "scene": 1,
+      "start": 36.75,
+      "end": 40.083,
+      "dur": 3.333,
+      "action": "v7_cold_open (RIIIIP! Vy tears open red envelope & gasps -> fadeblack)"
+    },
+    {
+      "cid": "S02-C01",
+      "orig_cid": "S02-C01",
+      "scene": 2,
+      "start": 39.383,
+      "end": 44.383,
+      "dur": 5.0,
+      "action": "v7_tight_s02 (Minh plating pancakes onto 3 white plates)"
+    },
+    {
+      "cid": "S02-C02",
+      "orig_cid": "S02-C02",
+      "scene": 2,
+      "start": 44.383,
+      "end": 51.675,
+      "dur": 7.292,
+      "action": "v7_tight_s02 (Minh 'Hộp cơm của con nè, hôm nay có dâu' / Ly 'Con cảm ơn ba')"
+    },
+    {
+      "cid": "S02-C03",
+      "orig_cid": "S02-C03",
+      "scene": 2,
+      "start": 51.675,
+      "end": 56.258,
+      "dur": 4.583,
+      "action": "v7_tight_s02 (Vy enters glued to phone)"
+    },
+    {
+      "cid": "S02-C04",
+      "orig_cid": "S02-C04",
+      "scene": 2,
+      "start": 56.258,
+      "end": 63.467,
+      "dur": 7.208,
+      "action": "v7_tight_s02 (Minh offers pancakes / Vy 'Em không ăn tinh bột')"
+    },
+    {
+      "cid": "S02-C05",
+      "orig_cid": "S02-C05",
+      "scene": 2,
+      "start": 63.467,
+      "end": 68.55,
+      "dur": 5.083,
+      "action": "v7_tight_s02 (Ly 'Mẹ ơi, chiều nay con đàn ở trường')"
+    },
+    {
+      "cid": "S02-C06",
+      "orig_cid": "S02-C06",
+      "scene": 2,
+      "start": 68.55,
+      "end": 73.55,
+      "dur": 5.0,
+      "action": "v7_tight_s02 (Vy coldly 'Mẹ có họp ở phòng tranh. Ba đi với con.')"
+    },
+    {
+      "cid": "S02-C07",
+      "orig_cid": "S02-C07",
+      "scene": 2,
+      "start": 73.55,
+      "end": 78.05,
+      "dur": 4.5,
+      "action": "v7_tight_s02 (Minh gently comforts sad Ly)"
+    },
+    {
+      "cid": "S02-C08",
+      "orig_cid": "S02-C08",
+      "scene": 2,
+      "start": 78.05,
+      "end": 87.05,
+      "dur": 9.0,
+      "action": "v7_tight_s02 (Vy 'Tiệc thứ bảy anh đừng mặc bộ vest cũ, 200 khách...')"
+    },
+    {
+      "cid": "S02-C09",
+      "orig_cid": "S02-C09",
+      "scene": 2,
+      "start": 87.05,
+      "end": 91.967,
+      "dur": 4.917,
+      "action": "v7_tight_s02 (Vy turns and exits right)"
+    },
+    {
+      "cid": "S02-C10",
+      "orig_cid": "S02-C10",
+      "scene": 2,
+      "start": 91.967,
+      "end": 97.55,
+      "dur": 5.583,
+      "action": "v7_tight_s02 (Ly 'Ba ơi, chiều nay ba tới sớm nha' / Minh 'Ba ngồi hàng đầu luôn')"
+    },
+    {
+      "cid": "S03-C01",
+      "orig_cid": "S03-C01",
+      "scene": 3,
+      "start": 97.15,
+      "end": 107.15,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.5dB + air_floor)"
+    },
+    {
+      "cid": "S03-C02",
+      "orig_cid": "S03-C02",
+      "scene": 3,
+      "start": 107.15,
+      "end": 115.15,
+      "dur": 8.0,
+      "action": "v5_flow (Single white marble island, Minh spots boutique bag) [boost=+3.5dB + kitchen_day]"
+    },
+    {
+      "cid": "S03-C03",
+      "orig_cid": "S03-C03",
+      "scene": 3,
+      "start": 115.15,
+      "end": 123.15,
+      "dur": 8.0,
+      "action": "v5_flow (Single white marble island, Minh pulls watch invoice from bag) [boost=+3.5dB + kitchen_day]"
+    },
+    {
+      "cid": "S03-C04",
+      "orig_cid": "S03-C04",
+      "scene": 3,
+      "start": 123.15,
+      "end": 133.15,
+      "dur": 10.0,
+      "action": "v5_surgical_clean (removed premature invoice overlay during smile -> moved to S03-C05)"
+    },
+    {
+      "cid": "S03-C05",
+      "orig_cid": "S03-C05",
+      "scene": 3,
+      "start": 133.15,
+      "end": 141.15,
+      "dur": 8.0,
+      "action": "v5_surgical_overlay (timed invoice clue 0.35->6.80s synced to frown/'Hai chiếc?')"
+    },
+    {
+      "cid": "S03-C06",
+      "orig_cid": "S03-C06",
+      "scene": 3,
+      "start": 141.15,
+      "end": 151.15,
+      "dur": 10.0,
+      "action": "v5_flow (Single white marble island, Minh folds invoice into white envelope) [boost=+4.0dB + kitchen_day]"
+    },
+    {
+      "cid": "S03-C07",
+      "orig_cid": "S03-C07",
+      "scene": 3,
+      "start": 151.15,
+      "end": 159.15,
+      "dur": 8.0,
+      "action": "v6_flow (Bright sunlit single island, front built-in white drawer matching S03-C06 & S12-C08) [boost=+3.3dB + kitchen_day]"
+    },
+    {
+      "cid": "S03-C08",
+      "orig_cid": "S03-C08",
+      "scene": 3,
+      "start": 159.15,
+      "end": 167.15,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.4dB + air_floor)"
+    },
+    {
+      "cid": "S03-C09",
+      "orig_cid": "S03-C09",
+      "scene": 3,
+      "start": 167.15,
+      "end": 177.15,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-1.0dB + air_floor)"
+    },
+    {
+      "cid": "S04-C01",
+      "orig_cid": "S04-C01",
+      "scene": 4,
+      "start": 176.65,
+      "end": 186.65,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.6dB)"
+    },
+    {
+      "cid": "S04-C02",
+      "orig_cid": "S04-C02",
+      "scene": 4,
+      "start": 186.65,
+      "end": 194.65,
+      "dur": 8.0,
+      "action": "v5_flow (Vy & Huy enter dining room, Bà Lan+Minh+Ly seated with 2 empty chairs, zero clones, Southern VN) [gain=+8.3dB]"
+    },
+    {
+      "cid": "S04-C03",
+      "orig_cid": "S04-C03",
+      "scene": 4,
+      "start": 194.65,
+      "end": 206.65,
+      "dur": 12.0,
+      "action": "v5_flow (All 5 present at long wooden family table, zero clones, Southern VN) [gain=+2.9dB]"
+    },
+    {
+      "cid": "S04-C04",
+      "orig_cid": "S04-C04",
+      "scene": 4,
+      "start": 206.65,
+      "end": 214.65,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+3.5dB + air_floor)"
+    },
+    {
+      "cid": "S04-C05",
+      "orig_cid": "S04-C05",
+      "scene": 4,
+      "start": 214.65,
+      "end": 224.65,
+      "dur": 10.0,
+      "action": "v4_flow (5-person dinner anchor, Huy beige blazer, Southern VN) [gain=+7.2dB]"
+    },
+    {
+      "cid": "S04-C06",
+      "orig_cid": "S04-C06",
+      "scene": 4,
+      "start": 224.65,
+      "end": 236.65,
+      "dur": 12.0,
+      "action": "v4_flow (5-person dinner OTS, Vy & Minh + Ly visible, Southern VN) [gain=+8.1dB]"
+    },
+    {
+      "cid": "S04-C07",
+      "orig_cid": "S04-C07",
+      "scene": 4,
+      "start": 236.65,
+      "end": 244.65,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+1.2dB + air_floor)"
+    },
+    {
+      "cid": "S04-C08",
+      "orig_cid": "S04-C08",
+      "scene": 4,
+      "start": 244.65,
+      "end": 252.65,
+      "dur": 8.0,
+      "action": "v4_flow (Huy beige blazer left-wrist watch reveal + Ly left + Vy right) [boost=+4.0dB + dining_night]"
+    },
+    {
+      "cid": "S04-C09",
+      "orig_cid": "S04-C09",
+      "scene": 4,
+      "start": 252.65,
+      "end": 260.65,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (dining_night)"
+    },
+    {
+      "cid": "S04-C10",
+      "orig_cid": "S04-C10",
+      "scene": 4,
+      "start": 260.65,
+      "end": 270.65,
+      "dur": 10.0,
+      "action": "v4_flow (5-person dinner wine pour, Huy beige blazer, Southern VN) [gain=+5.0dB]"
+    },
+    {
+      "cid": "S04-C11",
+      "orig_cid": "S04-C11",
+      "scene": 4,
+      "start": 270.65,
+      "end": 278.65,
+      "dur": 8.0,
+      "action": "v5_flow (OTS all 5 at same long wooden family table, Southern VN) [gain=+9.5dB]"
+    },
+    {
+      "cid": "S04-C12",
+      "orig_cid": "S04-C12",
+      "scene": 4,
+      "start": 278.65,
+      "end": 287.858,
+      "dur": 9.208,
+      "action": "crop_6px_border + trim_start(0.80s) + gain=+0.0dB"
+    },
+    {
+      "cid": "S04-C13",
+      "orig_cid": "S04-C13",
+      "scene": 4,
+      "start": 287.858,
+      "end": 295.858,
+      "dur": 8.0,
+      "action": "v6_grade (gentle shadow exposure lift matching S04-C12/C14 candlelit dining)"
+    },
+    {
+      "cid": "S04-C14",
+      "orig_cid": "S04-C14",
+      "scene": 4,
+      "start": 295.858,
+      "end": 303.858,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (dining_night)"
+    },
+    {
+      "cid": "S04-C15",
+      "orig_cid": "S04-C15",
+      "scene": 4,
+      "start": 303.858,
+      "end": 313.858,
+      "dur": 10.0,
+      "action": "v5_flow (Same long rectangular family table, Minh foreground-left, Huy & Vy toast, zero clones) [gain=+2.3dB]"
+    },
+    {
+      "cid": "S05-C01",
+      "orig_cid": "S05-C01",
+      "scene": 5,
+      "start": 313.458,
+      "end": 323.458,
+      "dur": 10.0,
+      "action": "clean_cinema_bed (villa_night)"
+    },
+    {
+      "cid": "S05-C02",
+      "orig_cid": "S05-C02",
+      "scene": 5,
+      "start": 323.458,
+      "end": 331.458,
+      "dur": 8.0,
+      "action": "v5_flow (Single night island, glowing phone right beside Minh) [gain=-1.3dB]"
+    },
+    {
+      "cid": "S05-C03",
+      "orig_cid": "S05-C03",
+      "scene": 5,
+      "start": 331.458,
+      "end": 341.458,
+      "dur": 10.0,
+      "action": "v5_surgical_hflip_overlay (180-deg room lock sofa=LEFT/island=RIGHT + upright message clue)"
+    },
+    {
+      "cid": "S05-C04",
+      "orig_cid": "S05-C04",
+      "scene": 5,
+      "start": 341.458,
+      "end": 349.458,
+      "dur": 8.0,
+      "action": "v5_flow (Phone stays on marble, Minh reaches/stops/turns to glass, clean villa night air) [head_clean<1.6s + boost=+4.0dB]"
+    },
+    {
+      "cid": "S05-C05",
+      "orig_cid": "S05-C05",
+      "scene": 5,
+      "start": 349.458,
+      "end": 359.458,
+      "dur": 10.0,
+      "action": "v5_flow (Vy physically picks phone off marble island, Southern VN) [gain=+9.3dB]"
+    },
+    {
+      "cid": "S05-C06",
+      "orig_cid": "S05-C06",
+      "scene": 5,
+      "start": 359.458,
+      "end": 369.458,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+0.0dB)"
+    },
+    {
+      "cid": "S05-C07",
+      "orig_cid": "S05-C07",
+      "scene": 5,
+      "start": 369.458,
+      "end": 377.458,
+      "dur": 8.0,
+      "action": "v5_flow (Minh stays visible left by glass while Vy exits right texting) [boost=+3.5dB + villa_night]"
+    },
+    {
+      "cid": "S05-C08",
+      "orig_cid": "S05-C08",
+      "scene": 5,
+      "start": 377.458,
+      "end": 387.458,
+      "dur": 10.0,
+      "action": "clean_cinema_bed (villa_night)"
+    },
+    {
+      "cid": "S06-C01",
+      "orig_cid": "S06-C01",
+      "scene": 6,
+      "start": 386.958,
+      "end": 396.958,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+0.4dB + air_floor)"
+    },
+    {
+      "cid": "S06-C02",
+      "orig_cid": "S06-C02",
+      "scene": 6,
+      "start": 396.958,
+      "end": 405.125,
+      "dur": 8.167,
+      "action": "v6_polish (warm studio grade + trim_start=1.80s removes repeated hands-on-face) [boost=+6.0dB + studio_day]"
+    },
+    {
+      "cid": "S06-C03",
+      "orig_cid": "S06-C03",
+      "scene": 6,
+      "start": 405.125,
+      "end": 415.125,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB + air_floor)"
+    },
+    {
+      "cid": "S06-C04",
+      "orig_cid": "S06-C04",
+      "scene": 6,
+      "start": 415.125,
+      "end": 419.792,
+      "dur": 4.667,
+      "action": "v6_polish (warm studio grade + trim_start=3.30s starts cleanly on resolute sigh) [boost=+4.5dB + studio_day]"
+    },
+    {
+      "cid": "S06-C05",
+      "orig_cid": "S06-C05",
+      "scene": 6,
+      "start": 419.792,
+      "end": 427.167,
+      "dur": 7.375,
+      "action": "v6_polish (warm studio grade matching S06-C01/C03/C06/C07 + standing phone pickup) [gain=+7.2dB]"
+    },
+    {
+      "cid": "S06-C06",
+      "orig_cid": "S06-C06",
+      "scene": 6,
+      "start": 427.167,
+      "end": 434.75,
+      "dur": 7.583,
+      "action": "precision_trim (7.60s, gain=-0.6dB)"
+    },
+    {
+      "cid": "S06-C07",
+      "orig_cid": "S06-C07",
+      "scene": 6,
+      "start": 434.75,
+      "end": 440.917,
+      "dur": 6.167,
+      "action": "v4_surgical_trim_start_1.85s (removes left-ear phone mismatch with S06-C06 right ear)"
+    },
+    {
+      "cid": "S07-C01",
+      "orig_cid": "S07-C01",
+      "scene": 7,
+      "start": 440.517,
+      "end": 448.517,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.7dB + air_floor)"
+    },
+    {
+      "cid": "S07-C02",
+      "orig_cid": "S07-C02",
+      "scene": 7,
+      "start": 448.517,
+      "end": 458.517,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S07-C03",
+      "orig_cid": "S07-C03",
+      "scene": 7,
+      "start": 458.517,
+      "end": 468.517,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S07-C04",
+      "orig_cid": "S07-C04",
+      "scene": 7,
+      "start": 468.517,
+      "end": 476.517,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S07-C05",
+      "orig_cid": "S07-C05",
+      "scene": 7,
+      "start": 476.517,
+      "end": 486.517,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+0.0dB)"
+    },
+    {
+      "cid": "S07-C06",
+      "orig_cid": "S07-C06",
+      "scene": 7,
+      "start": 486.517,
+      "end": 496.517,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+0.0dB)"
+    },
+    {
+      "cid": "S07-C07",
+      "orig_cid": "S07-C07",
+      "scene": 7,
+      "start": 496.517,
+      "end": 500.725,
+      "dur": 4.208,
+      "action": "clean_cinema_bed (rooftop_day)"
+    },
+    {
+      "cid": "S07-C08",
+      "orig_cid": "S07-C08",
+      "scene": 7,
+      "start": 500.725,
+      "end": 510.725,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S07-C09",
+      "orig_cid": "S07-C09",
+      "scene": 7,
+      "start": 510.725,
+      "end": 520.725,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.3dB)"
+    },
+    {
+      "cid": "S07-C10",
+      "orig_cid": "S07-C10",
+      "scene": 7,
+      "start": 520.725,
+      "end": 528.725,
+      "dur": 8.0,
+      "action": "v5_flow (Crisp folder close cleanly between BOTH coffee cups) [boost=+1.0dB + rooftop_day]"
+    },
+    {
+      "cid": "S07-C11",
+      "orig_cid": "S07-C11",
+      "scene": 7,
+      "start": 528.725,
+      "end": 538.725,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S07-C12",
+      "orig_cid": "S07-C12",
+      "scene": 7,
+      "start": 538.725,
+      "end": 546.725,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (rooftop_day)"
+    },
+    {
+      "cid": "S08-C01",
+      "orig_cid": "S08-C01",
+      "scene": 8,
+      "start": 546.225,
+      "end": 556.225,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB + air_floor)"
+    },
+    {
+      "cid": "S08-C02",
+      "orig_cid": "S08-C02",
+      "scene": 8,
+      "start": 556.225,
+      "end": 566.225,
+      "dur": 10.0,
+      "action": "surgical_music_clean (garden_day, keep=2.25..10.03s)"
+    },
+    {
+      "cid": "S08-C03",
+      "orig_cid": "S08-C03",
+      "scene": 8,
+      "start": 566.225,
+      "end": 574.225,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.0dB)"
+    },
+    {
+      "cid": "S08-C04",
+      "orig_cid": "S08-C04",
+      "scene": 8,
+      "start": 574.225,
+      "end": 582.225,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (garden_day)"
+    },
+    {
+      "cid": "S08-C05",
+      "orig_cid": "S08-C05",
+      "scene": 8,
+      "start": 582.225,
+      "end": 592.225,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB + air_floor)"
+    },
+    {
+      "cid": "S08-C06",
+      "orig_cid": "S08-C06",
+      "scene": 8,
+      "start": 592.225,
+      "end": 600.225,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+3.2dB + air_floor)"
+    },
+    {
+      "cid": "S08-C07",
+      "orig_cid": "S08-C07",
+      "scene": 8,
+      "start": 600.225,
+      "end": 610.225,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S08-C08",
+      "orig_cid": "S08-C08",
+      "scene": 8,
+      "start": 610.225,
+      "end": 620.225,
+      "dur": 10.0,
+      "action": "v5_flow (White envelope visible center of garden table, Southern VN, zero music) [gain=+8.2dB]"
+    },
+    {
+      "cid": "S08-C09",
+      "orig_cid": "S08-C09",
+      "scene": 8,
+      "start": 620.225,
+      "end": 632.225,
+      "dur": 12.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S08-C10",
+      "orig_cid": "S08-C10",
+      "scene": 8,
+      "start": 632.225,
+      "end": 640.225,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+0.0dB)"
+    },
+    {
+      "cid": "S08-C11",
+      "orig_cid": "S08-C11",
+      "scene": 8,
+      "start": 640.225,
+      "end": 650.225,
+      "dur": 10.0,
+      "action": "v5_flow (White envelope visible center of garden table, crisp Southern VN, zero music) [gain=+6.5dB]"
+    },
+    {
+      "cid": "S08-C12",
+      "orig_cid": "S08-C12",
+      "scene": 8,
+      "start": 650.225,
+      "end": 660.225,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S08-C13",
+      "orig_cid": "S08-C13",
+      "scene": 8,
+      "start": 660.225,
+      "end": 668.225,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S08-C14",
+      "orig_cid": "S08-C14",
+      "scene": 8,
+      "start": 668.225,
+      "end": 678.225,
+      "dur": 10.0,
+      "action": "v5_flow (Peaceful stillness under frangipani trees with white envelope visible on table) [boost=+2.5dB + garden_day]"
+    },
+    {
+      "cid": "S09-C01",
+      "orig_cid": "S09-C01",
+      "scene": 9,
+      "start": 677.825,
+      "end": 687.825,
+      "dur": 10.0,
+      "action": "v5_flow (Unified moon-lamp bedroom, Minh & Bé Ly, Southern VN) [gain=+3.9dB]"
+    },
+    {
+      "cid": "S09-C02",
+      "orig_cid": "S09-C02",
+      "scene": 9,
+      "start": 687.825,
+      "end": 697.825,
+      "dur": 10.0,
+      "action": "v5_flow (Unified moon-lamp bedroom, Bé Ly on bed, Southern VN) [gain=+4.4dB]"
+    },
+    {
+      "cid": "S09-C03",
+      "orig_cid": "S09-C03",
+      "scene": 9,
+      "start": 697.825,
+      "end": 705.825,
+      "dur": 8.0,
+      "action": "v5_flow (Unified moon-lamp bedroom, clean zero watermark) [boost=+4.0dB + bedroom_night]"
+    },
+    {
+      "cid": "S09-C04",
+      "orig_cid": "S09-C04",
+      "scene": 9,
+      "start": 705.825,
+      "end": 715.825,
+      "dur": 10.0,
+      "action": "v5_flow (Unified moon-lamp bedroom, ZERO AI piano, Southern VN) [gain=+3.1dB]"
+    },
+    {
+      "cid": "S09-C05",
+      "orig_cid": "S09-C05",
+      "scene": 9,
+      "start": 715.825,
+      "end": 725.825,
+      "dur": 10.0,
+      "action": "v5_flow (Minh left holding Bé Ly hands right beside moon lamp -> seamless into C06, Southern VN) [gain=+7.1dB]"
+    },
+    {
+      "cid": "S09-C06",
+      "orig_cid": "S09-C06",
+      "scene": 9,
+      "start": 725.825,
+      "end": 733.825,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (bedroom_night)"
+    },
+    {
+      "cid": "S09-C07",
+      "orig_cid": "S09-C07",
+      "scene": 9,
+      "start": 733.825,
+      "end": 741.825,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (bedroom_night)"
+    },
+    {
+      "cid": "S09-C08",
+      "orig_cid": "S09-C08",
+      "scene": 9,
+      "start": 741.825,
+      "end": 751.825,
+      "dur": 10.0,
+      "action": "denoise_foley_keep (bedroom_night)"
+    },
+    {
+      "cid": "S10-C01",
+      "orig_cid": "S10-C01",
+      "scene": 10,
+      "start": 751.325,
+      "end": 761.325,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-3.5dB + air_floor)"
+    },
+    {
+      "cid": "S10-C02",
+      "orig_cid": "S10-C02",
+      "scene": 10,
+      "start": 761.325,
+      "end": 771.325,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+0.0dB)"
+    },
+    {
+      "cid": "S10-C03",
+      "orig_cid": "S10-C03",
+      "scene": 10,
+      "start": 771.325,
+      "end": 781.325,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S10-C04",
+      "orig_cid": "S10-C04",
+      "scene": 10,
+      "start": 781.325,
+      "end": 791.325,
+      "dur": 10.0,
+      "action": "surgical_music_clean (gallery_eve, keep=1.75..8.35s)"
+    },
+    {
+      "cid": "S10-C05",
+      "orig_cid": "S10-C05",
+      "scene": 10,
+      "start": 791.325,
+      "end": 799.325,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S10-C06",
+      "orig_cid": "S10-C06",
+      "scene": 10,
+      "start": 799.325,
+      "end": 807.325,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+0.0dB)"
+    },
+    {
+      "cid": "S10-C07",
+      "orig_cid": "S10-C07",
+      "scene": 10,
+      "start": 807.325,
+      "end": 815.325,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (gallery_eve)"
+    },
+    {
+      "cid": "S10-C08",
+      "orig_cid": "S10-C08",
+      "scene": 10,
+      "start": 815.325,
+      "end": 825.325,
+      "dur": 10.0,
+      "action": "v4_flow (Art gallery Vy empty hands ZERO handbag + Huy, Southern VN) [gain=+8.8dB]"
+    },
+    {
+      "cid": "S10-C09",
+      "orig_cid": "S10-C09",
+      "scene": 10,
+      "start": 825.325,
+      "end": 833.325,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.5dB + air_floor)"
+    },
+    {
+      "cid": "S10-C10",
+      "orig_cid": "S10-C10",
+      "scene": 10,
+      "start": 833.325,
+      "end": 841.325,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (gallery_eve)"
+    },
+    {
+      "cid": "S10-C11",
+      "orig_cid": "S10-C11",
+      "scene": 10,
+      "start": 841.325,
+      "end": 851.325,
+      "dur": 10.0,
+      "action": "surgical_music_clean (gallery_eve, keep=2.45..10.03s)"
+    },
+    {
+      "cid": "S11-C01",
+      "orig_cid": "S11-C01",
+      "scene": 11,
+      "start": 850.925,
+      "end": 860.925,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+0.6dB + air_floor)"
+    },
+    {
+      "cid": "S11-C02",
+      "orig_cid": "S11-C02",
+      "scene": 11,
+      "start": 860.925,
+      "end": 870.925,
+      "dur": 10.0,
+      "action": "v5_flow (Minh stays seated left at flat studio table with house model, zero cello drone, Southern VN) [gain=+8.2dB]"
+    },
+    {
+      "cid": "S11-C03",
+      "orig_cid": "S11-C03",
+      "scene": 11,
+      "start": 870.925,
+      "end": 882.425,
+      "dur": 11.5,
+      "action": "v3_flow_rebuild (Southern Khang, 0 music, trim=11.50s, gain=+5.5dB)"
+    },
+    {
+      "cid": "S11-C04",
+      "orig_cid": "S11-C04",
+      "scene": 11,
+      "start": 882.425,
+      "end": 890.425,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (studio_night)"
+    },
+    {
+      "cid": "S11-C05",
+      "orig_cid": "S11-C05",
+      "scene": 11,
+      "start": 890.425,
+      "end": 900.425,
+      "dur": 10.0,
+      "action": "surgical_music_clean (studio_night, keep=1.95..10.03s)"
+    },
+    {
+      "cid": "S11-C06",
+      "orig_cid": "S11-C06",
+      "scene": 11,
+      "start": 900.425,
+      "end": 908.425,
+      "dur": 8.0,
+      "action": "v4_flow (Khang stays screen-right sitting down, Minh white shoulder screen-left) [boost=+4.0dB + studio_night]"
+    },
+    {
+      "cid": "S11-C07",
+      "orig_cid": "S11-C07",
+      "scene": 11,
+      "start": 908.425,
+      "end": 917.717,
+      "dur": 9.292,
+      "action": "v5_flow (OTS flat table + house model, real pen signing scratch, clean 0.7s entry) [boost=+6.0dB + studio_night]"
+    },
+    {
+      "cid": "S11-C08",
+      "orig_cid": "S11-C08",
+      "scene": 11,
+      "start": 917.717,
+      "end": 927.717,
+      "dur": 10.0,
+      "action": "v6_flow (BOTH Minh left & Khang right STAY SEATED at flat table + house model, red envelope) [boost=+2.8dB + studio_night]"
+    },
+    {
+      "cid": "S11-C09",
+      "orig_cid": "S11-C09",
+      "scene": 11,
+      "start": 927.717,
+      "end": 935.717,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.8dB)"
+    },
+    {
+      "cid": "S11-C10",
+      "orig_cid": "S11-C10",
+      "scene": 11,
+      "start": 935.717,
+      "end": 945.717,
+      "dur": 10.0,
+      "action": "v5_flow (Full-bleed seated Minh & Khang at flat table with house model, zero music, Southern VN) [gain=+7.7dB]"
+    },
+    {
+      "cid": "S11-C11",
+      "orig_cid": "S11-C11",
+      "scene": 11,
+      "start": 945.717,
+      "end": 955.717,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S11-C12",
+      "orig_cid": "S11-C12",
+      "scene": 11,
+      "start": 955.717,
+      "end": 963.717,
+      "dur": 8.0,
+      "action": "v4_flow (Minh stays screen-left with red envelope & house model, Khang shoulder right, full-bleed 16:9) [boost=+4.0dB + studio_night]"
+    },
+    {
+      "cid": "S11-C13",
+      "orig_cid": "S11-C13",
+      "scene": 11,
+      "start": 963.717,
+      "end": 971.717,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+0.5dB + air_floor)"
+    },
+    {
+      "cid": "S12-C01",
+      "orig_cid": "S12-C01",
+      "scene": 12,
+      "start": 971.217,
+      "end": 981.217,
+      "dur": 10.0,
+      "action": "v5_flow (Unified villa layout: sofa LEFT, single marble island RIGHT) [boost=+4.0dB + villa_night]"
+    },
+    {
+      "cid": "S12-C02",
+      "orig_cid": "S12-C02",
+      "scene": 12,
+      "start": 981.217,
+      "end": 991.217,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S12-C03",
+      "orig_cid": "S12-C03",
+      "scene": 12,
+      "start": 991.217,
+      "end": 999.217,
+      "dur": 8.0,
+      "action": "denoise_keep_mocking_laugh (2.9..5.1s + villa_night)"
+    },
+    {
+      "cid": "S12-C04",
+      "orig_cid": "S12-C04",
+      "scene": 12,
+      "start": 999.217,
+      "end": 1009.217,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+0.0dB)"
+    },
+    {
+      "cid": "S12-C05",
+      "orig_cid": "S12-C05",
+      "scene": 12,
+      "start": 1009.217,
+      "end": 1013.259,
+      "dur": 4.042,
+      "action": "keep_clean (gain=-0.7dB)"
+    },
+    {
+      "cid": "S12-C06",
+      "orig_cid": "S12-C06",
+      "scene": 12,
+      "start": 1013.259,
+      "end": 1023.259,
+      "dur": 10.0,
+      "action": "v5_flow (Unified villa layout: Vy rises from left sofa walking to right exit, Southern VN) [gain=+3.2dB]"
+    },
+    {
+      "cid": "S12-C07",
+      "orig_cid": "S12-C07",
+      "scene": 12,
+      "start": 1023.259,
+      "end": 1031.259,
+      "dur": 8.0,
+      "action": "v5_flow (Direct C06 continuation: Vy already at right doorway exiting cleanly while Minh stays at island) [boost=+4.0dB + villa_night]"
+    },
+    {
+      "cid": "S12-C08",
+      "orig_cid": "S12-C08",
+      "scene": 12,
+      "start": 1031.259,
+      "end": 1040.134,
+      "dur": 8.875,
+      "action": "denoise_foley_keep (villa_night)"
+    },
+    {
+      "cid": "S12-C09",
+      "orig_cid": "S12-C09",
+      "scene": 12,
+      "start": 1040.134,
+      "end": 1048.134,
+      "dur": 8.0,
+      "action": "v4_flow (Direct S12-C08 continuation: Minh right side closes drawer cleanly & stays shut) [boost=+5.0dB + villa_night]"
+    },
+    {
+      "cid": "S13-C01",
+      "orig_cid": "S13-C01",
+      "scene": 13,
+      "start": 1047.633,
+      "end": 1057.633,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+3.5dB + air_floor)"
+    },
+    {
+      "cid": "S13-C02",
+      "orig_cid": "S13-C02",
+      "scene": 13,
+      "start": 1057.633,
+      "end": 1067.633,
+      "dur": 10.0,
+      "action": "keep_clean (gain=+3.5dB + air_floor)"
+    },
+    {
+      "cid": "S13-C03",
+      "orig_cid": "S13-C03",
+      "scene": 13,
+      "start": 1067.633,
+      "end": 1075.633,
+      "dur": 8.0,
+      "action": "v6_audio (continuous ballroom murmur -29 LUFS [mg=+8.9dB] fixes S13-C02->C03->C04 dry drop)"
+    },
+    {
+      "cid": "S13-C04",
+      "orig_cid": "S13-C04",
+      "scene": 13,
+      "start": 1075.633,
+      "end": 1083.633,
+      "dur": 8.0,
+      "action": "v5_flow (100% pure gold ballroom behind Huy raising flute, left-wrist watch visible) [gain=+6.0dB]"
+    },
+    {
+      "cid": "S13-C05",
+      "orig_cid": "S13-C05",
+      "scene": 13,
+      "start": 1083.633,
+      "end": 1093.633,
+      "dur": 10.0,
+      "action": "v5_flow (Minh stays beside Vy, Bà Lan & Bé Ly walk left->right, ZERO AI orchestral music) [gain=+6.0dB]"
+    },
+    {
+      "cid": "S13-C06",
+      "orig_cid": "S13-C06",
+      "scene": 13,
+      "start": 1093.633,
+      "end": 1101.633,
+      "dur": 8.0,
+      "action": "v5_flow (Gold ballroom greeting, ZERO AI music, Southern VN) [gain=+7.1dB]"
+    },
+    {
+      "cid": "S13-C07",
+      "orig_cid": "S13-C07",
+      "scene": 13,
+      "start": 1101.633,
+      "end": 1109.633,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+3.5dB + air_floor)"
+    },
+    {
+      "cid": "S14-C01",
+      "orig_cid": "S14-C01",
+      "scene": 14,
+      "start": 1109.283,
+      "end": 1117.283,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+3.5dB + air_floor)"
+    },
+    {
+      "cid": "S14-C02",
+      "orig_cid": "S14-C02",
+      "scene": 14,
+      "start": 1117.283,
+      "end": 1127.283,
+      "dur": 10.0,
+      "action": "v4_flow (Vy at lectern, dark navy curtain behind, Southern VN) [gain=+5.1dB]"
+    },
+    {
+      "cid": "S14-C03",
+      "orig_cid": "S14-C03",
+      "scene": 14,
+      "start": 1127.283,
+      "end": 1135.283,
+      "dur": 8.0,
+      "action": "v4_flow (Bà Lan & Bé Ly gold ballroom audience, zero stage curtain) [gain=+5.5dB]"
+    },
+    {
+      "cid": "S14-C04",
+      "orig_cid": "S14-C04",
+      "scene": 14,
+      "start": 1135.283,
+      "end": 1143.283,
+      "dur": 8.0,
+      "action": "v4_flow (Minh beside lectern, dark navy curtain behind) [gain=+6.0dB]"
+    },
+    {
+      "cid": "S14-C05",
+      "orig_cid": "S14-C05",
+      "scene": 14,
+      "start": 1143.283,
+      "end": 1153.283,
+      "dur": 10.0,
+      "action": "v5_flow (Vy presents watch on dark navy curtain stage, Southern VN) [gain=+4.6dB]"
+    },
+    {
+      "cid": "S14-C06",
+      "orig_cid": "S14-C06",
+      "scene": 14,
+      "start": 1153.283,
+      "end": 1163.283,
+      "dur": 10.0,
+      "action": "v4_flow (Vy fastens watch onto Minh LEFT WRIST, dark navy curtain behind) [gain=+2.9dB]"
+    },
+    {
+      "cid": "S14-C07",
+      "orig_cid": "S14-C07",
+      "scene": 14,
+      "start": 1163.283,
+      "end": 1171.283,
+      "dur": 8.0,
+      "action": "v5_flow (Minh looks down at watch on LEFT wrist, dark navy curtain behind) [gain=+6.0dB]"
+    },
+    {
+      "cid": "S14-C08",
+      "orig_cid": "S14-C08",
+      "scene": 14,
+      "start": 1171.283,
+      "end": 1179.283,
+      "dur": 8.0,
+      "action": "clean_cinema_bed (ballroom_hush)"
+    },
+    {
+      "cid": "S14-C09",
+      "orig_cid": "S14-C09",
+      "scene": 14,
+      "start": 1179.283,
+      "end": 1189.283,
+      "dur": 10.0,
+      "action": "v4_flow (Vy invites Minh to lectern, dark navy curtain behind, Southern VN) [gain=+7.8dB]"
+    },
+    {
+      "cid": "S01-C02_S15rep",
+      "orig_cid": "S01-C02",
+      "scene": 15,
+      "start": 1188.933,
+      "end": 1193.141,
+      "dur": 4.208,
+      "action": "v3_spatial_flow (locked stage/audience geometry, dur=4.20s, gain=+4.4dB)"
+    },
+    {
+      "cid": "S01-C03_S15rep",
+      "orig_cid": "S01-C03",
+      "scene": 15,
+      "start": 1193.141,
+      "end": 1196.766,
+      "dur": 3.625,
+      "action": "v5_flow (Bà Lan + Bé Ly together in gold ballroom, pure zero-music applause) [applause_swap gain=+5.5dB] [reprise 3.60s]"
+    },
+    {
+      "cid": "S01-C05_S15rep",
+      "orig_cid": "S01-C05",
+      "scene": 15,
+      "start": 1196.766,
+      "end": 1206.766,
+      "dur": 10.0,
+      "action": "v3_spatial_flow (Minh podium + navy curtain, Southern VN, gain=+1.6dB)"
+    },
+    {
+      "cid": "S15-C01",
+      "orig_cid": "S15-C01",
+      "scene": 15,
+      "start": 1206.766,
+      "end": 1216.766,
+      "dur": 10.0,
+      "action": "v4_flow (Minh hands plain red envelope to Vy on stage, dark navy curtain behind) [boost=+4.0dB + ballroom_hush]"
+    },
+    {
+      "cid": "S15-C02",
+      "orig_cid": "S15-C02",
+      "scene": 15,
+      "start": 1216.766,
+      "end": 1224.766,
+      "dur": 8.0,
+      "action": "v5_flow (Axis locked: Minh RIGHT facing Vy LEFT on dark navy curtain, Southern VN) [gain=+5.7dB]"
+    },
+    {
+      "cid": "S15-C03",
+      "orig_cid": "S15-C03",
+      "scene": 15,
+      "start": 1224.766,
+      "end": 1232.766,
+      "dur": 8.0,
+      "action": "v5_flow (Axis locked: Vy LEFT facing Minh RIGHT on dark navy curtain, ZERO fork clanks, Southern VN) [gain=+6.6dB]"
+    },
+    {
+      "cid": "S15-C04",
+      "orig_cid": "S15-C04",
+      "scene": 15,
+      "start": 1232.766,
+      "end": 1244.766,
+      "dur": 12.0,
+      "action": "v4_flow (Minh bombshell announcement at lectern, navy curtain, dead silence after, Southern VN) [gain=+5.8dB]"
+    },
+    {
+      "cid": "S15-C05",
+      "orig_cid": "S15-C05",
+      "scene": 15,
+      "start": 1244.766,
+      "end": 1252.766,
+      "dur": 8.0,
+      "action": "v4_flow (Huy stunned in gold ballroom audience, zero curtain, dead-silent room) [bed=ballroom_hush]"
+    },
+    {
+      "cid": "S15-C06",
+      "orig_cid": "S15-C06",
+      "scene": 15,
+      "start": 1252.766,
+      "end": 1262.766,
+      "dur": 10.0,
+      "action": "v4_flow (Minh removes watch from LEFT WRIST onto lectern, navy curtain, clean watch clasp click) [head_clean<2.1s + boost=+4.0dB]"
+    },
+    {
+      "cid": "S15-C07",
+      "orig_cid": "S15-C07",
+      "scene": 15,
+      "start": 1262.766,
+      "end": 1270.766,
+      "dur": 8.0,
+      "action": "keep_clean (gain=-0.9dB)"
+    },
+    {
+      "cid": "S15-C08",
+      "orig_cid": "S15-C08",
+      "scene": 15,
+      "start": 1270.766,
+      "end": 1280.766,
+      "dur": 10.0,
+      "action": "v5_flow (Vy ON stage edge left, Bà Lan walks past to waiting Minh & Bé Ly right, Southern VN) [gain=+7.1dB]"
+    },
+    {
+      "cid": "S15-C09",
+      "orig_cid": "S15-C09",
+      "scene": 15,
+      "start": 1280.766,
+      "end": 1290.766,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-0.5dB + air_floor)"
+    },
+    {
+      "cid": "S15-C10",
+      "orig_cid": "S15-C10",
+      "scene": 15,
+      "start": 1290.766,
+      "end": 1300.766,
+      "dur": 10.0,
+      "action": "v5_flow (Vy frozen dry-eyed shock/fury on stage -> seamless into S16-C02, clean hush air) [bed=ballroom_hush]"
+    },
+    {
+      "cid": "S16-C01",
+      "orig_cid": "S16-C01",
+      "scene": 16,
+      "start": 1300.367,
+      "end": 1308.367,
+      "dur": 8.0,
+      "action": "keep_clean (gain=+0.5dB + air_floor)"
+    },
+    {
+      "cid": "S16-C02",
+      "orig_cid": "S16-C02",
+      "scene": 16,
+      "start": 1308.367,
+      "end": 1318.367,
+      "dur": 10.0,
+      "action": "v4_flow (Vy bursts into corridor holding unopened red envelope 0-10s, Southern VN) [gain=-0.1dB]"
+    },
+    {
+      "cid": "S16-C03",
+      "orig_cid": "S16-C03",
+      "scene": 16,
+      "start": 1318.367,
+      "end": 1328.367,
+      "dur": 10.0,
+      "action": "v5_flow (Corridor confrontation with Bé Ly & Bà Lan visible behind Minh, Southern VN) [gain=+4.0dB]"
+    },
+    {
+      "cid": "S16-C04",
+      "orig_cid": "S16-C04",
+      "scene": 16,
+      "start": 1328.367,
+      "end": 1338.367,
+      "dur": 10.0,
+      "action": "v5_flow (Vy tears red envelope revealing white papers, pure paper rip + gasp, zero speech) [boost=+5.0dB + hallway_night]"
+    },
+    {
+      "cid": "S16-C05",
+      "orig_cid": "S16-C05",
+      "scene": 16,
+      "start": 1338.367,
+      "end": 1348.95,
+      "dur": 10.583,
+      "action": "v3_flow_rebuild (Southern Minh, full-bleed, trim=10.60s, gain=+6.2dB)"
+    },
+    {
+      "cid": "S16-C06",
+      "orig_cid": "S16-C06",
+      "scene": 16,
+      "start": 1348.95,
+      "end": 1358.95,
+      "dur": 10.0,
+      "action": "v5_flow (Torn red envelope + white papers stay in Vy hand, Ly & Lan visible, ZERO AI strings, Southern VN) [gain=+5.0dB]"
+    },
+    {
+      "cid": "S16-C07",
+      "orig_cid": "S16-C07",
+      "scene": 16,
+      "start": 1358.95,
+      "end": 1368.95,
+      "dur": 10.0,
+      "action": "v4_flow (Vy holding torn red envelope + white papers screaming Huy, Minh shoulder foreground, Southern VN) [gain=-0.4dB]"
+    },
+    {
+      "cid": "S16-C08",
+      "orig_cid": "S16-C08",
+      "scene": 16,
+      "start": 1368.95,
+      "end": 1380.95,
+      "dur": 12.0,
+      "action": "v5_flow (All 4 present + crumpled white papers & torn red envelope stay in Vy left hand -> seamless into C09, Southern VN) [gain=+5.4dB]"
+    },
+    {
+      "cid": "S16-C09",
+      "orig_cid": "S16-C09",
+      "scene": 16,
+      "start": 1380.95,
+      "end": 1390.95,
+      "dur": 10.0,
+      "action": "v4_flow (Minh+Ly+Lan walk away; torn red envelope + white legal pages drop from Vy hand) [boost=+7.0dB + hallway_night]"
+    },
+    {
+      "cid": "S17-C01",
+      "orig_cid": "S17-C01",
+      "scene": 17,
+      "start": 1390.25,
+      "end": 1400.25,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-1.7dB + air_floor)"
+    },
+    {
+      "cid": "S17-C02",
+      "orig_cid": "S17-C02",
+      "scene": 17,
+      "start": 1400.25,
+      "end": 1410.25,
+      "dur": 10.0,
+      "action": "v6_flow (STRICT single white marble island + 3 plates, Minh/Ly/Bà Lan verbatim Southern VN) [gain=+4.2dB]"
+    },
+    {
+      "cid": "S17-C03",
+      "orig_cid": "S17-C03",
+      "scene": 17,
+      "start": 1410.25,
+      "end": 1416.25,
+      "dur": 6.0,
+      "action": "v5_flow (STRICT single white marble island + 3 empty white plates, crisp 6.0s beat) [boost=+3.0dB + kitchen_day]"
+    },
+    {
+      "cid": "S17-C04",
+      "orig_cid": "S17-C04",
+      "scene": 17,
+      "start": 1416.25,
+      "end": 1426.25,
+      "dur": 10.0,
+      "action": "keep_clean (gain=-2.5dB + air_floor)"
+    },
+    {
+      "cid": "S17-C05",
+      "orig_cid": "S17-C05",
+      "scene": 17,
+      "start": 1426.25,
+      "end": 1436.25,
+      "dur": 10.0,
+      "action": "v5_flow (Strict indoor-left / green garden-right terrace door, Minh calls Ly, Southern VN) [gain=+3.5dB]"
+    },
+    {
+      "cid": "S17-C06",
+      "orig_cid": "S17-C06",
+      "scene": 17,
+      "start": 1436.25,
+      "end": 1446.25,
+      "dur": 10.0,
+      "action": "v5_flow (Minh stays calmly inside left, Vy places gift box on terrace & hugs Bé Ly) [boost=-2.9dB + garden_day]"
+    },
+    {
+      "cid": "S17-C07",
+      "orig_cid": "S17-C07",
+      "scene": 17,
+      "start": 1446.25,
+      "end": 1458.25,
+      "dur": 12.0,
+      "action": "v5_flow (Chained epilogue: Bé Ly runs inside past Minh, Vy picks up gift box outside & whispers 'Em xin lỗi', Southern VN) [gain=+5.5dB]"
+    }
+  ]
+}

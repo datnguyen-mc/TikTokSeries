@@ -1,6 +1,6 @@
 # MÓN QUÀ KỶ NIỆM – caption đăng phim full
 
-File: `MON_QUA_KY_NIEM_full_V6.mp4` (24 phút 58 giây, 1280x720 full-bleed, 24 hình/giây, đồng bộ A/V 0,0000s, 100% giọng Nam Sài Gòn gốc Google Flow — 0% TTS, bản Director's Final Cut 10/10 sạch 0 lỗi Mức 0 & 0 lỗi Mức 1 trọn 17 cảnh / 165 nhát cắt, không thẻ chữ đen, âm thanh -16,21 LUFS, True Peak -1,77 dBFS).
+File: `MON_QUA_KY_NIEM_full_V7.mp4` (24 phút 18 giây, 1280x720 full-bleed, 24 hình/giây, đồng bộ A/V 0,0000s, 100% giọng Nam Sài Gòn gốc Google Flow — 0% TTS, mở đầu 95 giây kịch tính nhịp nhanh không khoảng chết & bản hoàn thiện 10/10 trọn 17 cảnh, không thẻ chữ đen, âm thanh -16,13 LUFS, True Peak -0,85 dBFS).
 
 > Phim làm bằng AI (Google Flow). Khi đăng, bật nhãn nội dung AI của từng nền tảng: YouTube là "Nội dung thay đổi hoặc tổng hợp", TikTok là "Nội dung do AI tạo", Facebook là "Thông tin AI".
 
@@ -20,23 +20,23 @@ Bảy ngày trước tiệc kỷ niệm 10 năm cưới, Minh tìm thấy tờ h
 Người bị phản bội mất một người. Kẻ phản bội mất cả một mái nhà.
 
 ⏱ Mốc thời gian
-00:00 Mở đầu: đêm tiệc
-00:41 Bữa sáng không ai ăn
-02:17 Tờ hoá đơn
-03:36 Bữa tối nhà bà Lan
-05:53 Tin nhắn không ai mở
-07:07 Cuộc gọi
-08:00 Những con số
-09:46 Người gửi phong bì
-11:58 Bí mật của Ly
-13:11 Sau lưng
-14:51 Cơ hội cuối
-16:51 Đêm trước tiệc
-18:08 Khách đến
-19:09 Món quà của Vy
-20:29 Món quà của Minh
-22:20 Phong bì đỏ
-23:50 Một năm sau
+00:00 Mở đầu: đêm tiệc & phong bì đỏ
+00:39 Bữa sáng không ai ăn
+01:37 Tờ hoá đơn
+02:56 Bữa tối nhà bà Lan
+05:13 Tin nhắn không ai mở
+06:27 Cuộc gọi
+07:20 Những con số
+09:06 Người gửi phong bì
+11:18 Bí mật của Ly
+12:31 Sau lưng
+14:11 Cơ hội cuối
+16:11 Đêm trước tiệc
+17:27 Khách đến
+18:29 Món quà của Vy
+19:49 Món quà của Minh
+21:40 Phong bì đỏ
+23:10 Một năm sau
 
 Phim ngắn hư cấu, nhân vật và sự việc không có thật. Hình ảnh và giọng nói tạo bằng AI.
 

@@ -1,6 +1,7 @@
 # MÓN QUÀ KỶ NIỆM – caption đăng phim full
 
-File: `MON_QUA_KY_NIEM_full_V7.mp4` (24 phút 18 giây, 1280x720 full-bleed, 24 hình/giây, đồng bộ A/V 0,0000s, 100% giọng Nam Sài Gòn gốc Google Flow — 0% TTS, mở đầu 95 giây kịch tính nhịp nhanh không khoảng chết & bản hoàn thiện 10/10 trọn 17 cảnh, không thẻ chữ đen, âm thanh -16,13 LUFS, True Peak -0,85 dBFS).
+File chính thức (16:9 ngang — YouTube / Facebook): `MON_QUA_KY_NIEM_full_V8.mp4` (24 phút 15 giây, 1280x720 full-bleed, 24 hình/giây, đồng bộ A/V 0,0000s, 100% giọng Nam Sài Gòn gốc Google Flow — 0% TTS, 0% nhạc AI, mở đầu 4 cảnh Cold Open độc quyền hoàn toàn mới không lặp cao trào, không thẻ chữ đen, âm thanh -16,16 LUFS, True Peak -1,79 dBFS).
+File dọc 9:16 (TikTok / Reels dài): `MON_QUA_KY_NIEM_full_V8_9x16.mp4` (24 phút 15 giây, 1080x1920, -14,5 LUFS, đồng bộ A/V 0,0000s).
 
 > Phim làm bằng AI (Google Flow). Khi đăng, bật nhãn nội dung AI của từng nền tảng: YouTube là "Nội dung thay đổi hoặc tổng hợp", TikTok là "Nội dung do AI tạo", Facebook là "Thông tin AI".
 
@@ -20,23 +21,23 @@ Bảy ngày trước tiệc kỷ niệm 10 năm cưới, Minh tìm thấy tờ h
 Người bị phản bội mất một người. Kẻ phản bội mất cả một mái nhà.
 
 ⏱ Mốc thời gian
-00:00 Mở đầu: đêm tiệc & phong bì đỏ
-00:39 Bữa sáng không ai ăn
-01:37 Tờ hoá đơn
-02:56 Bữa tối nhà bà Lan
-05:13 Tin nhắn không ai mở
-06:27 Cuộc gọi
-07:20 Những con số
-09:06 Người gửi phong bì
-11:18 Bí mật của Ly
-12:31 Sau lưng
-14:11 Cơ hội cuối
-16:11 Đêm trước tiệc
-17:27 Khách đến
-18:29 Món quà của Vy
-19:49 Món quà của Minh
-21:40 Phong bì đỏ
-23:10 Một năm sau
+00:00 Mở đầu: đêm tiệc & phong bì đỏ (độc quyền)
+00:36 Bữa sáng không ai ăn
+01:34 Tờ hoá đơn
+02:53 Bữa tối nhà bà Lan
+05:10 Tin nhắn không ai mở
+06:24 Cuộc gọi
+07:17 Những con số
+09:03 Người gửi phong bì
+11:15 Bí mật của Ly
+12:28 Sau lưng
+14:08 Cơ hội cuối
+16:08 Đêm trước tiệc
+17:24 Khách đến
+18:26 Món quà của Vy
+19:46 Món quà của Minh
+21:37 Phong bì đỏ
+23:07 Một năm sau
 
 Phim ngắn hư cấu, nhân vật và sự việc không có thật. Hình ảnh và giọng nói tạo bằng AI.
 

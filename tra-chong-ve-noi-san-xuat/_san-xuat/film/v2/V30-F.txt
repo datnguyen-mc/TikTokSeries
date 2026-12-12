@@ -1,0 +1,55 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; one morning moment in Bà Sinh's kitchen, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Bright crisp morning sunlight streaming through the barred kitchen window on the LEFT.
+
+[LOCATION]
+A modest older Northern Vietnamese home kitchen in bright morning light: stainless-steel sink piled with soapy ceramic bowls on the LEFT under a barred window, old pale-green wall tiles, plain wooden kitchen table on the RIGHT; no readable labels. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @BaSinh = Bà Sinh, 64, sturdy 64-year-old Vietnamese woman, broad proud face, sharp eyes behind thin wire glasses, silver-grey hair in a tight low bun; wearing buttoned brown knit cardigan over a cream blouse, dark trousers.
+- @Vinh = Vinh, 40, tall handsome 40-year-old Vietnamese man, short neat black hair with a side part, gentle crinkled eyes, clean-shaven, light tan; wearing old faded light-grey T-shirt under a dark-brown dishwashing apron, rumpled dark trousers, slightly messy hair.
+Props as attached: a small white hand-held loudspeaker with a pistol grip and a grey shoulder strap.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 85mm close-up of @BaSinh on the phone — deadpan; locked off.
+- Shot 2, 5–10s: 85mm close-up of @BaSinh — she delivers the final line and hangs up; locked off.
+- Shot 3, 10–15s: 50mm two-shot — @BaSinh lifts a white hand-held loudspeaker off the wooden table and aims it at @Vinh at the sink; he ducks his head and scrubs twice as fast; locked off.
+- Incoming handoff: @BaSinh stands by the wooden table on the right holding Vinh's phone at her ear.
+- Outgoing handoff: @Vinh scrubs twice as fast at the sink while @BaSinh holds the white loudspeaker.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @BaSinh SCREEN-RIGHT facing left, @Vinh at the sink SCREEN-LEFT); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @BaSinh speaks into the phone, deadpan. @BaSinh starts speaking at 0.4s.
+- 1–2s (Shot 1): She keeps speaking. @BaSinh keeps speaking; only @BaSinh's lips move, everyone else keeps mouths closed.
+- 2–3s (Shot 1): She finishes, mouth closed. @BaSinh finishes the line cleanly by 2.3s and closes the mouth completely.
+- 3–4s (Shot 1): A silent beat. Silence, mouths closed.
+- 4–5s (Shot 1): She lifts an eyebrow. Silence, mouths closed.
+- 5–6s (CUT to Shot 2): @BaSinh speaks again. @BaSinh starts speaking at 5.4s.
+- 6–7s (Shot 2): She keeps speaking. @BaSinh keeps speaking; only @BaSinh's lips move, everyone else keeps mouths closed.
+- 7–8s (Shot 2): She keeps speaking. @BaSinh finishes the line cleanly by 7.8s and closes the mouth completely.
+- 8–9s (Shot 2): She finishes, mouth closed, and taps the phone off. Silence, mouths closed.
+- 9–10s (Shot 2): She sets the phone face-down on the table. Silence, mouths closed.
+- 10–11s (CUT to Shot 3): @BaSinh lifts the loudspeaker toward @Vinh and speaks. @BaSinh starts speaking at 10.4s.
+- 11–12s (Shot 3): She keeps speaking. @BaSinh keeps speaking; only @BaSinh's lips move, everyone else keeps mouths closed.
+- 12–13s (Shot 3): She finishes, mouth closed. @BaSinh finishes the line cleanly by 12.5s and closes the mouth completely.
+- 13–14s (Shot 3): @Vinh ducks his head and scrubs twice as fast. Silence, mouths closed.
+- 14–15s (Shot 3): Bright morning sun fills the kitchen. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 3 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–2.3s, spoken on camera by @BaSinh (Older Vietnamese woman of 64, strong slightly nasal mature voice, blunt measured commanding tone, Hà Nội Northern accent, speaking at a natural, even conversational pace): "A lô. Nơi sản xuất nghe."
+- Turn 2, 5.4–7.8s, spoken on camera by @BaSinh (Older Vietnamese woman of 64, strong slightly nasal mature voice, blunt measured commanding tone, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Hàng này hết bảo hành rồi cháu ạ."
+- Turn 3, 10.4–12.5s, spoken on camera by @BaSinh (Older Vietnamese woman of 64, strong slightly nasal mature voice, blunt measured commanding tone, Hà Nội Northern accent, speaking quickly): "Rửa cho sạch. Rồi đi làm trả nợ."
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 12.5s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: running water, bowls clinking, a loudspeaker click with slightly tinny voice. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 5s, 10s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

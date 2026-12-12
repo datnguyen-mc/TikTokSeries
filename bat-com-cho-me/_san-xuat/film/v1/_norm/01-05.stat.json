@@ -1,1 +1,1 @@
-{"key": [5, "8c7a9144", {}, null, null], "ss": 0.0, "cut": 4.0, "nfr": 96, "plan": 4, "crop": [0, 0], "lufs": -30.4, "p90": -31.694064377031605, "floor": -35.16805942961138, "tail": 0.0, "dialogue": false}
+{"key": [5, "2db2ca2e", {"cut": 6.5}, null, null], "ss": 0.0, "cut": 6.5, "nfr": 156, "plan": 6.5, "crop": [0, 0], "lufs": -13.4, "p90": -13.125990462466211, "floor": -54.28250088923161, "tail": 0.3, "dialogue": true}

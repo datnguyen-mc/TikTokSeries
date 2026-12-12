@@ -26,6 +26,17 @@ if os.path.isdir(bd):
         m = re.match(r'^(\d\d-[A-E]\d)\.mp4$', b)
         if m: BR[m.group(1)] = os.path.join(bd, b)
 BSPEED = 2.0
+BMP = os.path.join(out, 'qa', 'bridge_motion.json'); BMO = json.load(open(BMP)) if os.path.exists(BMP) else {}
+def bspeed(pth):
+    # tốc độ phát cầu nối thích ứng: cú máy nhanh thì phát chậm lại (tránh kiểu whip pan), tối đa 2x
+    k = os.path.basename(pth)[:-4]
+    if k not in BMO:
+        b = subprocess.run(['ffmpeg', '-v', 'error', '-i', pth, '-vf', 'scale=96:54,format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout
+        a = np.frombuffer(b, np.uint8).reshape(-1, 54, 96).astype(np.float32); d = np.abs(np.diff(a, axis=0)).mean(axis=(1, 2))
+        d2 = np.sort(d)[:-2] if len(d) > 4 else d
+        BMO[k] = [round(float(d2.mean()), 2), round(float(np.percentile(d, 90)), 2)]
+        json.dump(BMO, open(BMP + '.tmp', 'w')); os.rename(BMP + '.tmp', BMP)
+    return round(min(BSPEED, max(1.0, 8.0 / max(BMO[k][0], 0.1))), 2)
 BT = {a: t for a, b, t, snd in json.load(open(os.path.join(ROOT, 'flow', 'fix', 'bridges_jobs.json')))} if os.path.exists(os.path.join(ROOT, 'flow', 'fix', 'bridges_jobs.json')) else {}
 arg = lambda k, d: type(d)(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
 BUDGET = arg('--budget', 1e9); JOBS = arg('--jobs', 2)
@@ -80,10 +91,24 @@ def plan(pno):
         P.append(dict(cid=cid, ss=ss, end=end, real=real, first=n == 0, last=n == len(rows) - 1, src=srcs[cid], br=False))
         if cid in BR and nxt:
             br = probe(BR[cid])
-            P.append(dict(cid='b' + cid, ss=FR, end=br - FR, real=br, first=False, last=False, src=BR[cid], br=True,
+            P.append(dict(cid='b' + cid, ss=FR, end=br - FR, real=br, first=False, last=False, src=BR[cid], br=True, sp=bspeed(BR[cid]),
                           ca=crop_for(cid, end), cb=crop_for(nxt, probe(srcs[nxt]))))
-    for i in range(len(P) - 1):
-        if not P[i]['br'] and not P[i + 1]['br']: P[i]['dout'] = True; P[i + 1]['din'] = True   # nối cứng (đổi bối cảnh) -> nháy đen ngắn
+    NP = max(e[1] for e in EDL); Q = []
+    for i, c in enumerate(P):
+        Q.append(c)
+        if i + 1 < len(P) and not c['br'] and not P[i + 1]['br']:
+            nx = P[i + 1]
+            if c['cid'] in BT:   # cùng không gian nhưng thiếu cầu nối -> hoà tan (cross-dissolve) 0.375s theo skill flow-lam-phim
+                c['end'] -= XF; c['xout'] = True; nx['ss'] = max(nx['ss'], XF); nx['xin'] = True
+                Q.append(dict(cid='x' + c['cid'], tr=True, br=False, ss=0.0, end=XF, real=XF, first=False, last=False,
+                              a_src=c['src'], a_t0=c['end'], b_src=nx['src'], ca=crop_for(c['cid'], c['end']), cb=crop_for(nx['cid'], probe(nx['src'])),
+                              src=os.path.join(segdir, f"T_{c['cid']}_{nx['cid']}_{os.path.getsize(c['src'])}_{os.path.getsize(nx['src'])}_{c['end']:.3f}.mp4")))
+            else:                # đổi bối cảnh / nhảy thời gian -> dip-to-black 0.45s
+                c['dout'] = True; nx['din'] = True
+    P = Q
+    for c in P:
+        c['fin'] = (0.45 if pno == 1 else DIP) if c['first'] else 0
+        c['fout'] = (0.85 if pno == NP else DIP) if c['last'] else 0
     for c in P:
         if c['br']: c['tc'] = bridge_cut(c['src'], c['ss'], c['end'])
     return P
@@ -98,15 +123,29 @@ def bridge_cut(pth, ss, end):
         json.dump(BCUT, open(BCP + '.tmp', 'w')); os.rename(BCP + '.tmp', BCP)
     t = BCUT[key]
     return t - ss if t and (t - ss) > 0.5 and (end - t) > 0.5 else None
-XD = 0.6   # hoà tan 0.6s nguồn = 0.3s sau khi tăng tốc 2x
-DIP = 0.25
+XD = 0.75  # hoà tan 0.75s nguồn = 0.375s sau khi tăng tốc 2x (skill: 0.35–0.4s)
+DIP = 0.225  # mỗi phía -> dip-to-black 0.45s (skill: 0.4–0.5s)
+XF = 0.375  # hoà tan giữa 2 clip cùng không gian khi thiếu cầu nối
 segdir = os.path.join(out, 'seg2'); os.makedirs(segdir, exist_ok=True)
+def make_trans(c):
+    seg = c['src']
+    if os.path.exists(seg): return seg
+    if time.time() - T0 > BUDGET: return None
+    nfr = round(XF * FPS)
+    fc = (f"[0:v]{vf_for(c['ca'])},trim=end={XF},setpts=PTS-STARTPTS[va];[1:v]{vf_for(c['cb'])},trim=end={XF},setpts=PTS-STARTPTS[vb];"
+          f"[va][vb]xfade=transition=fade:duration={XF}:offset=0[v]")
+    tmp = seg[:-4] + '.tmp.mp4'
+    run(['ffmpeg', '-y', '-v', 'error', '-ss', f"{c['a_t0']:.3f}", '-i', c['a_src'], '-ss', '0', '-i', c['b_src'], '-filter_complex', fc, '-map', '[v]',
+         '-frames:v', str(nfr), '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-threads', '2', '-video_track_timescale', '24000', tmp])
+    os.rename(tmp, seg); return seg
 def make_vseg(c):
+    if c.get('tr'): return make_trans(c)
     cid = c['cid']; c2 = None if c['br'] else crop_for(cid, c['end'])
-    sp = BSPEED if c['br'] else 1.0
+    sp = c['sp'] if c['br'] else 1.0
+    xd = round(XF * sp, 4)   # hoà tan 0.375s trên phim ra
     tc = c.get('tc') if c['br'] else None
-    nfr = max(1, round((c['end'] - c['ss'] - (XD if tc else 0)) * FPS / sp))
-    seg = os.path.join(segdir, f"{cid}_{os.path.getsize(c['src'])}_{c['ss']:.3f}_{nfr}_{'z' if c.get('ca') or c.get('cb') else ''}{'f' if c['first'] else ''}{'l' if c['last'] else ''}{'x' if tc else ''}{'i' if c.get('din') else ''}{'o' if c.get('dout') else ''}.mp4")
+    nfr = max(1, round((c['end'] - c['ss'] - (xd if tc else 0)) * FPS / sp))
+    seg = os.path.join(segdir, f"{cid}_{os.path.getsize(c['src'])}_{c['ss']:.3f}_{nfr}_{'z' if c.get('ca') or c.get('cb') else ''}{('f%.2f' % c['fin']) if c['fin'] else ''}{('l%.2f' % c['fout']) if c['fout'] else ''}{('x%.3f' % xd) if tc else ''}{('s%.2f' % sp) if c['br'] else ''}{('i%.3f' % DIP) if c.get('din') else ''}{('o%.3f' % DIP) if c.get('dout') else ''}.mp4")
     if os.path.exists(seg): return seg
     if time.time() - T0 > BUDGET: return None
     d = nfr / FPS
@@ -117,13 +156,13 @@ def make_vseg(c):
         vf = f'setpts=PTS/{sp},fps=24,scale=1280:720,' + zp
     else:
         vf = (f'setpts=PTS/{sp},' if sp != 1 else '') + vf_for(c2)
-    vf = vf + (',fade=t=in:st=0:d=0.5' if c['first'] else '') + (f',fade=t=out:st={d - 0.5:.3f}:d=0.5' if c['last'] else '')
+    vf = vf + (f",fade=t=in:st=0:d={c['fin']}" if c['fin'] else '') + (f",fade=t=out:st={d - c['fout']:.3f}:d={c['fout']}" if c['fout'] else '')
     if c.get('din') and not c['first']: vf += f',fade=t=in:st=0:d={DIP}'
     if c.get('dout') and not c['last']: vf += f',fade=t=out:st={d - DIP:.3f}:d={DIP}'
     tmp = seg[:-4] + '.tmp.mp4'
     if tc:
         fc = (f"[0:v]split[x][y];[x]trim=end={tc:.4f},setpts=PTS-STARTPTS[a];[y]trim=start={tc:.4f},setpts=PTS-STARTPTS[b];"
-              f"[a][b]xfade=transition=fade:duration={XD}:offset={tc - XD:.4f},{vf}[v]")
+              f"[a][b]xfade=transition=fade:duration={xd}:offset={tc - xd:.4f},{vf}[v]")
         run(['ffmpeg', '-y', '-v', 'error', '-ss', f"{c['ss']:.3f}", '-i', c['src'], '-filter_complex', fc, '-map', '[v]', '-frames:v', str(nfr), '-an',
              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-threads', '2', '-video_track_timescale', '24000', tmp])
         os.rename(tmp, seg); return seg
@@ -144,21 +183,33 @@ def build_part(pno):
     durs = [probe(s, 'stream=duration', 'v:0') for s in segs]
     starts = np.concatenate([[0], np.cumsum(durs)[:-1]])
     total = float(sum(durs)); ins = []; fl = []
+    ai = 0
     for k, (c, st, dd) in enumerate(zip(P, starts, durs)):
-        ins += ['-ss', f"{c['ss']:.3f}", '-i', c['src']]
-        tail = 0.0 if (c['last'] or c['br']) else max(0.0, min(TAIL, c['real'] - c['ss'] - dd * (BSPEED if c['br'] else 1) - 0.02))
-        L = dd + tail
-        fi = 0.5 if c['first'] else 0.06
-        fo_d = 0.5 if c['last'] else max(0.06, tail)
-        fo_st = L - fo_d
-        pre = f"atempo={BSPEED},volume=0.6," if c['br'] else ''
+        if c.get('tr'): continue                       # đoạn hoà tan: tiếng do 2 clip hai bên phủ lên (J/L-cut)
+        pre_len = XF if c.get('xin') else 0.0          # J-cut: tiếng clip sau vào sớm XF dưới đoạn hoà tan
+        a_ss = max(0.0, c['ss'] - pre_len); a_st = max(0.0, st - pre_len)
+        ins += ['-ss', f"{a_ss:.3f}", '-i', c['src']]
+        if c['last'] or c['br']: tail = 0.0
+        elif c.get('xout'): tail = max(0.0, min(XF + 0.15, c['real'] - c['ss'] - dd - 0.02))
+        else: tail = max(0.0, min(TAIL, c['real'] - c['ss'] - dd - 0.02))
+        L = pre_len + dd + tail
+        if c['fin']: fi = c['fin']
+        elif c.get('xin'): fi = XF
+        elif c.get('din'): fi = DIP
+        else: fi = 0.06
+        if c['fout']: fo_d = c['fout']
+        elif c.get('xout'): fo_d = max(0.06, min(tail, XF))
+        else: fo_d = max(0.06, tail)
+        pre = f"atempo={c['sp']},volume=0.6," if c['br'] else ''
         if c['br']: L = dd
-        fl.append(f"[{k}:a]{pre}atrim=0:{L:.4f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,"
+        fo_st = max(0.0, L - fo_d)
+        fl.append(f"[{ai}:a]{pre}atrim=0:{L:.4f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,"
                   f"loudnorm=I=-18:TP=-1.5:LRA=11,aresample=48000,afade=t=in:st=0:d={fi},afade=t=out:st={fo_st:.4f}:d={fo_d:.4f},"
-                  f"adelay={int(round(st * 1000))}|{int(round(st * 1000))}[a{k}]")
-    fl.append(''.join(f'[a{k}]' for k in range(len(P))) + f'amix=inputs={len(P)}:normalize=0:dropout_transition=0,atrim=0:{total:.4f}[aout]')
+                  f"adelay={int(round(a_st * 1000))}|{int(round(a_st * 1000))}[a{ai}]")
+        ai += 1
+    fl.append(''.join(f'[a{k}]' for k in range(ai)) + f'amix=inputs={ai}:normalize=0:dropout_transition=0,atrim=0:{total:.4f}[aout]')
     pf = os.path.join(vd, f'p{pno:02d}.mp4')
-    run(['ffmpeg', '-y', '-v', 'error', *ins, '-i', vonly, '-filter_complex', ';'.join(fl), '-map', f'{len(P)}:v', '-map', '[aout]',
+    run(['ffmpeg', '-y', '-v', 'error', *ins, '-i', vonly, '-filter_complex', ';'.join(fl), '-map', f'{ai}:v', '-map', '[aout]',
          '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', pf + '.tmp.mp4'])
     os.rename(pf + '.tmp.mp4', pf)
     return round(probe(pf), 2)
@@ -169,8 +220,18 @@ for pno in sorted({e[1] for e in EDL}):
     r = build_part(pno); print('phần', pno, r, flush=True)
 vd = os.path.join(out, 'v2')
 pf = [os.path.join(vd, f'p{n:02d}.mp4') for n in range(1, 28)]
-if all(os.path.exists(p) for p in pf) and '--full' in sys.argv:
+ff = os.path.join(out, 'BaMuoiNamORe_full.mp4'); fcat = os.path.join(out, 'v2', 'full_cat.mp4'); ljs = os.path.join(out, 'qa', 'loud.json')
+if all(os.path.exists(p) for p in pf) and '--full' in sys.argv:      # bước 1: nối 27 phần + đo loudness (EBU R128 lượt 1)
     lst = os.path.join(vd, 'full.txt'); open(lst, 'w').write(''.join(f"file '{p}'\n" for p in pf))
-    ff = os.path.join(out, 'BaMuoiNamORe_full.mp4')
-    run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', ff + '.tmp.mp4'])
+    run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', fcat + '.tmp.mp4'])
+    os.rename(fcat + '.tmp.mp4', fcat)
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', fcat, '-vn', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True)
+    js = json.loads(r.stderr[r.stderr.rindex('{'):r.stderr.rindex('}') + 1]); json.dump(js, open(ljs, 'w'))
+    print('đã nối + đo', js['input_i'], 'LUFS', js['input_tp'], 'dBTP', flush=True)
+if '--loud' in sys.argv and os.path.exists(fcat) and os.path.exists(ljs):   # bước 2: chuẩn hoá -16 LUFS, TP <= -1.5 (lượt 2, linear)
+    js = json.load(open(ljs))
+    af = (f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:"
+          f"measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,aresample=48000")
+    run(['ffmpeg', '-y', '-v', 'error', '-i', fcat, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-af', af, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2',
+         '-movflags', '+faststart', ff + '.tmp.mp4'])
     os.rename(ff + '.tmp.mp4', ff); print('PHIM', round(probe(ff) / 60, 2), 'phút', flush=True)

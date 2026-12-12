@@ -16,6 +16,8 @@ Skill này chuẩn hóa toàn bộ vòng đời làm phim truyện người th�
 
 Đọc thêm bảng đối chiếu lỗi giả & mẫu giọng theo tuổi tại [references/realism-rules.md](./references/realism-rules.md) và quy chuẩn khóa trục không gian, bộ ảnh bối cảnh đa góc & trạng thái đạo cụ chống lỗi AI tại [references/continuity-and-set-lock.md](./references/continuity-and-set-lock.md) trước khi viết prompt.
 
+**Từ vựng điện ảnh:** khi viết prompt clip, dùng skill [`cinematic-video-prompt`](../cinematic-video-prompt/SKILL.md) để chọn cỡ cảnh, góc máy, chuyển động máy, ánh sáng, màu và soát lỗi model (mục 8), theo bản áp dụng cho kênh tại [references/07-ap-dung-hidden-cinema.md](../cinematic-video-prompt/references/07-ap-dung-hidden-cinema.md). Khi hai skill nói khác nhau, luật của skill này thắng.
+
 ---
 
 ## 1. Thiết lập Google Flow & Khóa giọng 3 lớp theo độ tuổi

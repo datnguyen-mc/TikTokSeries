@@ -34,11 +34,11 @@ Liên không đòi thắng. Cô chỉ đòi được hỏi trước.
 06:03 Vợ em đồng ý rồi
 08:18 Nói kẹt xe đi
 10:17 Em hỏi anh ba lần
-13:37 Trái trứng bảy lạng
-15:35 Con ăn gì chưa
-17:57 Anh nói dối
-20:38 Chiều hôm sau · Đi chậm thôi
-23:31 Ba tuần sau · Nửa trái cam
+13:33 Trái trứng bảy lạng
+15:31 Con ăn gì chưa
+17:49 Anh nói dối
+20:23 Chiều hôm sau · Đi chậm thôi
+23:16 Ba tuần sau · Nửa trái cam
 
 🎭 NHÂN VẬT
 Liên (29): làm bánh tại nhà, quen tính đường xoay xở trước khi tính chuyện nổi giận

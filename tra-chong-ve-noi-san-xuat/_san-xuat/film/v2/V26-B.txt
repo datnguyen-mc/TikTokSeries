@@ -1,0 +1,56 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 9s; one place and one moment inside the private dining room at noon, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Clean bright midday daylight through sheer white curtains mixed with soft warm ceiling light; real window source on the LEFT.
+
+[LOCATION]
+An upscale quiet private dining room in a Northern Vietnamese restaurant: round table with a crisp white cloth and a modest vase of fresh flowers on the LEFT, dark-wood sliding door to the corridor on the RIGHT, warm neutral panelled walls, sheer white curtains on the back wall; no menus, no readable signs. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @Anh = Ánh, 36, petite 36-year-old Vietnamese woman, about 1.52 m, round face with a determined jaw, sharp observant dark eyes, straight black chin-length bob; wearing crisp white long-sleeved button-down shirt tucked into black trousers, small red plastic whistle on a red cord around her neck, no bangle.
+- @Han = Hân, 27, tall slender 27-year-old Vietnamese woman, about 1.68 m, soft oval face, big gentle eyes, long straight black hair; wearing crisp pale-blue cotton shirt, beige trousers, hair tied up in a neat high ponytail without headband, bare wrists (no bangle).
+- @Tram = Trâm, 25, glamorous 25-year-old Vietnamese woman, heart-shaped face, sharp cat-eye eyeliner, bold red lipstick, long wavy chestnut-brown hair, large round gold hoop earrings; wearing sleek deep-crimson fitted midi dress, loose wavy hair, red lipstick, gold hoop earrings, a small black handbag.
+Props as attached: a plain matte-black clipboard folder always held with its blank back facing the camera so no writing is visible; sleek silver cuff bangle(s) each set with a single oval blue-green stone; a small rectangular smooth natural-wood serving tray with low raised edges.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–3s: 100mm macro insert, shallow focus — three identical silver bangles with blue-green stones lined up on the wooden tray on the white cloth; slow subtle push-in.
+- Shot 2, 3–9s: 50mm two-shot, @Anh on the left, @Han on the right of her, both SCREEN-LEFT side of the table — @Anh holds the closed black clipboard with its blank back to camera and ticks it; @Han stands upright beside her; locked off.
+- Shot 3, 9–15s: 65mm medium close-up of @Tram, SCREEN-RIGHT — eyes blazing with embarrassment, she snatches her small black handbag off the chair; locked off.
+- Incoming handoff: three identical silver bangles lie side by side on the wooden tray on the white tablecloth, exactly as the previous frame.
+- Outgoing handoff: @Tram, handbag in hand, has turned toward the sliding door on the right; @Anh and @Han stand side by side on the left.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @Anh and @Han SCREEN-LEFT facing right, @Tram SCREEN-RIGHT facing left); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): Soft noon light glints on the three silver bangles on the tray. Silence, mouths closed.
+- 1–2s (Shot 1): The camera eases slightly closer; nothing moves. Silence, mouths closed.
+- 2–3s (Shot 1): A hand-shadow passes softly over the tray. Silence, mouths closed.
+- 3–4s (CUT to Shot 2): @Anh lifts the clipboard, blank back to camera, and speaks crisply. @Anh starts speaking at 3.4s.
+- 4–5s (Shot 2): @Anh ticks once with her pen; @Han watches her. @Anh finishes the line cleanly by 4.4s and closes the mouth completely.
+- 5–6s (Shot 2): @Han lifts her chin and answers steadily. @Han keeps speaking; only @Han's lips move, everyone else keeps mouths closed.
+- 6–7s (Shot 2): @Han keeps speaking, calm and clear. @Han finishes the line cleanly by 6.5s and closes the mouth completely.
+- 7–8s (Shot 2): @Han closes her mouth; @Anh nods once. Silence, mouths closed.
+- 8–9s (Shot 2): A silent beat; both look across at @Tram off-right. Silence, mouths closed.
+- 9–10s (CUT to Shot 3): @Tram stares back at the two women, lips tight. @Tram starts speaking at 9.4s.
+- 10–11s (Shot 3): @Tram hisses her answer through clenched teeth. @Tram finishes the line cleanly by 10.6s and closes the mouth completely.
+- 11–12s (Shot 3): @Tram finishes, mouth closed. Silence, mouths closed.
+- 12–13s (Shot 3): @Tram snatches her small black handbag off the chair beside her. Silence, mouths closed.
+- 13–14s (Shot 3): @Tram slings the strap over her shoulder. Silence, mouths closed.
+- 14–15s (Shot 3): @Tram turns her body toward the sliding wooden door on the right. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 3 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 3.4–4.4s, spoken on camera by @Anh (Vietnamese woman of 36, firm clear alto, quick dry composed delivery with a little humour underneath, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Vợ: không nhận."
+- Turn 2, 4.9–6.5s, spoken on camera by @Han (Young Vietnamese woman of 27, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Vợ sắp cưới: không nhận."
+- Turn 3, 9.4–10.6s, spoken on camera by @Tram (Young Vietnamese woman of 25, bright high-mid voice with a sharp coy edge, clipped confident cadence, Hà Nội Northern accent, speaking quickly): "Em cũng không nhận!"
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 10.6s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: quiet muffled restaurant ambience, soft air-conditioner hum, a pen tick on paper, a handbag strap snapped up. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 3s, 9s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

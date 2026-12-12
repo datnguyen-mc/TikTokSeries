@@ -1,1 +1,1 @@
-{"key": [5, "fd2d4a2b", {}, null, null], "ss": 0.0, "cut": 4.0, "nfr": 96, "plan": 4, "crop": [0, 0], "lufs": -23.1, "p90": -23.583415007609872, "floor": -41.90354169748892, "tail": 0.0, "dialogue": false}
+{"key": [5, "f1140fb9", {"cut": 6.5}, null, null], "ss": 0.0, "cut": 6.5, "nfr": 156, "plan": 6.5, "crop": [0, 0], "lufs": -18.2, "p90": -17.448529667336985, "floor": -59.129666138740504, "tail": 0.3, "dialogue": true}

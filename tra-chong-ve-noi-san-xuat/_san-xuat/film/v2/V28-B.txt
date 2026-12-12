@@ -1,0 +1,54 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; one afternoon in the front courtyard of Bà Sinh's house, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Natural mid-afternoon daylight filtering through pink bougainvillea, soft real shadows on the tiles.
+
+[LOCATION]
+The tiled front courtyard of a traditional Northern Vietnamese house draped with pink bougainvillea: wooden veranda and the house front door on the LEFT, open iron gate to a quiet neighbourhood lane on the RIGHT, potted kumquat and bonsai along the wall; no house numbers or readable text. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @CoLoan = Cô Loan, 58, plump cheerful 58-year-old Vietnamese woman, round face, bright lively eyes, short tightly curled permed black hair; wearing deep-plum velvet áo dài over silk trousers.
+- @BaSinh = Bà Sinh, 64, sturdy 64-year-old Vietnamese woman, broad proud face, sharp eyes behind thin wire glasses, silver-grey hair in a tight low bun; wearing dignified dark-burgundy silk traditional buttoned blouse, black trousers.
+- @Anh = Ánh, 36, petite 36-year-old Vietnamese woman, about 1.52 m, round face with a determined jaw, sharp observant dark eyes, straight black chin-length bob; wearing crisp white long-sleeved button-down shirt tucked into black trousers, small red plastic whistle on a red cord around her neck, no bangle.
+Props as attached: a small white hand-held loudspeaker with a pistol grip and a grey shoulder strap; a round traditional woven palm-leaf hand fan with a bamboo handle; a small rectangular smooth natural-wood serving tray with low raised edges.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 65mm medium close-up of @CoLoan, SCREEN-RIGHT — loudspeaker in hand, she finishes the broadcast; locked off.
+- Shot 2, 5–10s: 35mm medium-wide of the courtyard — @BaSinh in her dark-burgundy silk blouse walks steadily from the veranda on the left across the tiles, palm-leaf fan folded shut in her hand; locked off, silent.
+- Shot 3, 10–15s: 50mm medium shot — @Anh steps forward from the right carrying the wooden tray with three identical silver bangles and stops before @BaSinh; locked off, silent.
+- Incoming handoff: @CoLoan stands by the gate on the right with the loudspeaker lowered; Vinh has stepped back out of frame toward the veranda.
+- Outgoing handoff: @BaSinh stands in the middle of the courtyard; @Anh faces her holding the wooden tray with three silver bangles.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @BaSinh on the veranda SCREEN-LEFT, @Anh and @CoLoan by the gate SCREEN-RIGHT); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @CoLoan raises the loudspeaker once more and adds a final line. @CoLoan starts speaking at 0.4s.
+- 1–2s (Shot 1): @CoLoan keeps speaking. @CoLoan keeps speaking; only @CoLoan's lips move, everyone else keeps mouths closed.
+- 2–3s (Shot 1): @CoLoan finishes and lowers the loudspeaker, mouth closed. @CoLoan finishes the line cleanly by 2.5s and closes the mouth completely.
+- 3–4s (Shot 1): She turns her eyes toward the veranda on the left. Silence, mouths closed.
+- 4–5s (Shot 1): A silent beat. Silence, mouths closed.
+- 5–6s (CUT to Shot 2): @BaSinh steps down from the wooden veranda on the left. Silence, mouths closed.
+- 6–7s (Shot 2): She walks steadily across the tiles. Silence, mouths closed.
+- 7–8s (Shot 2): Her folded palm-leaf fan hangs still in her right hand. Silence, mouths closed.
+- 8–9s (Shot 2): She slows near the middle of the courtyard. Silence, mouths closed.
+- 9–10s (Shot 2): She stops, upright and silent. Silence, mouths closed.
+- 10–11s (CUT to Shot 3): @Anh walks in from the right holding the wooden tray level. Silence, mouths closed.
+- 11–12s (Shot 3): The three silver bangles glint on the tray. Silence, mouths closed.
+- 12–13s (Shot 3): @Anh stops in front of @BaSinh. Silence, mouths closed.
+- 13–14s (Shot 3): @Anh lifts the tray slightly toward her mother-in-law. Silence, mouths closed.
+- 14–15s (Shot 3): @BaSinh looks down at the tray. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 1 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–2.5s, spoken on camera by @CoLoan (Vietnamese woman of 58, big resonant warm announcer voice, crisp lively diction, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Anh nào thì anh ấy tự biết."
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 2.5s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: leaves rustling in bougainvillea, measured footsteps on tiles, distant sparrows. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 5s, 10s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

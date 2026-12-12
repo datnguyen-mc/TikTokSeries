@@ -319,3 +319,34 @@ Sau khi quét trực tiếp từng khung hình (`38.212` khung 24fps) và từng
   - `01-05` trong V10 FULL (`00:10.08–00:13.08`): `avg MAD = 0,28`, `max MAD = 0,60`. Ảnh kiểm chứng mở đầu mới: [proof_v10_opening_from_full.jpg](review/full_audit_v10/proof_v10_opening_from_full.jpg).
   - Đã cập nhật toàn bộ 11 mốc chương YouTube V10 (`00:00` → `23:31`) trong `phim/full/caption.md`.
   - `8/8` shorts giữ nguyên toàn vẹn (tất cả bắt đầu từ `01-09` trở đi).
+
+---
+
+## 14. Cập nhật Vòng 11 (V11) — Tổng sửa 17 lỗi vặt cục bộ (VFX ghép bánh trong lò + đổi 4 bản dự phòng sạch + chống nhảy khung + crop/trim/cân màu, 12/12/2026)
+
+Xử lý dứt điểm thêm **17 cảnh lỗi vặt** ngay cục bộ (0 tín dụng Flow):
+
+- **4 bản quay dự phòng sạch vượt trội tìm thấy trong `clips/`:**
+  1. `03-01` → `CL_03-01_v2.mp4`: đúng bếp hẻm cũ bà Thu (thay `v1` bị nhảy sang bếp tủ xanh + lò đen).
+  2. `05-11` → `CL_05-11_v1.mp4`: hết lỗi Minh trượt 1,5m + đổi sang điện thoại đen bên tai phải khớp `05-12`/`05-15`.
+  3. `06-15` → `CL_06-15_v1.mp4` (`crop 84%` bám đáy): đúng 1 nắp khay nhôm duy nhất, loại sạch lỗi 2 nắp / nhảy góc / đeo nhầm vòng cẩm thạch.
+  4. `08-05` → `CL_08-05_v1.mp4` (`crop 91%` góc trái-trên): đúng bếp hẻm cũ bà Thu (thay `v3` bếp tủ xanh) + cắt sạch logo `VTV` góc phải, giữ đủ đầu tóc Minh & đủ thoại chuẩn.
+- **VFX cục bộ ghép bánh chuối vàng vào trong cửa kính lò rỗng (`03-19` & `11-22`):**
+  5. `03-19` → `CL_03-19_v4_local.mp4`: ghép khay 20 bánh chuối vàng khớp phối cảnh + phản chiếu kính thật, tắt đèn bên trong khớp đúng khung đèn đỏ tắt (`2.21s`).
+  6. `11-22` → `CL_11-22_v4_local.mp4`: ghép khay 20 bánh chuối vàng sau kính lò bạc có băng keo xanh, sáng đèn ấm từ `0s` và tắt khớp đúng khung đèn đỏ tắt (`2.54s`).
+- **Ổn định chống nhảy khung (`02-11`, `04-20`) & cân màu bỏ chữ đỏ (`10-20`, `10-21`):**
+  7. `02-11` → `CL_02-11_v4_local.mp4`: căn dịch khung sau `f=31` (`MAD@31` giảm từ `7,93` → `3,60`), giữ trọn thoại.
+  8. `04-20` → `CL_04-20_v4_local.mp4`: căn tỉ lệ khung sau `f=54` (`raw_err` `7,07` → `3,55`), giữ trọn `4,00s` (*"Dạ, em nhắn anh."* xác minh trực tiếp qua Whisper).
+  9–10. `10-20` & `10-21` → `CL_10-20_v4_local.mp4` & `CL_10-21_v4_local.mp4`: cân màu dịu lạnh khớp `10-19`/`10-22` + cắt sạch bảng chữ đỏ tường phải.
+- **7 điểm crop / trim loại triệt để lỗi vật lý, người lạ & lặp động tác:**
+  11. `02-17`: `crop 70%` lệch phải loại sạch mép khung cửa chia đôi bên trái.
+  12. `02-19`: `crop 82%` lệch phải loại sạch lò đen thừa tiền cảnh trái.
+  13. `03-23`: `crop 66%` lệch trái loại sạch người đàn ông lạ áo xám ở hậu cảnh phải.
+  14. `06-19`: `trim_start=3.65s` loại sạch 100% đoạn chiếc bàn gỗ thứ 2 tự hiện hình mờ từ không khí.
+  15. `08-04`: `trim_start=4.10s` loại động tác phủ khăn lặp lại ngay sau `08-03`.
+  16. `09-24`: `trim_end=3.00s` nối liền thành đúng 1 lượt trao chồng hộp duy nhất sang `09-25`.
+  17. `09-26`: `trim_end=3.55s` bỏ đoạn cầm khay lơ lửng 1 góc tay ở `4.4s`.
+- **Kiểm chứng trực tiếp V11:**
+  - **Bản full (`phim/full/Cai_Lo_Trong_Bep_FULL.mp4`):** `25:48.46` (`1548,458s`, `37.163` khung, `488,5 MB`), `24/1 = 24/1`, `bf = 0`, `moov ctts = 0`, `pts = 0/0/mis=0`, `a = 0`, `-16,1 LUFS / -0,8 dBTP`. Ảnh kiểm chứng 12 điểm sửa từ MP4 cuối: [proof_v11_from_full.jpg](review/full_audit_v11/proof_v11_from_full.jpg).
+  - **Shorts cập nhật đồng bộ:** `03_em-hoi-anh-ba-lan.mp4` (`72,33s`, `-14,3 LUFS / -1,7 dBTP`) và `08_me-vo-duoc-khong.mp4` (`112,67s`, `-15,0 LUFS / -1,8 dBTP`).
+  - **Sau V11, toàn bộ 25 phút 48 giây chỉ còn đúng 5 shot lỗi nguồn bắt buộc cần Flow** nếu muốn hoàn hảo 100%: `01-13`, `02-09`, `04-08`, `04-14`, `10-28` *(+ 2 shot rất nhỏ tuỳ chọn: `05-13`, `06-04`)*.

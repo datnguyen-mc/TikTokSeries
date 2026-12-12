@@ -1,1 +1,1 @@
-{"key": [5, [5, "8c7a9144", {}, null, null], -1.6, {}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": -1.6, "lufs_in": -30.4, "floor": -35.2, "tail": 0.0, "deco": {}}
+{"key": [5, [5, "2db2ca2e", {"cut": 6.5}, null, null], -5.6, {"vin": 0.25}], "cut": 6.5, "plan": 6.5, "crop": [0, 0], "gain": -5.6, "lufs_in": -13.4, "floor": -54.3, "tail": 0.3, "deco": {"vin": 0.25}}

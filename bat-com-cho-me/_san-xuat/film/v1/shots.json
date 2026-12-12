@@ -2,14 +2,19 @@
  {
   "shot": "01-01",
   "scene": "01",
-  "name": "Nồi cơm sôi",
-  "duration_s": 4,
-  "cut_s": 4,
+  "name": "Phần cơm chờ mẹ",
+  "duration_s": 8,
+  "cut_s": 6.5,
   "place": "BEP",
   "refs": [
    "Bối cảnh · Bếp nhà Thật"
   ],
-  "lines": [],
+  "lines": [
+   {
+    "speaker": "NA2",
+    "text": "Phần mẹ để đây, lúc nào mẹ về ăn cho nóng."
+   }
+  ],
   "prompt_file": "film/v1/c01/01-01.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
@@ -18,15 +23,24 @@
  {
   "shot": "01-02",
   "scene": "01",
-  "name": "Bốn cái bát",
-  "duration_s": 4,
-  "cut_s": 4,
+  "name": "Tối nay mẹ có về không",
+  "duration_s": 10,
+  "cut_s": 8.5,
   "place": "BEP",
   "refs": [
    "Na · Đồ ở nhà",
    "Bối cảnh · Bếp nhà Thật"
   ],
-  "lines": [],
+  "lines": [
+   {
+    "speaker": "BI2",
+    "text": "Chị ơi, tối nay mẹ có về ăn cơm không?"
+   },
+   {
+    "speaker": "NA2",
+    "text": "Mẹ bận chút việc, em cứ ăn đi nhé."
+   }
+  ],
   "prompt_file": "film/v1/c01/01-02.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
@@ -35,10 +49,10 @@
  {
   "shot": "01-03",
   "scene": "01",
-  "name": "Phần mẹ",
-  "duration_s": 3,
-  "cut_s": 2.2,
-  "place": "BEP",
+  "name": "Sới bài rộn tiếng cười",
+  "duration_s": 8,
+  "cut_s": 5.4,
+  "place": "SOI",
   "refs": [
    "Na · Đồ ở nhà",
    "Đạo cụ · Lồng bàn",
@@ -46,10 +60,8 @@
   ],
   "lines": [
    {
-    "speaker": "NA2",
-    "text": "Phần mẹ.",
-    "start": 0.5,
-    "end": 1.3
+    "speaker": "HU1",
+    "text": "Ù rồi nhé! Em thu cả làng ván này!"
    }
   ],
   "prompt_file": "film/v1/c01/01-03.txt",
@@ -60,29 +72,16 @@
  {
   "shot": "01-04",
   "scene": "01",
-  "name": "Mẹ có về không",
-  "duration_s": 7,
-  "cut_s": 6.3,
-  "place": "BEP",
+  "name": "Úp điện thoại trên chiếu",
+  "duration_s": 6,
+  "cut_s": 5.5,
+  "place": "SOI",
   "refs": [
    "Bin · Áo khủng long",
    "Na · Đồ ở nhà",
    "Bối cảnh · Bếp nhà Thật"
   ],
-  "lines": [
-   {
-    "speaker": "BI2",
-    "text": "Tối nay mẹ có về ăn cơm không chị?",
-    "start": 0.5,
-    "end": 3.0
-   },
-   {
-    "speaker": "NA2",
-    "text": "Có. Mẹ đi họp hội phụ nữ.",
-    "start": 3.5,
-    "end": 5.4
-   }
-  ],
+  "lines": [],
   "prompt_file": "film/v1/c01/01-04.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
@@ -91,15 +90,20 @@
  {
   "shot": "01-05",
   "scene": "01",
-  "name": "Quân bài đập chiếu",
-  "duration_s": 4,
-  "cut_s": 4,
+  "name": "Bà Tư Liên gài bẫy",
+  "duration_s": 8,
+  "cut_s": 6.5,
   "place": "SOI",
   "refs": [
    "Chị Huệ · Áo dạ đỏ đi chơi",
    "Bối cảnh · Chiếu bài nhà bà Tư Liên"
   ],
-  "lines": [],
+  "lines": [
+   {
+    "speaker": "TU",
+    "text": "Đang dây đỏ mà dừng thì phí quá Huệ ạ. Thiếu vốn thì cứ gọi cậu Long."
+   }
+  ],
   "prompt_file": "film/v1/c01/01-05.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",
@@ -108,9 +112,9 @@
  {
   "shot": "01-06",
   "scene": "01",
-  "name": "Ù rồi",
-  "duration_s": 4,
-  "cut_s": 3.1,
+  "name": "Long đẩy phong bì",
+  "duration_s": 8,
+  "cut_s": 7.6,
   "place": "SOI",
   "refs": [
    "Chị Huệ · Áo dạ đỏ đi chơi",
@@ -118,10 +122,8 @@
   ],
   "lines": [
    {
-    "speaker": "HU1",
-    "text": "Ù rồi! Chung đi các bà!",
-    "start": 0.5,
-    "end": 2.2
+    "speaker": "LO1",
+    "text": "Chị cứ cầm tạm mà dùng. Người cùng làng, cần gì phải ngại."
    }
   ],
   "prompt_file": "film/v1/c01/01-06.txt",
@@ -132,9 +134,9 @@
  {
   "shot": "01-07",
   "scene": "01",
-  "name": "Điện thoại rung",
-  "duration_s": 4,
-  "cut_s": 4,
+  "name": "Sới tan nhìn nhẫn cưới",
+  "duration_s": 6,
+  "cut_s": 6.0,
   "place": "SOI",
   "refs": [
    "Chị Huệ · Áo dạ đỏ đi chơi",
@@ -149,29 +151,16 @@
  {
   "shot": "01-08",
   "scene": "01",
-  "name": "Kệ nó",
+  "name": "Bát cơm khuya dưới lồng bàn xanh",
   "duration_s": 6,
-  "cut_s": 4.7,
-  "place": "SOI",
+  "cut_s": 5.8,
+  "place": "BEP_DEM",
   "refs": [
    "Bà Tư Liên · Áo nhung",
    "Chị Huệ · Áo dạ đỏ đi chơi",
    "Bối cảnh · Chiếu bài nhà bà Tư Liên"
   ],
-  "lines": [
-   {
-    "speaker": "TL1",
-    "text": "Con bé nhà mày gọi kìa.",
-    "start": 0.5,
-    "end": 2.2
-   },
-   {
-    "speaker": "HU1",
-    "text": "Kệ nó. Đang đỏ.",
-    "start": 2.7,
-    "end": 3.8
-   }
-  ],
+  "lines": [],
   "prompt_file": "film/v1/c01/01-08.txt",
   "model": "omni_flash 1.2",
   "aspect": "16:9",

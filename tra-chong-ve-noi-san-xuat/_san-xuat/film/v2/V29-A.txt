@@ -1,0 +1,53 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 10s; one afternoon in the front courtyard of Bà Sinh's house, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Natural mid-afternoon daylight filtering through pink bougainvillea, soft real shadows on the tiles.
+
+[LOCATION]
+The tiled front courtyard of a traditional Northern Vietnamese house draped with pink bougainvillea: wooden veranda and the house front door on the LEFT, open iron gate to a quiet neighbourhood lane on the RIGHT, potted kumquat and bonsai along the wall; no house numbers or readable text. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @Vinh = Vinh, 40, tall handsome 40-year-old Vietnamese man, short neat black hair with a side part, gentle crinkled eyes, clean-shaven, light tan; wearing freshly pressed white long-sleeved dress shirt, dark charcoal trousers, polished black shoes.
+- @Anh = Ánh, 36, petite 36-year-old Vietnamese woman, about 1.52 m, round face with a determined jaw, sharp observant dark eyes, straight black chin-length bob; wearing crisp white long-sleeved button-down shirt tucked into black trousers, small red plastic whistle on a red cord around her neck, no bangle.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 35mm medium-wide — @Vinh walks toward the veranda on the left, then halts halfway; locked off, silent.
+- Shot 2, 4–10s: 65mm medium close-up of @Vinh, SCREEN-LEFT — he tries his old smooth cadence one final time; locked off.
+- Shot 3, 10–15s: 65mm medium close-up of @Anh, SCREEN-RIGHT — she cuts him off calmly; locked off.
+- Incoming handoff: @Vinh is walking slowly toward the house doorway on the left.
+- Outgoing handoff: @Anh stands still, waiting for his answer.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @Vinh SCREEN-LEFT near the veranda facing right, @Anh SCREEN-RIGHT facing left); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @Vinh walks slowly toward the veranda. Silence, mouths closed.
+- 1–2s (Shot 1): He slows. Silence, mouths closed.
+- 2–3s (Shot 1): He stops halfway. Silence, mouths closed.
+- 3–4s (Shot 1): He turns his head back toward @Anh off-right. Silence, mouths closed.
+- 4–5s (CUT to Shot 2): @Vinh looks back at @Anh and begins softly. @Vinh starts speaking at 4.4s.
+- 5–6s (Shot 2): @Vinh keeps speaking, smooth and slow. @Vinh keeps speaking; only @Vinh's lips move, everyone else keeps mouths closed.
+- 6–7s (Shot 2): @Vinh keeps speaking. @Vinh keeps speaking; only @Vinh's lips move, everyone else keeps mouths closed.
+- 7–8s (Shot 2): @Vinh trails off, mouth closing. @Vinh finishes the line cleanly by 7.6s and closes the mouth completely.
+- 8–9s (Shot 2): A silent beat; he waits for her reaction. Silence, mouths closed.
+- 9–10s (Shot 2): His eyes flicker. Silence, mouths closed.
+- 10–11s (CUT to Shot 3): @Anh answers flatly. @Anh starts speaking at 10.4s.
+- 11–12s (Shot 3): @Anh keeps speaking. @Anh keeps speaking; only @Anh's lips move, everyone else keeps mouths closed.
+- 12–13s (Shot 3): @Anh finishes, mouth closed. @Anh finishes the line cleanly by 12.5s and closes the mouth completely.
+- 13–14s (Shot 3): She waits, eyes level. Silence, mouths closed.
+- 14–15s (Shot 3): She does not blink. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 2 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 4.4–7.6s, spoken on camera by @Vinh (Vietnamese man of 40, soft smooth unhurried baritone, gentle patient teacher-like tone that never rises, Hà Nội Northern accent, speaking slowly, unhurried): "Ánh. Em làm nghề này nên nhìn ai cũng…"
+- Turn 2, 10.4–12.5s, spoken on camera by @Anh (Vietnamese woman of 36, firm clear alto, quick dry composed delivery with a little humour underneath, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Ba không của hội, anh thuộc chứ?"
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 12.5s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: leaves rustling, distant sparrows, footsteps stopping. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 4s, 10s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

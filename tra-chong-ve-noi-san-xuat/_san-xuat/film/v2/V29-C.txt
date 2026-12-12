@@ -1,0 +1,56 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 6s, 9s; one afternoon in the front courtyard of Bà Sinh's house, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Natural mid-afternoon daylight filtering through pink bougainvillea, soft real shadows on the tiles.
+
+[LOCATION]
+The tiled front courtyard of a traditional Northern Vietnamese house draped with pink bougainvillea: wooden veranda and the house front door on the LEFT, open iron gate to a quiet neighbourhood lane on the RIGHT, potted kumquat and bonsai along the wall; no house numbers or readable text. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @BaSinh = Bà Sinh, 64, sturdy 64-year-old Vietnamese woman, broad proud face, sharp eyes behind thin wire glasses, silver-grey hair in a tight low bun; wearing dignified dark-burgundy silk traditional buttoned blouse, black trousers.
+- @Anh = Ánh, 36, petite 36-year-old Vietnamese woman, about 1.52 m, round face with a determined jaw, sharp observant dark eyes, straight black chin-length bob; wearing crisp white long-sleeved button-down shirt tucked into black trousers, small red plastic whistle on a red cord around her neck, no bangle.
+- @Han = Hân, 27, tall slender 27-year-old Vietnamese woman, about 1.68 m, soft oval face, big gentle eyes, long straight black hair; wearing crisp pale-blue cotton shirt, beige trousers, hair tied up in a neat high ponytail without headband, bare wrists (no bangle).
+Props as attached: a small rectangular smooth natural-wood serving tray with low raised edges.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–6s: 65mm medium close-up of @BaSinh — gruff belated respect, the first kindness in ten years; locked off.
+- Shot 2, 6–9s: 85mm close-up of @Anh — her eyes mist for one second; she gives a deep respectful nod; locked off, silent.
+- Shot 3, 9–15s: 50mm medium shot of @BaSinh turning toward @Han by the gate — she gives her word cleanly; locked off.
+- Incoming handoff: @BaSinh stands in the courtyard holding the wooden tray; @Anh and @Han stand to the right.
+- Outgoing handoff: @BaSinh looks at @Han, having given her word.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @BaSinh SCREEN-LEFT facing right, @Anh and @Han SCREEN-RIGHT facing left); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @BaSinh faces @Anh and speaks. @BaSinh starts speaking at 0.4s.
+- 1–2s (Shot 1): @BaSinh keeps speaking, gruff. @BaSinh keeps speaking; only @BaSinh's lips move, everyone else keeps mouths closed.
+- 2–3s (Shot 1): @BaSinh pauses, then continues. @BaSinh keeps speaking; only @BaSinh's lips move, everyone else keeps mouths closed.
+- 3–4s (Shot 1): @BaSinh keeps speaking. @BaSinh keeps speaking; only @BaSinh's lips move, everyone else keeps mouths closed.
+- 4–5s (Shot 1): @BaSinh finishes, mouth closed. @BaSinh finishes the line cleanly by 4.5s and closes the mouth completely.
+- 5–6s (Shot 1): She nods once, stiffly. Silence, mouths closed.
+- 6–7s (CUT to Shot 2): @Anh's eyes glisten. Silence, mouths closed.
+- 7–8s (Shot 2): She bows her head deeply. Silence, mouths closed.
+- 8–9s (Shot 2): She lifts it again, mouth closed. Silence, mouths closed.
+- 9–10s (CUT to Shot 3): @BaSinh turns to @Han and speaks. @BaSinh starts speaking at 9.4s.
+- 10–11s (Shot 3): @BaSinh keeps speaking. @BaSinh keeps speaking; only @BaSinh's lips move, everyone else keeps mouths closed.
+- 11–12s (Shot 3): @BaSinh pauses for half a second. @BaSinh finishes the line cleanly by 11.5s and closes the mouth completely.
+- 12–13s (Shot 3): @BaSinh adds the last words. @BaSinh starts speaking at 12.0s.
+- 13–14s (Shot 3): @BaSinh finishes, mouth closed. @BaSinh finishes the line cleanly by 13.3s and closes the mouth completely.
+- 14–15s (Shot 3): @Han bows her head slightly. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 3 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–4.5s, spoken on camera by @BaSinh (Older Vietnamese woman of 64, strong slightly nasal mature voice, blunt measured commanding tone, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Mười năm tôi chê nghề của cô. Hôm nay cô dọn hộ nhà tôi."
+- Turn 2, 9.4–11.5s, spoken on camera by @BaSinh (Older Vietnamese woman of 64, strong slightly nasal mature voice, blunt measured commanding tone, Hà Nội Northern accent, speaking quickly): "Tiền của cháu, nó đi làm mà trả."
+- Turn 3, 12.0–13.3s, spoken on camera by @BaSinh (Older Vietnamese woman of 64, strong slightly nasal mature voice, blunt measured commanding tone, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Tôi đứng ra nhận."
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 13.3s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: gentle afternoon wind, leaves rustling, sparrows in bougainvillea. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 6s, 9s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

@@ -1,0 +1,54 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; one place and one moment inside the private dining room at noon, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Clean bright midday daylight through sheer white curtains mixed with soft warm ceiling light; real window source on the LEFT.
+
+[LOCATION]
+An upscale quiet private dining room in a Northern Vietnamese restaurant: round table with a crisp white cloth and a modest vase of fresh flowers on the LEFT, dark-wood sliding door to the corridor on the RIGHT, warm neutral panelled walls, sheer white curtains on the back wall; no menus, no readable signs. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @Anh = Ánh, 36, petite 36-year-old Vietnamese woman, about 1.52 m, round face with a determined jaw, sharp observant dark eyes, straight black chin-length bob; wearing crisp white long-sleeved button-down shirt tucked into black trousers, small red plastic whistle on a red cord around her neck, no bangle.
+- @Vinh = Vinh, 40, tall handsome 40-year-old Vietnamese man, short neat black hair with a side part, gentle crinkled eyes, clean-shaven, light tan; wearing freshly pressed white long-sleeved dress shirt, dark charcoal trousers, polished black shoes.
+Props as attached: a plain matte-black clipboard folder always held with its blank back facing the camera so no writing is visible.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 65mm medium close-up of @Anh, SCREEN-LEFT — cool and final, clipboard held blank back to camera; locked off.
+- Shot 2, 5–10s: 85mm close-up of @Vinh, SCREEN-RIGHT — his smooth face finally empty; locked off, 100% silent shot.
+- Shot 3, 10–15s: 50mm medium shot of @Anh with the table edge in foreground — she snaps the black clipboard shut and pronounces the ending; locked off.
+- Incoming handoff: @Anh stands on the left holding the closed black clipboard; @Vinh stands alone on the right by the table, the sliding door behind him still swaying from someone leaving.
+- Outgoing handoff: @Anh holds the snapped-shut clipboard at her side and looks squarely at @Vinh; @Vinh stands motionless.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @Anh SCREEN-LEFT facing right, @Vinh SCREEN-RIGHT facing left); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @Anh looks straight at @Vinh and begins the club's ruling. @Anh starts speaking at 0.4s.
+- 1–2s (Shot 1): @Anh keeps speaking evenly. @Anh keeps speaking; only @Anh's lips move, everyone else keeps mouths closed.
+- 2–3s (Shot 1): @Anh finishes; her mouth closes. @Anh finishes the line cleanly by 2.5s and closes the mouth completely.
+- 3–4s (Shot 1): A silent beat; she does not look away. Silence, mouths closed.
+- 4–5s (Shot 1): @Anh's thumb rests on the clipboard edge. Silence, mouths closed.
+- 5–6s (CUT to Shot 2): @Vinh stands still, eyes moving from the clipboard to @Anh's face. Silence, mouths closed.
+- 6–7s (Shot 2): @Vinh swallows once. Silence, mouths closed.
+- 7–8s (Shot 2): @Vinh's lips part slightly but no sound comes. Silence, mouths closed.
+- 8–9s (Shot 2): He closes his mouth again. Silence, mouths closed.
+- 9–10s (Shot 2): He lowers his gaze to the tablecloth. Silence, mouths closed.
+- 10–11s (CUT to Shot 3): @Anh snaps the clipboard shut with one crisp motion. @Anh starts speaking at 10.4s.
+- 11–12s (Shot 3): @Anh speaks her final line calmly. @Anh keeps speaking; only @Anh's lips move, everyone else keeps mouths closed.
+- 12–13s (Shot 3): @Anh keeps speaking. @Anh finishes the line cleanly by 12.8s and closes the mouth completely.
+- 13–14s (Shot 3): @Anh finishes and closes her mouth. Silence, mouths closed.
+- 14–15s (Shot 3): @Anh lowers the clipboard to her side and holds the look. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 2 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–2.5s, spoken on camera by @Anh (Vietnamese woman of 36, firm clear alto, quick dry composed delivery with a little humour underneath, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Hàng ba người dùng, không ai nhận."
+- Turn 2, 10.4–12.8s, spoken on camera by @Anh (Vietnamese woman of 36, firm clear alto, quick dry composed delivery with a little humour underneath, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Theo quy định: trả về nơi sản xuất."
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 12.8s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: quiet muffled restaurant ambience, soft air-conditioner hum, a crisp snap of a clipboard closing. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 5s, 10s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

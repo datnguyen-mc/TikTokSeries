@@ -1,0 +1,55 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; one afternoon outside and inside the iron gate of Bà Sinh's house, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Natural mid-afternoon daylight filtering through pink bougainvillea, soft real shadows on the tiles.
+
+[LOCATION]
+The tiled front courtyard of a traditional Northern Vietnamese house draped with pink bougainvillea: wooden veranda and the house front door on the LEFT, open iron gate to a quiet neighbourhood lane on the RIGHT, potted kumquat and bonsai along the wall; no house numbers or readable text. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @CoLoan = Cô Loan, 58, plump cheerful 58-year-old Vietnamese woman, round face, bright lively eyes, short tightly curled permed black hair; wearing deep-plum velvet áo dài over silk trousers.
+- @Bo = Bơ, 21, lanky 21-year-old Vietnamese young man, thin face, big expressive eyes, messy black hair; wearing neat pale-olive short-sleeved button-down shirt over a white tee, olive bucket hat, black headphones around his neck.
+- @Vinh = Vinh, 40, tall handsome 40-year-old Vietnamese man, short neat black hair with a side part, gentle crinkled eyes, clean-shaven, light tan; wearing freshly pressed white long-sleeved dress shirt, dark charcoal trousers, polished black shoes.
+Props as attached: a small white hand-held loudspeaker with a pistol grip and a grey shoulder strap; a compact black portable trolley speaker on two wheels with no brand logo.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 50mm medium shot, slight low angle, SCREEN-RIGHT — @CoLoan in her deep-plum velvet áo dài raises the white loudspeaker with grand ward-announcer poise; @Bo stands solemnly beside her; locked off.
+- Shot 2, 5–10s: 65mm medium close-up of @CoLoan — loudspeaker at her mouth, deadpan comic gravity; locked off.
+- Shot 3, 10–15s: 65mm medium close-up of @Vinh inside the courtyard, SCREEN-LEFT — in his white dress shirt, he keeps his eyes fixed on the tiles, all swagger gone; locked off, silent.
+- Incoming handoff: @CoLoan already stands by the open iron gate on the right beside a black trolley speaker, holding a white hand-held loudspeaker; @Bo beside her.
+- Outgoing handoff: @Vinh stands inside the courtyard by the gate, eyes on the ground tiles.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @CoLoan and @Bo outside the gate SCREEN-RIGHT facing left, @Vinh inside the courtyard SCREEN-LEFT); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @CoLoan lifts the white loudspeaker to her mouth and announces. @CoLoan starts speaking at 0.4s.
+- 1–2s (Shot 1): @CoLoan keeps announcing, crisp and proud. @CoLoan keeps speaking; only @CoLoan's lips move, everyone else keeps mouths closed.
+- 2–3s (Shot 1): @CoLoan finishes the first line, mouth closed. @CoLoan keeps speaking; only @CoLoan's lips move, everyone else keeps mouths closed.
+- 3–4s (Shot 1): A beat; @Bo folds his arms solemnly. @CoLoan finishes the line cleanly by 3.4s and closes the mouth completely.
+- 4–5s (Shot 1): @CoLoan draws a breath. Silence, mouths closed.
+- 5–6s (CUT to Shot 2): @CoLoan announces the next line through the loudspeaker. @CoLoan starts speaking at 5.4s.
+- 6–7s (Shot 2): @CoLoan keeps speaking, each word crisp. @CoLoan keeps speaking; only @CoLoan's lips move, everyone else keeps mouths closed.
+- 7–8s (Shot 2): @CoLoan keeps speaking. @CoLoan keeps speaking; only @CoLoan's lips move, everyone else keeps mouths closed.
+- 8–9s (Shot 2): @CoLoan finishes and lowers the loudspeaker slightly, mouth closed. @CoLoan finishes the line cleanly by 8.4s and closes the mouth completely.
+- 9–10s (Shot 2): A silent beat; she raises one eyebrow. Silence, mouths closed.
+- 10–11s (CUT to Shot 3): @Vinh stands rigid by the gate, eyes down. Silence, mouths closed.
+- 11–12s (Shot 3): His jaw tightens. Silence, mouths closed.
+- 12–13s (Shot 3): He glances once toward the gate, then down again. Silence, mouths closed.
+- 13–14s (Shot 3): He stays motionless, hands at his sides. Silence, mouths closed.
+- 14–15s (Shot 3): He breathes out slowly. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 2 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.4s, spoken on camera by @CoLoan (Vietnamese woman of 58, big resonant warm announcer voice, crisp lively diction, Hà Nội Northern accent, speaking at a natural, even conversational pace): "A lô, a lô. Hội Chị Em xin thông báo."
+- Turn 2, 5.4–8.4s, spoken on camera by @CoLoan (Vietnamese woman of 58, big resonant warm announcer voice, crisp lively diction, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Có anh dạy lái xe, đi ba làn một lúc."
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 8.4s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: loudspeaker click and slightly tinny amplified voice, leaves rustling, distant neighbourhood murmurs. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 5s, 10s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

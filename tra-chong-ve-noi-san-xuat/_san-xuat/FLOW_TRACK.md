@@ -52,3 +52,11 @@
 ## DỪNG 11/12/2026 23:51 — hết tín dụng
 - Đã tạo xong tới 26-01. Shot 26-02 bị "Hạn mức đã hết" (được hoàn tiền) → hàng đợi đặt lại từ 26-02 (TC_QI).
 - Còn lại: 26-02 → 30-12 + tạo lại 03-14b, 05-11b.
+
+## 12/12 — v2 (skill flow-lam-phim, 15s x2)
+- Đã nạp 22 prompt v2 vào trang (độ dài khớp film/v2/*.txt).
+- XONG: V26-A (lưu khung 14.1s "Khung hình đã lưu từ Two women dining in restaurant"; khung lỗi t=0 đổi tên "zz loi khung dau V26A"), V26-B, V27-A, V28-A, V29-D.
+- V30-E: 2 lần bị chặn chính sách (bản cắt xen Trâm ở quán cà phê) → viết lại chỉ trong bếp, câm thoại (bà Sinh nghe máy, nhướng mày); V30-F giữ nguyên "A lô. Nơi sản xuất nghe…". Đã gửi lại.
+- V30-A: lỗi tạo âm thanh → đổi thoại: Hân "Phí đơn đây chị, em gửi đủ ạ." / Ánh "Đơn của mình, chị không nhận."; bỏ ref phong bì vẽ sáp. Đã gửi lại.
+- V26-B: bỏ ref vòng bạc (đã có trong khung nối) để ≤7 ref.
+- Còn: chuỗi V26-C←V26-B, V27-B..D←V27-A, V28-B..D←V28-A, V29-A..C←V28-D, V29-E←V29-D, V30-B..D←V30-A, V30-F←V30-E; RETRY 03-14b, 05-11b.

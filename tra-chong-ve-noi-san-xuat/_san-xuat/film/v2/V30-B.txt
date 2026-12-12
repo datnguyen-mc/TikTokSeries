@@ -1,0 +1,58 @@
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 8s, 11s; one dawn moment on the rooftop terrace one month later, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Warm golden early-morning sunlight from the RIGHT low over the city roofs, long soft shadows.
+
+[LOCATION]
+The rooftop terrace headquarters of the Sisters' Club atop a narrow Northern city house at dawn: iron staircase landing on the LEFT, corrugated tin awning over a round metal table and plastic stools on the RIGHT, potted bougainvillea along the parapet, neighbouring roofs blurred beyond; no readable signs. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @Han = Hân, 27, tall slender 27-year-old Vietnamese woman, about 1.68 m, soft oval face, big gentle eyes, long straight black hair; wearing crisp pale-blue cotton shirt, beige trousers, hair tied up in a neat high ponytail without headband, bare wrists (no bangle).
+- @Anh = Ánh, 36, petite 36-year-old Vietnamese woman, about 1.52 m, round face with a determined jaw, sharp observant dark eyes, straight black chin-length bob; wearing faded blue denim jacket over a pale-blue T-shirt, black trousers, red whistle on a red cord, completely bare hands and wrists (NO ring, NO bangle).
+- @CoLoan = Cô Loan, 58, plump cheerful 58-year-old Vietnamese woman, round face, bright lively eyes, short tightly curled permed black hair; wearing floral house set under a lilac zip sun-jacket.
+Props as attached: a small white hand-held loudspeaker with a pistol grip and a grey shoulder strap.
+No other people appear in focus.
+
+[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 65mm medium close-up of @Han — bright steady determination; locked off.
+- Shot 2, 4–8s: 65mm medium close-up of @Anh — an amused raised eyebrow; locked off.
+- Shot 3, 8–11s: 85mm close-up of @Han — she grins cleanly; locked off.
+- Shot 4, 11–15s: 50mm two-shot of @CoLoan and @Han — @CoLoan steps in from the left and presses a spare white hand-held loudspeaker into @Han's hands; locked off.
+- Incoming handoff: @Han and @Anh stand across the metal table, the envelope between them.
+- Outgoing handoff: @Han holds a white hand-held loudspeaker, grinning; @CoLoan beside her.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @Han SCREEN-RIGHT, @Anh SCREEN-LEFT, @CoLoan entering SCREEN-LEFT behind @Anh); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @Han leans forward and asks. @Han starts speaking at 0.4s.
+- 1–2s (Shot 1): @Han keeps speaking. @Han keeps speaking; only @Han's lips move, everyone else keeps mouths closed.
+- 2–3s (Shot 1): @Han finishes, mouth closed. @Han finishes the line cleanly by 2.3s and closes the mouth completely.
+- 3–4s (Shot 1): She waits. Silence, mouths closed.
+- 4–5s (CUT to Shot 2): @Anh lifts an eyebrow and answers. @Anh starts speaking at 4.4s.
+- 5–6s (Shot 2): @Anh keeps speaking. @Anh finishes the line cleanly by 6.0s and closes the mouth completely.
+- 6–7s (Shot 2): @Anh finishes, mouth closed. Silence, mouths closed.
+- 7–8s (Shot 2): A teasing silent beat. Silence, mouths closed.
+- 8–9s (CUT to Shot 3): @Han grins and answers. @Han starts speaking at 8.4s.
+- 9–10s (Shot 3): @Han finishes, mouth closed. @Han finishes the line cleanly by 9.7s and closes the mouth completely.
+- 10–11s (Shot 3): She keeps grinning. Silence, mouths closed.
+- 11–12s (CUT to Shot 4): @CoLoan steps in, loudspeaker in hand, and speaks. @CoLoan starts speaking at 11.4s.
+- 12–13s (Shot 4): @CoLoan finishes, mouth closed, handing it over. @CoLoan finishes the line cleanly by 13.0s and closes the mouth completely.
+- 13–14s (Shot 4): @Han takes the loudspeaker in both hands. Silence, mouths closed.
+- 14–15s (Shot 4): Both women smile. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 4 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–2.3s, spoken on camera by @Han (Young Vietnamese woman of 27, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Thế chị cho em theo hội."
+- Turn 2, 4.4–6.0s, spoken on camera by @Anh (Vietnamese woman of 36, firm clear alto, quick dry composed delivery with a little humour underneath, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Hội không tuyển người hiền."
+- Turn 3, 8.4–9.7s, spoken on camera by @Han (Young Vietnamese woman of 27, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Em hết hiền rồi."
+- Turn 4, 11.4–13.0s, spoken on camera by @CoLoan (Vietnamese woman of 58, big resonant warm announcer voice, crisp lively diction, Hà Nội Northern accent, speaking quickly): "Nhận luôn! Cầm lấy cái loa."
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 13.0s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: pigeons cooing, dawn city hum, a happy laugh. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 4s, 8s, 11s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

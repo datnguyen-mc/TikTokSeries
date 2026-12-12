@@ -182,9 +182,9 @@
     "note": ""
   },
   "02-11": {
-    "clip": "CL_02-11_v1.mp4",
+    "clip": "CL_02-11_v4_local.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11 VFX ổn định khung: căn dịch khung sau f=31 (MAD@31 giảm từ 7,93 xuống 3,60)"
   },
   "02-12": {
     "clip": "CL_02-12_v1.mp4",
@@ -216,7 +216,8 @@
   "02-17": {
     "clip": "CL_02-17_v1.mp4",
     "status": "PASS",
-    "note": "Đổi về v1 (bỏ v2 bị lỗi ghép đôi split-screen)"
+    "note": "V11: crop 70% lệch phải loại hoàn toàn phần khung cửa chia đôi mép trái, tập trung sạch vào ổ cắm & lò bạc",
+    "custom_crop": "crop=iw*0.70:ih*0.70:iw*0.30:ih*0.14"
   },
   "02-18": {
     "clip": "CL_02-18_v1.mp4",
@@ -227,7 +228,8 @@
   "02-19": {
     "clip": "CL_02-19_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: crop 82% lệch phải loại hoàn toàn chiếc lò đen thừa tiền cảnh trái",
+    "custom_crop": "crop=iw*0.82:ih*0.82:iw*0.18:ih*0.04"
   },
   "02-20": {
     "clip": "CL_02-20_v1.mp4",
@@ -245,9 +247,9 @@
     "note": ""
   },
   "03-01": {
-    "clip": "CL_03-01_v1.mp4",
+    "clip": "CL_03-01_v2.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: đổi sang bản v2 đúng bếp hẻm cũ bà Thu (thay bản v1 bị nhảy sang bếp tủ xanh hiện đại + lò đen)"
   },
   "03-02": {
     "clip": "CL_03-02_v1.mp4",
@@ -335,9 +337,9 @@
     "note": ""
   },
   "03-19": {
-    "clip": "CL_03-19_v1.mp4",
+    "clip": "CL_03-19_v4_local.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11 VFX cục bộ: ghép khay 20 bánh chuối vàng sau cửa kính lò bạc khớp phối cảnh + phản chiếu thật và tắt đèn bên trong khớp đúng khung đèn đỏ tắt (2.21s)"
   },
   "03-20": {
     "clip": "CL_03-20_v2.mp4",
@@ -357,7 +359,8 @@
   "03-23": {
     "clip": "CL_03-23_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: crop 66% lệch trái loại hoàn toàn người đàn ông lạ áo thun xám ở hậu cảnh bên phải",
+    "custom_crop": "crop=iw*0.66:ih*0.66:0:ih*0.02"
   },
   "04-01": {
     "clip": "CL_04-01_v1.mp4",
@@ -465,9 +468,9 @@
     "dialogue_used": "Nếu hủy em xin lại phần hôm qua với công chuyến xe này. / Em gửi chị tin nhắn của anh tài xế nha."
   },
   "04-20": {
-    "clip": "CL_04-20_v1.mp4",
+    "clip": "CL_04-20_v4_local.mp4",
     "status": "PASS",
-    "note": "Kiểm tra crop viền nhẹ khi dựng"
+    "note": "V11 VFX ổn định khung: căn dịch/tỉ lệ khung sau f=54 giữ trọn đủ 4.00s ('Dạ. Em nhắn anh.')"
   },
   "04-21": {
     "clip": "CL_04-21_v1.mp4",
@@ -537,9 +540,9 @@
     "note": ""
   },
   "05-11": {
-    "clip": "CL_05-11_v2.mp4",
+    "clip": "CL_05-11_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: đổi sang bản v1 bỏ lỗi Minh trượt dịch chuyển 1.5m và đồng bộ đúng điện thoại đen bên tai phải"
   },
   "05-12": {
     "clip": "CL_05-12_v2.mp4",
@@ -668,9 +671,10 @@
     "custom_crop": "crop=iw*0.90:ih*0.90:0:ih*0.04"
   },
   "06-15": {
-    "clip": "CL_06-15_v2.mp4",
+    "clip": "CL_06-15_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: đổi sang bản v1 + crop macro 84% bám đáy — đúng 1 nắp khay nhôm duy nhất, loại 100% lỗi 2 nắp/nhảy góc/đeo nhầm vòng cẩm thạch ở v2",
+    "custom_crop": "crop=iw*0.84:ih*0.84:iw*0.08:ih*0.16"
   },
   "06-16": {
     "clip": "CL_06-16_v3.mp4",
@@ -690,7 +694,8 @@
   "06-19": {
     "clip": "CL_06-19_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: cắt đầu 3.65s loại hoàn toàn đoạn chiếc bàn gỗ thứ 2 tự hiện hình mờ từ không khí, vào thẳng cảnh Minh đặt 2 bao bột xuống bàn vững",
+    "trim_start": 3.65
   },
   "06-20": {
     "clip": "CL_06-20_v1.mp4",
@@ -870,12 +875,14 @@
   "08-04": {
     "clip": "CL_08-04_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: cắt đầu 4.10s loại động tác bà Thu phủ khăn lặp lại ngay sau 08-03",
+    "trim_start": 4.1
   },
   "08-05": {
-    "clip": "CL_08-05_v3.mp4",
+    "clip": "CL_08-05_v1.mp4",
     "status": "PASS",
-    "note": "CRITICAL Logo: dính logo kênh truyền hình 'VTV' ở góc phải trên"
+    "note": "V11: đổi sang bản v1 đúng bếp hẻm cũ bà Thu (bỏ bếp tủ xanh ở v3) + crop 91% góc trái-trên bỏ sạch logo VTV góc phải và giữ trọn đầu tóc Minh",
+    "custom_crop": "crop=iw*0.91:ih*0.91:0:ih*0.04"
   },
   "08-06": {
     "clip": "CL_08-06_v1.mp4",
@@ -1096,7 +1103,8 @@
   "09-24": {
     "clip": "CL_09-24_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: cắt 3.00s ngay lúc Liên đứng lên cầm chồng hộp bước sang Minh để nối thành đúng 1 lượt trao hộp duy nhất sang 09-25",
+    "trim_end": 3.0
   },
   "09-25": {
     "clip": "CL_09-25_v1.mp4",
@@ -1106,7 +1114,8 @@
   "09-26": {
     "clip": "CL_09-26_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11: cắt 3.55s giữ trọn động tác mở lò đen kéo khay bánh bằng 2 tay đeo găng, bỏ đoạn cầm khay lơ lửng 1 góc tay ở 4.4s",
+    "trim_end": 3.55
   },
   "09-27": {
     "clip": "CL_09-27_v1.mp4",
@@ -1212,14 +1221,14 @@
     "note": ""
   },
   "10-20": {
-    "clip": "CL_10-20_v1.mp4",
+    "clip": "CL_10-20_v4_local.mp4",
     "status": "PASS",
-    "note": "Kiểm tra crop viền nhẹ khi dựng"
+    "note": "V11 VFX cục bộ: cân màu dịu lạnh khớp 10-19/10-22 + crop 90% bỏ bảng chữ đỏ trên tường phải"
   },
   "10-21": {
-    "clip": "CL_10-21_v1.mp4",
+    "clip": "CL_10-21_v4_local.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V11 VFX cục bộ: cân màu dịu lạnh khớp 10-19/10-22"
   },
   "10-22": {
     "clip": "CL_10-22_v1.mp4",
@@ -1371,9 +1380,9 @@
     "note": "Đổi trang phục Liên sang LI3 + khóa 2 lò & bối cảnh đồng nhất"
   },
   "11-22": {
-    "clip": "CL_11-22_v3.mp4",
+    "clip": "CL_11-22_v4_local.mp4",
     "status": "PASS",
-    "note": "Đạo cụ: có thêm 1 chiếc lò bạc thừa ở hậu cảnh, thiếu băng keo xanh"
+    "note": "V11 VFX cục bộ: ghép khay 20 bánh chuối vàng sau cửa kính lò bạc có băng keo xanh, sáng đèn ấm từ 0s và tắt khớp đúng khung đèn đỏ tắt (2.54s)"
   },
   "11-23": {
     "clip": "CL_11-23_v3.mp4",

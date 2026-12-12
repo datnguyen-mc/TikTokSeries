@@ -1,0 +1,54 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 10s; one moment inside the club MPV driving home in late afternoon, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Soft muted late-afternoon sunlight slanting through the side windows across grey cloth seats.
+
+[LOCATION]
+Inside the cabin of an older dark-grey seven-seater family MPV in late afternoon: worn grey cloth seats, middle-row bench facing forward, driver seat ahead on the left, side windows showing a softly blurred passing street; no dashboard text or logos. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @Anh = Ánh, 36, petite 36-year-old Vietnamese woman, about 1.52 m, round face with a determined jaw, sharp observant dark eyes, straight black chin-length bob; wearing crisp white long-sleeved button-down shirt tucked into black trousers, small red plastic whistle on a red cord around her neck, no bangle.
+- @CoLoan = Cô Loan, 58, plump cheerful 58-year-old Vietnamese woman, round face, bright lively eyes, short tightly curled permed black hair; wearing deep-plum velvet áo dài over silk trousers.
+- @Bo = Bơ, 21, lanky 21-year-old Vietnamese young man, thin face, big expressive eyes, messy black hair; wearing neat pale-olive short-sleeved button-down shirt over a white tee, olive bucket hat, black headphones around his neck.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 35mm medium-wide of the cabin — nobody cheers; @Bo rests quietly in front, @CoLoan sits beside @Anh; locked off, silent.
+- Shot 2, 4–10s: 85mm close-up of @Anh by the window — she speaks softly without tears; locked off.
+- Shot 3, 10–15s: 65mm medium close-up of @CoLoan — quiet motherly tenderness in the cabin glow; locked off.
+- Incoming handoff: @Anh and @CoLoan already sit on the middle bench; @Bo sits in the front passenger seat.
+- Outgoing handoff: @CoLoan looks tenderly at @Anh, who looks out of the window.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @Anh SCREEN-RIGHT by the window, @CoLoan SCREEN-LEFT beside her on the middle bench, @Bo in the front passenger seat); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): Soft golden light slides across the seats. Silence, mouths closed.
+- 1–2s (Shot 1): @Bo leans his head against the window in front. Silence, mouths closed.
+- 2–3s (Shot 1): @CoLoan glances at @Anh. Silence, mouths closed.
+- 3–4s (Shot 1): @Anh looks out of the side window. Silence, mouths closed.
+- 4–5s (CUT to Shot 2): @Anh speaks quietly, still looking out. @Anh starts speaking at 4.4s.
+- 5–6s (Shot 2): @Anh keeps speaking slowly. @Anh keeps speaking; only @Anh's lips move, everyone else keeps mouths closed.
+- 6–7s (Shot 2): @Anh pauses, then continues. @Anh keeps speaking; only @Anh's lips move, everyone else keeps mouths closed.
+- 7–8s (Shot 2): @Anh keeps speaking. @Anh finishes the line cleanly by 7.7s and closes the mouth completely.
+- 8–9s (Shot 2): @Anh finishes, mouth closed. Silence, mouths closed.
+- 9–10s (Shot 2): She blinks slowly. Silence, mouths closed.
+- 10–11s (CUT to Shot 3): @CoLoan answers gently. @CoLoan starts speaking at 10.4s.
+- 11–12s (Shot 3): @CoLoan keeps speaking. @CoLoan keeps speaking; only @CoLoan's lips move, everyone else keeps mouths closed.
+- 12–13s (Shot 3): @CoLoan keeps speaking. @CoLoan keeps speaking; only @CoLoan's lips move, everyone else keeps mouths closed.
+- 13–14s (Shot 3): @CoLoan finishes, mouth closed. @CoLoan finishes the line cleanly by 13.5s and closes the mouth completely.
+- 14–15s (Shot 3): She rests her hand on her own knee, eyes on @Anh. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 2 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 4.4–7.7s, spoken on camera by @Anh (Vietnamese woman of 36, firm clear alto, quick dry composed delivery with a little humour underneath, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Chín chín đơn xong đều sướng. Đơn này chỉ thấy trống."
+- Turn 2, 10.4–13.5s, spoken on camera by @CoLoan (Vietnamese woman of 58, big resonant warm announcer voice, crisp lively diction, Hà Nội Northern accent, speaking quickly): "Chín chín đơn kia mày làm hộ. Đơn này mày đau thật."
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 13.5s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: quiet car engine, gentle tyres on tarmac, still cabin. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 4s, 10s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

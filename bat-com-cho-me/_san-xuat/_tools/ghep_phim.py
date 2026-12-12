@@ -41,7 +41,9 @@ NAMES = {}
 
 # Các điểm nhảy thời gian/montage hoặc đổi trang phục ngay trong cùng 1 cảnh (áp mờ chuyển nhịp 0,25 s)
 MONTAGE_CUTS = {
-    ("01-09", "01-10"),
+    ("01-04", "01-05"),                                   # ván bài sau, Huệ bắt đầu thua
+    ("01-06", "01-07"),                                   # sới đã tan khuya muộn
+    ("01-07", "01-08"),                                   # cắt về bếp khuya trống vắng
     ("03-05", "03-06"),                                   # đổi áo công trình -> áo sơ mi kẻ
     ("04-05", "04-06"),                                   # ngoài rào tre -> trong nhà
     ("05b-01", "05b-02"),                                 # công trường -> lán trại đổi áo phông
@@ -68,7 +70,14 @@ DIM_INT    = "eq=brightness=-0.14:contrast=1.12:saturation=0.82:gamma=0.80,color
 #   ss: giây bắt đầu trong clip · cut: độ dài dùng (ghi đè cut_s) · nosmart: không nới điểm cắt
 #   blur: [x, y, w, h] vùng làm mờ (khung 1280x720) · grade: bộ lọc màu · vin/vout: mờ hình vào/ra (giây)
 EDIT = {
-    "01-06": {"cut": 3.3},
+    "01-01": {"cut": 6.5},
+    "01-02": {"cut": 8.5},
+    "01-03": {"cut": 5.4},
+    "01-04": {"cut": 5.5, "nosmart": True},
+    "01-05": {"cut": 6.5},
+    "01-06": {"cut": 7.6, "nosmart": True},
+    "01-07": {"cut": 5.9, "nosmart": True},
+    "01-08": {"cut": 5.8, "nosmart": True},
     "02-06": {"cut": 3.0, "nosmart": True, "blur": [600, 100, 170, 110]},
     "03-06": {"grade": "eq=saturation=0.82:contrast=0.94:brightness=0.02,colortemperature=temperature=6300"},
     "04-01": {"cut": 3.6},
@@ -129,7 +138,7 @@ EDIT = {
     "17d-07": {"cut": 9.6},
     "18-04": {"cut": 5.7},
 }
-CUT_SHOTS = {"13-10"}          # bỏ 13-10 bị lỗi mất em Bin trên yên xe; 13-09 (8s) nối thẳng dip-to-black sang 14-01 trạm xá
+CUT_SHOTS = {"01-09", "01-10", "01-11", "13-10"}          # Cảnh 01 mới gọn 8 shot; bỏ 13-10 mất em Bin trên yên xe
 BLACK_BETWEEN_SCENES = 0.30
 SCENE_FADE = 0.35          # dip-to-black mượt giữa các cảnh (0,35s out + 0,30s đen + 0,35s in)
 MONTAGE_FADE = 0.25        # chuyển nhịp thời gian/bối cảnh trong cùng cảnh

@@ -1,0 +1,50 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 6s, 10s; a morning moment in Bà Sinh's kitchen, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Bright crisp morning sunlight streaming through the barred kitchen window on the LEFT.
+
+[LOCATION]
+A modest older Northern Vietnamese home kitchen in bright morning light: stainless-steel sink piled with soapy ceramic bowls on the LEFT under a barred window, old pale-green wall tiles, plain wooden kitchen table on the RIGHT; no readable labels. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @Vinh = Vinh, 40, tall handsome 40-year-old Vietnamese man, short neat black hair with a side part, gentle crinkled eyes, clean-shaven, light tan; wearing old faded light-grey T-shirt under a dark-brown dishwashing apron, rumpled dark trousers, slightly messy hair.
+- @BaSinh = Bà Sinh, 64, sturdy 64-year-old Vietnamese woman, broad proud face, sharp eyes behind thin wire glasses, silver-grey hair in a tight low bun; wearing buttoned brown knit cardigan over a cream blouse, dark trousers.
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–6s: 50mm medium shot — @Vinh in an old grey T-shirt and dark-brown dishwashing apron scrubs a towering stack of soapy bowls at the sink on the left; locked off, silent.
+- Shot 2, 6–10s: 50mm two-shot — before @Vinh can dry his hands, @BaSinh reaches over and picks up his phone first; locked off, silent.
+- Shot 3, 10–15s: 85mm close-up of @BaSinh — she listens to the phone in silence, deadpan, one eyebrow slowly rising; locked off.
+- Incoming handoff: @Vinh already stands at the stainless sink on the left scrubbing a tall stack of soapy bowls.
+- Outgoing handoff: @BaSinh stands by the wooden table on the right holding Vinh's phone at her ear, one eyebrow raised.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @Vinh at the sink SCREEN-LEFT, @BaSinh at the table SCREEN-RIGHT); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @Vinh scrubs a soapy bowl. Silence, mouths closed.
+- 1–2s (Shot 1): He sets it on the rack and takes another. Silence, mouths closed.
+- 2–3s (Shot 1): He wipes his forehead with his wrist. Silence, mouths closed.
+- 3–4s (Shot 1): He scrubs on. Silence, mouths closed.
+- 4–5s (Shot 1): His phone buzzes on the wooden table on the right. Silence, mouths closed.
+- 5–6s (Shot 1): He turns his head toward the buzzing phone. Silence, mouths closed.
+- 6–7s (CUT to Shot 2): @BaSinh picks up the phone from the table. Silence, mouths closed.
+- 7–8s (Shot 2): She lifts it to her ear, mouth closed, listening. Silence, mouths closed.
+- 8–9s (Shot 2): @Vinh freezes with soapy hands. Silence, mouths closed.
+- 9–10s (Shot 2): @BaSinh gives him a flat look. Silence, mouths closed.
+- 10–11s (CUT to Shot 3): @BaSinh listens, mouth closed. Silence, mouths closed.
+- 11–12s (Shot 3): Her eyes narrow slightly. Silence, mouths closed.
+- 12–13s (Shot 3): One eyebrow slowly rises. Silence, mouths closed.
+- 13–14s (Shot 3): She glances sideways toward the sink. Silence, mouths closed.
+- 14–15s (Shot 3): She keeps the phone at her ear. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- No dialogue at all: a completely silent scene, every mouth stays closed.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: running water, ceramic bowls clinking, phone buzzing on wood, a faint unintelligible tinny voice from the phone speaker. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 6s, 10s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

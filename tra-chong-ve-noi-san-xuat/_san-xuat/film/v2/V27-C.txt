@@ -1,0 +1,54 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 10s; one place and one moment in the restaurant waiting lobby at midday, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama in a Northern city today; ARRI Alexa 35 look, unpolished lived-in realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+
+[LIGHTING]
+Clean natural midday light streaming through the glass entrance doors on the RIGHT, soft fill from the cream walls.
+
+[LOCATION]
+The bright quiet ground-floor waiting lobby of a mid-scale Northern Vietnamese restaurant: upholstered low wooden waiting bench along a cream wall on the LEFT, potted indoor palms and glass entrance doors on the RIGHT, polished tile floor; no signage or logos. Match the attached location image.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; all characters are already in place in the very first frame.
+- @Anh = Ánh, 36, petite 36-year-old Vietnamese woman, about 1.52 m, round face with a determined jaw, sharp observant dark eyes, straight black chin-length bob; wearing crisp white long-sleeved button-down shirt tucked into black trousers, small red plastic whistle on a red cord around her neck, no bangle.
+- @BaThom = Bà Thơm, 60, small weathered 60-year-old Vietnamese countryside woman, sun-browned skin, kind tired eyes, greying hair; wearing crisp new pale-blue floral blouse still showing faint fold creases, loose black trousers, a thin dark headscarf.
+- @Han = Hân, 27, tall slender 27-year-old Vietnamese woman, about 1.68 m, soft oval face, big gentle eyes, long straight black hair; wearing crisp pale-blue cotton shirt, beige trousers, hair tied up in a neat high ponytail without headband, bare wrists (no bangle).
+No other people appear in focus.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 50mm medium shot of @Anh by the sunlit glass doors, SCREEN-RIGHT — she stands out of the way giving mother and daughter privacy; locked off, silent.
+- Shot 2, 4–10s: 50mm two-shot of @BaThom and @Han on the bench — @BaThom nods toward @Anh and asks; @Han answers softly; locked off.
+- Shot 3, 10–15s: 65mm medium close-up of @BaThom — she reaches into her woven basket and lifts out a plump bunch of green-gold home-grown bananas; locked off.
+- Incoming handoff: @BaThom and @Han sit on the bench on the left; @Anh already stands quietly by the glass doors on the right.
+- Outgoing handoff: @BaThom holds a bunch of green-gold bananas lifted from her basket.
+- Every cut keeps exact lighting, set layout, costumes and screen direction (180-degree rule: @BaThom and @Han on the bench SCREEN-LEFT, @Anh by the glass doors SCREEN-RIGHT); every spoken line finishes at least 0.5s BEFORE each cut so ZERO speech bleeds into the next shot.
+
+[TIMELINE — second by second]
+Restrained everyday Vietnamese realism, subtle truthful micro-expressions; one clear physical action per second; clothing stays fully worn.
+- 0–1s (Shot 1): @Anh stands by the glass doors, hands clasped in front. Silence, mouths closed.
+- 1–2s (Shot 1): She glances toward the bench and away again. Silence, mouths closed.
+- 2–3s (Shot 1): She shifts her weight quietly. Silence, mouths closed.
+- 3–4s (Shot 1): She looks down at the tiles. Silence, mouths closed.
+- 4–5s (CUT to Shot 2): @BaThom notices @Anh and nods toward her, asking. @BaThom starts speaking at 4.4s.
+- 5–6s (Shot 2): @BaThom finishes, mouth closed. @BaThom finishes the line cleanly by 5.9s and closes the mouth completely.
+- 6–7s (Shot 2): @Han looks over at @Anh, then back to her mother, and answers. @Han starts speaking at 6.4s.
+- 7–8s (Shot 2): @Han keeps speaking softly. @Han keeps speaking; only @Han's lips move, everyone else keeps mouths closed.
+- 8–9s (Shot 2): @Han finishes with a small smile, mouth closed. @Han finishes the line cleanly by 8.3s and closes the mouth completely.
+- 9–10s (Shot 2): A silent beat. Silence, mouths closed.
+- 10–11s (CUT to Shot 3): @BaThom bends to the woven basket at her feet. Silence, mouths closed.
+- 11–12s (Shot 3): She lifts out a plump bunch of green-gold bananas. Silence, mouths closed.
+- 12–13s (Shot 3): She sits up holding the bananas in both hands. Silence, mouths closed.
+- 13–14s (Shot 3): She glances toward @Anh off-right. Silence, mouths closed.
+- 14–15s (Shot 3): She starts to rise from the bench. The sequence settles on this as its final frame. Silence, mouths closed.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 2 spoken turn(s) in this order, each said exactly once (no subtitles):
+- Turn 1, 4.4–5.9s, spoken on camera by @BaThom (Older Vietnamese countryside woman of 60, soft slow plain warm voice with dry gentle wit, rural Hà Nội Northern accent, speaking slowly, unhurried): "Cô kia là ai?"
+- Turn 2, 6.4–8.3s, spoken on camera by @Han (Young Vietnamese woman of 27, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Hà Nội Northern accent, speaking at a natural, even conversational pace): "Chị ấy là người con thuê."
+- Every turn ends at least 0.5s before the next cut; only the active speaker moves the lips. All speech is over by 8.3s.
+- Voices: every speaker uses standard Hà Nội Northern Vietnamese (never Southern or Central accents), age and gender clearly distinct; speak only the Vietnamese words inside the double quotes, never read directions, names or tags aloud.
+- SFX: soft lobby ambience, faint traffic beyond the glass doors, woven bamboo basket rustling. Ambience continues to 15.0s. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, watermarks, logos), readable writing anywhere, voice bleeding across a shot cut, theatrical grimacing, exaggerated expressions, melodramatic hand waving, physical contact or violence, characters walking toward walls or windows instead of the real doorway, people vanishing between shots, props teleporting, background music, letterbox bars, rounded corners, cuts at any moment other than 4s, 10s, extra people in focus, extra or fused fingers, face, hairstyle or costume changes, repeated or echoed words, an off-screen narrator, Southern or Central Vietnamese accents.

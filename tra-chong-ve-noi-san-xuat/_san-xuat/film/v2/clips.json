@@ -1,0 +1,541 @@
+[
+ {
+  "id": "V26-A",
+  "refs": [
+   "Private dining room in restaurant",
+   "Trâm · Váy đỏ sẫm",
+   "Ánh · Sơ mi trắng",
+   "Silver bangle with blue-green stone",
+   "Small wooden serving tray",
+   "White envelope with crayon drawings"
+  ],
+  "d": 15,
+  "replaces": [
+   "26-07",
+   "26-08"
+  ],
+  "lines": [
+   [
+    "Tram",
+    "Em bày cả một ván để thắng cái này à?"
+   ],
+   [
+    "Anh",
+    "Ván của em hay đấy. Tiếc giải thưởng không có gì."
+   ]
+  ]
+ },
+ {
+  "id": "V26-B",
+  "refs": [
+   "Private dining room in restaurant",
+   "Ánh · Sơ mi trắng",
+   "Hân · Sơ mi xanh buộc tóc",
+   "Trâm · Váy đỏ sẫm",
+   "Closed black clipboard folder",
+   "Silver bangle with blue-green stone",
+   "Small wooden serving tray"
+  ],
+  "d": 15,
+  "replaces": [
+   "26-09",
+   "26-10",
+   "26-11"
+  ],
+  "lines": [
+   [
+    "Anh",
+    "Vợ: không nhận."
+   ],
+   [
+    "Han",
+    "Vợ sắp cưới: không nhận."
+   ],
+   [
+    "Tram",
+    "Em cũng không nhận!"
+   ]
+  ]
+ },
+ {
+  "id": "V26-C",
+  "refs": [
+   "Private dining room in restaurant",
+   "Ánh · Sơ mi trắng",
+   "Vinh · Sơ mi trắng",
+   "Closed black clipboard folder"
+  ],
+  "d": 15,
+  "replaces": [
+   "26-12"
+  ],
+  "lines": [
+   [
+    "Anh",
+    "Hàng ba người dùng, không ai nhận."
+   ],
+   [
+    "Anh",
+    "Theo quy định: trả về nơi sản xuất."
+   ]
+  ]
+ },
+ {
+  "id": "V27-A",
+  "refs": [
+   "Bối cảnh · Sảnh nhà hàng",
+   "Bà Thơm · Áo mới đi phố",
+   "Hân · Sơ mi xanh buộc tóc"
+  ],
+  "d": 15,
+  "replaces": [
+   "27-01",
+   "27-02"
+  ],
+  "lines": [
+   [
+    "BaThom",
+    "Thế nó đâu con?"
+   ],
+   [
+    "Han",
+    "Không có ai ra mắt nữa mẹ ạ. Con xin lỗi."
+   ]
+  ]
+ },
+ {
+  "id": "V27-B",
+  "refs": [
+   "Bối cảnh · Sảnh nhà hàng",
+   "Bà Thơm · Áo mới đi phố",
+   "Hân · Sơ mi xanh buộc tóc"
+  ],
+  "d": 15,
+  "replaces": [
+   "27-03",
+   "27-04",
+   "27-05"
+  ],
+  "lines": [
+   [
+    "BaThom",
+    "Đất chưa bán. Con chưa mất gì cả."
+   ],
+   [
+    "BaThom",
+    "Mất thằng ấy thì mẹ mừng."
+   ]
+  ]
+ },
+ {
+  "id": "V27-C",
+  "refs": [
+   "Bối cảnh · Sảnh nhà hàng",
+   "Ánh · Sơ mi trắng",
+   "Bà Thơm · Áo mới đi phố",
+   "Hân · Sơ mi xanh buộc tóc"
+  ],
+  "d": 15,
+  "replaces": [
+   "27-06",
+   "27-07",
+   "27-08"
+  ],
+  "lines": [
+   [
+    "BaThom",
+    "Cô kia là ai?"
+   ],
+   [
+    "Han",
+    "Chị ấy là người con thuê."
+   ]
+  ]
+ },
+ {
+  "id": "V27-D",
+  "refs": [
+   "Bối cảnh · Sảnh nhà hàng",
+   "Bà Thơm · Áo mới đi phố",
+   "Ánh · Sơ mi trắng"
+  ],
+  "d": 15,
+  "replaces": [
+   "27-09",
+   "27-10"
+  ],
+  "lines": [
+   [
+    "BaThom",
+    "Cô cầm lấy. Của nhà trồng."
+   ]
+  ]
+ },
+ {
+  "id": "V28-A",
+  "refs": [
+   "Front courtyard of house",
+   "Cô Loan · Áo dài nhung",
+   "Bơ · Sơ mi ra quân",
+   "Vinh · Sơ mi trắng",
+   "White loudspeaker with pistol grip",
+   "Black portable trolley loudspeaker"
+  ],
+  "d": 15,
+  "replaces": [
+   "28-01",
+   "28-02",
+   "28-03"
+  ],
+  "lines": [
+   [
+    "CoLoan",
+    "A lô, a lô. Hội Chị Em xin thông báo."
+   ],
+   [
+    "CoLoan",
+    "Có anh dạy lái xe, đi ba làn một lúc."
+   ]
+  ]
+ },
+ {
+  "id": "V28-B",
+  "refs": [
+   "Front courtyard of house",
+   "Cô Loan · Áo dài nhung",
+   "Bà Sinh · Áo lụa sẫm",
+   "Ánh · Sơ mi trắng",
+   "White loudspeaker with pistol grip",
+   "Palm leaf hand fan with bamboo h",
+   "Small wooden serving tray"
+  ],
+  "d": 15,
+  "replaces": [
+   "28-04",
+   "28-05"
+  ],
+  "lines": [
+   [
+    "CoLoan",
+    "Anh nào thì anh ấy tự biết."
+   ]
+  ]
+ },
+ {
+  "id": "V28-C",
+  "refs": [
+   "Front courtyard of house",
+   "Ánh · Sơ mi trắng",
+   "Bà Sinh · Áo lụa sẫm",
+   "Hân · Sơ mi xanh buộc tóc",
+   "Small wooden serving tray",
+   "Silver bangle with blue-green stone"
+  ],
+  "d": 15,
+  "replaces": [
+   "28-06",
+   "28-07",
+   "28-08"
+  ],
+  "lines": [
+   [
+    "Anh",
+    "Con trả mẹ. Hàng lỗi."
+   ]
+  ]
+ },
+ {
+  "id": "V28-D",
+  "refs": [
+   "Front courtyard of house",
+   "Bà Sinh · Áo lụa sẫm",
+   "Vinh · Sơ mi trắng",
+   "Small wooden serving tray",
+   "Palm leaf hand fan with bamboo h"
+  ],
+  "d": 15,
+  "replaces": [
+   "28-09",
+   "28-10",
+   "28-11"
+  ],
+  "lines": [
+   [
+    "BaSinh",
+    "Tiền mua ba cái này là sổ tiết kiệm của tao?"
+   ],
+   [
+    "Vinh",
+    "Mẹ, con chỉ…"
+   ],
+   [
+    "BaSinh",
+    "Tôi đẻ ra, tôi nhận."
+   ],
+   [
+    "BaSinh",
+    "Vào nhà."
+   ]
+  ]
+ },
+ {
+  "id": "V29-A",
+  "refs": [
+   "Front courtyard of house",
+   "Vinh · Sơ mi trắng",
+   "Ánh · Sơ mi trắng"
+  ],
+  "d": 15,
+  "replaces": [
+   "29-01"
+  ],
+  "lines": [
+   [
+    "Vinh",
+    "Ánh. Em làm nghề này nên nhìn ai cũng…"
+   ],
+   [
+    "Anh",
+    "Ba không của hội, anh thuộc chứ?"
+   ]
+  ]
+ },
+ {
+  "id": "V29-B",
+  "refs": [
+   "Front courtyard of house",
+   "Vinh · Sơ mi trắng",
+   "Ánh · Sơ mi trắng"
+  ],
+  "d": 15,
+  "replaces": [
+   "29-02",
+   "29-03"
+  ],
+  "lines": [
+   [
+    "Vinh",
+    "Không chạm, không chửi…"
+   ],
+   [
+    "Anh",
+    "Không nhầm người. Mười năm, hôm nay mới không nhầm."
+   ]
+  ]
+ },
+ {
+  "id": "V29-C",
+  "refs": [
+   "Front courtyard of house",
+   "Bà Sinh · Áo lụa sẫm",
+   "Ánh · Sơ mi trắng",
+   "Hân · Sơ mi xanh buộc tóc",
+   "Small wooden serving tray"
+  ],
+  "d": 15,
+  "replaces": [
+   "29-04",
+   "29-05",
+   "29-06"
+  ],
+  "lines": [
+   [
+    "BaSinh",
+    "Mười năm tôi chê nghề của cô. Hôm nay cô dọn hộ nhà tôi."
+   ],
+   [
+    "BaSinh",
+    "Tiền của cháu, nó đi làm mà trả."
+   ],
+   [
+    "BaSinh",
+    "Tôi đứng ra nhận."
+   ]
+  ]
+ },
+ {
+  "id": "V29-D",
+  "refs": [
+   "Bối cảnh · Trong xe hội",
+   "Ánh · Sơ mi trắng",
+   "Cô Loan · Áo dài nhung",
+   "Bơ · Sơ mi ra quân"
+  ],
+  "d": 15,
+  "replaces": [
+   "29-07",
+   "29-08",
+   "29-09"
+  ],
+  "lines": [
+   [
+    "Anh",
+    "Chín chín đơn xong đều sướng. Đơn này chỉ thấy trống."
+   ],
+   [
+    "CoLoan",
+    "Chín chín đơn kia mày làm hộ. Đơn này mày đau thật."
+   ]
+  ]
+ },
+ {
+  "id": "V29-E",
+  "refs": [
+   "Bối cảnh · Trong xe hội",
+   "Ánh · Sơ mi trắng",
+   "Plain gold wedding band"
+  ],
+  "d": 15,
+  "replaces": [
+   "29-10",
+   "29-11"
+  ],
+  "lines": []
+ },
+ {
+  "id": "V30-A",
+  "refs": [
+   "Rooftop terrace with plants and",
+   "Ánh · Đơn 101",
+   "Hân · Sơ mi xanh buộc tóc"
+  ],
+  "d": 15,
+  "replaces": [
+   "30-01",
+   "30-02"
+  ],
+  "lines": [
+   [
+    "Han",
+    "Phí đơn đây chị, em gửi đủ ạ."
+   ],
+   [
+    "Anh",
+    "Đơn của mình, chị không nhận."
+   ]
+  ]
+ },
+ {
+  "id": "V30-B",
+  "refs": [
+   "Rooftop terrace with plants and",
+   "Hân · Sơ mi xanh buộc tóc",
+   "Ánh · Đơn 101",
+   "Cô Loan · Đồ bộ hoa",
+   "White loudspeaker with pistol grip"
+  ],
+  "d": 15,
+  "replaces": [
+   "30-03",
+   "30-04"
+  ],
+  "lines": [
+   [
+    "Han",
+    "Thế chị cho em theo hội."
+   ],
+   [
+    "Anh",
+    "Hội không tuyển người hiền."
+   ],
+   [
+    "Han",
+    "Em hết hiền rồi."
+   ],
+   [
+    "CoLoan",
+    "Nhận luôn! Cầm lấy cái loa."
+   ]
+  ]
+ },
+ {
+  "id": "V30-C",
+  "refs": [
+   "Rooftop terrace with plants and",
+   "Ánh · Đơn 101",
+   "Hân · Sơ mi xanh buộc tóc"
+  ],
+  "d": 15,
+  "replaces": [
+   "30-05",
+   "30-06"
+  ],
+  "lines": [
+   [
+    "Anh",
+    "Bên chị không đánh con nào nữa em ạ."
+   ],
+   [
+    "Anh",
+    "Bên chị chỉ hỏi tội thằng ở giữa."
+   ]
+  ]
+ },
+ {
+  "id": "V30-D",
+  "refs": [
+   "Rooftop terrace with plants and",
+   "Bơ · Mũ tai bèo",
+   "Ánh · Đơn 101",
+   "Hân · Sơ mi xanh buộc tóc",
+   "Closed black clipboard folder"
+  ],
+  "d": 15,
+  "replaces": [
+   "30-07"
+  ],
+  "lines": [
+   [
+    "Bo",
+    "Đơn một trăm lẻ một hả chị?"
+   ],
+   [
+    "Anh",
+    "Ừ. Đơn này chị tự ký."
+   ]
+  ]
+ },
+ {
+  "id": "V30-E",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Sinh",
+   "Vinh · Tạp dề rửa bát",
+   "Bà Sinh · Áo len nâu"
+  ],
+  "d": 15,
+  "replaces": [
+   "30-08",
+   "30-09",
+   "30-10"
+  ],
+  "lines": []
+ },
+ {
+  "id": "V30-F",
+  "refs": [
+   "Bối cảnh · Bếp nhà bà Sinh",
+   "Bà Sinh · Áo len nâu",
+   "Vinh · Tạp dề rửa bát",
+   "White loudspeaker with pistol grip"
+  ],
+  "d": 15,
+  "replaces": [
+   "30-11",
+   "30-12"
+  ],
+  "lines": [
+   [
+    "BaSinh",
+    "A lô. Nơi sản xuất nghe."
+   ],
+   [
+    "BaSinh",
+    "Hàng này hết bảo hành rồi cháu ạ."
+   ],
+   [
+    "BaSinh",
+    "Rửa cho sạch. Rồi đi làm trả nợ."
+   ]
+  ]
+ }
+]

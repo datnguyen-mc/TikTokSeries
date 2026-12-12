@@ -11,7 +11,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] 50mm two-shot at the kitchen doorway, Tra on the left, Thao on the right, locked off.
 
-[PREV STEP] 5 seconds earlier (03-S02, same space & light): the husband off camera catches Thao by the elbow as she passes with a tray and sweeps his arm at the full room, glowing. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (03-S02, same space & light): Keeping the packed morning diners and the glowing ring-light tripod visibly standing on the left counter from 03-S01, the husband off camera catche.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] Tra skips up to Thao at the kitchen curtain and hugs her arm.
 

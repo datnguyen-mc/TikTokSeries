@@ -1,0 +1,18 @@
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama with a tense thriller edge, shot on ARRI Alexa 35 with anamorphic lenses, 24 fps; moody teal-and-amber grade with deep shadows, natural skin pores, subtle 35mm film grain, shallow depth of field with creamy oval bokeh; unpolished lived-in realism, restrained truthful acting by real actors — never CGI, never an advertisement.
+
+[LIGHTING]
+Late night, practical light only: a single warm pendant lamp low over the round wooden table and a small cream table lamp on the counter; warm pools of light, the rest of the house dark, cool blue night in the window. No studio lights.
+
+[LOCATION]
+The small kitchen of the pale-yellow house late at night. Fixed layout: a round honey-brown solid-wood dining table with sturdy wooden legs and wooden chairs in the middle, two ceramic mugs of tea and a small white teapot on it, the single pendant lamp above; on the LEFT side of the room a dark window, open shelves and the stove with a range hood; on the RIGHT side the fridge covered in a child's crayon drawings, a wall clock and hanging utensils, and the kitchen doorway at the far right. Thảo sits on the left side of the round table; Phong sits on the right side.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached character images show faces and clothes only — never copy their studio backgrounds and never flash the reference portrait. The attached film frames show the real kitchen, the round wooden table and who sits where; both characters are already in place in the very first frame.
+- @Thao = Thảo, the best friend: a 33-year-old Vietnamese woman with a warm approachable face, long wavy dark-brown hair with soft curtain bangs, a round face, large dark eyes; wears a plain white cotton T-shirt and a long navy floral maxi skirt. Attached image: "Thảo · Ở nhà".
+- @Phong = Phong, the business partner: a lean 40-year-old Vietnamese man, slicked-back black hair, narrow watchful eyes, a neatly trimmed short goatee, no glasses; wears a black polo shirt and dark jeans. Attached image: "Phong · Polo đen".
+Nobody else appears.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, eye-level, locked tripod, one side of the line for all shots (180-degree rule): @Thao strictly SCREEN-LEFT looking toward screen-right; @Phong strictly SCREEN-RIGHT looking toward screen-left. In Phong's shots the blurred edge of Thảo's wavy hair or white T-shirt sits at the LEFT frame edge; in Thảo's shots the blurred edge of Phong's black shoulder sits at the RIGHT frame edge.
+[SET & BACKGROUND LOCK]: Exact match to the attached kitchen frames. Behind Phong: only the fridge with the child's crayon drawings, the wall clock, hanging utensils and the warm counter lamp. Behind Thảo: only the dark window, the open shelves and the stove with its range hood. The table is always the round honey-brown solid-wood table with wooden legs — never white, never a small square table. Strictly no mirrored layout, no readable writing, no text or logos anywhere.
+[CAST PRESENCE & WARDROBE LOCK]: Only Thảo and Phong in the kitchen. Thảo: plain white T-shirt, long navy floral maxi skirt, long wavy brown hair with curtain bangs. Phong: black polo shirt, dark jeans, slicked-back hair, short goatee.

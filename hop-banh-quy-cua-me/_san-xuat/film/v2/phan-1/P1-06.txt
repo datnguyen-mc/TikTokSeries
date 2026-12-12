@@ -1,64 +1,28 @@
-A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; continuous afternoon phone call connecting the cold district hospital corridor and a bright small-town goldsmith shop, sound natural to each room.
-
-
-[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A pale green hospital corridor (Shots 1 & 3) cross-cutting to bright gold-shop display counter (Shot 2), 180-degree rule: @Nghia faces slightly SCREEN-RIGHT in hospital corridor; @ChiKim faces slightly SCREEN-LEFT behind glass jewelry counter.
-[SET & BACKGROUND LOCK]: Shots 1 & 3 exact match to Bối cảnh · Hành lang bệnh viện huyện (pale peeling green walls, scuffed blue plastic waiting chairs, grey tiles, fluorescent tubes — ZERO glass counter or shop wall in Shot 3!). Shot 2 exact match to Bối cảnh · Hiệu vàng của Kim (glass display counter with blurred gold trays, plain wood-panelled back wall with ZERO signs, ZERO price tags, ZERO readable text).
-[CAST PRESENCE & WARDROBE LOCK]: @Nghia in NG1 (faded blue denim work jacket with mended left shoulder patch, ALL TEN FINGERTIPS STAINED BLACK WITH ENGINE GREASE); @ChiKim in KI1 (loose purple silk blouse, many thin gold bangles on both wrists).
-[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Nghia holds inexpensive scratched black phone to ear in corridor; @ChiKim's closed small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) rests on glass jewelry counter under her hand. Action: @Nghia pleads humbly; @ChiKim refuses ('Chị là con gái đi lấy chồng'); @Nghia lowers phone silently then taps next contact. PROP_END (15.0s): @Nghia pressing call button lifting phone back toward ear against pale green corridor wall.
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s; afternoon phone call connecting the cold pale-green district hospital corridor where youngest son Nghĩa pleads quietly for his eldest sister to come stay with their hospitalized mother, and Kim's bright small-town gold shop where she coolly refuses from behind her glass jewelry counter, ending silently back on Nghĩa dialing the next sibling, sound natural to each indoor room.
 
 [STYLE]
-Photorealistic documentary-grounded Vietnamese live-action rural-and-town family drama set in northern Vietnam today; ARRI Alexa 35 look, unpolished lived-in realism, stark contrast between the cold district hospital corridor and bright glass jewelry shop counter, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
-
-[LIGHTING]
-Cold flat white fluorescent tube lighting along a pale green hospital corridor in Shots 1 and 3; crisp bright cool LED display-case lighting inside a small-town gold shop reflecting subtly off glass jewelry trays in Shot 2.
+Photorealistic documentary-grounded Vietnamese live-action rural-and-town family drama set near Hà Nội in northern Vietnam today; ARRI Alexa 35 look, cold flat white fluorescent tubes in the district hospital corridor contrasting with bright cool LED display-case lighting inside the gold shop, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
 [LOCATION]
-Shots 1 and 3: the quiet corridor of a modest Vietnamese district hospital — pale peeling green walls, a row of scuffed blue plastic waiting chairs along the lower wall, grey tiled floor, overhead fluorescent tubes (match attached: Bối cảnh · Hành lang bệnh viện huyện). Shot 2: behind the polished glass jewelry display counter inside a modest Vietnamese district-town gold shop, blurred gold trays beneath the glass, plain wood-panelled rear wall with zero readable signage (match attached: Bối cảnh · Hiệu vàng của Kim).
+Shots 1 and 3: quiet corridor of a modest northern Vietnamese district hospital matching Bối cảnh · Hành lang bệnh viện huyện (pale peeling green walls, row of scuffed blue plastic waiting chairs, grey tiled floor, overhead fluorescent tubes — ZERO glass jewelry counter in Shot 3). Shot 2: behind the polished glass display counter inside a modest northern Vietnamese town gold shop matching Bối cảnh · Hiệu vàng của Kim (blurred gold trays under glass, plain wood-panelled back wall with ZERO signs, ZERO price tags, ZERO readable text).
 
 [CHARACTERS]
-Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; characters are already in place at the first frame of each shot.
-- @Nghia = Nghĩa, 34, youngest son, motorbike mechanic; thin, dark tanned skin, short untidy black hair, shy honest worried face, all ten fingertips visibly stained black with engine grease; faded blue denim work jacket with a small mended patch on the left shoulder over a grey T-shirt, dark grease-stained work trousers, holding an inexpensive scratched black phone to his ear.
-- @ChiKim = Kim, 48, eldest daughter, goldsmith-shop owner standing behind her glass jewelry counter; heavy-set, square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching wide trousers, small thick black leatherette notebook resting on the glass counter beside her elbow.
+Keep every face, hairstyle and outfit strictly consistent with attached reference images (faces and outfits only — never copy studio grey backgrounds).
+- @Nghia = Nghĩa, 34, thin dark-tanned motorbike mechanic in hospital corridor; short untidy black hair, shy worried honest face, grease-blackened fingertips; faded blue denim work jacket with small mended patch on left shoulder over grey T-shirt, dark work trousers, holding an inexpensive scratched black phone to his ear.
+- @ChiKim = Kim, 48, heavy-set eldest daughter behind her gold-shop glass counter; square face, thin pencilled eyebrows, sharp calculating eyes, short permed dark hair, many thin gold bangles on both wrists; loose purple silk blouse and matching trousers, small thick black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) resting on the glass counter beside her hand.
 Nobody else appears in focus.
 
-[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
-- Shot 1, 0–5s: 65mm medium close-up in the pale green hospital corridor — @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) stands leaning lightly against the green wall holding his cheap phone to his ear with grease-blackened fingers, pleading humbly; locked off.
-- Shot 2, 5–10s: 50mm medium shot behind the glass gold-shop counter — @ChiKim (loose purple silk blouse, gold bangles) holds a smartphone to her ear with her bangle-clad wrist, keeping her small black notebook under her other hand as she answers crisply and matter-of-factly; locked off.
-- Shot 3, 10–15s: 50mm continuous single shot back on @Nghia (faded blue denim work jacket with mended left shoulder patch, grease-stained fingers) against the exact same pale peeling green hospital corridor wall and blue plastic chairs (STRICTLY ZERO glass jewelry display counter or wooden shop wall, NO cut at 13s!) — he lowers the phone slowly from his ear, swallows quietly, draws a tired breath, then scrolls and taps the next contact with his grease-stained thumb; locked off, 100% SILENT of speech.
-- Continuity: master hospital-corridor setup locking pale green wall tone, lighting and @Nghia's framing.
-- Incoming handoff: Follows directly as @Nghia steps out of the ward into the adjoining pale-green district hospital corridor holding his phone.
-- Outgoing handoff: Settles on @Nghia pressing the call button and lifting the phone back toward his ear against the pale green corridor wall.
-- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut so zero speech crosses between locations.
-- Eyelines: @Nghia faces slightly screen-right in the corridor; @ChiKim faces slightly screen-left behind her shop counter.
-
-[TIMELINE — second by second]
-Restrained everyday Vietnamese realism, quiet understated vulnerability vs brisk small-town calculation; one clear physical action per second; clothing stays fully worn.
-- 0–1s (Second 1, Shot 1): Against the pale green hospital corridor wall, @Nghia presses his cheap phone gently to his ear with grease-stained fingers and begins speaking softly in his low 34-year-old baritone.
-- 1–2s (Second 2, Shot 1): @Nghia tells his eldest sister quietly that mother is in the hospital, eyes anxious and earnest.
-- 2–3s (Second 3, Shot 1): @Nghia asks humbly if she can come back to stay with mother, his free hand hanging stiffly by his denim jacket.
-- 3–4s (Second 4, Shot 1): @Nghia finishes asking if his eldest sister can come stay with mother, holding his worried earnest gaze against the cold wall.
-- 4–5s (Second 5, Shot 1): @Nghia finishes his question cleanly by 4.1s, closes his mouth, and waits hopefully on the line in silence before the cut.
-- 5–6s (Second 6, CUT to Shot 2): Behind the bright glass gold-shop counter, @ChiKim taps her black notebook lightly with her fingers and starts replying crisply at 5.3s in her sharp brisk 48-year-old alto.
-- 6–7s (Second 7, Shot 2): @ChiKim speaks evenly and unsentimentally, thin gold bangles clinking faintly as she shifts her elbow on the glass counter.
-- 7–8s (Second 8, Shot 2): @ChiKim states matter-of-factly that a married daughter has her own family and the eldest son should handle this.
-- 8–9s (Second 9, Shot 2): @ChiKim finishes her final word cleanly by 9.0s and closes her mouth with a cool composed expression.
-- 9–10s (Second 10, Shot 2): @ChiKim lowers her phone slightly off her ear in silence, eyes glancing down at her black notebook before the cut.
-- 10–11s (Second 11, CUT to Shot 3): Total silence — back in the pale green hospital corridor, @Nghia slowly lowers the cheap phone a few centimetres from his ear, shoulders dropping subtly.
-- 11–12s (Second 12, Shot 3): @Nghia stares quietly down at the scuffed grey corridor floor and swallows once without expression or complaint.
-- 12–13s (Second 13, Shot 3): Continuing seamlessly in the exact same pale green hospital corridor (no cut!), @Nghia draws a slow quiet breath through his nose in the cold fluorescent light.
-- 13–14s (Second 14, Shot 3): Still against the exact same pale green hospital wall and blue chairs, @Nghia lifts his phone screen closer and scrolls with his grease-blackened thumb.
-- 14–15s (Second 15, Shot 3): @Nghia presses the call button and begins lifting the phone toward his ear again in silence. The sequence settles on this clean corridor frame as its final frame.
+[SHOT LIST — 3 shots, hard cuts only at 5s, 10s]
+- Shot 1, 0–5s: 65mm medium close-up in the pale green hospital corridor (Bối cảnh · Hành lang bệnh viện huyện) — @Nghia (faded blue denim work jacket, grease-stained fingertips) leans against the pale green wall holding his cheap phone to his ear facing slightly right, speaking Turn 1 humbly and earnestly; locked off.
+- Shot 2, 5–10s: 50mm medium shot behind the glass gold-shop counter (Bối cảnh · Hiệu vàng của Kim) — @ChiKim (loose purple silk blouse, many thin gold bangles, small black notebook under her free hand) holds her smartphone to her ear facing slightly left, replying coolly and crisply in Turn 2, then lowering the phone slightly; locked off.
+- Shot 3, 10–15s: 50mm continuous full-5-second single shot back on @Nghia alone in the exact same pale green hospital corridor (STRICTLY ZERO black frames, ZERO gold shop glass!) — @Nghia slowly lowers his phone from his ear, swallows quietly, draws a tired breath, and scrolls with his grease-stained thumb to dial the next contact; locked off, 100% SILENT of speech.
 
 [AUDIO]
-- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
-- Turn 1, 0.4–4.1s, spoken on camera by @Nghia (Vietnamese man of 34, quiet low husky baritone, humble plain restrained delivery, short sentences, speaking at a natural, even conversational pace, worried and pleading): "Chị Kim ơi, mẹ đang nằm viện. Chị về với mẹ được không?"
-- Turn 2, 5.3–9.0s, spoken on camera by @ChiKim (middle-aged Vietnamese woman of 48, firm brisk sharp alto, mature calculating tone, crisp precise articulation, speaking at a natural, even conversational pace, cool and matter-of-fact): "Chị là con gái đi lấy chồng rồi. Việc này của trưởng nam."
-- Pacing: @Nghia pleads humbly (0.4–4.1s, silent 4.1–5.3s), @ChiKim replies briskly and coolly (5.3–9.0s), then total vocal silence (9.0–15.0s) as @Nghia absorbs the rejection and dials the next sibling.
-- Throughout, only the on-screen speaker moves the lips; zero voice bleed across any cut. No narrator and no other voices.
-- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), clear contrast between 34-year-old humble male baritone @Nghia and 48-year-old crisp female alto @ChiKim.
-- All speech is over by 9.0s. From 9.0s to 15.0s nobody says a word.
-- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
-- SFX: faint hospital corridor fluorescent hum and distant muffled footsteps (0–5s & 10–15s), soft clink of thin gold bangles against glass counter and quiet shop air-conditioner hum (5–10s), soft phone key click. Ambience continues to 15.0s. No music.
+- Dialogue in STRICT STANDARD NORTHERN HÀ NỘI VIETNAMESE ONLY (BOTH @Nghia AND @ChiKim MUST speak crisp authentic Northern Hà Nội dialect — NEVER Southern Sài Gòn or Central accents!), exact lip-sync, two clear spoken turns in direct 1-to-1 order, each said once (no subtitles):
+- Turn 1, 0.4–4.0s (Shot 1), spoken on camera by @Nghia (34-year-old Northern Vietnamese man from Hà Nội, quiet low husky baritone, humble earnest Northern Hà Nội accent): "Chị Kim ơi, mẹ đang nằm viện. Chị về với mẹ được không ạ?"
+- Turn 2, 5.3–8.9s (Shot 2), spoken on camera by @ChiKim (48-year-old Northern Vietnamese woman from Hà Nội, firm sharp crisp alto, brisk calculating Northern Hà Nội accent — STRICTLY Northern pronunciation of 'rồi', 'trưởng nam', NEVER Southern accent): "Chị là con gái đi lấy chồng rồi. Việc này của trưởng nam chứ."
+- Strict silence from 8.9s to 15.0s; never cut to black early (full 15.0s picture). Only the active speaker moves lips; zero voice bleed across cuts.
+- SFX: quiet hospital fluorescent hum and faint distant hallway footsteps (0–5s & 10–15s), soft clink of thin gold bangles on glass and quiet shop air-conditioner hum (5–10s), soft phone tap. No music, no birds.
 
 [AVOID]
-On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), glass jewelry counter or wooden shop wall appearing in the hospital corridor in Shot 3, readable gold shop signage or price tags, theatrical grimacing, exaggerated expressions, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 10s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.
+Southern Sài Gòn or Central Vietnamese accents (especially on @ChiKim!), black frames or early fade-to-black before 15s, on-screen text or gold shop signage or price tags, watermarks, TV logos, background music, outdoor birds, letterbox bars, extra or fused fingers.

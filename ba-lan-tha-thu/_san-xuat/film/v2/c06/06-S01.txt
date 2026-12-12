@@ -17,7 +17,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 06-S02 (Keeping the exact bare yellow plaster wall and single ladle from 06-S01 (no second ladle anywhere), Thao stares down at th...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 06-S02 (Keeping the exact bare yellow plaster wall, altar shelf on left, and single ladle from 06-S01 (ZERO ladle hanging on the w...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

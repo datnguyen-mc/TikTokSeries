@@ -8,11 +8,11 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 - @CoXuyen (Cô Xuyến, a sturdy 55-year-old Vietnamese woman with a checked towel over her shoulder): exact outfit/face/voice of attached 'Cô Xuyến · Áo hoa tạp dề'.
 Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[CAMERA] 50mm medium shot, locked off. Eyeline: CoXuyen looks toward screen-left, at the person just off camera, never into the lens.
+[CAMERA] Single unbroken 5-second continuous shot (50mm medium shot in the packed sunlit morning phở shop: CoXuyen centred walking past rear wooden tables filled with blurred seated morning diners eating steaming phở bowls — keep left and right foreground edges completely clear of any unlisted standing person or black-shirted silhouette), locked off. Eyeline: CoXuyen looks toward screen-left at the tables off camera, never into the lens.
 
 [PREV STEP] 5 seconds earlier (03-S05, same space & light): the child off camera, doing her summer-holiday homework at the corner table, pushes up her glasses and whispers up at her mother, who has stopped t.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] CoXuyen, carrying a stack of empty bowls past the corner table, snorts without slowing down.
+[ACTION] Walking calmly past the crowded sunlit tables of blurred morning diners carrying a neat stack of empty white bowls (foreground edges completely clear of stray silhouettes), CoXuyen snorts dryly with sharp Hanoi timing without slowing down.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–2.5s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 2.5s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
 

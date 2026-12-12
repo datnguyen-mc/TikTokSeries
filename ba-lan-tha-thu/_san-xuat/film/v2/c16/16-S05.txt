@@ -19,7 +19,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 16-S06 (Grey dawn: the glass stands exactly where she left it, full to the same line, the water cold and still; behind it the bed...).
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 16-S06 (In cool grey morning dawn light, the SINGLE clear glass of water on its white saucer stands completely alone and untouched...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

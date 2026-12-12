@@ -2,12 +2,12 @@ A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with 
 
 
 [CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, tight MCU/two-shot at head-left (Shots 1–3) cutting to reverse MCU at center-right (Shot 4), 180-degree rule: @BaHau and standing @Net strictly left side of frame facing down onto notebook and slightly right; @ChiKim strictly right side of frame (center-right) facing left then dropping gaze downward.
-[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) (Shots 1–3 behind @BaHau and @Net) and Bối cảnh · Gian giữa ngày giỗ (Plate C) + attached previous frame (Shot 4). Blurred seated shoulders of Tài/Diễm and Lộc/Ngoan occupy surrounding seats; ZERO empty chairs, ZERO alcohol, ZERO readable writing inside notebook.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) (Shots 1–3 behind @BaHau and @Net) and Bối cảnh · Gian giữa ngày giỗ (Plate C) (Shot 4). Blurred seated shoulders of Tài/Diễm and Lộc/Ngoan occupy surrounding seats; ZERO empty chairs, ZERO alcohol, ZERO readable writing inside notebook.
 [CAST PRESENCE & WARDROBE LOCK]: @BaHau wearing (plum-red velvet áo dài, black velvet headband, EMPTY EARLOBES, passing notebook with functional LEFT hand); @Net wearing (faded navy-blue tiny-flower shirt, black trousers, low ponytail, small mole on chin, stepping cleanly OUT of frame at end of Shot 3 so she does not vanish abruptly later); @ChiKim wearing (dark emerald-green velvet áo dài, gold bangles, standing at center-right).
 [PROP & MOTION HANDOFF]: At 0.0s: closed small black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) resting under @BaHau's LEFT hand beside open dusty blue tin and yellowed 4-box diagram. Action: @BaHau passes black notebook to @Net; @Net opens and reads entries aloud in trembling voice, then lays the OPEN black notebook flat on the dark wood right in front of @BaHau and steps cleanly back out of frame. By 15.0s: Kim's small black leatherette notebook lying OPEN flat before @BaHau's left hand while flushed @ChiKim stares down in shame.
 
 [STYLE]
-Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism matching the attached memorial-feast room reference, quiet devastating public exposure without raised voices, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
+Photorealistic documentary-grounded Vietnamese live-action rural-and-urban family drama set in a Red River Delta village near Hà Nội today; ARRI Alexa 35 look, unpolished lived-in memorial feast realism matching the attached memorial-feast room reference, quiet deeply quiet public exposure without raised voices, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
 [LIGHTING]
 Identical overcast midday daylight of a mild dry crisp late-year Hà Nội day (~22°C) streaming through the tall open wooden lattice doors of the main room onto the dark wooden feast table and small black leatherette notebook.
@@ -29,7 +29,7 @@ Softly blurred relatives sit quietly in the background without drawing focus.
 - Shot 4, 13–15s: 65mm reverse close-up at center-right along the feast table (Gian giữa nhà bà Hậu) — @ChiKim (dark emerald-green velvet áo dài, thin gold bangles) flushes deeply in quiet mortified embarrassment, dropping her sharp gaze away as softly blurred relatives look silently down into their bowls behind her; locked off, 100% SILENT of speech.
 - Continuity: picks up directly from the black notebook sliding across the table; pays off Kim's meticulous bookkeeping entries in natural Vietnamese and leaves the open black notebook set flat before @BaHau as @Net steps cleanly back out of frame for the next clip.
 - Incoming handoff: Continues directly at 0–1s on the small black leatherette notebook resting squarely under @BaHau's wrinkled left hand on the dark wooden feast table.
-- Outgoing handoff: Settles cleanly on humiliated flushed @ChiKim staring down in acute silent shame while the open black notebook lies ready in front of @BaHau's left hand.
+- Outgoing handoff: Settles cleanly on subdued flushed @ChiKim staring down in acute silent shame while the open black notebook lies ready in front of @BaHau's left hand.
 - Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
 - Eyelines: strict 180-degree rule — @BaHau and @Net at head-left facing down onto the open black notebook and slightly right; @ChiKim at center-right facing left before dropping her eyes downward.
 
@@ -55,7 +55,7 @@ Restrained everyday Vietnamese realism, soft gentle voice reading petty ledgers 
 - Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
 - Turn 1, 3.3–8.1s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Northern Hà Nội accent, speaking at a gentle soft unhurried pace with a slight genuine tremble reading aloud): "Tết năm ngoái, biếu mẹ một phong bì. Mẹ nằm viện, biếu mẹ một phong bì."
 - Turn 2, 9.3–12.2s, spoken on camera by @Net (young Vietnamese woman of 30, soft clear warm mezzo voice, gentle steady heartfelt tone, never sharp, Northern Hà Nội accent, speaking slowly and softly, gentle quiet trailing cadence): "Tiền chợ… chia tư… ghi nợ cậu út…"
-- Pacing: silent passing of the black notebook (0.0–3.3s), @Net's soft trembling recitation of entries (3.3–8.1s and 9.3–12.2s) followed by laying the open notebook before @BaHau and stepping back cleanly, then heavy silent humiliation across @ChiKim and the room (12.2–15.0s).
+- Pacing: silent passing of the black notebook (0.0–3.3s), @Net's soft trembling recitation of entries (3.3–8.1s and 9.3–12.2s) followed by laying the open notebook before @BaHau and stepping back cleanly, then heavy silent embarrassment across @ChiKim and the room (12.2–15.0s).
 - Throughout, only @Net moves the lips in Shots 2–3; @BaHau and @ChiKim stay completely silent; zero voice overlap across any cut. No narrator and no other voices.
 - Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), soft warm heartfelt 30yo @Net.
 - All speech is over by 12.2s. From 12.2s to 15.0s nobody says a word.

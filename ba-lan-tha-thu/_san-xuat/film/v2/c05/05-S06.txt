@@ -9,17 +9,17 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'. [plain bare 35-year-old face with NO beauty mark and low wooden-pin bun]
 Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[PROPS] Match attached object(s) exactly: a worn brown canvas bib apron with one front pocket and long cotton ties, without any print or lettering (Đạo cụ · Tạp dề nâu).
+[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-05-S05-END) strictly to lock the exact lighting, room layout, props, colours and 180-degree spatial axis in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
 
-[CAMERA] 50mm two-shot in the dim closed phở shop at night (warm bulb over stove corner, pitch-dark street outside half-lowered shutter on left): Tra (26, glossy dark-brown wavy hair, small beauty mark under outer eye corner, white puff-sleeve dress) on the left looking pleadingly at Thao (35, bare face with NO beauty mark, low bun with wooden hairpin, cream blouse) standing still on the right, locked off.
+[CAMERA] Single unbroken 5-second continuous shot (50mm two-shot in the dim closed phở shop at night matching 05-S05: Tra on the LEFT wearing the brown canvas apron over her white puff-sleeve dress, Thao on the RIGHT wearing ONLY her plain cream long-sleeved blouse and dark trousers — ABSOLUTELY NO apron on Thao's body — holding her stainless-steel lunch carrier in one hand), locked off, zero cuts.
 
-[PREV STEP] 5 seconds earlier (05-S05, same space & light): the husband off camera draws a breath to answer and finds nothing; Tra lowers her wet eyes to the floor. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (05-S05, same space & light): Standing on the left, the husband off camera draws a breath to answer and finds nothing to say; on the right Tra — still wearing the exact brown ca.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Under the dim night shop light, Tra (clearly 26 with glossy dark-brown wavy hair and small dark beauty mark) steps forward on the left clasping her hands with wet theatrical eyes pleading toward Thao; Thao (clearly 35, bare face without beauty mark, low bun) stands frozen on the right staring quietly without moving.
+[ACTION] Under the dim night shop light, Tra (26, glossy dark-brown wavy hair, small beauty mark) on the left quickly unties and slips the single brown canvas apron off her white dress, lays that single brown apron down neatly on the wooden counter between them, and clasps her hands pleading tearfully toward Thao; Thao (35, bare face, plain cream blouse with ZERO apron on her torso) stands frozen on the right holding her stainless lunch carrier without moving or touching the apron.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–3.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 3.2s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 05-S07 (the husband off camera looks at his wife for one long second, torn; Thao looks back at him and waits; then the husband off...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 05-S07 (the husband off camera on the left looks at his wife for one long torn second while Thao on the right (plain cream blouse...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–1.7s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Tại em hết.

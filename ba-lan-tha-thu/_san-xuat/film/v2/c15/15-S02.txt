@@ -17,7 +17,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 15-S03 (Under the warm yellow doorway bulb, the elderly mother off camera looks anxiously from Thao to the overnight bag; Thao ans...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 15-S03 (Under the warm yellow doorway bulb with BeCom standing quietly right beside Thao's leg (no extra duffel bag on the floor)...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

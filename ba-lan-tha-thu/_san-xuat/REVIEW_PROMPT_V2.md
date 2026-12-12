@@ -3,10 +3,10 @@
 ## 1. Tóm tắt chuẩn V2 sau khi nâng cấp
 
 - **Quy mô:** 30 cảnh, **241 step** (giảm cắt vụn từ 418 shot 4s → **241 step liền mạch 5–15 giây**, giữ nguyên 100% lời thoại & toàn bộ tình tiết kịch bản).
-- **Tham chiếu clip trước (`prev_clip_ref`):** **84/241 step** đính trực tiếp clip Video trước vào mục `Thành phần (Ingredients)` của Google Flow (`+` / `Thêm vào câu lệnh`) chung với Nhân vật + Đạo cụ + Bối cảnh (tổng luôn ≤ 7 thành phần).
+- **Tham chiếu clip trước (`prev_clip_ref`):** **110/241 step** đính trực tiếp clip Video trước vào mục `Thành phần (Ingredients)` của Google Flow (`+` / `Thêm vào câu lệnh`) chung với Nhân vật + Đạo cụ + Bối cảnh (tổng luôn ≤ 7 thành phần).
 - **Giọng Bắc Hà Nội 100%:** khóa đồng thời ở 2 lớp — (1) `Tuỳ chỉnh đặc điểm giọng nói` trong hồ sơ từng Nhân vật trên Google Flow và (2) tiêu đề + từng dòng `[DIALOGUE]` trong prompt.
 - **Flow-only cảnh quay:** 100% khung hình sinh qua Google Flow; máy local (`_tools/ghep_phim.py`) chỉ ghép clip, chuẩn hóa `-14 LUFS` và chạy chuyển cảnh (`cut + l_cut`, `dissolve`, `dip_to_black`) theo `steps.json`.
-- **Cổng kiểm tra tự động:** **0 lỗi, 6 cảnh báo** · Prompt dài nhất `05-S06` (5065 ký tự).
+- **Cổng kiểm tra tự động:** **0 lỗi, 25 cảnh báo** · Prompt dài nhất `02-S08` (5514 ký tự).
 - **Quỹ tín dụng Flow (`x1`, `720p`):** toàn bộ 30 cảnh hết **~4,950 tín dụng** (3 tín dụng/s cho 5–10s, +6 tín dụng/s cho 11–15s), nằm gọn trong quỹ ~11.500 tín dụng.
 
 ## 2. Phân bổ theo 5 phần phim

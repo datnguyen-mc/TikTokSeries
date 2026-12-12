@@ -13,13 +13,13 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] 50mm over-the-shoulder from behind Thao, Phong sharp and facing the camera, locked off.
 
-[PREV STEP] 5 seconds earlier (13-S05, same space & light): All around the crowded morning phở shop, 6–8 seated diners visibly lift their smartphones pointing toward the centre aisle filming the scene (phone.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (13-S05, same space & light): With the overturned woven fruit basket and scattered oranges still visibly lying on the tiled floor right around kneeling the young woman in white.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] Phong turns on his wife in front of everyone, eyes blazing.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–2.5s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 2.5s–5.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 13-S07 (Thao can barely get the words out; then the old regular customer off camera, an old regular at his usual table, lowers his...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 13-S07 (In the still-crowded morning phở shop with blurred diners behind them, Thao on the left (hands completely empty, no ladle)...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–2.5s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Em làm gì người ta thế?

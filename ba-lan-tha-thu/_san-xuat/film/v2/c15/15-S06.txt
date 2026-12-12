@@ -10,7 +10,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] 85mm close-up, locked off. Eyeline: Phong looks up toward screen-right at the standing person off camera, never into the lens.
 
-[PREV STEP] 5 seconds earlier (15-S05, same space & light): Phong appears in the doorway, unshaven, his blazer creased, a bag of milk and fruit in his hand, and stops as if afraid to come in; then Phong cros.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (15-S05, same space & light): Strictly keeping the elderly mother off camera's hospital bed headboard and IV pole on the LEFT (matching 15-S04, NEVER flipped right) with the coo.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] Phong lifts his face; this time the tears are real and he does not wipe them.
 

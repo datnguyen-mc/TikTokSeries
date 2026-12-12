@@ -13,13 +13,13 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] 50mm two-shot, Phong on the left, Thao on the right, locked off.
 
-[PREV STEP] 5 seconds earlier (27-S05, same space & light): Thao has thought about every word. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (27-S05, same space & light): Strictly maintaining Phong on the LEFT foreground and Thao in her crisp white shirt seated on the RIGHT across the stainless kitchen table (matchin.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] Phong glances toward the dining room, lowering his voice; Thao almost smiles.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–5.1s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 5.1s–7.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 27-S07 (the young woman in white off camera slips through the curtain in her red dress; in the space of one step her eyes go from...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 27-S07 (Inside the exact warm yellow-tiled vintage phở kitchen of 27-S06 & 27-S08 (keeping warm daylight, tall stockpot, herb bask...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–2.5s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Em đừng làm thế hôm nay.

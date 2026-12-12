@@ -5,20 +5,20 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 [PLACE] The cramped kitchen at the back of the phở shop: a tall aluminium stockpot on a low gas burner, a stainless-steel prep table with stacked white bowls, bunches of spring onion and herbs, a thick wooden chopping block, a small window with an extractor fan, a back door to an alley, and the curtained doorway to the dining room; daylight from the window mixed with one warm bulb, steam in the air. Match attached 'Bối cảnh · Bếp quán' layout; lighting as described. Axis: simmering stockpot LEFT, stainless prep table & stacked bowls RIGHT, curtained doorway back-right.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Tạp dề bếp'.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact face, hair & Northern Hanoi voice of attached 'Thảo · Đồ ở nhà', wearing plain grey short-sleeved kitchen T-shirt and dark trousers with ZERO apron worn on her torso (bare plain grey T-shirt completely unobstructed).
 Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[PROPS] Match attached object(s) exactly: a tall dented aluminium stockpot of clear simmering beef broth with marrow bones, charred ginger and onion, steam rising (Đạo cụ · Nồi nước dùng).
+[PROPS] Match attached object(s) exactly: a tall dented aluminium stockpot of clear simmering beef broth with marrow bones, charred ginger and onion, steam rising (Đạo cụ · Nồi nước dùng); a worn brown canvas bib apron with one front pocket and long cotton ties, without any print or lettering (Đạo cụ · Tạp dề nâu).
 
-[CAMERA] Single unbroken 9-second continuous shot (65mm close-up on the gas knob under the stockpot, locked off), subtly reframing as the beats unfold with zero cuts.
+[CAMERA] Single unbroken 9-second continuous shot inside the vintage yellow-tiled phở kitchen: opens 65mm close on Thao's hand twisting the blue gas burner dial OFF beneath the tall steaming stockpot so the flame goes out (0.0s–2.8s), then smoothly pans right to a 50mm medium shot of Thao wearing ONLY her plain grey short-sleeved kitchen T-shirt (NO apron worn over her heart!) holding the SINGLE removed brown canvas apron in both hands, folding that single apron neatly into a square and placing it gently flat onto the clean stainless prep table (NO herb baskets cluttering the front table); zero cuts.
 
-[PREV STEP] 5 seconds earlier (18-S02, same space & light): the husband off camera does not quite look at her; then the husband off camera's fingers with the steel watch undo the knot of her apron strings hi.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (18-S02, same space & light): Wearing his exact full long-sleeved navy suit jacket from 18-S01 (sleeves fully intact, zero waistcoat, zero extra kitchen worker behind), the husb.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Inside the morning shop kitchen, Thao calmly reaches down and twists the blue gas burner dial OFF beneath the tall simmering stockpot so the flame goes out; then she smoothly lifts the neck loop of her SINGLE brown canvas apron over her head — revealing ONLY her plain grey short-sleeved T-shirt underneath (zero second apron worn on her body) — folds that single brown apron neatly into a square, and sets it gently down on the stainless prep table beside the bowls.
+[ACTION] Thao's hand reaches down and twists the blue gas dial OFF beneath the tall stockpot so the blue flame dies out cleanly; panning smoothly right to the clean stainless prep table (no herb baskets in front), Thao — wearing ONLY her plain grey short-sleeved T-shirt with NO apron on her torso — neatly folds the SINGLE brown canvas apron in her hands into a flat square and lays it gently down onto the bare stainless prep table, then steps quietly away.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 18-S04 (the kitchen helper off camera watches her go, twisting the checked towel in both hands; then the young woman in white off...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 18-S04 (In the exact kitchen of 18-S03 (clean stainless table holding the folded brown apron, no herb basket popping in/out), the...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

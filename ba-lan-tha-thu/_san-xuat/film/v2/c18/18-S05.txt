@@ -9,13 +9,13 @@ A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Áo vest anh chủ'.
 Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[PROPS] Match attached object(s) exactly: a worn brown canvas bib apron with one front pocket and long cotton ties, without any print or lettering (Đạo cụ · Tạp dề nâu).
+[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-18-S04-END) strictly to lock the exact lighting, room layout, props, colours and 180-degree spatial axis in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
 
-[CAMERA] 50mm two-shot, Tra holding the apron against herself on the left, Phong on the right, locked off.
+[CAMERA] Single unbroken 6-second continuous shot (50mm two-shot inside the exact vintage yellow-tiled phở kitchen of 18-S04 — keeping the exact same clean stainless prep table with NO sudden baskets of herbs popping back: Tra on the LEFT ALREADY WEARING the tied brown canvas apron neatly over her white dress — hands resting lightly at her waist/pockets, NOT holding an untied apron in front of her again! — turning happily toward Phong on the RIGHT wearing his full long-sleeved navy blazer), locked off, zero cuts.
 
-[PREV STEP] 5 seconds earlier (18-S04, same space & light): the kitchen helper off camera watches her go, twisting the checked towel in both hands; then Tra slips in through the doorway curtain, sees the fol.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (18-S04, same space & light): In the exact kitchen of 18-S03 (clean stainless table holding the folded brown apron, no herb basket popping in/out), the kitchen helper off camera.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Tra turns to him with the apron held against her dress like a girl trying on a gown; Phong smiles, uneasy for only a second.
+[ACTION] Already wearing the single brown canvas apron neatly tied over her white dress from 18-S04 (never untying or holding it up loose again, zero extra herb baskets spawning on the table), Tra turns playfully toward Phong on the right resting her hands lightly on the apron waist asking how it looks; Phong in his full navy blazer smiles warmly with a flicker of unease.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.2s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
 

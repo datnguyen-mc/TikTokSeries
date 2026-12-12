@@ -5,17 +5,18 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 [PLACE] The small living room upstairs from the shop: a carved wooden sofa set with a low table, a glass-door cabinet with drawers against the wall, a staircase with an iron banister coming up at the back, a window to the street; soft afternoon daylight. Match attached 'Bối cảnh · Phòng khách' layout; lighting as described. Axis: sunlit window & wooden sofa LEFT, low table centre, glass cabinet RIGHT, iron-banister stairs behind.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
-- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
-- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Sơ mi trắng'.
+- @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'. [bare face without glasses — only BeCom wears round glasses]
+- @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Sơ mi trắng'. [no eyeglasses]
+- @BeCom (Cốm, a 10-year-old Vietnamese girl with two braids and round glasses): exact outfit/face/voice of attached 'Cốm · Đồ ở nhà'.
 Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
 [PROPS] Match attached object(s) exactly: a large bouquet of red roses wrapped in plain brown kraft paper with a cream ribbon and no card (Đạo cụ · Bó hồng đỏ).
 
-[CAMERA] Single unbroken 9-second continuous shot (35mm medium-wide in strict profile, Phong kneeling on the left, Thao standing on the right, locked off), subtly reframing as the beats unfold with zero cuts.
+[CAMERA] Single unbroken 9-second continuous shot (35mm medium-wide in the sunlit upstairs living room matching 07-S01 & 07-S03: Phong kneeling on one knee on the LEFT holding up the kraft-paper red rose bouquet, 10-year-old BeCom in yellow T-shirt, grey trousers, two braids and round glasses sitting visibly on the carved wooden sofa in the CENTRE background watching eagerly, Thao in cream blouse — bare face, NO glasses — stepping up from the stairs on the RIGHT and stopping motionless), locked off, zero cuts.
 
 [PREV STEP] 5 seconds earlier (07-S01, same space & light): A huge bouquet of red roses in kraft paper fills the frame; Phong's hand with the steel watch fusses with the cream ribbon; only his hand and sleev.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Thao comes up the stairs into the living room and stops on the last step; then Phong drops onto one knee like a man proposing and holds the roses up to her with a boyish, practised smile; Thao stands motionless two steps back with both arms at her sides, watching him silently without reaching for or taking the roses; Phong stays kneeling on one knee holding the bouquet up.
+[ACTION] With 10-year-old BeCom visibly seated on the carved wooden sofa in the centre background watching eagerly, Thao comes up the stairs on the right into the living room and stops motionless two steps back with both arms at her sides; Phong drops onto one knee on the left like a man proposing and holds the red roses wrapped in kraft paper up toward Thao on the right without her taking them.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).
 

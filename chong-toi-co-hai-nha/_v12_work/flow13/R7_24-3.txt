@@ -1,0 +1,57 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 3s, 9s; one place and one moment, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama with a tense thriller edge, shot on ARRI Alexa 35 with anamorphic lenses, 24 fps; moody teal-and-amber grade with deep shadows, natural skin pores, subtle 35mm film grain, shallow depth of field with creamy oval bokeh; unpolished lived-in realism, restrained truthful acting by real actors — never CGI, never an advertisement.
+
+[LIGHTING]
+Daytime, soft natural daylight from the café's big street window plus a few warm hanging bulbs inside; gentle, motivated, no studio lights.
+
+[LOCATION]
+A quiet stylish café in Hà Nội by day. Fixed layout: a small round white-marble table with two rattan chairs; Thảo sits on the LEFT side of the table and Hạnh sits on the RIGHT side; behind Hạnh, wooden shelves and the counter with hanging plants and warm bulbs; behind Thảo, the big window onto a leafy street and more rattan chairs. A folded white paper lies on the marble table in front of Hạnh; Thảo has a glass of iced coffee.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached character images show faces and clothes only — never copy their studio backgrounds and never flash the reference portrait. The attached film frame shows the real café and where each woman sits; both are already in place in the very first frame.
+- @Hanh = Hạnh, the wife: a beautiful 34-year-old Vietnamese woman, slender and composed, fair skin, a sleek chin-length straight black bob, sharp intelligent dark eyes under straight brows, a small beauty mark under her left eye, natural rose lips; wears a tailored navy blazer over a white silk blouse, grey trousers, a slim silver watch, a thin gold wedding ring. Attached image: "Hạnh · Công sở".
+- @Thao = Thảo, the old best friend: a 33-year-old Vietnamese woman with a warm approachable face, long wavy dark-brown hair with soft curtain bangs, a round face, large dark eyes; wears a yellow dress with tiny white flowers. Attached image: "Thảo · Váy hoa vàng".
+Nobody else appears in focus.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, eye-level, locked tripod, one side of the line for all shots (180-degree rule): @Thao strictly SCREEN-LEFT looking toward screen-right; @Hanh strictly SCREEN-RIGHT looking toward screen-left. In Hạnh's close-up the blurred edge of Thảo's wavy brown hair and yellow floral dress sits at the LEFT frame edge; in Thảo's close-up the blurred edge of Hạnh's navy blazer sits at the RIGHT frame edge.
+[SET & BACKGROUND LOCK]: Exact match to the attached café frame. Behind Hạnh: only the wooden shelves, the counter, hanging plants and warm bulbs, softly blurred. Behind Thảo: only the big bright window onto the leafy street and rattan chairs. Strictly no mirrored layout, no menus or signs with writing, no text or logos anywhere.
+[CAST PRESENCE & WARDROBE LOCK]: Only Hạnh and Thảo at the table; any other café guests stay far back and out of focus. Hạnh: navy blazer, white silk blouse, slim silver watch on her left wrist, thin gold ring. Thảo: yellow dress with tiny white flowers, long wavy brown hair with curtain bangs.
+[PROP & MOTION HANDOFF]: Start at 0.0s with the folded white paper lying closed on the marble table under Hạnh's fingertip and Thảo's iced coffee with a long spoon. Action: Hạnh keeps the paper closed and asks her question; Thảo's face drains of colour and her spoon clinks once against the glass. End holding a clean pose: Thảo frozen, staring at Hạnh.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–3s: 100mm macro insert in the café: Hạnh's fingertip, thin gold ring and slim silver watch, resting on the closed folded white paper on the white-marble table; static camera.
+- Shot 2, 3–9s: 85mm close-up on Hạnh in the café, navy blazer over white silk blouse, seated on the right side of the table facing screen-left, Thảo's blurred wavy hair and yellow floral dress at the left frame edge, wooden shelves and hanging plants blurred behind her; slow, steady push-in.
+- Shot 3, 9–15s: 85mm close-up on Thảo in the café, yellow floral dress, seated on the left side of the table facing screen-right, Hạnh's blurred navy blazer at the right frame edge, the bright street window blurred behind her; static camera.
+- Incoming handoff: the first frame continues the attached frame — the two women across the small marble table, the folded paper in front of Hạnh.
+- Outgoing handoff: at 14–15s Thảo sits frozen, the spoon still in her glass, staring at Hạnh; nobody moves.
+
+[TIMELINE — second by second]
+- 0–1s (Second 1, Shot 1): Macro: Hạnh's fingertip rests on the closed folded paper on the marble table.
+- 1–2s (Second 2, Shot 1): Her fingertip presses lightly; the paper stays closed.
+- 2–3s (Second 3, Shot 1): Her hand stays still, the silver watch catching the daylight. No one speaks.
+- 3–4s (Second 4, Shot 2): CUT to Hạnh in the navy blazer facing screen-left; she lifts her eyes to Thảo and begins to speak.
+- 4–5s (Second 5, Shot 2): She continues the first sentence quietly.
+- 5–6s (Second 6, Shot 2): She finishes it and pauses, mouth closed.
+- 6–7s (Second 7, Shot 2): She asks the second question, slow and level.
+- 7–8s (Second 8, Shot 2): She finishes the question, eyes fixed on Thảo.
+- 8–9s (Second 9, Shot 2): Silence; she waits, perfectly still.
+- 9–10s (Second 10, Shot 3): CUT to Thảo in the yellow floral dress facing screen-right; the colour drains from her face.
+- 10–11s (Second 11, Shot 3): Her spoon clinks once against the iced-coffee glass.
+- 11–12s (Second 12, Shot 3): She swallows, lips parted, no words.
+- 12–13s (Second 13, Shot 3): Her eyes flick down, then back up to Hạnh.
+- 13–14s (Second 14, Shot 3): She breathes in sharply through her nose, mouth closed.
+- 14–15s (Second 15, Shot 3): She stays frozen, staring at Hạnh; clean final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 2 spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 3.3–5.7s, spoken on camera by @Hanh (woman of 34, low clear alto, controlled and precise, quiet steel under the calm, crisp Hà Nội diction, speaking slowly and softly with small natural pauses, a single question): "Tớ chỉ hỏi cậu một câu thôi."
+- Turn 2, 6.1–8.4s, spoken on camera by @Hanh (woman of 34, low clear alto, controlled and precise, quiet steel under the calm, crisp Hà Nội diction, speaking at a natural conversational pace, quiet as a blade): "Bin có biết bố nó là ai không?"
+- Voice lock, identical in every clip: Hạnh = woman of 34, low clear alto, controlled and precise, quiet steel under the calm, crisp Hà Nội diction; Thảo = woman of 33, soft sweet mezzo (silent in this clip). Standard Hà Nội Northern Vietnamese.
+- Throughout, only the person whose turn it is moves the lips while the other listens with the mouth closed; no voice ever continues across a cut. Real breaths, a little café room tone — real actors, never a voice-over or text-to-speech.
+- All speech is over by 8.4s; outside the turns above nobody says a word, and no line is repeated. Never read these directions, names or tags aloud.
+- SFX: a soft café murmur far back, cups on saucers, one clink of a spoon on glass. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, titles, watermarks, logos, character tag overlays or @-mentions), readable writing on the paper or menus, a mirrored or flipped café, characters swapping sides between shots, theatrical grimacing, exaggerated expressions, melodramatic hand waving, blurry faces, distorted hands, background music, letterbox bars, cuts at any other moment, extra people in focus, crew equipment, face, hair or costume changes, robotic or text-to-speech voices, repeated or echoed words, a line spoken twice, an off-screen narrator, Southern or Central Vietnamese accents.

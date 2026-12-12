@@ -15,11 +15,11 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [PREV STEP] Opening step of Scene 02 (Sáng cùng ngày · Quán phở), rising cleanly out of a 0.60s dip-to-black from the preceding scene: establish exact light, layout and posture immediately from 0.0s.
 
-[ACTION] In the bustling sunlit 7:00 AM phở shop with blurred diners eating steaming phở bowls at the rear wooden tables, Tra stands on the right behind her glowing white ring-light tripod (a black smartphone visibly clamped at the centre of the ring light, back facing camera) gesturing proudly toward Phong behind the left wooden cashier counter; Phong grins and straightens his shirt collar pleased.
+[ACTION] In the bustling sunlit 7:00 AM phở shop with 5–7 blurred diners eating steaming phở bowls at the rear wooden tables, Tra stands on the right behind her glowing white ring-light tripod (a black smartphone visibly clamped squarely in the centre of the ring light, back facing camera, NEVER an empty hollow ring) gesturing proudly toward Phong behind the left wooden cashier counter; Phong grins and straightens his shirt collar pleased.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.8s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.8s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S02 (the cook off camera comes out through the kitchen curtain carrying a steaming bowl of phở on a tray, a strand of hair stuc...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S02 (Keeping the exact glowing ring-light tripod with clamped smartphone visibly standing beside Tra on the left and blurred di...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–3.4s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Anh chủ vừa đẹp trai vừa nấu khéo ạ.

@@ -17,7 +17,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 13-S02 (the cook off camera comes out through the kitchen curtain with a ladle in her hand and stops when she sees her; then In th...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 13-S02 (In the crowded morning phở shop with blurred diners seated at surrounding wooden tables, the cook off camera steps out thr...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

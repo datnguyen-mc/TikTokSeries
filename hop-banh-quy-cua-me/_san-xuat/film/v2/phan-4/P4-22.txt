@@ -2,7 +2,7 @@ A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with 
 
 
 [CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, 85mm tabletop macro (Shot 1) and tight MCU/two-shot strictly across head-left and center-right (Shots 2–4), 180-degree rule: @BaHau strictly left side of frame facing right; @ChiKim strictly right side of frame (center-right) facing left then dropping eyes straight down.
-[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) (behind @BaHau in Shot 2) and Bối cảnh · Gian giữa ngày giỗ (Plate C) + attached previous frame (Shots 1, 3, 4). Blurred seated sleeves of Tài/Diễm and Lộc/Ngoan occupy surrounding edges; ZERO empty chairs, ZERO alcohol, ZERO portrait photo.
+[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Gian giữa góc buồng trái (Plate B) (behind @BaHau in Shot 2) and Bối cảnh · Gian giữa ngày giỗ (Plate C) (Shots 1, 3, 4). Blurred seated sleeves of Tài/Diễm and Lộc/Ngoan occupy surrounding edges; ZERO empty chairs, ZERO alcohol, ZERO portrait photo.
 [CAST PRESENCE & WARDROBE LOCK]: @BaHau wearing (plum-red velvet áo dài, black velvet headband, EMPTY EARLOBES, weak right arm still, moving ONLY functional LEFT hand); @ChiKim wearing (dark emerald-green velvet áo dài, heavy thin gold bangles on both wrists, standing subdued at center-right).
 [PROP & MOTION HANDOFF]: At 0.0s: @ChiKim's small black leatherette notebook (Đạo cụ · Sổ bìa đen của Kim) lies OPEN flat on dark wood before @BaHau's left hand beside open dusty blue tin and yellowed 4-box diagram. Action: @BaHau folds the black notebook cover softly shut with her functional LEFT hand and speaks gently without bitterness. By 15.0s: closed small black leatherette notebook resting quietly beside open dusty blue tin while subdued @ChiKim bites her lip looking down.
 
@@ -33,7 +33,7 @@ Softly blurred relatives watch silently in the background without drawing focus.
 - Eyelines: strict 180-degree rule — @BaHau at head-left facing right toward @ChiKim; @ChiKim at center-right facing left before dropping her eyes straight down to the table.
 
 [TIMELINE — second by second]
-Restrained everyday Vietnamese realism, gentle quiet maternal logic breaking through decades of defensive pride; one clear physical action per second; clothing stays fully worn.
+Restrained everyday Vietnamese realism, gentle quiet maternal logic softening through decades of defensive pride; one clear physical action per second; clothing stays fully worn.
 - 0–1s (Second 1, Shot 1): Total silence — macro insert over the dark feast table (Gian giữa nhà bà Hậu); @BaHau's wrinkled LEFT fingers touch the right edge of the open small black leatherette notebook softly.
 - 1–2s (Second 2, Shot 1): Without anger or slam, @BaHau gently folds the black leatherette cover cleanly shut over the pages.
 - 2–3s (Second 3, Shot 1): @BaHau rests her wrinkled left fingertips calmly atop the closed black notebook for one quiet beat before the cut.
@@ -41,7 +41,7 @@ Restrained everyday Vietnamese realism, gentle quiet maternal logic breaking thr
 - 4–5s (Second 5, Shot 2): @BaHau recalls quietly that back when the elder children needed help.
 - 5–6s (Second 6, Shot 2): @BaHau says plainly that mother sold the land right away without hesitation.
 - 6–7s (Second 7, Shot 2): @BaHau articulates the calm unhurried final syllables evenly without bitterness.
-- 7–8s (Second 8, Shot 2): @BaHau finishes her steady unhurried sentence cleanly by 7.2s and rests her weathered lips closed as soft devastating truth settles over the room before the cut.
+- 7–8s (Second 8, Shot 2): @BaHau finishes her steady unhurried sentence cleanly by 7.2s and rests her weathered lips closed as soft deeply quiet truth settles over the room before the cut.
 - 8–9s (Second 9, CUT to Shot 3): Medium two-shot across the dark feast table (Gian giữa nhà bà Hậu) — @BaHau (head-left, plum-red velvet áo dài, empty earlobes) looks gently across at silent humbled @ChiKim (center-right, emerald-green velvet áo dài) and resumes speaking slowly at 8.3s in her weathered 72-year-old voice.
 - 9–10s (Second 10, Shot 3): @BaHau points out softly that back then nobody told mother to wait for the land to go up in value.
 - 10–11s (Second 11, Shot 3): @ChiKim's shoulders sag visibly across from her as her sharp eyes lower toward the tabletop.

@@ -2,7 +2,7 @@ A single continuous 9-second shot, 16:9, one camera angle, no cuts.
 
 [LOOK] Hanoi family drama feature film: ARRI Alexa 35, Cooke S4/i, 24fps, full-frame 16:9 (no letterbox), motivated natural light, layered depth, realistic Vietnamese skin tones, subtle 35mm grain, restrained truthful acting; never CGI or ad. Grade: desaturated blue-grey tones, heavier shadows.
 
-[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described. Axis: wooden bedside table + warm lamp + ONLY ONE glass of water on white saucer strictly on LEFT of bed (no extra mugs); dark window.
+[PLACE] A modest bedroom upstairs in the Hanoi tube house at night: a double bed with a wooden headboard, a small wooden bedside table on the husband's side at the left of the bed, a wardrobe with a mirror door, thin curtains over a small window; one dim warm bedside lamp. Match attached 'Bối cảnh · Phòng ngủ' layout; lighting as described. Axis: wooden bedside table + glowing warm lamp strictly on the LEFT of the bed; the wooden tabletop beside the lamp is COMPLETELY EMPTY before Thao arrives (ABSOLUTELY ZERO pre-existing glass or white saucer on the bedside table); dark night window behind.
 
 [CHARACTERS] Match attached Flow character(s) exactly (face, hair, outfit & Northern Hanoi Vietnamese voice):
 - @Thao (Thảo, a 35-year-old Vietnamese woman with a low bun held by a wooden hairpin): exact outfit/face/voice of attached 'Thảo · Đồ ở nhà'.
@@ -10,15 +10,15 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [PROPS] Match attached object(s) exactly: a plain clear straight-sided drinking glass three-quarters full of water, standing on a small plain white saucer (Đạo cụ · Cốc nước ấm).
 
-[CAMERA] Single unbroken 9-second continuous shot (35mm medium-wide from the foot of the bed, locked off), subtly reframing as the beats unfold with zero cuts.
+[CAMERA] Single unbroken 9-second continuous shot (35mm medium-wide from the foot of the dim warm-lit night bedroom: wooden bedside table on the LEFT with ONLY the glowing warm lamp and a COMPLETELY EMPTY wooden tabletop — ZERO glass or saucer already on it; empty smooth pillow on the bed; Thao stands right-foreground pouring warm water from a kettle into ONE single clear glass on its small white saucer, then walks quietly left carrying that single glass toward the empty left bedside table and freezes staring at the empty pillow), locked off, zero cuts.
 
 [PREV STEP] 5 seconds earlier (19-S05, adjacent space): the child off camera stands on the stairs with both arms wrapped around the iron banister, watching; then the husband off camera stops at the foot.... Pick up the narrative momentum immediately in this space from 0.0s.
 
-[ACTION] By habit Thao pours warm water from the kettle into the glass on its small white saucer; then She carries the glass to his side of the bed and stops: the pillow is smooth and empty, the wardrobe door hangs open on bare hangers; she stands holding the glass.
+[ACTION] By quiet habit Thao pours steaming warm water from a kettle into ONE single clear glass on its white saucer, then carries that exact glass toward the wooden bedside table on the left (whose tabletop next to the lamp is COMPLETELY EMPTY — zero pre-existing glass or saucer) and stops motionless seeing the smooth empty pillow on the bed.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–7.8s: core continuous silent action at feature-film cadence | 7.8s–9.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 19-S07 (After a long moment she sets the glass down on his bedside table anyway and sits on the edge of the bed beside it).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 19-S07 (After a quiet pause, Thao gently sets her SINGLE clear glass of warm water on its single white saucer down onto the previo...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

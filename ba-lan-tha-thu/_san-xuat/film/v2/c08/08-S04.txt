@@ -13,13 +13,13 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] 35mm medium-wide from the foot of the bed, Phong asleep on the left, Thao sitting on the right edge, locked off.
 
-[PREV STEP] 5 seconds earlier (08-S03, same space & light): Thao sits on her edge of the bed in the dark; the phone in her hand lights up and buzzes; then Thao holds the phone to her ear and listens; then sh.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (08-S03, same space & light): With Phong still visibly asleep under the blanket behind her and the single glass of water resting untouched beside the left bedside lamp, Thao sit.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] In the quiet warm-lit evening bedroom, Phong rests peacefully asleep under the blanket on the right side of the bed; Thao sits very still upright on the left edge of the bed looking quietly across the room; the single clear glass of warm water stands untouched on its white saucer on the wooden bedside table strictly on the left beside the warm lamp.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 08-S05 (the young woman in white off camera glances once at her phone turned away from the camera, locks it, drops it on the pillo...).
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 08-S05 (Keeping the exact vanity and glowing ring light strictly on the left from 08-S02, the young woman in white off camera glan...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

@@ -8,11 +8,11 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 
 [PROPS] Match attached object(s) exactly: a worn brown canvas bib apron with one front pocket and long cotton ties, without any print or lettering (Đạo cụ · Tạp dề nâu); the same slim black phone tripod with its ring light switched off and dark and its phone clamp empty (Đạo cụ · Chân máy trống).
 
-[CAMERA] 65mm close-up on the counter, locked off.
+[CAMERA] Single unbroken 5-second continuous shot (65mm close-up strictly on the clean wooden counter in the quiet sunlit empty phở shop — ZERO people in frame, ZERO crumpled tan rags or clutter on the empty wooden dining tables behind: the SINGLE worn brown canvas apron lies crumpled/folded neatly on the clean wooden counter right beside the switched-off dark ring-light tripod with empty clamp), locked off, zero cuts.
 
 [PREV STEP] 5 seconds earlier (20-S06, same space & light): the young woman in white off camera keeps smiling into the ring light as if nothing had happened, her eyes flicking sideways once; then Her finger.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] The worn brown apron lies crumpled on the counter beside the dark ring light.
+[ACTION] Quiet static hold on the clean wooden cashier counter in the silent empty phở shop (nobody in frame, clean bare wooden tables in background without any strange fabric piles): the single worn brown canvas apron lies dropped on the wooden counter right beside the switched-off dark ring light on its tripod.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 

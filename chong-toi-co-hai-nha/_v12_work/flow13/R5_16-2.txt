@@ -1,0 +1,58 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 9s; one place and one moment, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama with a tense thriller edge, shot on ARRI Alexa 35 with anamorphic lenses, 24 fps; moody teal-and-amber grade with deep shadows, natural skin pores, subtle 35mm film grain, shallow depth of field with creamy oval bokeh; unpolished lived-in realism, restrained truthful acting by real actors — never CGI, never an advertisement.
+
+[LIGHTING]
+Late night, practical light only: a single warm pendant lamp low over the round wooden table and a small cream table lamp on the counter; warm pools of light, the rest of the house dark, cool blue night in the window. No studio lights.
+
+[LOCATION]
+The small kitchen of the pale-yellow house late at night. Fixed layout: a round honey-brown solid-wood dining table with sturdy wooden legs and wooden chairs in the middle, two ceramic mugs of tea and a small white teapot on it, the single pendant lamp above; on the LEFT side of the room a dark window, open shelves and the stove with a range hood; on the RIGHT side the fridge covered in a child's crayon drawings, a wall clock and hanging utensils, and the kitchen doorway at the far right. Thảo sits on the left side of the round table; Phong sits on the right side.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached character images show faces and clothes only — never copy their studio backgrounds and never flash the reference portrait. The attached film frames show the real kitchen, the round wooden table and who sits where; both characters are already in place in the very first frame.
+- @Thao = Thảo, the best friend: a 33-year-old Vietnamese woman with a warm approachable face, long wavy dark-brown hair with soft curtain bangs, a round face, large dark eyes; wears a plain white cotton T-shirt and a long navy floral maxi skirt. Attached image: "Thảo · Ở nhà".
+- @Phong = Phong, the business partner: a lean 40-year-old Vietnamese man, slicked-back black hair, narrow watchful eyes, a neatly trimmed short goatee, no glasses; wears a black polo shirt and dark jeans. Attached image: "Phong · Polo đen".
+Nobody else appears.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, eye-level, locked tripod, one side of the line for all shots (180-degree rule): @Thao strictly SCREEN-LEFT looking toward screen-right; @Phong strictly SCREEN-RIGHT looking toward screen-left. In Phong's shots the blurred edge of Thảo's wavy hair or white T-shirt sits at the LEFT frame edge; in Thảo's shots the blurred edge of Phong's black shoulder sits at the RIGHT frame edge.
+[SET & BACKGROUND LOCK]: Exact match to the attached kitchen frames. Behind Phong: only the fridge with the child's crayon drawings, the wall clock, hanging utensils and the warm counter lamp. Behind Thảo: only the dark window, the open shelves and the stove with its range hood. The table is always the round honey-brown solid-wood table with wooden legs — never white, never a small square table. Strictly no mirrored layout, no readable writing, no text or logos anywhere.
+[CAST PRESENCE & WARDROBE LOCK]: Only Thảo and Phong in the kitchen. Thảo: plain white T-shirt, long navy floral maxi skirt, long wavy brown hair with curtain bangs. Phong: black polo shirt, dark jeans, slicked-back hair, short goatee.
+[PROP & MOTION HANDOFF]: Start at 0.0s with both seated at the round wooden table, two mugs of tea between them. Action: Phong waves the worry away, Thảo wraps her hands around her mug, Phong lays out the plan tapping one finger on the table. End holding a clean pose: Phong's finger resting on the table, eyes on Thảo.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–5s: 65mm medium close-up on Phong in the kitchen, black polo, seated on the right side of the round wooden table facing screen-left, Thảo's blurred wavy hair at the left frame edge, the fridge drawings and wall clock behind him; static camera.
+- Shot 2, 5–9s: 35mm medium two-shot in the kitchen: Thảo in the white T-shirt on the LEFT and Phong in the black polo on the RIGHT, seated across the round honey-brown wooden table with two mugs, the pendant lamp above, both faces readable; static camera.
+- Shot 3, 9–15s: 85mm close-up on Phong in the kitchen, black polo, facing screen-left, the warm counter lamp and wall clock blurred behind; slow, steady push-in.
+- Incoming handoff: the first frame continues the attached frames — Thảo left and Phong right at the round wooden table, two mugs of tea.
+- Outgoing handoff: at 14–15s Phong holds still, finger resting on the table, looking at Thảo; nobody moves.
+
+[TIMELINE — second by second]
+- 0–1s (Second 1, Shot 1): Kitchen, Phong in the black polo on the right of the table waves a hand dismissively and starts to speak toward screen-left.
+- 1–2s (Second 2, Shot 1): He keeps talking, a thin confident smile.
+- 2–3s (Second 3, Shot 1): He finishes the second sentence.
+- 3–4s (Second 4, Shot 1): Silence; he picks up his mug.
+- 4–5s (Second 5, Shot 1): He sips once, mouth then closed, eyes on Thảo.
+- 5–6s (Second 6, Shot 2): CUT to the two-shot across the round wooden table; Thảo on the left wraps both hands around her mug and asks, anxious.
+- 6–7s (Second 7, Shot 2): She finishes the short question, looking at Phong.
+- 7–8s (Second 8, Shot 2): Silence; Phong sets his mug down on the wooden table.
+- 8–9s (Second 9, Shot 2): Phong leans forward over the table toward her.
+- 9–10s (Second 10, Shot 3): CUT to Phong close, facing screen-left; he taps one finger on the table and begins to lay out the plan.
+- 10–11s (Second 11, Shot 3): He keeps speaking, measured and cold.
+- 11–12s (Second 12, Shot 3): He continues, tapping once more.
+- 12–13s (Second 13, Shot 3): He finishes the last words of the plan.
+- 13–14s (Second 14, Shot 3): Silence; a thin smile, eyes steady on Thảo.
+- 14–15s (Second 15, Shot 3): He holds still, finger resting on the table; clean final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 3 spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 0.4–3.0s, spoken on camera by @Phong (man of 40, dry nasal tenor, smooth and quick, always a little amused, speaking at a natural conversational pace, dismissive): "Biết thì sao. Đức tin anh hơn tin nó."
+- Turn 2, 5.3–7.2s, spoken on camera by @Thao (woman of 33, soft sweet mezzo with a breathy coaxing tone that turns sharp when cornered, speaking slowly and softly with small natural pauses, anxious): "Bao giờ anh ấy mới ký?"
+- Turn 3, 9.4–13.4s, spoken on camera by @Phong (man of 40, dry nasal tenor, smooth and quick, always a little amused, speaking at a measured natural pace, cold planner): "Ly hôn xong, cưới em, ba mươi phần trăm cổ phần sang tên em."
+- Voice lock, identical in every clip: Phong = man of 40, dry nasal tenor, smooth and quick, always a little amused; Thảo = woman of 33, soft sweet mezzo with a breathy coaxing tone that turns sharp when cornered. Both speak standard Hà Nội Northern Vietnamese.
+- Throughout, only the person whose turn it is moves the lips while the other listens with the mouth closed; no voice ever continues across a cut. Real breaths, a little room tone — real actors, never a voice-over or text-to-speech.
+- All speech is over by 13.4s; outside the turns above nobody says a word, and no line is repeated. Never read these directions, names or tags aloud.
+- SFX: a fridge humming, a mug set down on wood, rain on the roof. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, titles, watermarks, logos, character tag overlays or @-mentions), readable writing on the drawings, a mirrored or flipped room, characters swapping sides between shots, a white or square table, theatrical grimacing, exaggerated expressions, melodramatic hand waving, blurry faces, distorted hands, background music, letterbox bars, cuts at any other moment, extra people, crew equipment, face, hair or costume changes, robotic or text-to-speech voices, repeated or echoed words, a line spoken twice, an off-screen narrator, Southern or Central Vietnamese accents.

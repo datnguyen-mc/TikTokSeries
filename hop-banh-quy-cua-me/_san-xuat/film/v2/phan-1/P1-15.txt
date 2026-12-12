@@ -1,66 +1,30 @@
-A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s, 13s; continues immediately along the exact same district hospital corridor as the previous scene, sound and action continuous across the cuts.
-
-
-[CAMERA & AXIS LOCK]: 16:9 full-bleed, locked-off static camera, eye-level, CAM-A exact same discharge-day hospital corridor wall (start clean from base location plate so doctor/Diễm don't freeze in frame), 180-degree rule: @Ngoan, @AnhLoc, and @AnhTai stand along corridor facing slightly SCREEN-LEFT toward Nghĩa and Bà Hậu.
-[SET & BACKGROUND LOCK]: Exact match to Bối cảnh · Hành lang bệnh viện huyện (identical pale green wall, fluorescent light, scuffed blue waiting chairs, grey tiles). Tight two-shot and MCU framing avoids revealing empty hall stretches while blurred edges of Kim/Diễm remain off-frame.
-[CAST PRESENCE & WARDROBE LOCK]: @Ngoan in NO1 (plain pale blue-grey blouse and trousers, low bun, BROWN WOODEN BEAD BRACELET ON LEFT WRIST, serene calm voice never raised); @AnhLoc in LO1 (pale-blue checked shirt buttoned ALL THE WAY TO COLLAR, thin metal-rimmed glasses, hovering half a step behind @Ngoan's shoulder — locked by name 'anh Lộc' on first appearance); @AnhTai in TA1 (grey business suit, open-collared white shirt, gold wristwatch, spinning unmarked car key fob).
-[PROP & MOTION HANDOFF]: PROP_START (0.0s): @Ngoan clasping hands calmly displaying brown wooden bead bracelet; @AnhTai holding unmarked black car key fob. Action: @Ngoan excuses 'Nhà em với anh Lộc chật lắm'; @AnhTai settles burden onto youngest brother ('Chú có hiếu mà'); @AnhLoc parts lips to protest then closes mouth instantly under @Ngoan's calm side-glance. PROP_END (15.0s): @AnhTai giving smug conclusive nod glancing slightly toward Kim.
+A 15-second live-action film sequence of 4 shots, 16:9 widescreen, 24 fps, with hard cuts only at 5s, 10s, 13s; discharge-day discussion in a pale-green northern Vietnamese district hospital corridor as soft-spoken Ngoan excuses herself and her timid bespectacled husband Lộc from caring for mother, broad eldest brother Tài arrogantly settles the duty onto their youngest brother, and Lộc starts to speak before falling silent under Ngoan's calm glance, strictly quiet indoor corridor sound with zero music.
 
 [STYLE]
-Photorealistic documentary-grounded Vietnamese live-action family drama set in a Red River Delta district hospital today; ARRI Alexa 35 look, unpolished lived-in clinical realism matching the district hospital corridor, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
-
-[LIGHTING]
-Cold flat white overhead fluorescent tube lighting matching the district hospital corridor, pale peeling green walls, muted daylight from the distant glass exit doors.
+Photorealistic documentary-grounded Vietnamese live-action family drama set in a Red River Delta district hospital near Hà Nội today; ARRI Alexa 35 look, cold flat white fluorescent corridor tubes, unpolished clinical realism, natural skin texture with pores and fine wrinkles, subtle 35mm film grain, shallow depth of field, restrained truthful acting.
 
 [LOCATION]
-The exact same district hospital corridor: pale peeling green walls, row of scuffed blue plastic waiting chairs along the lower wall, grey tiled floor, overhead fluorescent lights, distant bright glass exit doors down the hall to the right. Match the attached location image (Bối cảnh · Hành lang bệnh viện huyện).
+Quiet corridor of a modest northern Vietnamese district hospital matching Bối cảnh · Hành lang bệnh viện huyện: pale peeling green walls, row of scuffed blue plastic waiting chairs along lower wall, grey tiled floor, overhead fluorescent tubes.
 
 [CHARACTERS]
-Keep every face, hairstyle and outfit exactly consistent. Attached reference images show faces and clothes only — never copy their grey studio backgrounds and never flash a reference card; match the pale green corridor wall, lighting and blue plastic chairs from the attached location image.
-- @Ngoan = Ngoan, 38, second sister-in-law standing in front; plain makeup-free oval face, black hair in a neat low bun, serene gentle half-smile, brown wooden bead bracelet on her left wrist; loose plain pale blue-grey long blouse and matching trousers.
-- @AnhLoc = Lộc, 40, second son, accountant standing half a step behind @Ngoan's shoulder; thin pale narrow face, thin metal-rimmed glasses, neat short hair, nervous guilty eyes; pale-blue checked shirt buttoned all the way to the collar, grey trousers.
-- @AnhTai = Tài, 45, eldest son, businessman; broad and pot-bellied, fleshy face, side-parted slicked black hair; grey business suit with open-collared white shirt and no tie, gold wristwatch, spinning a plain black car key fob lightly on one finger.
-No other people appear in focus.
+Keep every face, glasses, hairstyle and outfit 100% IDENTICAL across every single shot — NEVER change @AnhLoc's face or remove his thin metal-rimmed glasses between shots! (Faces and outfits only — never copy studio grey backgrounds.)
+- @Ngoan = Ngoan, 38, soft-spoken second daughter-in-law standing in front; plain makeup-free oval face, neat low bun, serene gentle half-smile, smooth brown wooden bead bracelet on left wrist, plain pale blue-grey long blouse and matching trousers.
+- @AnhLoc = Lộc, 40, thin pale narrow-faced second son standing half a step behind @Ngoan's shoulder; ALWAYS wearing his thin metal-rimmed glasses in BOTH Shot 1 AND Shot 3 (never without glasses!), neat short hair, nervous guilty eyes, pale-blue checked shirt buttoned all the way to the collar, grey trousers.
+- @AnhTai = Tài, 45, broad eldest son; fleshy face, side-parted slicked dark hair, grey business suit with open-collared white shirt and no tie, gold wristwatch, holding a plain black car key fob.
+Nobody else appears in focus.
 
-[SHOT LIST — 4 shots, hard cuts only at the marked seconds]
-- Shot 1, 0–5s: 50mm two-shot in the exact same pale green hospital corridor from the previous scene — @Ngoan (plain pale blue-grey blouse, brown wooden bead bracelet) stands calmly in front clasping her hands showing her wooden bead bracelet while @AnhLoc (pale-blue checked shirt buttoned to collar, thin glasses) hovers nervously half a step behind her shoulder glancing at her before staying quiet; locked off.
-- Shot 2, 5–10s: 50mm medium shot along the exact same corridor wall — @AnhTai in his grey suit stands with broad self-important poise, gesturing casually with his car key fob as he settles the matter onto his youngest brother; locked off.
-- Shot 3, 10–13s: 65mm close-up on @AnhLoc (pale-blue checked shirt buttoned to collar, thin glasses) behind @Ngoan (plain pale blue-grey blouse, brown wooden bead bracelet)'s shoulder — @AnhLoc's lips part slightly as if starting to speak up, then @Ngoan's calm quiet side-glance stops him instantly and he closes his mouth lowering his eyes; locked off, 100% SILENT of speech.
-- Shot 4, 13–15s: 65mm close-up on @AnhTai (grey business suit, open-collared white shirt, gold watch) giving a cool self-satisfied nod in silence as though the whole discussion is closed; locked off, 100% SILENT of speech.
-- Continuity: continues seamlessly along the exact same pale green corridor wall, fluorescent lighting and blue plastic chairs as the discharge discussion; locks @AnhLoc's name and marriage to @Ngoan on his first appearance and introduces his habit of starting to speak and closing his mouth under @Ngoan's gaze.
-- Incoming handoff: Continues seamlessly along the exact same discharge-day hospital corridor wall and lighting on Ngoan, Lộc and Tài facing screen-left.
-- Outgoing handoff: Settles on @AnhTai giving a smug conclusive nod glancing slightly sideways toward Kim along the exact same pale green wall.
-- Every spoken turn finishes cleanly at least 0.5s BEFORE each cut.
-- Eyelines: strict 180-degree rule — @Ngoan, @AnhLoc and @AnhTai all stand along the corridor facing slightly screen-left toward Nghĩa and Bà Hậu.
-
-[TIMELINE — second by second]
-Restrained everyday Vietnamese realism, smooth polite evasion, loud patriarchal entitlement and timid silent complicity; one clear physical action per second; clothing stays fully worn.
-- 0–1s (Second 1, Shot 1): Against the exact same pale green hospital corridor wall, @Ngoan clasps her hands softly showing her brown wooden bead bracelet and begins speaking slowly at 0.4s in her sweet 38-year-old voice while @AnhLoc glances nervously at her from behind her shoulder.
-- 1–2s (Second 2, Shot 1): @Ngoan says gently and politely that her and Lộc's apartment is very cramped.
-- 2–3s (Second 3, Shot 1): @Ngoan maintains her serene half-smile without raising her voice while @AnhLoc keeps his eyes nervously lowered behind her.
-- 3–4s (Second 4, Shot 1): @Ngoan adds smoothly that she worries mother will not have peace there.
-- 4–5s (Second 5, Shot 1): @Ngoan finishes her last word cleanly by 4.2s, closes her mouth serenely, and holds a quiet polite stillness over the couple before the cut.
-- 5–6s (Second 6, CUT to Shot 2): Along the exact same pale green corridor, @AnhTai hooks his plain black car key fob around his index finger and speaks up loudly at 5.3s in his commanding 45-year-old baritone.
-- 6–7s (Second 7, Shot 2): @AnhTai states matter-of-factly that youngest brother Nghĩa is already living right with mother at home.
-- 7–8s (Second 8, Shot 2): @AnhTai delivers his smug patronizing remark about how filial youngest brother is, finishing cleanly by 7.8s and IMMEDIATELY closing his mouth completely tight with ZERO extra words or muttering.
-- 8–9s (Second 9, Shot 2): With his mouth completely closed in total silence, @AnhTai holds a confident approving half-smile as if bestowing an honor.
-- 9–10s (Second 10, Shot 2): @AnhTai pauses calmly holding his key fob still with mouth firmly closed in silence before the cut.
-- 10–11s (Second 11, CUT to Shot 3): Total silence — close-up on @AnhLoc standing behind @Ngoan's pale blue-grey shoulder; behind his thin metal-rimmed glasses, his uneasy eyes flicker up and his lips part a few millimetres as if about to speak.
-- 11–12s (Second 12, Shot 3): @Ngoan turns her head just a fraction toward him with a calm quiet look; @AnhLoc immediately freezes and closes his mouth tight.
-- 12–13s (Second 13, Shot 3): @AnhLoc adjusts his collar nervously and drops his gaze back down to the grey floor tiles in silence before the cut.
-- 13–14s (Second 14, CUT to Shot 4): Close-up on @AnhTai looking smugly satisfied in the cold fluorescent light, mouth closed.
-- 14–15s (Second 15, Shot 4): @AnhTai gives one crisp conclusive nod in silence, glancing sideways toward Kim along the exact same pale green corridor wall. The sequence settles on this as its final frame.
+[SHOT LIST — 4 shots, hard cuts only at 5s, 10s, 13s]
+- Shot 1, 0–5s: 50mm medium two-shot in the pale green hospital corridor (Bối cảnh · Hành lang bệnh viện huyện) — @Ngoan (pale blue-grey blouse, wooden bead bracelet) stands in front clasping her hands calmly speaking Turn 1, while @AnhLoc (thin pale face, ALWAYS wearing thin metal-rimmed glasses, pale-blue checked shirt buttoned to collar) stands quietly half a step behind her shoulder glancing uneasily down; locked off.
+- Shot 2, 5–10s: 50mm medium shot along the exact same pale green corridor — @AnhTai (grey business suit, open white collar, gold wristwatch) gestures casually with his black car key fob speaking Turn 2 smugly and decisively, then closes his mouth cleanly; locked off.
+- Shot 3, 10–13s: 65mm close-up on the EXACT SAME @AnhLoc (same thin narrow face, same thin metal-rimmed glasses, same pale-blue checked shirt buttoned to collar — NEVER a different actor!) behind @Ngoan's shoulder — @AnhLoc parts his lips slightly as if to speak up, meets @Ngoan's calm quiet side-glance, and immediately shuts his mouth lowering his eyes; locked off, 100% SILENT of speech.
+- Shot 4, 13–15s: 65mm close-up on @AnhTai (grey suit, open white shirt) giving one smug self-satisfied nod in silence; locked off, 100% SILENT of speech.
 
 [AUDIO]
-- Dialogue in Vietnamese with exact lip-sync, two spoken turns in this order, each said exactly once (no subtitles):
-- Turn 1, 0.4–4.2s, spoken on camera by @Ngoan (Vietnamese woman of 38, very soft sweet calm voice, slow overly polite smooth tone, never raised, speaking slowly and softly, unhurried, with a short natural pause between phrases, smoothly apologetic): "Nhà em với anh Lộc chật lắm, sợ mẹ không yên ạ."
-- Turn 2, 5.3–7.8s, spoken on camera by @AnhTai (middle-aged Vietnamese man of 45, loud heavy deep baritone, self-important commanding patronizing tone, speaking at a natural, even conversational pace, smug and decisive): "Chú út đang ở sẵn với mẹ rồi. Chú có hiếu mà."
-- Pacing: @Ngoan's ultra-soft polite excuse naming husband Lộc (0.4–4.2s, silent 4.2–5.3s), @AnhTai's smug decree finishing firmly at 7.8s with ZERO trailing words or mumbling (5.3–7.8s), then 7.2 seconds of complete silence (7.8–15.0s) highlighting @AnhLoc swallowing his objection and @AnhTai's self-satisfaction.
-- Throughout, only the active speaker moves the lips while @AnhLoc stays completely silent; zero voice bleed across any cut; ZERO trailing mumbled words or English words after "Chú có hiếu mà." No narrator and no other voices.
-- Voices: standard Hà Nội Northern Vietnamese (never Southern or Central accents), sharp contrast between 38yo ultra-soft slow @Ngoan and 45yo loud deep commanding @AnhTai.
-- All speech is over by 7.8s. From 7.8s to 15.0s nobody says a word.
-- Speak only the Vietnamese words inside the double quotes, once, with natural Northern Vietnamese tones; never read these directions, names or tags aloud.
-- SFX: soft dry click of wooden wrist beads, faint metallic spin of car key fob, quiet rustle of cotton shirt collar, cold hospital corridor fluorescent hum. Ambience continues to 15.0s. No music.
+- Dialogue in STRICT STANDARD NORTHERN HÀ NỘI VIETNAMESE ONLY, exact lip-sync, two clear spoken turns in direct 1-to-1 order, each said once (no subtitles):
+- Turn 1, 0.4–4.2s (Shot 1), spoken on camera by @Ngoan (38-year-old Northern Vietnamese woman from Hà Nội, very soft sweet calm slow voice, smooth Northern Hà Nội accent, never raised): "Nhà em với anh Lộc chật lắm, sợ mẹ không yên ạ."
+- Turn 2, 5.3–8.2s (Shot 2), spoken on camera by @AnhTai (45-year-old Northern Vietnamese man from Hà Nội, loud heavy deep baritone, smug patronizing Northern Hà Nội accent): "Chú út đang ở sẵn với mẹ rồi. Chú có hiếu mà."
+- Only the active speaker moves lips; @AnhLoc never speaks; strict silence from 8.2s to 15.0s with zero trailing words or mumbling.
+- SFX: faint dry click of wooden wrist beads, soft metallic key fob tap, quiet hospital corridor fluorescent hum. No music, no birds.
 
 [AVOID]
-On-screen text of any kind (subtitles, captions, character tag overlays, @-mentions, age labels, titles, credits, watermarks, logos, TV graphics), theatrical grimacing, exaggerated eye-rolling or melodrama, @Ngoan raising her voice, @AnhLoc speaking aloud, blurry faces, distorted hands, background music, letterbox bars, rounded corners, buzzing static noise, cuts at any moment other than 5s, 10s, 13s, jump cuts, extra people in focus, extra or fused fingers, face or costume changes, repeated or echoed words, mumbled speech, an off-screen narrator or voice-over, Southern or Central Vietnamese accents.
+Changing @AnhLoc's face or glasses between Shot 1 and Shot 3, @AnhLoc without glasses, background music, outdoor birds, on-screen text, watermarks, letterbox bars, extra or fused fingers, Southern or Central Vietnamese accents.

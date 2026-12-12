@@ -11,11 +11,13 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [PROPS] Match attached object(s) exactly: an old long soup ladle with a dented aluminium bowl and a dark worn wooden handle ending in a loop of red string (Đạo cụ · Muôi cán gỗ).
 
-[CAMERA] Single unbroken 7-second continuous shot (50mm warm medium two-shot inside the grey-lit alley house matching 26-S03 & 26-S05: BaLanh standing on the left, Thao standing on the right, plain bare yellowed plaster wall behind with NO extra ladle on the wall, locked off), zero cuts.
+[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-26-S03-END) strictly to lock the exact lighting, room layout, props, colours and 180-degree spatial axis in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
+
+[CAMERA] Single unbroken 7-second continuous shot (50mm warm medium two-shot inside BaLanh's grey-lit alley house strictly matching 26-S03 & 26-S05: BaLanh standing on the LEFT, Thao standing on the RIGHT, plain bare yellow plaster wall behind with NO extra ladle on the wall — ONLY ONE solid unbroken old soup ladle with round dented aluminium bowl and single dark wooden handle with red string loop exists in frame, NEVER morphing into a flat board or splitting into two pieces!), locked off, zero cuts.
 
 [PREV STEP] 5 seconds earlier (26-S03, same space & light): BaLanh speaks to the altar, not to her daughter; then Now she turns and looks at her daughter; then Only now do Thao's eyes overflow; she has waite.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] In the quiet grey-lit room, BaLanh stands on the left holding the SINGLE old wooden-handled soup ladle with its red string loop in both hands and gently hands it across to Thao on the right; Thao receives the old wooden-handled soup ladle reverently in both hands and looks down at it with quiet glistening eyes.
+[ACTION] In the quiet grey-lit room with the wall behind completely bare (no second ladle), BaLanh stands on the left holding the ONE solid unbroken old wooden-handled aluminium soup ladle upright in both hands and places it cleanly and reverently into Thao's waiting palms on the right; Thao cradles that exact solid round-bowled wooden-handled soup ladle steadily in both hands (ladle stays solid and unbroken through every frame, matching 26-S05) and looks down at it with glistening eyes.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).
 

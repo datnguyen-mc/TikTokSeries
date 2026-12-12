@@ -16,7 +16,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.6s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 02-S06 (the kitchen helper off camera, peeking through the kitchen curtain with a ladle in her fist, narrows her eyes, purses her...).
+[NEXT STEP] Hold final pose, props and expression calm for the final 1.2s, handing off smoothly via a 0.40s dissolve into 02-S06 (the kitchen helper off camera, peeking through the kitchen curtain with a ladle in her closed hand, narrows her eyes, purses her...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–2.5s, @Tra (Hanoi accent; woman of 26 from Hanoi, high sweet breathy voice, slow and syrupy when performing, flat and cold when alone): Ôi em xin lỗi chị ạ.

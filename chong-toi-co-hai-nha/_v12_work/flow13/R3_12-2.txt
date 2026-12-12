@@ -1,0 +1,57 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 6s, 10s; one place and one moment, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama with a tense thriller edge, shot on ARRI Alexa 35 with anamorphic lenses, 24 fps; moody teal-and-amber grade with deep shadows, natural skin pores, subtle 35mm film grain, shallow depth of field with creamy oval bokeh; unpolished lived-in realism, restrained truthful acting by real actors — never CGI, never an advertisement.
+
+[LIGHTING]
+Night, practical light only: a tall floor lamp with a cream shade and a small brass table lamp beside the sofa; warm amber lamplight, deep shadows, a cool hint of streetlight through drawn curtains. No studio lights.
+
+[LOCATION]
+The living room of a modern Hà Nội townhouse at night. Fixed layout: Hạnh sits in an armchair on the LEFT side of a low oak coffee table; Đức sits on the grey fabric sofa on the RIGHT side, a small brass table lamp and wooden shelves behind the sofa; drawn curtains, a tall floor lamp and a framed family photo behind Hạnh. Loose papers lie on the coffee table between them.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached character images show faces and clothes only — never copy their studio backgrounds and never flash the reference portrait. The attached film frames show the real living room and where each person sits; both characters are already in place in the very first frame.
+- @Duc = Đức, the husband: a handsome 38-year-old Vietnamese man, tall and broad-shouldered, short cropped black hair, a square jaw, thick dark brows, a small mole on his right cheek; wears a navy polo shirt, beige chinos, a gold wedding ring. Attached image: "Đức · Ở nhà".
+- @Hanh = Hạnh, the wife: a beautiful 34-year-old Vietnamese woman, slender and composed, fair skin, a sleek chin-length straight black bob, sharp intelligent dark eyes under straight brows, a small beauty mark under her left eye, natural rose lips; wears a cream cable-knit sweater, beige wide-leg trousers, a thin gold wedding ring. Attached image: "Hạnh · Ở nhà".
+Nobody else appears.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, eye-level, locked tripod, one side of the line for all shots (180-degree rule): @Hanh strictly SCREEN-LEFT looking toward screen-right; @Duc strictly SCREEN-RIGHT looking toward screen-left. In Đức's shots the blurred edge of Hạnh's cream sweater sits at the LEFT frame edge; in Hạnh's close-up the blurred edge of Đức's navy shoulder sits at the RIGHT frame edge.
+[SET & BACKGROUND LOCK]: Exact match to the attached living-room frames. Behind Đức: only the grey sofa back, the brass table lamp and dark wooden shelves. Behind Hạnh: only the drawn curtains, the tall cream floor lamp and a framed family photo, softly blurred. Strictly no mirrored layout, no readable writing, no text or logos anywhere.
+[CAST PRESENCE & WARDROBE LOCK]: Only Đức and Hạnh in the room. Đức: navy polo shirt, beige chinos, gold ring, steel wristwatch on his left wrist, mole on his right cheek. Hạnh: cream cable-knit sweater, thin gold ring, beauty mark under her left eye.
+[PROP & MOTION HANDOFF]: Start at 0.0s with both already seated as in the attached frames, the loose papers on the coffee table. Action: Đức leans forward with his forearms on his knees and confesses; Hạnh stays perfectly still. End holding a clean pose: Đức on the sofa staring at her, waiting.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–6s: 65mm medium close-up on Đức in the living room, navy polo, seated on the grey sofa screen-right and facing screen-left, Hạnh's blurred cream sweater at the left frame edge; slow, steady push-in.
+- Shot 2, 6–10s: 85mm close-up on Hạnh in the living room, cream cable-knit sweater, seated in the armchair screen-left and facing screen-right, Đức's blurred navy shoulder at the right frame edge; static camera.
+- Shot 3, 10–15s: 40mm medium-wide shot of the living room over Hạnh's shoulder: the back of Hạnh's black bob and cream sweater in the LEFT foreground, Đức on the grey sofa screen-right facing screen-left, the oak coffee table with papers between them; static camera.
+- Incoming handoff: the first frame continues the attached frames — husband on the sofa, wife in the armchair, lamplight, papers on the table.
+- Outgoing handoff: at 14–15s Đức sits motionless on the sofa staring across at Hạnh; nobody moves.
+
+[TIMELINE — second by second]
+- 0–1s (Second 1, Shot 1): Living room, Đức in the navy polo on the sofa leans his forearms on his knees and draws a breath.
+- 1–2s (Second 2, Shot 1): He forces the first sentence out, eyes on Hạnh at screen-left.
+- 2–3s (Second 3, Shot 1): He finishes the first sentence and pauses.
+- 3–4s (Second 4, Shot 1): He speaks the second sentence, voice rough.
+- 4–5s (Second 5, Shot 1): He stops, mouth closed, swallowing.
+- 5–6s (Second 6, Shot 1): He waits for her reaction, rubbing his thumb over his ring.
+- 6–7s (Second 7, Shot 2): CUT to Hạnh in the cream sweater in the armchair, facing screen-right; her face shows nothing at all.
+- 7–8s (Second 8, Shot 2): She blinks once, slowly, mouth closed.
+- 8–9s (Second 9, Shot 2): Her fingers rest still on the armrest; she breathes evenly.
+- 9–10s (Second 10, Shot 2): She keeps looking at him, silent.
+- 10–11s (Second 11, Shot 3): CUT to the medium-wide over Hạnh's shoulder; Đức on the sofa, confused by her calm, starts to ask.
+- 11–12s (Second 12, Shot 3): Đức keeps asking, one hand opening toward her.
+- 12–13s (Second 13, Shot 3): He finishes the question and leaves his hand hanging in the air.
+- 13–14s (Second 14, Shot 3): Silence; he lowers his hand to his knee.
+- 14–15s (Second 15, Shot 3): Đức stares across at Hạnh, waiting for tears that never come; clean final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 2 spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 1.0–4.5s, spoken on camera by @Duc (man of 38, deep warm baritone, easygoing but tired, slightly rough, speaking slowly and softly with small natural pauses, confessing): "Anh có một đứa con trai. Nó năm tuổi rồi."
+- Turn 2, 10.5–12.9s, spoken on camera by @Duc (man of 38, deep warm baritone, easygoing but tired, slightly rough, speaking at a natural conversational pace, thrown): "Em không hỏi mẹ nó là ai à?"
+- Voice lock, identical in every clip: Đức = man of 38, deep warm baritone, easygoing but tired, slightly rough; Hạnh = woman of 34, low clear alto, crisp Hà Nội diction (silent in this clip). Standard Hà Nội Northern Vietnamese.
+- Throughout, only the person whose turn it is moves the lips while the other listens with the mouth closed; no voice ever continues across a cut. Real breaths, a little room tone — real actors, never a voice-over or text-to-speech.
+- All speech is over by 12.9s; outside the turns above nobody says a word, and no line is repeated. Never read these directions, names or tags aloud.
+- SFX: a quiet house at night, a clock ticking, the soft hum of a fridge far off. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, titles, watermarks, logos, character tag overlays or @-mentions), readable writing on the papers, a mirrored or flipped room, characters swapping sides between shots, theatrical grimacing, exaggerated expressions, melodramatic hand waving, blurry faces, distorted hands, background music, letterbox bars, cuts at any other moment, extra people, crew equipment, face, hair or costume changes, robotic or text-to-speech voices, repeated or echoed words, a line spoken twice, an off-screen narrator, Southern or Central Vietnamese accents.

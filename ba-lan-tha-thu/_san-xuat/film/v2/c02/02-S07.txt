@@ -15,13 +15,13 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] Single unbroken 10-second continuous shot (50mm two-shot, Phong on the left, Tra on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 
-[PREV STEP] 5 seconds earlier (02-S06, adjacent space): the kitchen helper off camera, peeking through the kitchen curtain with a ladle in her fist, narrows her eyes, purses her lips and shakes her head. Pick up the narrative momentum immediately in this space from 0.0s.
+[PREV STEP] 5 seconds earlier (02-S06, adjacent space): the kitchen helper off camera, peeking through the kitchen curtain with a ladle in her closed hand, narrows her eyes, purses her lips and shakes her head. Pick up the narrative momentum immediately in this space from 0.0s.
 
 [ACTION] Phong finally speaks up, waving a hand toward the kitchen as if introducing a piece of furniture; Tra nods eagerly; then Tra takes one dainty sip of broth from a spoon, widens her eyes and fans her face with her hand for her phone.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–8.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 8.2s–10.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S08 (In the sunlit phở shop with blurred diners at rear tables, Tra reaches across warmly holding the cook off camera's hands a...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 02-S08 (In the sunlit phở shop with blurred diners at rear tables and the glowing ring-light tripod with clamped smartphone still...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–1.7s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Vợ anh đấy.

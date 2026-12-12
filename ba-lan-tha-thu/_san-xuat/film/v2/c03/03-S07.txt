@@ -10,7 +10,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] 50mm medium shot at table height, locked off.
 
-[PREV STEP] 5 seconds earlier (03-S06, same space & light): the kitchen helper off camera, carrying a stack of empty bowls past the corner table, snorts without slowing down. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (03-S06, same space & light): Walking calmly past the crowded sunlit tables of blurred morning diners carrying a neat stack of empty white bowls (foreground edges completely cle.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] BeCom watches the girl in white across the shop, out of frame over the rim of her glasses, unblinking, her pencil stopped on the page.
 

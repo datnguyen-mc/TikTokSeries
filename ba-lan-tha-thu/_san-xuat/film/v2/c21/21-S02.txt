@@ -8,13 +8,15 @@ A single continuous 5-second shot, 16:9, one camera angle, no cuts.
 - @Phong (Phong, a handsome 38-year-old Vietnamese man with a steel wristwatch): exact outfit/face/voice of attached 'Phong · Đồ ngủ'.
 Each named person appears once. Keep foreground edges clear of unlisted faces/silhouettes; background people stay distant and blurred.
 
-[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-21-S01-END) strictly to lock the exact lighting, room layout, colours and character continuity in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
+[PROPS] Match attached object(s) exactly: two delicate double-walled glass teacups of pale golden jasmine tea on a small bamboo tray (Đạo cụ · Ly trà của Trà).
 
-[CAMERA] 85mm close-up, slow push-in.
+[PREV CLIP REFERENCE] Use attached saved frame from earlier clip (REF-21-S01-END) strictly to lock the exact lighting, room layout, props, colours and 180-degree spatial axis in this space. Continue smoothly after the previous moment — do NOT replay it and do NOT add any person from it who is not listed in [CHARACTERS].
+
+[CAMERA] Single unbroken 5-second continuous shot (65mm medium close-up pushing slowly in on Phong sitting on the edge of the white bed in the quiet night studio apartment strictly matching 21-S01: on the white bedside shelf to his LEFT, the EXACT small wooden bamboo tray with TWO glass cups of pale yellow jasmine tea STILL sits clearly visible — NEVER vanishing or turning into a white ceramic vase — soft ring light behind on the right), slow push-in, zero cuts.
 
 [PREV STEP] 5 seconds earlier (21-S01, same space & light): Late at night in the quiet studio apartment, Phong sits awake alone on the edge of the bed with a dry throat and reaches slowly toward the white be.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
-[ACTION] Phong stares at the empty bedside shelf; for the first time something like homesickness crosses his face.
+[ACTION] Keeping the exact small bamboo tray holding the two untouched glass cups of cold pale-yellow jasmine tea clearly visible on the white bedside shelf to his left from 21-S01, Phong stares down quietly past the tea tray as a heavy unfamiliar homesickness crosses his face.
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–3.8s: core continuous silent action at feature-film cadence | 3.8s–5.0s: quiet hold on final pose & fixed props (zero teleportation).
 

@@ -14,13 +14,13 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] Single unbroken 6-second continuous shot (35mm medium-wide three-shot matching 07-S02's exact living room layout: Phong kneeling on one knee on the LEFT holding the red roses UP toward Thao standing motionless on the RIGHT — Phong's eyes and body turned strictly toward Thao on the right, NEVER toward BeCom; 10-year-old BeCom in yellow shirt and round glasses sits on the carved wooden sofa in the CENTRE background clapping twice and looking up at her mother on the right), locked off, zero cuts.
 
-[PREV STEP] 5 seconds earlier (07-S02, same space & light): Thao comes up the stairs into the living room and stops on the last step; then Phong drops onto one knee like a man proposing and holds the roses u.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (07-S02, same space & light): With 10-year-old BeCom visibly seated on the carved wooden sofa in the centre background watching eagerly, Thao comes up the stairs on the right in.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] Kneeling on one knee on the left, Phong looks earnestly UP at standing Thao on the right (plain bare face, NO glasses) holding the red roses toward Thao as he pleads clearly in one unbroken breath; sitting on the sofa in the background centre, BeCom (round glasses, two braids) claps her hands twice and calls out eagerly toward her mother on the right.
 
 [TIMED BEATS] 0.0s–0.8s: silent visual entry cushion matching previous step (lips closed) | 0.8s–4.2s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.2s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S04 (Thao looks at her daughter's hopeful face; something in her own face gives way; then Thao asks it quietly, looking down at...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 07-S04 (Keeping BeCom visibly seated right on the wooden sofa in the centre background looking up with hopeful eyes, Thao on the r...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 0.8s–2.5s, @Phong (Hanoi accent; man of 38 from Hanoi, smooth bright baritone, quick and charming, pleading when cornered): Anh sai. Anh thề. Lần cuối.

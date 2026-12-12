@@ -14,7 +14,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] Single unbroken 8-second continuous shot (50mm two-shot at the foot of the bed, the nurse on the left with a clipboard, Thao on the right, locked off), subtly reframing as the beats unfold with zero cuts.
 
-[PREV STEP] 5 seconds earlier (22-S04, same space & light): Phong searches her face for more; Thao, seen over her shoulder, lifts the spoon again. Continue seamlessly from 0.0s keeping exact positions, props and lighting.
+[PREV STEP] 5 seconds earlier (22-S04, same space & light): Strictly maintaining the hospital bed headboard and Phong on the LEFT with Thao seated on the RIGHT (matching 22-S03 & 22-S05), Phong searches Thao.... Continue seamlessly from 0.0s keeping exact positions, props and lighting.
 
 [ACTION] Thao holds the spoon steady in front of him; then A nurse stops at the foot of the bed with a clipboard; Thao hesitates over one word.
 

@@ -11,13 +11,13 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [CAMERA] Single unbroken 6-second continuous shot (50mm medium two-shot at the bright morning hospital bedside: BaLanh propped up against pillows on the left holding Thao's hand in both of hers with the loose jade bangle visible, Thao seated beside the bed on the right, both faces clearly visible, locked off), zero cuts.
 
-[PREV STEP] 5 seconds earlier (15-S03, adjacent space): Under the warm yellow doorway bulb, BaLanh looks anxiously from Thao to the overnight bag; Thao answers softly with lowered eyes; overwhelmed with.... Pick up the narrative momentum immediately in this space from 0.0s.
+[PREV STEP] 5 seconds earlier (15-S03, adjacent space): Under the warm yellow doorway bulb with the child off camera standing quietly right beside Thao's leg (no extra duffel bag on the floor), BaLanh lo.... Pick up the narrative momentum immediately in this space from 0.0s.
 
 [ACTION] Morning in a hospital room: BaLanh lies propped on pillows in a patient gown, an IV line in her forearm, pale but awake; then BaLanh grips her daughter's hand in both of hers; then The old hands clutch the younger one, the jade bangle loose on the thin wrist; Thao's fingers slowly close around them.
 
 [TIMED BEATS] 0.0s–1.6s: silent visual entry cushion matching previous step (lips closed) | 1.6s–4.6s: core continuous action + Northern Hanoi Vietnamese dialogue delivered naturally on beat | 4.6s–6.0s: silent reaction & steady final hold (lips closed, props fixed).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 15-S05 (the husband off camera appears in the doorway, unshaven, his blazer creased, a bag of milk and fruit in his hand, and stop...).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 15-S05 (Strictly keeping BaLanh's hospital bed headboard and IV pole on the LEFT (matching 15-S04, NEVER flipped right) with Thao...).
 
 [DIALOGUE] Strictly authentic Northern Hanoi Vietnamese (giọng Bắc Hà Nội chuẩn, tuyệt đối không giọng Nam/Trung), exact lip-sync, each phrase spoken strictly ONCE by visible speaker:
 - 1.6s–3.3s, @BaLanh (Hanoi accent; woman of 62 from old Hanoi, soft slightly hoarse voice, slow and resigned): Đừng để con Cốm thiếu bố.

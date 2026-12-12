@@ -1,0 +1,57 @@
+A 15-second live-action film sequence of 3 shots, 16:9 widescreen, 24 fps, with hard cuts only at 4s, 9s; one place and one moment, sound and action continuous across the cuts.
+
+[STYLE]
+Photorealistic documentary-grounded Vietnamese live-action family drama with a tense thriller edge, shot on ARRI Alexa 35 with anamorphic lenses, 24 fps; moody teal-and-amber grade with deep shadows, natural skin pores, subtle 35mm film grain, shallow depth of field with creamy oval bokeh; unpolished lived-in realism, restrained truthful acting by real actors — never CGI, never an advertisement.
+
+[LIGHTING]
+Night, practical light only: a tall floor lamp with a cream shade and a small table lamp; warm amber lamplight on faces, deep soft shadows. No studio lights.
+
+[LOCATION]
+The living room of a modern Hà Nội townhouse at night. Fixed layout: the dark wooden front door and a cream wall on the LEFT side of the room; a grey fabric sofa against the back wall; a low oak coffee table in the middle; a wooden sideboard with framed family photos and the tall cream-shaded floor lamp on the RIGHT side; curtains drawn. Na stands on the left side of the coffee table, Hạnh sits on the right side at the sideboard end, a small red gift box in front of her.
+
+[CHARACTERS]
+Keep every face, hairstyle and outfit exactly consistent. Attached character images show faces and clothes only — never copy their studio backgrounds and never flash the reference portrait. The attached film frame shows the real living room, who stands where and the braid side; both characters are already in place in the very first frame.
+- @Na = Na, the daughter: a serious, bright 8-year-old Vietnamese girl with long black hair in a single neat braid that hangs forward over her RIGHT shoulder, large thoughtful dark eyes, a small round face; wears her white short-sleeve school shirt and navy school uniform. Attached image: "Na · Đồng phục".
+- @Hanh = Hạnh, the mother: a beautiful 34-year-old Vietnamese woman, slender and composed, fair skin, a sleek chin-length straight black bob, sharp intelligent dark eyes under straight brows, a small beauty mark under her left eye, natural rose lips; wears a cream cable-knit sweater, beige wide-leg trousers, a thin gold wedding ring. Attached image: "Hạnh · Ở nhà".
+Nobody else appears.
+
+[CAMERA & AXIS LOCK]: 16:9 full-bleed, eye-level, locked tripod, one side of the line for all shots (180-degree rule): @Na strictly SCREEN-LEFT looking toward screen-right; @Hanh strictly SCREEN-RIGHT looking toward screen-left.
+[SET & BACKGROUND LOCK]: Exact match to the attached living-room frame. Behind Na: only the dark wooden front door and the cream wall with a small plant. Behind Hạnh: only the wooden sideboard with framed family photos and the glowing cream floor lamp. Strictly no mirrored layout, no readable writing, no text or logos anywhere.
+[CAST PRESENCE & WARDROBE LOCK]: Only Na and Hạnh in the room. Na: white short-sleeve school shirt and navy school uniform, her braid falling forward over her RIGHT shoulder (on the screen-left side) in every shot. Hạnh: cream cable-knit sweater, thin gold ring, beauty mark under her left eye.
+[PROP & MOTION HANDOFF]: Start at 0.0s with a small plain red gift box with its lid open on the sideboard in front of Hạnh and a plain sealed white envelope beside it, no writing on anything. Action: Hạnh places the envelope inside, closes the lid and ties a red silk ribbon into a bow. End holding a clean pose: the finished bow under Hạnh's still hands, her eyes lifted toward the front door.
+
+[SHOT LIST — 3 shots, hard cuts only at the marked seconds]
+- Shot 1, 0–4s: 100mm macro insert in the living room: Hạnh's hands with the thin gold ring and cream sweater cuffs place the plain sealed envelope in the small red box and start tying the red ribbon on the wooden sideboard; slow, steady push-in.
+- Shot 2, 4–9s: 85mm close-up on Na in the living room, white school shirt, braid over her right shoulder, standing screen-left and looking toward screen-right at her mother's hands, the dark front door softly blurred behind her; static camera.
+- Shot 3, 9–15s: 65mm medium close-up on Hạnh in the living room, cream cable-knit sweater, seated at the sideboard screen-right, finishing the red bow and looking toward screen-left, family photos and the floor lamp glowing behind her; slow, steady push-in.
+- Incoming handoff: the first frame continues the attached frame — mother and daughter in the lamplit living room, the open red box ready on the sideboard.
+- Outgoing handoff: at 14–15s Hạnh's hands rest on the finished bow and she holds her look toward the front door, still and silent.
+
+[TIMELINE — second by second]
+- 0–1s (Second 1, Shot 1): Macro on the sideboard: Hạnh's fingers lower the plain sealed white envelope into the open red box.
+- 1–2s (Second 2, Shot 1): She closes the lid gently with both hands.
+- 2–3s (Second 3, Shot 1): She loops the red silk ribbon around the box.
+- 3–4s (Second 4, Shot 1): She pulls the ribbon into the first loop of a bow. No one speaks.
+- 4–5s (Second 5, Shot 2): CUT to Na in the white school shirt standing screen-left, braid over her right shoulder; she watches the bow and asks.
+- 5–6s (Second 6, Shot 2): Na finishes the question, eyes moving from the box up to her mother.
+- 6–7s (Second 7, Shot 2): Silence; Na waits, mouth closed, hands at her sides.
+- 7–8s (Second 8, Shot 2): Na tilts her head slightly, still looking screen-right.
+- 8–9s (Second 9, Shot 2): Na holds still, listening.
+- 9–10s (Second 10, Shot 3): CUT to Hạnh in the cream sweater at the sideboard screen-right; she draws the bow tight and begins to answer.
+- 10–11s (Second 11, Shot 3): She keeps speaking softly, fingers smoothing the ribbon.
+- 11–12s (Second 12, Shot 3): She continues the second sentence, voice low and even.
+- 12–13s (Second 13, Shot 3): She finishes speaking and lifts her eyes toward screen-left, toward the front door.
+- 13–14s (Second 14, Shot 3): Silence; her face is calm, a quiet resolve in her eyes.
+- 14–15s (Second 15, Shot 3): She holds the look, hands still on the finished bow; clean final frame.
+
+[AUDIO]
+- Dialogue in Vietnamese with exact lip-sync, 2 spoken turns in this order, each said exactly once (no subtitles):
+- Turn 1, 4.3–5.8s, spoken on camera by @Na (girl of 8, clear thin child's voice, serious and careful, speaking at a natural conversational pace, curious): "Quà gì thế hả mẹ?"
+- Turn 2, 9.3–12.9s, spoken on camera by @Hanh (woman of 34, low clear alto, controlled and precise, quiet steel under the calm, crisp Hà Nội diction, speaking slowly and softly with small natural pauses, quiet promise): "Quà cho bà nội. Món quà bà nợ mẹ con mình."
+- Voice lock, identical in every clip: Hạnh = woman of 34, low clear alto, controlled and precise, quiet steel under the calm, crisp Hà Nội diction; Na = girl of 8, clear thin child's voice, serious and careful. Both speak standard Hà Nội Northern Vietnamese.
+- Throughout, only the person whose turn it is moves the lips while the other listens with the mouth closed; no voice ever continues across a cut. Real breaths, a little room tone — real actors, never a voice-over or text-to-speech.
+- All speech is over by 12.9s; outside the turns above nobody says a word, and no line is repeated. Never read these directions, names or tags aloud.
+- SFX: a quiet house at night, a clock ticking, the soft rustle of silk ribbon. No music.
+
+[AVOID]
+On-screen text of any kind (subtitles, captions, titles, watermarks, logos, character tag overlays or @-mentions), writing on the box or envelope, a mirrored or flipped room, characters swapping sides between shots, the braid switching shoulders, theatrical grimacing, exaggerated expressions, melodramatic hand waving, blurry faces, distorted hands, background music, letterbox bars, cuts at any other moment, extra people, crew equipment, face, hair or costume changes, robotic or text-to-speech voices, repeated or echoed words, a line spoken twice, an off-screen narrator, Southern or Central Vietnamese accents.

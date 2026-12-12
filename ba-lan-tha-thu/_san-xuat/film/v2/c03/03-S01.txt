@@ -19,7 +19,7 @@ Each named person appears once. Keep foreground edges clear of unlisted faces/si
 
 [TIMED BEATS] 0.0s–1.0s: steady entry cushion matching previous step | 1.0s–5.8s: core continuous silent action at feature-film cadence | 5.8s–7.0s: quiet hold on final pose & fixed props (zero teleportation).
 
-[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 03-S02 (Phong catches the cook off camera by the elbow as she passes with a tray and sweeps his arm at the full room, glowing).
+[NEXT STEP] Hold final pose, hands, props and eyeline completely steady for the final 1.2s (nothing resets), handing off directly via continuous cut + 0.25s audio bridge into 03-S02 (Keeping the packed morning diners and the glowing ring-light tripod visibly standing on the left counter from 03-S01, Phon...).
 
 [DIALOGUE] None. Every mouth stays closed for the entire shot; no voices.
 

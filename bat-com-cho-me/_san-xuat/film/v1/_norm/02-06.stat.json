@@ -1,1 +1,1 @@
-{"key": [4, "c58bb005", {"cut": 3.0, "nosmart": true, "blur": [600, 100, 170, 110]}, null, null], "ss": 0.0, "cut": 3.0, "nfr": 72, "plan": 4, "crop": [0, 0], "lufs": -30.2, "p90": -29.552047729492188, "floor": -37.34813690185547, "tail": 0.3, "dialogue": false}
+{"key": [5, "c58bb005", {"cut": 3.0, "nosmart": true, "blur": [600, 100, 170, 110]}, null, null], "ss": 0.0, "cut": 3.0, "nfr": 72, "plan": 4, "crop": [0, 0], "lufs": -30.2, "p90": -29.552047899847405, "floor": -37.34813935621842, "tail": 0.3, "dialogue": false}

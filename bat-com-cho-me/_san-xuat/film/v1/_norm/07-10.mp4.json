@@ -1,1 +1,1 @@
-{"key": [2, "38960df2", {}, null, null, ""], "cut": 6.0, "plan": 6, "crop": [0, 0], "gain": 4.4, "lufs_in": -31.4}
+{"key": [5, [5, "38960df2", {"grade": "eq=brightness=-0.01:contrast=1.05:saturation=0.82:gamma=0.86,colorbalance=rs=-0.04:gs=-0.01:bs=0.08:rm=-0.02:bm=0.04"}, null, null], -0.6, {"vout": 0.35, "aout": 0.35}], "cut": 6.0, "plan": 6, "crop": [0, 0], "gain": -0.6, "lufs_in": -31.4, "floor": -43.9, "tail": 0.0, "deco": {"vout": 0.35, "aout": 0.35}}

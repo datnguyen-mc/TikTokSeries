@@ -1,1 +1,1 @@
-{"key": [2, "e8937dc0", {}, null, null, ""], "cut": 4.0, "plan": 3.3, "crop": [20, 20], "gain": 10.0, "lufs_in": -38.0}
+{"key": [5, [5, "e8937dc0", {}, null, null], 10.0, {}], "cut": 4.0, "plan": 3.3, "crop": [20, 20], "gain": 10.0, "lufs_in": -38.0, "floor": -43.2, "tail": 0.0, "deco": {}}

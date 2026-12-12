@@ -1,1 +1,1 @@
-{"key": [2, "e970e56b", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 7.3, "lufs_in": -34.3}
+{"key": [5, [5, "e970e56b", {}, null, null], 2.3, {}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 2.3, "lufs_in": -34.3, "floor": -44.7, "tail": 0.0, "deco": {}}

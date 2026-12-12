@@ -1,1 +1,1 @@
-{"key": [4, [4, "c49770bb", {}, null, null], -5.1, {"vout": 0.3}], "cut": 3.2916666666666665, "plan": 3.3, "crop": [0, 0], "gain": -5.1, "lufs_in": -13.9, "floor": -40.9, "tail": 0.3, "deco": {"vout": 0.3}}
+{"key": [5, [5, "c49770bb", {}, null, null], -5.1, {"vout": 0.35, "aout": 0.35}], "cut": 3.2916666666666665, "plan": 3.3, "crop": [0, 0], "gain": -5.1, "lufs_in": -13.9, "floor": -40.9, "tail": 0.3, "deco": {"vout": 0.35, "aout": 0.35}}

@@ -1,1 +1,1 @@
-{"key": [2, "5015fbcc", {}, null, null, ""], "cut": 8.0, "plan": 8, "crop": [0, 0], "gain": 7.8, "lufs_in": -34.8}
+{"key": [5, [5, "5015fbcc", {}, null, null], 2.8, {"vout": 0.35, "aout": 0.35, "vin": 0.25}], "cut": 8.0, "plan": 8.0, "crop": [0, 0], "gain": 2.8, "lufs_in": -34.8, "floor": -38.7, "tail": 0.0, "deco": {"vout": 0.35, "aout": 0.35, "vin": 0.25}}

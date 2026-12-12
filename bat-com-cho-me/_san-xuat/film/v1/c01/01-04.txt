@@ -1,25 +1,19 @@
-A single continuous 7-second shot, 16:9, one camera angle, no cuts.
+A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm but muted autumn tones.
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated warm tungsten natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm golden-ochre rural evening tones, natural shadow depth.
 
-[PLACE] The small brick kitchen-dining room of a poor but tidy village house in the Red River Delta: a two-burner gas stove beside an old clay wood stove, soot-dark pots on hooks, a low wooden table on a worn tiled floor, plastic stools, a buzzing fluorescent tube; evening, warm tungsten from a bare bulb over the stove mixed with cold fluorescent light. Match the attached location image (Bối cảnh · Bếp nhà Thật): same layout, walls and furniture; time of day and light exactly as described here.
+[PLACE] Inside an old peeling-plaster rural village back room lit by a warm hanging bulb: woven reed mat spread on tiled floor, playing cards and small porcelain tea cups on the mat, wooden chairs against the wall, clear view with NO ceiling fan blades entering frame. Match the attached location image (Bối cảnh · Chiếu bài nhà bà Tư Liên): same layout, walls and lighting.
 
 [CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @BeBin = Bin, their 6-year-old son (a chubby 6-year-old Vietnamese boy with a missing front tooth); wears a green dinosaur-print long-sleeve T-shirt and matching trousers, plastic sandals. Attached character: Bin · Áo khủng long.
-- @BeNa = Na, their 12-year-old daughter (a 12-year-old Vietnamese girl with one uneven braid); wears an oversized faded yellow T-shirt (an adult's hand-me-down) over a thin grey long-sleeve top, black three-quarter trousers, plastic sandals. Attached character: Na · Đồ ở nhà.
-Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+- @ChiHue = Chị Huệ, an attractive 34-year-old Vietnamese woman with shoulder-length wavy dark-brown hair, bold red lipstick, small mole above right corner of lips, gold hoop earrings; wears a bright-red wool coat over a short black dress, sheer black tights, black handbag. Attached character: Chị Huệ · Áo dạ đỏ đi chơi.
+Each named person appears exactly once.
 
-[CAMERA] 50mm two-shot across the low table, locked off.
+[CAMERA] 65mm medium close-up angled low beside the reed mat, locked off.
 
-[ACTION] BeBin, chopsticks clenched in his fist, asks hopefully; BeNa answers without looking up from her bowl.
+[ACTION] A plain dark smartphone lying face-up beside ChiHue on the woven reed mat vibrates softly on the straw; ChiHue glances down at it with a brief impatient frown, reaches out with her manicured hand to decisively flip the phone face-down onto the mat, and turns her attention right back to the cards in her other hand.
 
-[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–5.7s: the action plays out in step with the spoken lines; 5.7–7.0s: the moment continues quietly, no new action starts and nobody speaks.
+[DIALOGUE] None. Every mouth stays closed; no voices at all.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–3.0s, @BeBin says: "Tối nay mẹ có về ăn cơm không chị?" (no subtitles) — boy of 6, high small voice, slightly lisping, full of questions
-- 3.5s–5.4s, @BeNa says: "Có. Mẹ đi họp hội phụ nữ." (no subtitles) — girl of 12, quiet clear voice, calm and grown-up beyond her age
-After the last word nobody speaks until 7.0s. Never read these directions aloud.
+[SOUND] low quiet phone vibration buzz on woven straw mat, soft shuffle of playing cards, quiet room tone. No voices, no music.
 
-[SOUND] rice pot bubbling, a gecko clicking, distant village dogs. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on phones, readable writing on paper or screens; any cut or second camera angle; ceiling fan blades crossing the frame; cigarette smoke or piles of cash; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to a reference portrait or plain grey backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

@@ -1025,6 +1025,197 @@
   "resolution": "720p"
  },
  {
+  "shot": "05b-01",
+  "scene": "05b",
+  "name": "05b-01",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Công trường Hà Nội",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c05b/05b-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-02",
+  "scene": "05b",
+  "name": "05b-02",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Lán trại công trình Hà Nội",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c05b/05b-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-03",
+  "scene": "05b",
+  "name": "05b-03",
+  "duration_s": 10,
+  "cut_s": 8.3,
+  "place": "Bối cảnh · Lán trại công trình Hà Nội",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.8s",
+    "speaker": "an unnamed person (weathered 45-year-old Vietnamese construction worker in a faded grey work shirt) (man of 45, rough warm friendly voice)",
+    "text": "Lại ăn cơm nguội à Thật? Ra quán làm bát phở đi."
+   },
+   {
+    "time": "4.3s–7.4s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Em ăn quen rồi. Để dành gửi về cho vợ con."
+   }
+  ],
+  "prompt_file": "c05b/05b-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-04",
+  "scene": "05b",
+  "name": "05b-04",
+  "duration_s": 8,
+  "cut_s": 4.2,
+  "place": "Bối cảnh · Lán trại công trình Hà Nội",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.3s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Na à? Hai chị em ăn cơm tối chưa con?"
+   }
+  ],
+  "prompt_file": "c05b/05b-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-05",
+  "scene": "05b",
+  "name": "05b-05",
+  "duration_s": 10,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Bếp nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age)",
+    "text": "Chúng con ăn rồi bố ạ. Em Bin ăn hai bát."
+   },
+   {
+    "time": "4.1s–7.1s",
+    "speaker": "@BeBin (boy of 6, high small voice, slightly lisping, full of questions)",
+    "text": "Bố ơi, cuối tuần bố về sửa xe cho con nhé."
+   }
+  ],
+  "prompt_file": "c05b/05b-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-06",
+  "scene": "05b",
+  "name": "05b-06",
+  "duration_s": 8,
+  "cut_s": 5.0,
+  "place": "Bối cảnh · Lán trại công trình Hà Nội",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Cuối tuần bố về ngay. Hai đứa ở nhà nghe lời mẹ nhé."
+   }
+  ],
+  "prompt_file": "c05b/05b-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-07",
+  "scene": "05b",
+  "name": "05b-07",
+  "duration_s": 8,
+  "cut_s": 4.7,
+  "place": "Bối cảnh · Bếp nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.8s",
+    "speaker": "@BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age)",
+    "text": "Vâng. Mẹ đang bận chút việc, lát nữa mẹ về bố ạ."
+   }
+  ],
+  "prompt_file": "c05b/05b-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-08",
+  "scene": "05b",
+  "name": "05b-08",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Lán trại công trình Hà Nội",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c05b/05b-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-09",
+  "scene": "05b",
+  "name": "05b-09",
+  "duration_s": 10,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Phòng karaoke",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.3s",
+    "speaker": "@Long (man of 42, smooth husky voice, slow, smug and honeyed)",
+    "text": "Chị cứ vui đi, việc gì mà phải nghĩ ngợi."
+   },
+   {
+    "time": "3.8s–7.1s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Ở nhà buồn muốn chết, ra đây mới thấy mình còn trẻ."
+   }
+  ],
+  "prompt_file": "c05b/05b-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "05b-10",
+  "scene": "05b",
+  "name": "05b-10",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Lán trại công trình Hà Nội",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c05b/05b-10.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
   "shot": "06-01",
   "scene": "06",
   "name": "Canh cua rau đay",
@@ -1440,6 +1631,202 @@
   "lines": [],
   "prompt_file": "film/v1/c07/07-10.txt",
   "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-01",
+  "scene": "07b",
+  "name": "07b-01",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c07b/07b-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-02",
+  "scene": "07b",
+  "name": "07b-02",
+  "duration_s": 10,
+  "cut_s": 8.8,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@BaTuLien (woman of 55, hoarse loud voice)",
+    "text": "Mày định trốn đi đâu thế Huệ? Tránh mặt tao mấy hôm rồi."
+   },
+   {
+    "time": "4.6s–7.9s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Em có trốn đâu, chị cho em khất thêm mấy hôm nữa."
+   }
+  ],
+  "prompt_file": "c07b/07b-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-03",
+  "scene": "07b",
+  "name": "07b-03",
+  "duration_s": 8,
+  "cut_s": 5.0,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@BaTuLien (woman of 55, hoarse loud voice)",
+    "text": "Cuối tuần không đủ, tao sang tận cổng nhà chồng mày đòi đấy."
+   }
+  ],
+  "prompt_file": "c07b/07b-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-04",
+  "scene": "07b",
+  "name": "07b-04",
+  "duration_s": 10,
+  "cut_s": 8.3,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.8s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Chị đừng làm ầm lên. Em đang xoay tiền trả chị đây."
+   },
+   {
+    "time": "4.3s–7.4s",
+    "speaker": "@BaTuLien (woman of 55, hoarse loud voice)",
+    "text": "Mày còn cái gì mà xoay? Nhẫn cưới cũng đi rồi."
+   }
+  ],
+  "prompt_file": "c07b/07b-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-05",
+  "scene": "07b",
+  "name": "07b-05",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c07b/07b-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-06",
+  "scene": "07b",
+  "name": "07b-06",
+  "duration_s": 10,
+  "cut_s": 8.6,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.7s",
+    "speaker": "@Long (man of 42, smooth husky voice, slow, smug and honeyed)",
+    "text": "Bà Tư vừa làm khó chị ngoài này à? Trông mặt chị tái hết rồi."
+   },
+   {
+    "time": "5.2s–7.7s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Chuyện của em, anh hỏi làm gì cho mệt."
+   }
+  ],
+  "prompt_file": "c07b/07b-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-07",
+  "scene": "07b",
+  "name": "07b-07",
+  "duration_s": 8,
+  "cut_s": 5.6,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.7s",
+    "speaker": "@Long (man of 42, smooth husky voice, slow, smug and honeyed)",
+    "text": "Em muốn giúp chị một lần cho xong hẳn, đỡ nghe người ta réo tên."
+   }
+  ],
+  "prompt_file": "c07b/07b-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-08",
+  "scene": "07b",
+  "name": "07b-08",
+  "duration_s": 10,
+  "cut_s": 8.6,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.3s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Nhưng giờ em chẳng còn gì để lo nữa cả."
+   },
+   {
+    "time": "3.8s–7.7s",
+    "speaker": "@Long (man of 42, smooth husky voice, slow, smug and honeyed)",
+    "text": "Còn mảnh đất mặt đê nhà chồng chị đấy. Chị cứ nghĩ kỹ đi."
+   }
+  ],
+  "prompt_file": "c07b/07b-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-09",
+  "scene": "07b",
+  "name": "07b-09",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c07b/07b-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "07b-10",
+  "scene": "07b",
+  "name": "07b-10",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Cổng nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c07b/07b-10.txt",
+  "model": "Omni 1.2 Flash",
   "aspect": "16:9",
   "resolution": "720p"
  },
@@ -2055,6 +2442,216 @@
   "resolution": "720p"
  },
  {
+  "shot": "11b-01",
+  "scene": "11b",
+  "name": "11b-01",
+  "duration_s": 10,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Tiệm cầm đồ",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Cô ấy ký với anh bao nhiêu? Anh nói thẳng đi."
+   },
+   {
+    "time": "4.1s–7.1s",
+    "speaker": "@Long (man of 42, smooth husky voice, slow, smug and honeyed)",
+    "text": "Đủ để mất cả mảnh đất mặt đê nhà anh đấy."
+   }
+  ],
+  "prompt_file": "c11b/11b-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-02",
+  "scene": "11b",
+  "name": "11b-02",
+  "duration_s": 8,
+  "cut_s": 5.0,
+  "place": "Bối cảnh · Tiệm cầm đồ",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Đừng làm khó vợ con tôi. Tôi sẽ lo đủ trước ngày rằm."
+   }
+  ],
+  "prompt_file": "c11b/11b-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-03",
+  "scene": "11b",
+  "name": "11b-03",
+  "duration_s": 8,
+  "cut_s": 4.7,
+  "place": "Bối cảnh · Tiệm cầm đồ",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.8s",
+    "speaker": "@Long (man of 42, smooth husky voice, slow, smug and honeyed)",
+    "text": "Thế tháng này anh tính thế nào? Nói miệng thì tôi chịu."
+   }
+  ],
+  "prompt_file": "c11b/11b-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-04",
+  "scene": "11b",
+  "name": "11b-04",
+  "duration_s": 10,
+  "cut_s": 8.6,
+  "place": "Bối cảnh · Tiệm cầm đồ",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Phần tháng này đây. Anh giữ kín giúp tôi, đừng nói với Huệ."
+   },
+   {
+    "time": "4.6s–7.7s",
+    "speaker": "@Long (man of 42, smooth husky voice, slow, smug and honeyed)",
+    "text": "Anh chiều vợ thật đấy. Được thôi, tôi kín tiếng lắm."
+   }
+  ],
+  "prompt_file": "c11b/11b-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-05",
+  "scene": "11b",
+  "name": "11b-05",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Ngoài tiệm cầm đồ",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c11b/11b-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-06",
+  "scene": "11b",
+  "name": "11b-06",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Công trường Hà Nội",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c11b/11b-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-07",
+  "scene": "11b",
+  "name": "11b-07",
+  "duration_s": 10,
+  "cut_s": 8.6,
+  "place": "Bối cảnh · Công trường Hà Nội",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.3s",
+    "speaker": "an unnamed person (stocky 45-year-old Vietnamese site foreman in a dark windbreaker holding a clipboard) (man of 45, brisk gruff voice)",
+    "text": "Cậu làm muộn quá rồi, về lán nghỉ sớm đi."
+   },
+   {
+    "time": "3.8s–7.7s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Em làm nốt ca này. Anh cho em ứng thêm lương tháng sau nhé."
+   }
+  ],
+  "prompt_file": "c11b/11b-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-08",
+  "scene": "11b",
+  "name": "11b-08",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Lán trại công trình Hà Nội",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c11b/11b-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-09",
+  "scene": "11b",
+  "name": "11b-09",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Lán trại công trình Hà Nội",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c11b/11b-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-10",
+  "scene": "11b",
+  "name": "11b-10",
+  "duration_s": 10,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Tiệm cầm đồ",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Phần tháng này của tôi đây. Đúng ngày rằm tôi qua."
+   },
+   {
+    "time": "4.1s–7.1s",
+    "speaker": "@Long (man of 42, smooth husky voice, slow, smug and honeyed)",
+    "text": "Được thôi. Anh cứ nhớ đúng hẹn ngày rằm là ổn."
+   }
+  ],
+  "prompt_file": "c11b/11b-10.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "11b-11",
+  "scene": "11b",
+  "name": "11b-11",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Ngoài tiệm cầm đồ",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c11b/11b-11.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
   "shot": "12-01",
   "scene": "12",
   "name": "Lại úp lồng bàn",
@@ -2591,6 +3188,197 @@
   "resolution": "720p"
  },
  {
+  "shot": "14b-01",
+  "scene": "14b",
+  "name": "14b-01",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Hành lang trạm y tế xã",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c14b/14b-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-02",
+  "scene": "14b",
+  "name": "14b-02",
+  "duration_s": 10,
+  "cut_s": 7.5,
+  "place": "Bối cảnh · Hành lang trạm y tế xã",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Mày còn vác mặt ra đây làm gì nữa hả Huệ?"
+   },
+   {
+    "time": "4.1s–6.6s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Mẹ ơi, con sai rồi. Con xin lỗi mẹ."
+   }
+  ],
+  "prompt_file": "c14b/14b-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-03",
+  "scene": "14b",
+  "name": "14b-03",
+  "duration_s": 8,
+  "cut_s": 5.8,
+  "place": "Bối cảnh · Hành lang trạm y tế xã",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.9s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Con mày sốt nằm kia, chị nó đạp xe trong mưa. Mày ở đâu cả đêm?"
+   }
+  ],
+  "prompt_file": "c14b/14b-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-04",
+  "scene": "14b",
+  "name": "14b-04",
+  "duration_s": 8,
+  "cut_s": 5.3,
+  "place": "Bối cảnh · Hành lang trạm y tế xã",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Con không xứng làm mẹ chúng nó. Con nợ các con nhiều quá rồi."
+   }
+  ],
+  "prompt_file": "c14b/14b-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-05",
+  "scene": "14b",
+  "name": "14b-05",
+  "duration_s": 10,
+  "cut_s": 9.4,
+  "place": "Bối cảnh · Hành lang trạm y tế xã",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Mày mang cả sổ đỏ nhà tao đi, giờ mày định tính sao?"
+   },
+   {
+    "time": "4.6s–8.5s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Con sẽ tự đi xin khất lại. Con không để mất nhà đâu mẹ."
+   }
+  ],
+  "prompt_file": "c14b/14b-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-06",
+  "scene": "14b",
+  "name": "14b-06",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Trạm y tế xã",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c14b/14b-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-07",
+  "scene": "14b",
+  "name": "14b-07",
+  "duration_s": 10,
+  "cut_s": 7.5,
+  "place": "Bối cảnh · Hành lang trạm y tế xã",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.3s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Mẹ nói khẽ thôi, hai đứa vừa mới chợp mắt."
+   },
+   {
+    "time": "3.8s–6.6s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Mày còn bênh nó đến bao giờ nữa hả Thật?"
+   }
+  ],
+  "prompt_file": "c14b/14b-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-08",
+  "scene": "14b",
+  "name": "14b-08",
+  "duration_s": 8,
+  "cut_s": 5.6,
+  "place": "Bối cảnh · Hành lang trạm y tế xã",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.7s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Con không bênh. Mẹ vào trông Bin giúp con, chuyện ngoài kia để con lo."
+   }
+  ],
+  "prompt_file": "c14b/14b-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-09",
+  "scene": "14b",
+  "name": "14b-09",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Hành lang trạm y tế xã",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c14b/14b-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "14b-10",
+  "scene": "14b",
+  "name": "14b-10",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Cửa trạm y tế xã",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c14b/14b-10.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
   "shot": "15-01",
   "scene": "15",
   "name": "Mặt mộc",
@@ -2775,6 +3563,204 @@
   "lines": [],
   "prompt_file": "film/v1/c15/15-09.txt",
   "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-01",
+  "scene": "15b",
+  "name": "15b-01",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c15b/15b-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-02",
+  "scene": "15b",
+  "name": "15b-02",
+  "duration_s": 10,
+  "cut_s": 8.8,
+  "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.8s",
+    "speaker": "an unnamed person (46-year-old Vietnamese motorbike dealer in a worn dark leather jacket) (man of 46, blunt practical voice)",
+    "text": "Xe này nát lắm rồi, tôi gửi anh tám triệu hết giá."
+   },
+   {
+    "time": "4.3s–7.9s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Xe này máy còn tốt lắm. Anh cố thêm cho tôi một chút."
+   }
+  ],
+  "prompt_file": "c15b/15b-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-03",
+  "scene": "15b",
+  "name": "15b-03",
+  "duration_s": 10,
+  "cut_s": 7.7,
+  "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "an unnamed person (46-year-old Vietnamese motorbike dealer in a worn dark leather jacket) (man of 46, blunt practical voice)",
+    "text": "Chín triệu là kịch kim. Anh bán thì cầm tiền ngay."
+   },
+   {
+    "time": "4.1s–6.8s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Vâng. Tôi bán. Phiền anh làm giấy nhanh giúp tôi."
+   }
+  ],
+  "prompt_file": "c15b/15b-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-04",
+  "scene": "15b",
+  "name": "15b-04",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c15b/15b-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-05",
+  "scene": "15b",
+  "name": "15b-05",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c15b/15b-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-06",
+  "scene": "15b",
+  "name": "15b-06",
+  "duration_s": 10,
+  "cut_s": 9.7,
+  "place": "Bối cảnh · Công trường Hà Nội",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Anh giúp em đợt này. Ra Giêng em đi làm gửi lại anh nhé."
+   },
+   {
+    "time": "4.9s–8.8s",
+    "speaker": "an unnamed person (weathered 45-year-old Vietnamese construction worker in a faded grey work shirt) (man of 45, rough warm friendly voice)",
+    "text": "Anh em với nhau cả. Cầm về lo việc gia đình cho các cháu."
+   }
+  ],
+  "prompt_file": "c15b/15b-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-07",
+  "scene": "15b",
+  "name": "15b-07",
+  "duration_s": 10,
+  "cut_s": 9.4,
+  "place": "Bối cảnh · Công trường Hà Nội",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.7s",
+    "speaker": "an unnamed person (stocky 45-year-old Vietnamese site foreman in a dark windbreaker holding a clipboard) (man of 45, brisk gruff voice)",
+    "text": "Tiền công cả tháng anh ứng trước cho cậu. Lo xong việc nhà rồi lên."
+   },
+   {
+    "time": "5.2s–8.5s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Em cảm ơn anh nhiều lắm. Em không quên ơn này đâu."
+   }
+  ],
+  "prompt_file": "c15b/15b-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-08",
+  "scene": "15b",
+  "name": "15b-08",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Công trường Hà Nội",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c15b/15b-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-09",
+  "scene": "15b",
+  "name": "15b-09",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Đê sông Hồng",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c15b/15b-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-10",
+  "scene": "15b",
+  "name": "15b-10",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Đê sông Hồng",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c15b/15b-10.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "15b-11",
+  "scene": "15b",
+  "name": "15b-11",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Cổng nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c15b/15b-11.txt",
+  "model": "Omni 1.2 Flash",
   "aspect": "16:9",
   "resolution": "720p"
  },
@@ -3041,6 +4027,213 @@
   "resolution": "720p"
  },
  {
+  "shot": "16b-01",
+  "scene": "16b",
+  "name": "16b-01",
+  "duration_s": 10,
+  "cut_s": 7.7,
+  "place": "Bối cảnh · Cổng nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Sổ của nhà mình đây mẹ. Không mất đâu mẹ ạ."
+   },
+   {
+    "time": "4.1s–6.8s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Thật ơi, sao số mày khổ thế này hả con?"
+   }
+  ],
+  "prompt_file": "c16b/16b-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-02",
+  "scene": "16b",
+  "name": "16b-02",
+  "duration_s": 10,
+  "cut_s": 9.1,
+  "place": "Bối cảnh · Cổng nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Mẹ ơi, con lạy mẹ. Mọi tội lỗi một mình con chịu hết."
+   },
+   {
+    "time": "4.6s–8.2s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Mày đứng dậy đi. Tao không cần mày quỳ trước mặt hàng xóm."
+   }
+  ],
+  "prompt_file": "c16b/16b-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-03",
+  "scene": "16b",
+  "name": "16b-03",
+  "duration_s": 8,
+  "cut_s": 4.5,
+  "place": "Bối cảnh · Cổng nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Tao chỉ thương thằng Thật với hai đứa cháu tao thôi."
+   }
+  ],
+  "prompt_file": "c16b/16b-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-04",
+  "scene": "16b",
+  "name": "16b-04",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Sân nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c16b/16b-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-05",
+  "scene": "16b",
+  "name": "16b-05",
+  "duration_s": 8,
+  "cut_s": 5.3,
+  "place": "Bối cảnh · Cổng nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Con không xin tha thứ ngay. Xin mẹ cho con đi làm trả nợ."
+   }
+  ],
+  "prompt_file": "c16b/16b-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-06",
+  "scene": "16b",
+  "name": "16b-06",
+  "duration_s": 10,
+  "cut_s": 9.4,
+  "place": "Bối cảnh · Cổng nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Nói thì dễ lắm. Làm được hãy quay về nhìn mặt các con mày."
+   },
+   {
+    "time": "4.9s–8.5s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Mẹ vào nhà nghỉ đi, trưa rồi để con nấu nước cho mẹ."
+   }
+  ],
+  "prompt_file": "c16b/16b-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-07",
+  "scene": "16b",
+  "name": "16b-07",
+  "duration_s": 10,
+  "cut_s": 6.9,
+  "place": "Bối cảnh · Sân nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–2.7s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Na ơi, mẹ xin lỗi con nhiều lắm."
+   },
+   {
+    "time": "3.2s–6.0s",
+    "speaker": "@BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age)",
+    "text": "Mẹ vào rửa mặt đi. Ngoài này trời lạnh lắm."
+   }
+  ],
+  "prompt_file": "c16b/16b-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-08",
+  "scene": "16b",
+  "name": "16b-08",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Sân nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c16b/16b-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-09",
+  "scene": "16b",
+  "name": "16b-09",
+  "duration_s": 10,
+  "cut_s": 7.7,
+  "place": "Bối cảnh · Sân nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Vào nhà ăn cơm đi các con. Chuyện xong cả rồi."
+   },
+   {
+    "time": "4.1s–6.8s",
+    "speaker": "@BeBin (boy of 6, high small voice, slightly lisping, full of questions)",
+    "text": "Bố ơi, tối nay mẹ có đi nữa không bố?"
+   }
+  ],
+  "prompt_file": "c16b/16b-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "16b-10",
+  "scene": "16b",
+  "name": "16b-10",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Sân nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c16b/16b-10.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
   "shot": "17-01",
   "scene": "17",
   "name": "Xếp đồ",
@@ -3260,6 +4453,576 @@
   "lines": [],
   "prompt_file": "film/v1/c17/17-11.txt",
   "model": "omni_flash 1.2",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-01",
+  "scene": "17b",
+  "name": "17b-01",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Xưởng may khu công nghiệp",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17b/17b-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-02",
+  "scene": "17b",
+  "name": "17b-02",
+  "duration_s": 10,
+  "cut_s": 9.4,
+  "place": "Bối cảnh · Xưởng may khu công nghiệp",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "an unnamed person (kindly 40-year-old Vietnamese female factory shift leader in a light-blue uniform jacket holding a clipboard) (woman of 40, warm gentle voice)",
+    "text": "Sắp giao thừa rồi Huệ. Em nghỉ đi, tiền tăng ca gấp ba đây."
+   },
+   {
+    "time": "4.9s–8.5s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Em cảm ơn chị nhiều lắm. Em làm nốt lô này cho gọn."
+   }
+  ],
+  "prompt_file": "c17b/17b-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-03",
+  "scene": "17b",
+  "name": "17b-03",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Xưởng may khu công nghiệp",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17b/17b-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-04",
+  "scene": "17b",
+  "name": "17b-04",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17b/17b-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-05",
+  "scene": "17b",
+  "name": "17b-05",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17b/17b-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-06",
+  "scene": "17b",
+  "name": "17b-06",
+  "duration_s": 8,
+  "cut_s": 5.3,
+  "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Anh Thật à, sắp giao thừa rồi. Hai đứa đã đi ngủ chưa anh?"
+   }
+  ],
+  "prompt_file": "c17b/17b-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-07",
+  "scene": "17b",
+  "name": "17b-07",
+  "duration_s": 8,
+  "cut_s": 5.3,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Chưa. Hai đứa đang thức đón giao thừa. Trên ấy em ăn gì chưa?"
+   }
+  ],
+  "prompt_file": "c17b/17b-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-08",
+  "scene": "17b",
+  "name": "17b-08",
+  "duration_s": 8,
+  "cut_s": 5.8,
+  "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.9s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Em ăn rồi, ngon lắm. Ra Tết em gửi tiền về anh trả anh em nhé."
+   }
+  ],
+  "prompt_file": "c17b/17b-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-09",
+  "scene": "17b",
+  "name": "17b-09",
+  "duration_s": 10,
+  "cut_s": 7.7,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@BeBin (boy of 6, high small voice, slightly lisping, full of questions)",
+    "text": "Mẹ ơi, chúc mừng năm mới mẹ! Con nhớ mẹ lắm mẹ ơi."
+   },
+   {
+    "time": "4.6s–6.8s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Nói khẽ thôi con, mẹ nghe rõ rồi."
+   }
+  ],
+  "prompt_file": "c17b/17b-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-10",
+  "scene": "17b",
+  "name": "17b-10",
+  "duration_s": 8,
+  "cut_s": 5.3,
+  "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Mẹ cũng nhớ hai chị em lắm. Mẹ ngoan rồi, mẹ sắp được về."
+   }
+  ],
+  "prompt_file": "c17b/17b-10.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17b-11",
+  "scene": "17b",
+  "name": "17b-11",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17b/17b-11.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-01",
+  "scene": "17c",
+  "name": "17c-01",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17c/17c-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-02",
+  "scene": "17c",
+  "name": "17c-02",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17c/17c-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-03",
+  "scene": "17c",
+  "name": "17c-03",
+  "duration_s": 10,
+  "cut_s": 8.6,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Đêm giao thừa rồi, cháu vẫn để phần mẹ nó à?"
+   },
+   {
+    "time": "4.1s–7.7s",
+    "speaker": "@BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age)",
+    "text": "Vâng. Tết nào nhà mình cũng phải đủ bốn bát cơm bà ạ."
+   }
+  ],
+  "prompt_file": "c17c/17c-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-04",
+  "scene": "17c",
+  "name": "17c-04",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17c/17c-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-05",
+  "scene": "17c",
+  "name": "17c-05",
+  "duration_s": 10,
+  "cut_s": 8.6,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.3s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Mẹ vẫn còn giận cô ấy lắm phải không mẹ?"
+   },
+   {
+    "time": "3.8s–7.7s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Giận thì giận. Nó chịu đi làm thật, tao cũng không nỡ tuyệt tình."
+   }
+  ],
+  "prompt_file": "c17c/17c-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-06",
+  "scene": "17c",
+  "name": "17c-06",
+  "duration_s": 10,
+  "cut_s": 8.3,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.8s",
+    "speaker": "@BeBin (boy of 6, high small voice, slightly lisping, full of questions)",
+    "text": "Chị Na ơi, để phần cả miếng bánh chưng cho mẹ nhé!"
+   },
+   {
+    "time": "4.3s–7.4s",
+    "speaker": "@BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age)",
+    "text": "Ừ, chị để phần cả bánh chưng ngon nhất cho mẹ."
+   }
+  ],
+  "prompt_file": "c17c/17c-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-07",
+  "scene": "17c",
+  "name": "17c-07",
+  "duration_s": 8,
+  "cut_s": 5.0,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@AnhThat (man of 38, soft low baritone, slow and plain, few words, never raises his voice)",
+    "text": "Ăn đi cả nhà. Sang năm mới, mọi chuyện rồi sẽ ổn thôi."
+   }
+  ],
+  "prompt_file": "c17c/17c-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-08",
+  "scene": "17c",
+  "name": "17c-08",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Sân nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17c/17c-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-09",
+  "scene": "17c",
+  "name": "17c-09",
+  "duration_s": 8,
+  "cut_s": 4.7,
+  "place": "Bối cảnh · Góc giường của Na",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.8s",
+    "speaker": "@BeNa (girl of 12, quiet clear voice, calm and grown-up beyond her age)",
+    "text": "Năm mới rồi. Mẹ mau về ăn cơm với chúng con nhé."
+   }
+  ],
+  "prompt_file": "c17c/17c-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17c-10",
+  "scene": "17c",
+  "name": "17c-10",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17c/17c-10.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-01",
+  "scene": "17d",
+  "name": "17d-01",
+  "duration_s": 10,
+  "cut_s": 8.3,
+  "place": "Bối cảnh · Công trường Hà Nội",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–3.6s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Em là vợ anh Thật, em mang gửi lại anh ạ."
+   },
+   {
+    "time": "4.1s–7.4s",
+    "speaker": "an unnamed person (weathered 45-year-old Vietnamese construction worker in a faded grey work shirt) (man of 45, rough warm friendly voice)",
+    "text": "Không có gì đâu cô, cả nhà mạnh khỏe là quý rồi."
+   }
+  ],
+  "prompt_file": "c17d/17d-01.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-02",
+  "scene": "17d",
+  "name": "17d-02",
+  "duration_s": 8,
+  "cut_s": 5.8,
+  "place": "Bối cảnh · Công trường Hà Nội",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.9s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Em cảm ơn anh nhiều lắm. Không có anh em, nhà em không giữ được nhà."
+   }
+  ],
+  "prompt_file": "c17d/17d-02.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-03",
+  "scene": "17d",
+  "name": "17d-03",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17d/17d-03.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-04",
+  "scene": "17d",
+  "name": "17d-04",
+  "duration_s": 10,
+  "cut_s": 10.0,
+  "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Mẹ ơi, con trả hết nợ công trình rồi. Khoản này con gửi mẹ."
+   },
+   {
+    "time": "4.9s–9.1s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Tao không thiếu tiền. Mày gầy đi thế kia, trên ấy ăn uống ra sao?"
+   }
+  ],
+  "prompt_file": "c17d/17d-04.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-05",
+  "scene": "17d",
+  "name": "17d-05",
+  "duration_s": 8,
+  "cut_s": 5.0,
+  "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.1s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Con khỏe mẹ ạ. Làm quen rồi, con thấy lòng nhẹ hơn nhiều."
+   }
+  ],
+  "prompt_file": "c17d/17d-05.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-06",
+  "scene": "17d",
+  "name": "17d-06",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17d/17d-06.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-07",
+  "scene": "17d",
+  "name": "17d-07",
+  "duration_s": 10,
+  "cut_s": 9.1,
+  "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+  "refs": [],
+  "lines": [
+   {
+    "time": "0.5s–4.4s",
+    "speaker": "@BaSau (woman of 66, rough nasal voice, blunt and fast, scolding)",
+    "text": "Cầm lấy về mà ăn. Chiều nay trường con Na họp phụ huynh đấy."
+   },
+   {
+    "time": "4.9s–8.2s",
+    "speaker": "@ChiHue (woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered)",
+    "text": "Vâng, con nhớ rồi mẹ ạ! Con cảm ơn mẹ nhiều lắm."
+   }
+  ],
+  "prompt_file": "c17d/17d-07.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-08",
+  "scene": "17d",
+  "name": "17d-08",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17d/17d-08.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-09",
+  "scene": "17d",
+  "name": "17d-09",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Rào tre hai nhà",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17d/17d-09.txt",
+  "model": "Omni 1.2 Flash",
+  "aspect": "16:9",
+  "resolution": "720p"
+ },
+ {
+  "shot": "17d-10",
+  "scene": "17d",
+  "name": "17d-10",
+  "duration_s": 8,
+  "cut_s": 8.0,
+  "place": "Bối cảnh · Cổng nhà Thật",
+  "refs": [],
+  "lines": [],
+  "prompt_file": "c17d/17d-10.txt",
+  "model": "Omni 1.2 Flash",
   "aspect": "16:9",
   "resolution": "720p"
  },

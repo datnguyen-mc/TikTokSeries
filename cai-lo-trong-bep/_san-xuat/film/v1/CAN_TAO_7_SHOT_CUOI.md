@@ -185,10 +185,10 @@ After the last word nobody speaks until 6.0s. Never read these directions aloud.
 [AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.
 ```
 
-### 08-20 · Anh nhìn mẹ (`4 giây`) — Lưu tên: `CL_08-20_v4.mp4`
-- **Lý do:** Lỗi siêu nhẹ (17:51.8–17:55.8) — Đổi khay gỗ rỗng thành khay bánh chuối nhôm (khớp 08-18 và 08-22)
-- **Thanh độ dài:** `4 giây`
-- **Đính trên Flow:** `Minh · Sơ mi xanh nhạt` · `Đạo cụ · Khay bánh chuối` · `Bối cảnh · Cửa nhà bà Thu`
+### ~~08-20 · Anh nhìn mẹ~~ — ✅ ĐÃ HOÀN THÀNH & GHÉP VÀO BẢN FULL V8 + SHORT 05 (`CL_08-20_v4a.mp4`, 10/10)
+- **Trạng thái:** Đã tải 2 bản từ Flow, chọn `CL_08-20_v4a.mp4` (`0.50s–4.50s`, crop `88%` góc trái-trên, khay nhôm bánh chuối vàng chuẩn) và dựng vào bản V8 + Short 05.
+
+<details><summary>Prompt 08-20 đã dùng (lưu tham khảo)</summary>
 
 ```text
 A single continuous 4-second shot, 16:9, one camera angle, no cuts.
@@ -213,3 +213,5 @@ Each named person appears exactly once. Nobody looks into the camera. Any other 
 
 [AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on ovens, motorbikes or phones, readable writing on paper, boxes, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Northern or Central Vietnamese accents.
 ```
+
+</details>

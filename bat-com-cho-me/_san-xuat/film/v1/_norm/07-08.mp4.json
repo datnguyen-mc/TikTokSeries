@@ -1,1 +1,1 @@
-{"key": [2, "98691ce0", {}, null, null, ""], "cut": 2.5, "plan": 2.5, "crop": [0, 0], "gain": -5.0, "lufs_in": -14.0}
+{"key": [5, [5, "98691ce0", {}, null, null], -5.0, {}], "cut": 2.5, "plan": 2.5, "crop": [0, 0], "gain": -5.0, "lufs_in": -14.0, "floor": -53.0, "tail": 0.3, "deco": {}}

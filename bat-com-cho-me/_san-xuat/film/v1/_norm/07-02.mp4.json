@@ -1,1 +1,1 @@
-{"key": [2, "8fcdb049", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 7.1, "lufs_in": -34.1}
+{"key": [5, [5, "8fcdb049", {"grade": "eq=brightness=-0.01:contrast=1.05:saturation=0.82:gamma=0.86,colorbalance=rs=-0.04:gs=-0.01:bs=0.08:rm=-0.02:bm=0.04"}, null, null], 2.1, {}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 2.1, "lufs_in": -34.1, "floor": -46.8, "tail": 0.0, "deco": {}}

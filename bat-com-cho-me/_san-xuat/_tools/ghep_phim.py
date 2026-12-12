@@ -33,58 +33,114 @@ W, H, FPS, SR = 1280, 720, 24, 48000
 SHOTS = {x["shot"]: x for x in json.load(open(os.path.join(FILM, "shots.json"), encoding="utf-8"))}
 PICKS = json.load(open(os.path.join(FILM, "picks.json"), encoding="utf-8"))
 
-TITLE = "BÁT CƠM CHỜ MẸ"
-# Tua trước 8 giây (CAU_CHUYEN): (shot, giây bắt đầu, độ dài). Chỉ dùng khi đã có đủ cả ba shot.
-COLD_OPEN = [("13-03", 0.5, 3.0), ("13-04", 0.5, 2.5), ("13-09", 0.5, 2.5)]
-# Thẻ thời gian/nơi chốn (trục thời gian trong CAU_CHUYEN). Khoá là shot mốc; thẻ hiện trên shot đầu tiên có mặt từ mốc đó.
-CARDS = {
-    "01-02": "Tối thứ Năm, giữa tháng Mười",
-    "02-01": "Chiều thứ Sáu · Tiệm cầm đồ thị trấn",
-    "03-01": "Sáng thứ Bảy",
-    "04-01": "Trưa thứ Bảy",
-    "05-01": "Khuya thứ Tư tuần sau",
-    "06-01": "Tối thứ Bảy, đầu tháng Mười Một",
-    "07-01": "Khuya cùng đêm",
-    "08-01": "Giữa tháng Mười Một",
-    "09-01": "Tối cùng ngày · Tiệm cầm đồ",
-    "10-01": "Chiều thứ Sáu, cuối tháng Mười Một",
-    "11-01": "Tối thứ Năm · Một công trường ở Hà Nội",
-    "12-01": "Đầu tháng Chạp",
-    "13-01": "Đêm 12 tháng Chạp",
-    "14-01": "Rạng sáng 13 tháng Chạp · Trạm y tế xã",
-    "15-01": "Chiều 13 tháng Chạp",
-    "16-01": "Sáng rằm tháng Chạp",
-    "17-01": "Tối rằm tháng Chạp",
-    "18-01": "Ba tháng sau · Mùa hoa gạo",
+TITLE = ""
+# Dựng thuần điện ảnh: KHÔNG chèn title, KHÔNG thẻ thời gian, KHÔNG tên nhân vật — chỉ hiệu ứng & chuyển cảnh
+COLD_OPEN = []
+CARDS = {}
+NAMES = {}
+
+# Các điểm nhảy thời gian/montage hoặc đổi trang phục ngay trong cùng 1 cảnh (áp mờ chuyển nhịp 0,25 s)
+MONTAGE_CUTS = {
+    ("01-09", "01-10"),
+    ("03-05", "03-06"),                                   # đổi áo công trình -> áo sơ mi kẻ
+    ("04-05", "04-06"),                                   # ngoài rào tre -> trong nhà
+    ("05b-01", "05b-02"),                                 # công trường -> lán trại đổi áo phông
+    ("05b-08", "05b-09"), ("05b-09", "05b-10"),
+    ("06-01", "06-02"), ("06-07", "06-08"),               # đổi áo len xám; cổng -> karaoke
+    ("10-08", "10-09"),                                   # chiều mưa -> tối viết sổ
+    ("11b-05", "11b-06"), ("11b-07", "11b-08"), ("11b-09", "11b-10"),
+    ("12-01", "12-02"), ("12-02", "12-03"), ("12-03", "12-04"), ("12-04", "12-05"),
+    ("15-08", "15-09"),
+    ("15b-05", "15b-06"), ("15b-08", "15b-09"),           # chợ xe ngày -> công trường đêm
+    ("17-07", "17-08"),
+    ("17b-03", "17b-04"),
+    ("17c-08", "17c-09"), ("17c-09", "17c-10"),
+    ("17d-02", "17d-03"), ("17d-08", "17d-09"), ("17d-09", "17d-10"),  # Hà Nội -> sáng xuân làng quê
+    ("18-01", "18-02"), ("18-03", "18-04"), ("18-04", "18-05"), ("18-05", "18-06"),
 }
-# Tên nhân vật ở lần xuất hiện đầu (góc dưới trái)
-NAMES = {
-    "01-03": "Na · 12 tuổi, học lớp 7",
-    "01-04": "Bin · 6 tuổi, em trai Na",
-    "01-06": "Chị Huệ · mẹ của Na và Bin",
-    "01-08": "Bà Tư Liên · chủ chiếu bài trong xóm",
-    "01-09": "Long · chủ tiệm cầm đồ thị trấn",
-    "03-01": "Anh Thật · thợ xây, cuối tuần mới về",
-    "04-01": "Bà Sáu · mẹ anh Thật, nhà sát vách",
-}
-# Chỉnh riêng từng shot (rút ra từ các lần review QC)
+
+NIGHT_EXT  = "eq=brightness=-0.01:contrast=1.05:saturation=0.82:gamma=0.86,colorbalance=rs=-0.04:gs=-0.01:bs=0.08:rm=-0.02:bm=0.04"
+NIGHT_ST   = "eq=brightness=-0.03:contrast=1.06:saturation=0.80:gamma=0.82,colorbalance=rs=-0.04:bs=0.09:rm=-0.03:bm=0.06"
+NIGHT_RAIN = "eq=brightness=-0.04:contrast=1.08:saturation=0.74:gamma=0.72,colorbalance=rs=-0.07:gs=-0.01:bs=0.14:rm=-0.06:gm=0.00:bm=0.10"
+DIM_INT    = "eq=brightness=-0.14:contrast=1.12:saturation=0.82:gamma=0.80,colortemperature=temperature=5200"
+
+# Chỉnh riêng từng shot (rút ra từ toàn bộ QC + review logic 262 shot)
 #   ss: giây bắt đầu trong clip · cut: độ dài dùng (ghi đè cut_s) · nosmart: không nới điểm cắt
 #   blur: [x, y, w, h] vùng làm mờ (khung 1280x720) · grade: bộ lọc màu · vin/vout: mờ hình vào/ra (giây)
 EDIT = {
     "01-06": {"cut": 3.3},
-    "01-09": {"vout": 0.25},                      # mờ qua 01-10: báo thời gian trôi (sới đã tan)
-    "01-10": {"vin": 0.25},
-    "01-11": {"ss": 4.0, "cut": 2.0},             # tạm dùng 2 giây cuối tới khi có bản tạo lại
     "02-06": {"cut": 3.0, "nosmart": True, "blur": [600, 100, 170, 110]},
     "03-06": {"grade": "eq=saturation=0.82:contrast=0.94:brightness=0.02,colortemperature=temperature=6300"},
-    "04-01": {"cut": 3.6},                        # câu gọi có thể kéo tới 3,5 s
+    "04-01": {"cut": 3.6},
+    "05-01": {"grade": NIGHT_EXT},
+    "05b-04": {"cut": 4.7},
+    "05b-07": {"cut": 5.3},
+    "06-02": {"grade": DIM_INT},
+    "06-07": {"grade": NIGHT_EXT},
+    "07-02": {"grade": NIGHT_EXT},
+    "07-04": {"cut": 3.95},
+    "07-05": {"grade": NIGHT_EXT},
+    "07-09": {"cut": 5.4, "grade": NIGHT_EXT},
+    "07-10": {"grade": NIGHT_EXT},
+    "07b-05": {"ss": 2.0, "cut": 5.8, "nosmart": True},
+    "09-05": {"cut": 5.4},
+    "10-03": {"cut": 5.95, "nosmart": True},
+    "10-07": {"cut": 3.6},
+    "11-05": {"grade": NIGHT_ST},
+    "11-06": {"grade": NIGHT_ST},
+    "11b-02": {"cut": 5.6},
+    "11b-03": {"cut": 6.2},
+    "11b-05": {"grade": NIGHT_ST},
+    "11b-11": {"ss": 0.0, "cut": 6.0, "nosmart": True, "grade": NIGHT_ST},
+    "13-01": {"grade": NIGHT_RAIN},
+    "13-02": {"cut": 4.4},
+    "13-03": {"cut": 4.4},
+    "13-05": {"cut": 4.2},
+    "13-06": {"cut": 5.2},
+    "13-07": {"cut": 4.5},
+    "14-07": {"cut": 4.2},
+    "14-09": {"cut": 5.0},
+    "14-11": {"cut": 6.8},
+    "14b-02": {"cut": 8.1},
+    "14b-08": {"cut": 6.2},
+    "15-02": {"cut": 4.3},
+    "15-03": {"cut": 3.95, "nosmart": True},
+    "15-05": {"cut": 7.0},
+    "15-07": {"cut": 5.5},
+    "15b-05": {"ss": 5.6, "cut": 4.2, "nosmart": True},
+    "16-03": {"cut": 2.5, "nosmart": True},
+    "16-04": {"cut": 4.8},
+    "16-06": {"cut": 3.95, "nosmart": True},
+    "16-08": {"cut": 4.0},
+    "16-09": {"cut": 5.2},
+    "16b-01": {"cut": 8.3},
+    "16b-03": {"cut": 7.9},
+    "16b-05": {"cut": 6.4},
+    "16b-07": {"cut": 7.5},
+    "17-10": {"cut": 3.8},
+    "17b-06": {"cut": 6.7},
+    "17b-07": {"cut": 7.8},
+    "17b-10": {"cut": 6.5},
+    "17c-07": {"cut": 7.0},
+    "17c-09": {"cut": 5.2},
+    "17c-10": {"grade": DIM_INT},
+    "17d-01": {"cut": 8.8},
+    "17d-05": {"cut": 5.6},
+    "17d-07": {"cut": 9.6},
+    "18-04": {"cut": 5.7},
 }
-CUT_SHOTS = set()
-BLACK_BETWEEN_SCENES = 0.5
-SCENE_FADE = 0.3           # mờ ra/vào ở ranh giới cảnh
-END_FADE = 1.2
-TAIL = 0.3                 # nối đuôi tiếng qua điểm cắt
-VER = 4
+CUT_SHOTS = {"13-10"}          # bỏ 13-10 bị lỗi mất em Bin trên yên xe; 13-09 (8s) nối thẳng dip-to-black sang 14-01 trạm xá
+BLACK_BETWEEN_SCENES = 0.30
+SCENE_FADE = 0.35          # dip-to-black mượt giữa các cảnh (0,35s out + 0,30s đen + 0,35s in)
+MONTAGE_FADE = 0.25        # chuyển nhịp thời gian/bối cảnh trong cùng cảnh
+OPEN_FADE = 0.60
+END_FADE = 1.20
+TAIL = 0.3                 # nối đuôi tiếng qua điểm cắt trong cùng cảnh
+VER = 5
+
+
+def sc_of(c):
+    return c.rsplit("-", 1)[0]
 
 
 def _font(names):
@@ -222,7 +278,7 @@ def gains(stats):
     out = {}
     by_scene = {}
     for c, st in stats.items():
-        by_scene.setdefault(c[:2], []).append(c)
+        by_scene.setdefault(sc_of(c), []).append(c)
     for sc, cs in by_scene.items():
         ref = []
         for c in cs:
@@ -252,31 +308,26 @@ def order_available():
 
 
 def decorations(av, cold):
-    """Chữ và mờ hình cho từng shot, theo vị trí trong phim."""
+    """Hiệu ứng chuyển cảnh mượt cho từng shot (TUYỆT ĐỐI KHÔNG chèn chữ/title)."""
     deco = {c: {} for c in av}
     if not av:
         return deco
-    deco[av[0]]["title"] = True
-    if not cold:
-        deco[av[0]]["vin"] = 0.8
-    names = dict(NAMES); cards = dict(CARDS)
+    deco[av[0]]["vin"] = OPEN_FADE
     for i, c in enumerate(av):
         e = EDIT.get(c, {})
-        if c in names:
-            deco[c]["name"] = names.pop(c)
-        for k in sorted(list(cards)):
-            if k <= c:
-                deco[c]["card"] = cards.pop(k)      # thẻ mốc gần nhất (mốc bị thiếu thì hiện ở shot kế tiếp)
-                deco[c]["cs"] = 2                   # kiểu thẻ: chữ có nền mờ để đọc được trên trời sáng
-        first = i == 0 or av[i - 1][:2] != c[:2]
-        last = i == len(av) - 1 or av[i + 1][:2] != c[:2]
+        first = i == 0 or sc_of(av[i - 1]) != sc_of(c)
+        last = i == len(av) - 1 or sc_of(av[i + 1]) != sc_of(c)
         if first and i > 0:
             deco[c]["vin"] = SCENE_FADE
         if last and i < len(av) - 1:
             deco[c]["vout"] = SCENE_FADE
+            deco[c]["aout"] = SCENE_FADE
+        if i > 0 and (av[i - 1], c) in MONTAGE_CUTS:
+            deco[av[i - 1]].setdefault("vout", MONTAGE_FADE)
+            deco[c].setdefault("vin", MONTAGE_FADE)
         if i == len(av) - 1:
             deco[c]["vout"] = END_FADE; deco[c]["aout"] = END_FADE
-        for k in ("vin", "vout"):
+        for k in ("vin", "vout", "aout"):
             if k in e:
                 deco[c][k] = e[k]
     return deco
@@ -335,7 +386,7 @@ def norm_key(c, st, gain, dc):
 
 def plan_jobs():
     av = order_available()
-    cold = all(src(c) for c, _, _ in COLD_OPEN)
+    cold = bool(COLD_OPEN) and all(src(c) for c, _, _ in COLD_OPEN)
     jobs = [(c, None, None, "") for c in av]
     if cold:
         jobs += [(c, ss, d, "_cold") for c, ss, d in COLD_OPEN]
@@ -413,7 +464,7 @@ def concat():
         segs += [(os.path.join(NORM, f"{c}_cold.mp4"), None) for c, _, _ in COLD_OPEN]
         segs += [(black(0.5), None), (card("_card_haithangtruoc.mp4", "Hai tháng trước"), None)]
     for i, c in enumerate(av):
-        if i and av[i - 1][:2] != c[:2]:
+        if i and sc_of(av[i - 1]) != sc_of(c):
             segs.append((black(), None))
         segs.append((os.path.join(NORM, f"{c}.mp4"), c))
     for s_, _ in segs:
@@ -424,7 +475,7 @@ def concat():
     lst = os.path.join(NORM, "list.txt")
     open(lst, "w").writelines(f"file '{s_}'\n" for s_, _ in segs)
     vtmp = os.path.join(NORM, "_v.mp4"); araw = os.path.join(NORM, "_a.raw"); anorm = os.path.join(NORM, "_a.wav")
-    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-an", "-vf", f"setpts=N/({FPS}*TB)", "-vsync", "passthrough",
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-an", "-vf", f"setpts=N/({FPS}*TB)", "-fps_mode", "passthrough",
          "-video_track_timescale", "24000", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", vtmp])
     # Tiếng: ghép chính xác từng mẫu theo số khung hình của từng đoạn; trộn đuôi tiếng của shot trước vào đầu shot sau cùng cảnh
     edl = []; t = 0.0; prev = None
@@ -434,7 +485,7 @@ def concat():
             raw = subprocess.run(["ffmpeg", "-v", "error", "-i", s_, "-vn", "-ac", "2", "-ar", str(SR), "-af", f"apad,atrim=end_sample={ns}",
                                   "-f", "s16le", "-"], capture_output=True).stdout
             a = np.frombuffer(raw, np.int16).astype(np.int32).reshape(-1, 2).copy()
-            if c and prev and prev[:2] == c[:2]:
+            if c and prev and sc_of(prev) == sc_of(c):
                 tp = os.path.join(NORM, f"{prev}.tail.raw")
                 pj = json.load(open(os.path.join(NORM, f"{prev}.mp4.json")))
                 if pj.get("tail", 0) > 0 and os.path.exists(tp):

@@ -35,9 +35,8 @@ FONT_SERIF_B = "/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf"
 if not os.path.exists(FONT_REG):
     FONT_REG = FONT_SERIF
 
-# Overlay chữ trên hình theo QUY_TAC_SAN_XUAT.md
+# Overlay chữ trên hình: V8 bỏ nhãn thời gian mở cảnh ("6 giờ 40 sáng"), chỉ giữ 2 bong bóng tin nhắn điện thoại nội truyện
 OVERLAYS = {
-    "01-01": ("6 giờ 40 sáng", 0.25, 2.55, "bottom_left"),
     "05-17": ("Tin nhắn cũ · Liên: Để em", 1.0, 5.2, "bubble"),
     "08-23": ("Liên (hôm qua): Mẹ ơi, mai con dùng bếp tới trưa nha mẹ.", 0.6, 5.2, "bubble"),
 }
@@ -476,9 +475,36 @@ def build_cold_open():
     co5, _ = cut_norm_seg("_co_05", "01-18", 0.0, 2.75)
     segs.append(co5)
 
-    # Beat 6 (3.25s): Cắt đen + tiếng 'TING!' chuông lò nướng + Tựa phim CÁI LÒ TRONG BẾP
-    segs.append(make_title_with_ding("_title_ding.mp4", "CÁI LÒ TRONG BẾP", d=3.25, size=62, bold=True))
+    # V8: Bỏ thẻ chữ tựa phim CÁI LÒ TRONG BẾP — nối liền 1 mạch từ Cold Open thẳng vào Cảnh 01
     return segs
+
+
+def apply_edge_fade(src_mp4, tag, fade_in=0.0, fade_out=0.0):
+    """Tạo bản bọc chuyển tối mượt đầu/cuối ngay trên khung hình (giữ nguyên số khung CFR 24fps, 0 B-frame, không chèn khung đen tĩnh)."""
+    nfr = int(run([
+        "ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets",
+        "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", src_mp4
+    ]).stdout.strip())
+    d = nfr / FPS
+    dst = os.path.join(NORM, f"_edge_{tag}.mp4")
+    vf, af = [], []
+    if fade_in > 0:
+        vf.append(f"fade=t=in:st=0:d={fade_in:.3f}")
+        af.append(f"afade=t=in:st=0:d={fade_in:.3f}")
+    if fade_out > 0:
+        st = max(0.0, d - fade_out)
+        vf.append(f"fade=t=out:st={st:.3f}:d={fade_out:.3f}")
+        af.append(f"afade=t=out:st={st:.3f}:d={fade_out:.3f}")
+    vf.append("format=yuv420p")
+    af.append(f"aresample={SR},apad,atrim=end_sample={nfr * SR // FPS}")
+    run([
+        "ffmpeg", "-y", "-v", "error", "-i", src_mp4,
+        "-frames:v", str(nfr), "-vf", ",".join(vf), "-af", ",".join(af), "-t", f"{d:.6f}",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-bf", "0",
+        "-r", str(FPS), "-fps_mode", "cfr", "-video_track_timescale", "24000",
+        "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", dst
+    ])
+    return dst
 
 
 def make_card(fname, text, d=2.2, size=48, bold=False):
@@ -614,14 +640,16 @@ def build_sequence(start_code=None, end_code=None, include_cards=True):
     segs = []
     last_sc = None
 
-    card_10 = make_card("_card_10.mp4", "Chiều hôm sau", d=2.2, size=46) if include_cards else None
-    card_11 = make_card("_card_11.mp4", "Ba tuần sau", d=2.2, size=46) if include_cards else None
-    blk_sc = make_black(0.4)
-    blk_end = make_black(2.0)
-
-    # Cold Open 18.5s + Tựa phim kèm chuông lò ngay đầu bản full (Phương án A)
-    if include_cards and start_code is None:
-        segs.extend(build_cold_open())
+    # V10: Bỏ hoàn toàn phân cảnh giới thiệu mở đầu (Cold Open) và bỏ toàn bộ thẻ chữ chuyển cảnh + khung đen tĩnh.
+    # Phim vào thẳng 01-01 liền 1 mạch từ đầu tới cuối; chỉ dùng fade mượt trực tiếp trên khung ở đầu/cuối phim và 2 bước nhảy ngày.
+    full_edge_fades = {
+        "01-01": (0.35, 0.0),   # Fade-in mở đầu phim trực tiếp vào hẻm sáng sớm (00:00)
+        "09-27": (0.0, 0.35),   # Dip cuối Cảnh 09 trước bước nhảy chiều hôm sau
+        "10-01": (0.35, 0.0),   # Mở mượt Cảnh 10 (Chiều hôm sau)
+        "10-28": (0.0, 0.35),   # Dip cuối Cảnh 10 trước bước nhảy ba tuần sau
+        "11-01": (0.35, 0.0),   # Mở mượt Cảnh 11 (Ba tuần sau)
+        "11-24": (0.0, 0.85),   # Fade-out mượt kết phim (không chèn màn đen thừa)
+    }
 
     for s in pic_shots:
         code = s["shot"]
@@ -635,20 +663,16 @@ def build_sequence(start_code=None, end_code=None, include_cards=True):
                 break
             continue
 
-        if include_cards and last_sc and sc != last_sc:
-            if sc == "10":
-                segs.append(card_10)
-            elif sc == "11":
-                segs.append(card_11)
-            else:
-                segs.append(blk_sc)
-
         if code in vo_replace:
             rep = vo_replace[code]
             if rep is not None:
                 segs.append(rep)
         else:
-            segs.append(os.path.join(NORM, f"{code}.mp4"))
+            seg_p = os.path.join(NORM, f"{code}.mp4")
+            if include_cards and start_code is None and code in full_edge_fades:
+                fi, fo = full_edge_fades[code]
+                seg_p = apply_edge_fade(seg_p, code, fade_in=fi, fade_out=fo)
+            segs.append(seg_p)
 
         # Chèn clip nối đẹp khiêng lò lên xe đẩy giữa 10-24 và 10-25
         if code == "10-24" and PICKS.get("_EXTRA_10_24B", {}).get("clip"):
@@ -658,8 +682,6 @@ def build_sequence(start_code=None, end_code=None, include_cards=True):
         if end_code and code == end_code:
             break
 
-    if include_cards and end_code is None:
-        segs.append(blk_end)  # Cắt đen không thẻ chữ theo QUY_TAC_SAN_XUAT.md
     return segs
 
 

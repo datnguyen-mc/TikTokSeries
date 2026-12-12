@@ -1,1 +1,1 @@
-{"key": [2, "0d59396e", {}, null, null, ""], "cut": 6.0, "plan": 6, "crop": [0, 0], "gain": -5.1, "lufs_in": -21.9}
+{"key": [5, [5, "0d59396e", {}, null, null], 1.9, {"vout": 0.35, "aout": 0.35, "vin": 0.25}], "cut": 6.0, "plan": 6, "crop": [0, 0], "gain": 1.9, "lufs_in": -21.9, "floor": -47.1, "tail": 0.0, "deco": {"vout": 0.35, "aout": 0.35, "vin": 0.25}}

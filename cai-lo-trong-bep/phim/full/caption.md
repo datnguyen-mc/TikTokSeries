@@ -28,18 +28,17 @@ Không ai trong căn nhà ấy là người xấu. Mẹ lo cái mái dột sát 
 Liên không đòi thắng. Cô chỉ đòi được hỏi trước.
 
 ⏱ CHƯƠNG
-00:00 Mở đầu · Lò nướng cô Thu bán
-00:22 6 giờ 40 sáng · Người lạ gõ cửa
-01:59 Bốn triệu hai
-04:14 Ba hộp xôi
-06:26 Vợ em đồng ý rồi
-08:42 Nói kẹt xe đi
-10:42 Em hỏi anh ba lần
-14:02 Trái trứng bảy lạng
-16:00 Con ăn gì chưa
-18:22 Anh nói dối
-21:03 Chiều hôm sau · Đi chậm thôi
-23:59 Ba tuần sau · Nửa trái cam
+00:00 6 giờ 40 sáng · Người lạ gõ cửa
+01:37 Bốn triệu hai
+03:51 Ba hộp xôi
+06:03 Vợ em đồng ý rồi
+08:18 Nói kẹt xe đi
+10:17 Em hỏi anh ba lần
+13:37 Trái trứng bảy lạng
+15:35 Con ăn gì chưa
+17:57 Anh nói dối
+20:38 Chiều hôm sau · Đi chậm thôi
+23:31 Ba tuần sau · Nửa trái cam
 
 🎭 NHÂN VẬT
 Liên (29): làm bánh tại nhà, quen tính đường xoay xở trước khi tính chuyện nổi giận

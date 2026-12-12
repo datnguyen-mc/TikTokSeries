@@ -1,1 +1,1 @@
-{"key": [2, "701b786f", {}, null, null, ""], "cut": 10.0, "plan": 10, "crop": [0, 0], "gain": 2.1, "lufs_in": -29.1}
+{"key": [5, [5, "701b786f", {}, null, null], -2.9, {"vin": 0.25}], "cut": 10.0, "plan": 10.0, "crop": [0, 0], "gain": -2.9, "lufs_in": -29.1, "floor": -32.5, "tail": 0.0, "deco": {"vin": 0.25}}

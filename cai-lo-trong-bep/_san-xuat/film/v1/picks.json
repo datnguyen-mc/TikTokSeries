@@ -29,9 +29,10 @@
   "01-05": {
     "clip": "CL_01-05_v4.mp4",
     "status": "PASS",
-    "note": "V7: thay bằng bản CL_01-05_v4.mp4 đặt khay bột phẳng chắc trên bàn gỗ (4.00s–7.25s = 3.25s: san bột → ngoái nhìn lò bạc sáng đèn nối mượt sang 01-06)",
-    "trim_start": 4.0,
-    "trim_end": 7.25
+    "note": "V10: cắt cận từ cổ áo xuống bàn gỗ (0.50s–3.50s = 3.00s, crop 62% bám đáy) giữ trọn lò bạc + thau hứng nước + khay bột đặt phẳng & đôi tay Liên san bột, loại sạch phần mặt lệch nhân vật để 01-07 lộ mặt thật chuẩn của Liên",
+    "trim_start": 0.5,
+    "trim_end": 3.5,
+    "custom_crop": "crop=iw*0.62:ih*0.62:iw*0.07:ih*0.38"
   },
   "01-06": {
     "clip": "CL_01-06_v1.mp4",
@@ -188,7 +189,8 @@
   "02-12": {
     "clip": "CL_02-12_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V9: crop 92% loại sạch vệt sáng lỗi góc trái trên (tuỳ chọn tạo lại Flow để khớp vị trí lò sau lưng)",
+    "custom_crop": "crop=iw*0.92:ih*0.92:iw*0.08:ih*0.04"
   },
   "02-13": {
     "clip": "CL_02-13_v1.mp4",
@@ -428,7 +430,8 @@
   "04-13": {
     "clip": "CL_04-13_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V9: khôi phục trim_end=7.0s lấy đủ 0,8s nhịp thở tự nhiên sau 'Vợ anh đồng ý hồi nào?'",
+    "trim_end": 7.0
   },
   "04-14": {
     "clip": "CL_04-14_v1.mp4",
@@ -618,7 +621,7 @@
     "clip": "CL_06-06_v3.mp4",
     "status": "PASS",
     "note": "V6: cắt cứng tại 5.20s đúng rãnh lặng -44dB sau 'hả?', loại sạch 100% đuôi lặp 'Cả hai...' ở 5.275s–5.75s",
-    "trim_end": 5.20
+    "trim_end": 5.2
   },
   "06-07": {
     "clip": "CL_06-07_v1.mp4",
@@ -629,7 +632,7 @@
     "clip": "CL_06-08_v1.mp4",
     "status": "PASS",
     "note": "V6: nới đuôi lên 9.80s lấy thêm 0.55s nhịp thở phòng im tự nhiên (-55..-60dB) sau chữ 'không?'",
-    "trim_end": 9.80
+    "trim_end": 9.8
   },
   "06-09": {
     "clip": "CL_06-09_v2.mp4",
@@ -655,12 +658,14 @@
   "06-13": {
     "clip": "CL_06-13_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V9: crop 84% lệch phải loại hoàn toàn vai áo sơ mi xanh nhạt của Minh lọt mép trái (Minh chưa bước vào nhà cho tới 06-19)",
+    "custom_crop": "crop=iw*0.84:ih*0.84:iw*0.16:ih*0.04"
   },
   "06-14": {
     "clip": "CL_06-14_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V9: crop 90% lệch trái loại hoàn toàn mép mặt Minh lọt mép phải trước khi Minh vào nhà",
+    "custom_crop": "crop=iw*0.90:ih*0.90:0:ih*0.04"
   },
   "06-15": {
     "clip": "CL_06-15_v2.mp4",
@@ -807,7 +812,8 @@
   "07-12": {
     "clip": "CL_07-12_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V9: crop 88% lệch phải loại hoàn toàn vai áo hoa lạ mép trái ở đầu cảnh",
+    "custom_crop": "crop=iw*0.88:ih*0.88:iw*0.12:ih*0.04"
   },
   "07-13": {
     "clip": "CL_07-13_v1.mp4",
@@ -817,7 +823,8 @@
   "07-14": {
     "clip": "CL_07-14_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V9: crop 89% lệch trái loại hoàn toàn cánh tay và quần đàn ông lạ lọt mép phải trong bếp chị Hương",
+    "custom_crop": "crop=iw*0.89:ih*0.89:0:ih*0.05"
   },
   "07-15": {
     "clip": "CL_07-15_v1.mp4",
@@ -899,7 +906,8 @@
   "08-11": {
     "clip": "CL_08-11_v3.mp4",
     "status": "PASS",
-    "note": "Thoại: lặp 'tốn bao nhiêu? Tốn bao nhiêu?'"
+    "note": "V9: crop 90% lệch phải loại hoàn toàn vai áo kem của Liên lọt mép trái (Liên đang ở nhà chị Hương suốt Cảnh 08)",
+    "custom_crop": "crop=iw*0.90:ih*0.90:iw*0.10:ih*0.04"
   },
   "08-12": {
     "clip": "CL_08-12_v1.mp4",
@@ -942,9 +950,12 @@
     "note": ""
   },
   "08-20": {
-    "clip": "CL_08-20_v1.mp4",
+    "clip": "CL_08-20_v4a.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V8: thay bằng CL_08-20_v4a.mp4 (0.50s–4.50s = 4.00s) Minh cầm đúng khay nhôm bánh chuối vàng khớp 08-18/08-22, crop 88% bám góc trái-trên giữ trọn tóc & khay bánh, bỏ lò thừa mép phải",
+    "trim_start": 0.5,
+    "trim_end": 4.5,
+    "custom_crop": "crop=iw*0.88:ih*0.88:0:0"
   },
   "08-21": {
     "clip": "CL_08-21_v4_local.mp4",
@@ -1166,7 +1177,8 @@
   "10-13": {
     "clip": "CL_10-13_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V9: crop 90% lệch trái loại hoàn toàn vai áo trắng lạ mép phải (chỉ có bà Thu áo chấm bi xanh đậm)",
+    "custom_crop": "crop=iw*0.90:ih*0.90:0:ih*0.04"
   },
   "10-14": {
     "clip": "CL_10-14_v1.mp4",
@@ -1225,19 +1237,24 @@
     "note": ""
   },
   "10-25": {
+    "clip": "CL_10-25_v1.mp4",
+    "status": "PASS",
+    "note": "Minh + Liên khiêng lò lên xe đẩy (đồng bộ đánh số shots.json mới thay _EXTRA_10_24B)"
+  },
+  "10-26": {
     "clip": "CL_10-26_v1.mp4",
     "status": "PASS",
     "note": ""
   },
-  "10-26": {
+  "10-27": {
     "clip": "CL_10-27_v1.mp4",
     "status": "PASS",
     "note": ""
   },
-  "10-27": {
+  "10-28": {
     "clip": "CL_10-27_v3.mp4",
     "status": "PASS",
-    "note": "CRITICAL Đạo cụ (CL 10-28 trên Flow): xe đẩy biến thành bánh ngọt, mất chiếc lò bạc"
+    "note": "CRITICAL Đạo cụ (CL 10-28 trên Flow): xe đẩy mang đúng chiếc lò bạc ra hiên"
   },
   "11-01": {
     "clip": "CL_11-01_v1.mp4",
@@ -1324,7 +1341,8 @@
   "11-16": {
     "clip": "CL_11-16_v1.mp4",
     "status": "PASS",
-    "note": ""
+    "note": "V9: crop 93% lệch trái loại hoàn toàn mép chữ đỏ dán tường bên phải",
+    "custom_crop": "crop=iw*0.93:ih*0.93:0:ih*0.03"
   },
   "11-17": {
     "clip": "CL_11-17_v3.mp4",
@@ -1366,10 +1384,5 @@
     "clip": "CL_11-24_v3.mp4",
     "status": "PASS",
     "note": "Đổi trang phục Liên sang LI3 + sửa lỗi mất chiếc lò bạc ở cảnh kết 15s"
-  },
-  "_EXTRA_10_24B": {
-    "clip": "CL_10-25_v1.mp4",
-    "status": "BONUS_PASS",
-    "note": "Clip chuyển nhịp đẹp (Minh + Liên khiêng lò lên xe đẩy giữa 10-24 và 10-25)"
   }
 }

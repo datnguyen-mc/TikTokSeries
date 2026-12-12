@@ -1,1 +1,1 @@
-{"key": [2, "a0528302", {}, null, null, ""], "cut": 8.0, "plan": 8, "crop": [0, 0], "gain": 5.7, "lufs_in": -32.7}
+{"key": [5, [5, "a0528302", {}, null, null], 0.7, {"vout": 0.25}], "cut": 8.0, "plan": 8.0, "crop": [0, 0], "gain": 0.7, "lufs_in": -32.7, "floor": -39.2, "tail": 0.0, "deco": {"vout": 0.25}}

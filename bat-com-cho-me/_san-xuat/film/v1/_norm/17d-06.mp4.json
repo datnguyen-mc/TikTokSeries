@@ -1,1 +1,1 @@
-{"key": [2, "df804ef6", {}, null, null, ""], "cut": 8.0, "plan": 8, "crop": [0, 0], "gain": 0.8, "lufs_in": -27.8}
+{"key": [5, [5, "df804ef6", {}, null, null], 7.4, {}], "cut": 8.0, "plan": 8.0, "crop": [0, 0], "gain": 7.4, "lufs_in": -27.8, "floor": -55.1, "tail": 0.0, "deco": {}}

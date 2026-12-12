@@ -1,1 +1,1 @@
-{"sig": [3, "CL_08-11_v3.mp4", 0.0, 7.0, null, false], "cut": 7.0, "crop": [0, 0]}
+{"sig": [3, "CL_08-11_v3.mp4", 0.0, 7.0, null, false, "crop=iw*0.90:ih*0.90:iw*0.10:ih*0.04"], "cut": 7.0, "crop": [0, 0]}

@@ -1,1 +1,1 @@
-{"key": [4, [4, "96e6ed0d", {"grade": "eq=saturation=0.82:contrast=0.94:brightness=0.02,colortemperature=temperature=6300"}, null, null], -3.3, {}], "cut": 3.2916666666666665, "plan": 3.3, "crop": [0, 0], "gain": -3.3, "lufs_in": -15.7, "floor": -47.0, "tail": 0.0, "deco": {}}
+{"key": [5, [5, "96e6ed0d", {"grade": "eq=saturation=0.82:contrast=0.94:brightness=0.02,colortemperature=temperature=6300"}, null, null], -3.3, {"vin": 0.25}], "cut": 3.2916666666666665, "plan": 3.3, "crop": [0, 0], "gain": -3.3, "lufs_in": -15.7, "floor": -47.0, "tail": 0.0, "deco": {"vin": 0.25}}

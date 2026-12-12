@@ -1,1 +1,1 @@
-{"key": [2, "00e924bf", {}, null, null, ""], "cut": 8.0, "plan": 8, "crop": [0, 0], "gain": 10.0, "lufs_in": -38.9}
+{"key": [5, [5, "00e924bf", {}, null, null], 6.9, {"vin": 0.25, "vout": 0.25}], "cut": 8.0, "plan": 8.0, "crop": [0, 0], "gain": 6.9, "lufs_in": -38.9, "floor": -45.9, "tail": 0.0, "deco": {"vin": 0.25, "vout": 0.25}}

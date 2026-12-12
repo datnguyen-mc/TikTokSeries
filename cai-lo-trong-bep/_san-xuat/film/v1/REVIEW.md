@@ -261,3 +261,61 @@ Sau khi quét trực tiếp từng khung hình (`38.212` khung 24fps) và từng
   - `8/8` shorts (`phim/shorts/*.mp4`) giữ nguyên toàn vẹn vì tất cả bắt đầu từ `01-09` trở đi.
   - Đã cập nhật toàn bộ mốc chương YouTube V7 (`+3s` từ Cảnh 02 trở đi) trong `phim/full/caption.md`.
 - **Còn lại (tuỳ chọn):** Chỉ còn duy nhất **`01-13`** (lỗi rõ duy nhất còn lại) + 6 shot siêu nhẹ trong `CAN_TAO_7_SHOT_CUOI.md`.
+
+---
+
+## 11. Cập nhật Vòng 8 (V8) — Dựng liền 1 mạch (bỏ toàn bộ title chuyển cảnh & màn đen tĩnh) + tích hợp `CL_08-20_v4a.mp4` (11/12/2026)
+
+- **Dựng liền 1 mạch theo yêu cầu (không thẻ title chuyển cảnh, không khung đen tĩnh):**
+  - Bỏ hoàn toàn 3 thẻ chữ nền đen chuyển cảnh (`CÁI LÒ TRONG BẾP`, `Chiều hôm sau`, `Ba tuần sau`), bỏ nhãn thời gian `6 giờ 40 sáng` trên `01-01` và bỏ toàn bộ các đoạn màn đen tĩnh giữa cảnh (`blk_sc`) & cuối phim (`blk_end`).
+  - Nối thẳng liền 1 mạch giữa các cảnh cùng buổi sáng (`01 → 09`), chỉ dùng hiệu ứng dip-to-black mượt trực tiếp ngay trên khung hình (`0,25s–0,35s`, `0` khung đen tĩnh chèn thêm) tại 3 bước nhảy thời gian lớn (`Cold Open → 01-01`, `09-27 → 10-01`, `10-28 → 11-01`), cùng fade-in `0,35s` mở đầu và fade-out `0,85s` kết phim (giữ lại 2 bong bóng tin nhắn điện thoại nội truyện ở `05-17` & `08-23`).
+- **Tích hợp clip mới `08-20 · Anh nhìn mẹ` (`CL_08-20_v4a.mp4`):**
+  - Tải 2 bản `720p` gốc từ Flow, chọn `CL_08-20_v4a.mp4` (`0.50s–4.50s = 4,00s`, `crop=iw*0.88:ih*0.88:0:0`): Minh cầm đúng khay nhôm bánh chuối vàng khớp `08-18`/`08-22` (thay khay gỗ rỗng cũ), giữ đủ khoảng đầu tóc & bỏ góc lò nhỏ thừa mép phải (`avg MAD = 0,43`, `max MAD = 0,68`).
+  - Đồng bộ lại mã `10-25..10-28` trong `picks.json` theo `shots.json` mới (gộp gọn `_EXTRA_10_24B` vào đúng `10-25`).
+- **Kiểm chứng trực tiếp trên các file đầu ra V8:**
+  - **Bản full (`phim/full/Cai_Lo_Trong_Bep_FULL.mp4`):** `26:21.62` (`1581,625s`, `37.959` khung, `498,8 MB`), `24/1 = 24/1`, `bf = 0`, `moov ctts = 0`, **`0/37.959` lệch PTS/DTS**, **`0` lỗi gói tiếng**, **`-16,1 LUFS / -1,4 dBTP`**, **`0` thẻ title**, **`0` khoảng đen `>=0,25s` (`blackdetect`)**, **`0` khoảng lặng số `<-75 dB` (`>=0,25s`)** trên toàn phim. Xem ảnh đối chiếu trực tiếp tại [proof_v8_continuous_from_full.jpg](review/full_audit_v8/proof_v8_continuous_from_full.jpg).
+  - **Shorts cập nhật:** `02_vo-em-dong-y-roi.mp4` (`75,21s`, `-14,5 LUFS / -1,7 dBTP`, `0` lỗi) và `05_con-an-gi-chua.mp4` (`64,71s`, có `08-20` mới, `-15,3 LUFS / -1,8 dBTP`, `0` lỗi).
+  - Đã cập nhật toàn bộ mốc chương YouTube V8 trong `phim/full/caption.md`.
+- **Phần còn lại (tuỳ chọn nếu bạn muốn tạo thêm trên Flow):** `01-13` (lỗi rõ duy nhất còn lại) + 4 shot siêu nhẹ (`02-11`, `04-08`, `04-20`, `06-03`) trong `CAN_TAO_7_SHOT_CUOI.md`.
+
+---
+
+## 12. Cập nhật Vòng 9 (V9) — Rà soát logic toàn diện 265 phân đoạn (37 bảng ảnh + 24fps + 50ms) & vá sạch 9 lỗi cục bộ (11/12/2026)
+
+Đã soi mắt trực tiếp **37 bảng ảnh `đầu / giữa / cuối`** của toàn bộ `265/265` phân đoạn V8 kèm quét `37.959` khung `24fps` và đo ranh giới âm thanh `50ms` + `Whisper`:
+
+### A. 9 lỗi logic / mép khung / đuôi thoại đã vá sạch cục bộ ngay vào bản V9 (`0` tín dụng)
+| # | Shot | Lỗi phát hiện khi soi toàn phim | Cách vá V9 đã kiểm chứng trực tiếp trên V9 FULL |
+|---:|---|---|---|
+| 1 | **`04-13`** | Đuôi *"Vợ anh đồng ý hồi nào?"* bị cắt sát `50ms` do `shots.json` đổi `cut_s=6` | Đặt `trim_end=7.0s` — đo trực tiếp đuôi còn trọn **`0,80s` nền hẻm êm (`-43 dB`)** |
+| 2 | **`06-13`** | Vai áo sơ mi xanh nhạt của Minh lọt mép trái khi Minh chưa bước vào nhà (`06-19` mới vào) | `crop=iw*0.84:ih*0.84:iw*0.16:ih*0.04` — sạch 100% |
+| 3 | **`06-14`** | Mép mặt Minh lọt mép phải khi Minh chưa vào nhà | `crop=iw*0.90:ih*0.90:0:ih*0.04` — sạch 100% |
+| 4 | **`07-12`** | Vai áo hoa lạ (sai trang phục Hương) lọt mép trái đầu cảnh | `crop=iw*0.88:ih*0.88:iw*0.12:ih*0.04` — sạch 100% |
+| 5 | **`07-14`** | Cánh tay & quần đàn ông lạ lọt mép phải trong bếp chị Hương | `crop=iw*0.89:ih*0.89:0:ih*0.05` — sạch 100% |
+| 6 | **`08-11`** | Vai áo kem + tóc Liên lọt mép trái dù Liên đang ở nhà Hương suốt Cảnh 08 | `crop=iw*0.90:ih*0.90:iw*0.10:ih*0.04` — sạch 100% |
+| 7 | **`10-13`** | Vai phụ nữ áo trắng lạ lọt mép phải (chỉ có bà Thu chấm bi xanh đậm) | `crop=iw*0.90:ih*0.90:0:ih*0.04` — sạch 100% |
+| 8 | **`11-16`** | Mép chữ đỏ dán tường bên phải | `crop=iw*0.93:ih*0.93:0:ih*0.03` — sạch 100% |
+| 9 | **`02-12`** | Vệt sáng khung lỗi góc trái trên | `crop=iw*0.92:ih*0.92:iw*0.08:ih*0.04` — sạch 100% |
+
+- **Kiểm chứng trực tiếp V9:**
+  - **Bản full (`phim/full/Cai_Lo_Trong_Bep_FULL.mp4`):** `26:22.42` (`1582,417s`, `37.978` khung, `498,5 MB`), `24/1 = 24/1`, `bf = 0`, `moov ctts = 0`, `pts = 0/0`, `a = 0`, **`-16,1 LUFS / -1,4 dBTP`**, dựng liền 1 mạch không thẻ title chuyển cảnh. Ảnh kiểm chứng 8 cảnh crop tại [proof_v9_8crops_from_full.jpg](review/full_audit_v9/proof_v9_8crops_from_full.jpg).
+  - **4 shorts cập nhật đồng bộ:** `02_vo-em-dong-y-roi.mp4`, `04_trai-trung-bay-lang.mp4`, `07_me-xin-loi-con.mp4`, `08_me-vo-duoc-khong.mp4` (tất cả `24/1`, `bf=0`, `ctts=0`, `0` lỗi PTS, `-14,1..-15,0 LUFS`, peak `≤ -1,8 dBTP`).
+  - Đã cập nhật mốc chương YouTube V9 trong `phim/full/caption.md`.
+
+### B. 18 lỗi logic nguồn cần tạo lại trên Google Flow (đã soạn sẵn bộ prompt khóa logic)
+- **Nhóm 1 — 10 lỗi logic nặng (không gian / vật lý / bối cảnh / đạo cụ):** `01-13`, `02-09`, `02-17`, `03-19`, `04-08`, `04-14`, `06-15`, `06-19`, `10-28`, `11-22`.
+- **Nhóm 2 — 8 lỗi logic trung bình / nhẹ (đánh bóng 100/100):** `03-23`, `05-13`, `06-04`, `08-05`, `09-26`, `02-11`, `04-20`, `06-03`.
+- Toàn bộ 18 prompt khóa logic chuẩn hóa sẵn để copy-paste tại `film/v1/CAN_TAO_V9_LOGIC_FLOW.md`.
+
+---
+
+## 13. Cập nhật Vòng 10 (V10) — Bỏ phân cảnh giới thiệu mở đầu (Cold Open) & xử lý dứt điểm mặt lệch nhân vật ở `01-05` (12/12/2026)
+
+- **Bỏ hoàn toàn phân cảnh giới thiệu mở đầu (`Cold Open 18,5s`):** Gỡ `build_cold_open()` khỏi `build_sequence()` trong `ghep_phim.py`; phim vào thẳng **`01-01`** lúc `00:00` (fade-in mượt `0,35s`), dựng liền 1 mạch không lặp cảnh, không thẻ title chuyển cảnh, không khung đen tĩnh.
+- **Xử lý dứt điểm mặt nhân vật lệch ở `01-05` (`CL_01-05_v4.mp4`):** Cắt cận từ cổ áo trở xuống bàn gỗ (`trim_start=0.50`, `trim_end=3.50`, `crop=iw*0.62:ih*0.62:iw*0.07:ih*0.38`) giữ trọn lò bạc sáng đèn + thau hứng nước góc ẩm + chồng hộp bánh + đôi tay Liên (áo kem tạp dề nâu) san bột trong khay đặt phẳng trên bàn gỗ, loại sạch 100% khuôn mặt bị lệch — đồng bộ tuyệt đối với chuỗi cận chi tiết `01-02 → 01-06` trước khi lộ khuôn mặt thật chuẩn của Liên tại `01-07` (`00:15.3`).
+- **Kiểm chứng trực tiếp bản full V10 (`phim/full/Cai_Lo_Trong_Bep_FULL.mp4`):**
+  - Thời lượng: **`26:03.67`** (`1563,667s`, `37.528` khung, `493,5 MB`).
+  - Kỹ thuật: `24/1 = 24/1`, `has_b_frames = 0`, `moov ctts = 0`, **`0/37.528` lệch PTS/DTS**, **`0` lỗi gói tiếng**, **`-16,1 LUFS / -1,2 dBTP`**, `0` clip Cold Open / thẻ title / khung đen tĩnh.
+  - `01-05` trong V10 FULL (`00:10.08–00:13.08`): `avg MAD = 0,28`, `max MAD = 0,60`. Ảnh kiểm chứng mở đầu mới: [proof_v10_opening_from_full.jpg](review/full_audit_v10/proof_v10_opening_from_full.jpg).
+  - Đã cập nhật toàn bộ 11 mốc chương YouTube V10 (`00:00` → `23:31`) trong `phim/full/caption.md`.
+  - `8/8` shorts giữ nguyên toàn vẹn (tất cả bắt đầu từ `01-09` trở đi).

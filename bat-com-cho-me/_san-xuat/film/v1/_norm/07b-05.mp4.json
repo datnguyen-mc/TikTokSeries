@@ -1,1 +1,1 @@
-{"key": [2, "fe0e8709", {"ss": 2.0, "cut": 5.8, "nosmart": true}, null, null, ""], "cut": 5.791666666666667, "plan": 8, "crop": [0, 0], "gain": 10.0, "lufs_in": -39.1}
+{"key": [5, [5, "fe0e8709", {"ss": 2.0, "cut": 5.8, "nosmart": true}, null, null], 7.1, {}], "cut": 5.791666666666667, "plan": 8.0, "crop": [0, 0], "gain": 7.1, "lufs_in": -39.1, "floor": -40.7, "tail": 0.221, "deco": {}}

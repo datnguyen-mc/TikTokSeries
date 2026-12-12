@@ -1,1 +1,1 @@
-{"key": [2, "fc11bdb9", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 10.0, "lufs_in": -46.1}
+{"key": [5, [5, "fc11bdb9", {}, null, null], 10.0, {}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 10.0, "lufs_in": -46.1, "floor": -49.6, "tail": 0.0, "deco": {}}

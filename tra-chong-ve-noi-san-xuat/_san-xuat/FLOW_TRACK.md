@@ -44,3 +44,11 @@
 - Đã gửi 84 lượt (≈441 giây ≈ 1.323 tín dụng), từ 03-12 tới 16-02 (09-05→16-02 liên tục). Chờ tạo lại cuối hàng: 03-14 (đổi thoại "xử"), 05-11.
 - ⛔ DỪNG lần 2: tài khoản còn **4 tín dụng** (11:00 còn 24.894). Phần phim này chỉ dùng ~1.323 → ~23.500 tín dụng đã bị dùng ở nơi khác trên cùng tài khoản.
 - Còn lại: 166 shot từ 16-03 (+2 tạo lại) ≈ 900 giây ≈ 2.700 tín dụng.
+
+## Cập nhật 11/12/2026 23:39
+- Đã gửi tới 25-10 (QI=188/245). Tín dụng còn 596 và đang bị dùng ngoài phim ~80/phút → sắp dừng vì hết tín dụng.
+- Hàng đợi lưu trong trình duyệt (localStorage TC_Q/TC_QI/TC_CODE). Còn ~57 shot (25-11 → 30-12) + tạo lại 03-14b, 05-11b ≈ 1.200 tín dụng.
+
+## DỪNG 11/12/2026 23:51 — hết tín dụng
+- Đã tạo xong tới 26-01. Shot 26-02 bị "Hạn mức đã hết" (được hoàn tiền) → hàng đợi đặt lại từ 26-02 (TC_QI).
+- Còn lại: 26-02 → 30-12 + tạo lại 03-14b, 05-11b.

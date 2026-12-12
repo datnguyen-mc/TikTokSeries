@@ -1,1 +1,1 @@
-{"key": [2, "fdccaf32", {}, null, null, ""], "cut": 3.75, "plan": 3.3, "crop": [0, 0], "gain": 0.2, "lufs_in": -19.2}
+{"key": [5, [5, "fdccaf32", {"cut": 5.4}, null, null], 1.3, {}], "cut": 5.583333333333333, "plan": 3.3, "crop": [0, 0], "gain": 1.3, "lufs_in": -20.3, "floor": -40.1, "tail": 0.3, "deco": {}}

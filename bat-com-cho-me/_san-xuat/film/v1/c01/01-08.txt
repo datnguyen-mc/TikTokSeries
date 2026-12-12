@@ -1,25 +1,18 @@
 A single continuous 6-second shot, 16:9, one camera angle, no cuts.
 
-[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; motivated natural light, layered depth with foreground elements, rich true-to-life Vietnamese skin tones, fine 35mm grain, shallow depth of field. Restrained, truthful acting with micro-expressions, like an award-winning Asian festival film; never CGI, never a video game, never an advertisement. Grade: warm but muted autumn tones.
+[LOOK] Feature-film cinematography for a premium Vietnamese rural family drama: shot on ARRI Alexa 35 with Cooke S4/i lenses, 24 fps, 16:9 full frame without letterbox bars; dim lonely late-night warm single-bulb kitchen light contrasting with deep blue-black night outside the open back door, fine 35mm grain, shallow depth of field. Never CGI, never an advertisement. Grade: quiet melancholic late-night tungsten and deep cool night shadows.
 
-[PLACE] The back room of a village house during an evening card game among neighbours: a straw mat on the floor, women sitting cross-legged around it with playing cards, teacups and a few small paper notes, a slow ceiling fan, a single hanging bulb in a light haze; warm, murky, yellow-brown light. Match the attached location image (Bối cảnh · Chiếu bài nhà bà Tư Liên): same layout, walls and furniture; time of day and light exactly as described here.
+[PLACE] The small Northern Vietnamese rural brick kitchen late at night, completely empty of people: dark smoky brick walls, open back door looking into pitch-dark night, one dim warm bulb overhead, low rustic wooden table in center foreground. Match the attached location image (Bối cảnh · Bếp nhà Thật).
 
-[CHARACTERS] Use the attached Flow character for each person: same face, same hair, same outfit and same voice, exactly.
-- @BaTuLien = Bà Tư Liên, the woman who hosts the card game (a plump 55-year-old Vietnamese woman with permed hair); wears a maroon velvet blouse, black trousers, a folding paper fan. Attached character: Bà Tư Liên · Áo nhung.
-- @ChiHue = Chị Huệ, the wife (a 34-year-old Vietnamese woman with a small mole above her lip); wears a fitted bright-red wool coat over a short black knit dress, sheer black tights, black heeled ankle boots, a shiny black imitation-leather handbag, bold red lipstick, large gold-coloured hoop earrings, loose wavy hair. Attached character: Chị Huệ · Áo dạ đỏ đi chơi.
-Each named person appears exactly once. Background people stay distant, blurred and clearly different from them.
+[CHARACTERS] None. The kitchen is completely empty; zero people in frame.
+- Key prop centered prominently on the low wooden table: the exact round bright-green plastic dome food cover (Đạo cụ · Lồng bàn) covering the untouched fourth rice bowl beside a neat pair of chopsticks, clearly visible and unmistakable throughout the entire shot.
 
-[CAMERA] 35mm two-shot, BaTuLien fanning herself on the left, ChiHue on the right, locked off.
+[CAMERA] 35mm medium-wide shot centered on the bright-green plastic dome food cover on the wooden table, very slow gentle pull-back.
 
-[ACTION] BaTuLien nods at the buzzing phone; ChiHue waves it off and picks up new cards.
+[ACTION] Completely still, quiet late-night tableau: the bright-green plastic dome food cover sits untouched over the cold fourth bowl of rice on the empty wooden table while cool night air stirs faintly at the dark doorway behind it.
 
-[TIMING] 0–0.5s: the shot opens mid-moment, everyone already in place; 0.5–4.1s: the action plays out in step with the spoken lines; 4.1–6.0s: the moment continues quietly, no new action starts and nobody speaks.
+[DIALOGUE] None. No voices at all.
 
-[DIALOGUE] In Vietnamese with exact lip-sync, standard Northern Vietnamese accent; each line spoken exactly once, on camera, by a person visible in frame; only the speaker moves the lips:
-- 0.5s–2.2s, @BaTuLien says: "Con bé nhà mày gọi kìa." (no subtitles) — woman of 55, hoarse loud voice
-- 2.7s–3.8s, @ChiHue says: "Kệ nó. Đang đỏ." (no subtitles) — woman of 34, bright clear mezzo voice, fast and restless, laughs easily, turns sharp when cornered
-After the last word nobody speaks until 6.0s. Never read these directions aloud.
+[SOUND] quiet late-night village crickets, faint wall clock ticking, distant lone dog bark. No voices, no music.
 
-[SOUND] cards slapping on the mat, chatter and laughter, the ceiling fan. No music.
-
-[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on motorbikes, cars or phones, readable writing on paper, booklets, phone screens or signs; any cut or second camera angle; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; bodies merging in an embrace; face, hair or costume changes; plastic or waxy skin; flashing or cutting to an attached reference portrait or a plain grey studio backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; a recognisable song; Southern or Central Vietnamese accents.
+[AVOID] On-screen text, TV channel logos or broadcaster bugs in any corner, character names written on screen, subtitles, captions, logos, watermarks, brand badges on phones, readable writing on paper or screens; any cut or second camera angle; ceiling fan blades crossing the frame; cigarette smoke or piles of cash; the same person appearing twice, twins or look-alike doubles; extra people in focus; distorted hands or fused fingers; face, hair or costume changes; plastic or waxy skin; flashing or cutting to a reference portrait or plain grey backdrop; repeated, echoed or stuttered words; an off-screen narrator; background music; Southern or Central Vietnamese accents.

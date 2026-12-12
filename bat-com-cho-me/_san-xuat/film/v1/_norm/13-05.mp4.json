@@ -1,1 +1,1 @@
-{"key": [2, "ada98cb6", {}, null, null, ""], "cut": 3.9166666666666665, "plan": 3.9, "crop": [0, 0], "gain": -3.9, "lufs_in": -15.1}
+{"key": [5, [5, "ada98cb6", {"cut": 4.2}, null, null], -3.9, {}], "cut": 4.208333333333333, "plan": 3.3, "crop": [0, 0], "gain": -3.9, "lufs_in": -15.1, "floor": -49.9, "tail": 0.3, "deco": {}}

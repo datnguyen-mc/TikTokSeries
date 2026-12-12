@@ -1,1 +1,1 @@
-{"key": [2, "eccb8da8", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 9.5, "lufs_in": -36.5}
+{"key": [5, [5, "eccb8da8", {}, null, null], 4.5, {"vout": 0.35, "aout": 0.35}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 4.5, "lufs_in": -36.5, "floor": -45.3, "tail": 0.0, "deco": {"vout": 0.35, "aout": 0.35}}

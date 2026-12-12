@@ -52,3 +52,9 @@
 - Toàn bộ hàm đã lưu vào localStorage (fxCode13–16, fxDL); thứ tự nạp: localStorage.fxBootList (sau fxCode đặt fx.D = JSON.parse(localStorage.fxD)).
 - Runner brun3 chạy lại; namer theo thứ tự cần mốc ảnh window.__anchor (đặt tên 1 ảnh rác ở đầu lưới).
 - Cầu nối 06-C2 hỏng (ảnh F06-C2 sai) → làm lại cuối đợt. 05-A3 bị từ chối → nháy đen.
+
+## 11/12 13:20Z — DỪNG: Flow báo "hoạt động bất thường"
+- 26-B1..26-B4 bị Flow từ chối "Chúng tôi nhận thấy có hoạt động bất thường" → dừng toàn bộ (không lách), chờ anh Dat cho phép thử lại.
+- Đã tạo 216/262 cầu nối; còn 53 chưa có (16-C2, 17-B1, 18-A3..20-D1, 23-C3, 24-B1, 26-B1..27-C1) + 06-C2 làm lại; 05-A3 bỏ (chính sách).
+- Khung trình duyệt ẩn → Flow bị bóp nhịp (setTimeout 60s, video không tải) → phải giữ khung mở hoặc em gọi liên tục.
+- Bước tiếp: (1) tạo nốt; (2) tải toàn bộ cầu nối (fetch video ở trang chi tiết), zip ≤60 file, anh bấm Save; (3) giải nén → bridge_match → dung2.py từng phần → --full.

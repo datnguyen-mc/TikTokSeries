@@ -1,0 +1,4204 @@
+[
+  {
+    "idx": 0,
+    "shot": "01-01",
+    "t": 0.0,
+    "d": 4.0,
+    "place": "BEP",
+    "dlg": false,
+    "peak_db": -17.5,
+    "end_db": -39.4,
+    "lumas": [
+      50.8,
+      72.0,
+      70.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 1,
+    "shot": "01-02",
+    "t": 4.0,
+    "d": 4.0,
+    "place": "BEP",
+    "dlg": false,
+    "peak_db": -17.5,
+    "end_db": -22.9,
+    "lumas": [
+      60.8,
+      62.6,
+      63.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 2,
+    "shot": "01-03",
+    "t": 8.0,
+    "d": 2.71,
+    "place": "BEP",
+    "dlg": true,
+    "peak_db": -14.7,
+    "end_db": -44.0,
+    "lumas": [
+      70.0,
+      70.3,
+      69.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 3,
+    "shot": "01-04",
+    "t": 10.71,
+    "d": 6.29,
+    "place": "BEP",
+    "dlg": true,
+    "peak_db": -12.4,
+    "end_db": -63.0,
+    "lumas": [
+      54.7,
+      54.4,
+      54.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 4,
+    "shot": "01-05",
+    "t": 17.0,
+    "d": 4.0,
+    "place": "SOI",
+    "dlg": false,
+    "peak_db": -24.4,
+    "end_db": -33.6,
+    "lumas": [
+      69.1,
+      68.8,
+      70.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 5,
+    "shot": "01-06",
+    "t": 21.0,
+    "d": 3.33,
+    "place": "SOI",
+    "dlg": true,
+    "peak_db": -11.8,
+    "end_db": -27.6,
+    "lumas": [
+      59.9,
+      59.6,
+      61.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 6,
+    "shot": "01-07",
+    "t": 24.33,
+    "d": 4.0,
+    "place": "SOI",
+    "dlg": false,
+    "peak_db": -22.8,
+    "end_db": -44.5,
+    "lumas": [
+      73.9,
+      74.0,
+      74.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 7,
+    "shot": "01-08",
+    "t": 28.33,
+    "d": 4.71,
+    "place": "SOI",
+    "dlg": true,
+    "peak_db": -12.0,
+    "end_db": -52.0,
+    "lumas": [
+      61.2,
+      62.5,
+      61.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 8,
+    "shot": "01-09",
+    "t": 33.04,
+    "d": 3.92,
+    "place": "SOI",
+    "dlg": true,
+    "peak_db": -13.8,
+    "end_db": -44.8,
+    "lumas": [
+      49.3,
+      47.4,
+      47.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 9,
+    "shot": "01-10",
+    "t": 36.96,
+    "d": 4.0,
+    "place": "SOI",
+    "dlg": false,
+    "peak_db": -27.0,
+    "end_db": -33.8,
+    "lumas": [
+      59.6,
+      62.2,
+      48.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 10,
+    "shot": "01-11",
+    "t": 40.96,
+    "d": 6.0,
+    "place": "BEP_DEM",
+    "dlg": false,
+    "peak_db": -24.9,
+    "end_db": -57.5,
+    "lumas": [
+      50.7,
+      54.1,
+      54.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 11,
+    "shot": "02-01",
+    "t": 47.25,
+    "d": 4.0,
+    "place": "TIEM",
+    "dlg": false,
+    "peak_db": -25.4,
+    "end_db": -30.6,
+    "lumas": [
+      104.2,
+      98.6,
+      95.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 12,
+    "shot": "02-02",
+    "t": 51.25,
+    "d": 4.0,
+    "place": "TIEM",
+    "dlg": false,
+    "peak_db": -24.6,
+    "end_db": -30.5,
+    "lumas": [
+      64.6,
+      65.6,
+      65.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 13,
+    "shot": "02-03",
+    "t": 55.25,
+    "d": 3.75,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -12.2,
+    "end_db": -37.5,
+    "lumas": [
+      85.1,
+      84.9,
+      83.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 14,
+    "shot": "02-04",
+    "t": 59.0,
+    "d": 2.79,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -12.1,
+    "end_db": -45.6,
+    "lumas": [
+      80.4,
+      80.6,
+      79.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 15,
+    "shot": "02-05",
+    "t": 61.79,
+    "d": 4.21,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -14.4,
+    "end_db": -50.7,
+    "lumas": [
+      76.9,
+      74.3,
+      73.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 16,
+    "shot": "02-06",
+    "t": 66.0,
+    "d": 3.0,
+    "place": "TIEM",
+    "dlg": false,
+    "peak_db": -27.2,
+    "end_db": -28.7,
+    "lumas": [
+      100.9,
+      103.2,
+      99.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 17,
+    "shot": "02-07",
+    "t": 69.0,
+    "d": 3.29,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -14.0,
+    "end_db": -46.7,
+    "lumas": [
+      70.7,
+      69.7,
+      68.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 18,
+    "shot": "02-08",
+    "t": 72.29,
+    "d": 3.29,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -12.4,
+    "end_db": -55.5,
+    "lumas": [
+      70.5,
+      72.6,
+      72.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 19,
+    "shot": "03-01",
+    "t": 75.88,
+    "d": 6.0,
+    "place": "DE_SANG",
+    "dlg": false,
+    "peak_db": -30.0,
+    "end_db": -36.4,
+    "lumas": [
+      124.0,
+      124.3,
+      130.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 20,
+    "shot": "03-02",
+    "t": 81.88,
+    "d": 4.0,
+    "place": "SAN",
+    "dlg": false,
+    "peak_db": -21.7,
+    "end_db": -39.3,
+    "lumas": [
+      102.9,
+      103.0,
+      103.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 21,
+    "shot": "03-03",
+    "t": 85.88,
+    "d": 2.54,
+    "place": "SAN",
+    "dlg": true,
+    "peak_db": -12.8,
+    "end_db": -38.1,
+    "lumas": [
+      103.1,
+      100.7,
+      99.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 22,
+    "shot": "03-04",
+    "t": 88.42,
+    "d": 3.58,
+    "place": "SAN",
+    "dlg": true,
+    "peak_db": -13.2,
+    "end_db": -39.9,
+    "lumas": [
+      113.9,
+      110.8,
+      108.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 23,
+    "shot": "03-05",
+    "t": 92.0,
+    "d": 4.0,
+    "place": "SAN",
+    "dlg": false,
+    "peak_db": -21.3,
+    "end_db": -31.4,
+    "lumas": [
+      101.4,
+      100.1,
+      99.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 24,
+    "shot": "03-06",
+    "t": 96.0,
+    "d": 3.29,
+    "place": "SAN",
+    "dlg": true,
+    "peak_db": -10.9,
+    "end_db": -44.9,
+    "lumas": [
+      105.9,
+      107.1,
+      107.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 25,
+    "shot": "03-07",
+    "t": 99.29,
+    "d": 4.0,
+    "place": "CONG",
+    "dlg": false,
+    "peak_db": -19.4,
+    "end_db": -31.0,
+    "lumas": [
+      92.0,
+      91.5,
+      90.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 26,
+    "shot": "03-08",
+    "t": 103.29,
+    "d": 3.92,
+    "place": "SAN",
+    "dlg": true,
+    "peak_db": -13.3,
+    "end_db": -52.7,
+    "lumas": [
+      108.9,
+      108.9,
+      109.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 27,
+    "shot": "03-09",
+    "t": 107.21,
+    "d": 3.58,
+    "place": "SAN",
+    "dlg": true,
+    "peak_db": -12.9,
+    "end_db": -48.8,
+    "lumas": [
+      105.1,
+      104.3,
+      100.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 28,
+    "shot": "03-10",
+    "t": 110.79,
+    "d": 4.0,
+    "place": "SAN",
+    "dlg": false,
+    "peak_db": -24.8,
+    "end_db": -44.8,
+    "lumas": [
+      106.7,
+      105.8,
+      104.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 29,
+    "shot": "04-01",
+    "t": 115.08,
+    "d": 3.58,
+    "place": "RAO",
+    "dlg": true,
+    "peak_db": -13.0,
+    "end_db": -43.6,
+    "lumas": [
+      108.2,
+      108.5,
+      108.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 30,
+    "shot": "04-02",
+    "t": 118.67,
+    "d": 3.92,
+    "place": "RAO",
+    "dlg": true,
+    "peak_db": -11.9,
+    "end_db": -60.9,
+    "lumas": [
+      112.6,
+      110.9,
+      111.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 31,
+    "shot": "04-03",
+    "t": 122.58,
+    "d": 3.29,
+    "place": "RAO",
+    "dlg": true,
+    "peak_db": -13.1,
+    "end_db": -49.5,
+    "lumas": [
+      105.2,
+      105.9,
+      105.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 32,
+    "shot": "04-04",
+    "t": 125.88,
+    "d": 3.58,
+    "place": "RAO",
+    "dlg": true,
+    "peak_db": -11.3,
+    "end_db": -42.6,
+    "lumas": [
+      114.0,
+      113.9,
+      113.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 33,
+    "shot": "04-05",
+    "t": 129.46,
+    "d": 3.92,
+    "place": "RAO",
+    "dlg": true,
+    "peak_db": -15.1,
+    "end_db": -56.9,
+    "lumas": [
+      98.9,
+      98.5,
+      99.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 34,
+    "shot": "04-06",
+    "t": 133.38,
+    "d": 4.0,
+    "place": "NHA",
+    "dlg": false,
+    "peak_db": -20.9,
+    "end_db": -22.8,
+    "lumas": [
+      111.2,
+      112.8,
+      103.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 35,
+    "shot": "04-07",
+    "t": 137.38,
+    "d": 4.0,
+    "place": "NHA",
+    "dlg": false,
+    "peak_db": -23.4,
+    "end_db": -32.3,
+    "lumas": [
+      119.5,
+      115.2,
+      111.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 36,
+    "shot": "04-08",
+    "t": 141.38,
+    "d": 2.79,
+    "place": "NHA",
+    "dlg": true,
+    "peak_db": -13.9,
+    "end_db": -41.9,
+    "lumas": [
+      94.8,
+      94.7,
+      94.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 37,
+    "shot": "04-09",
+    "t": 144.17,
+    "d": 3.58,
+    "place": "NHA",
+    "dlg": true,
+    "peak_db": -12.5,
+    "end_db": -44.8,
+    "lumas": [
+      111.8,
+      110.8,
+      109.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 38,
+    "shot": "04-10",
+    "t": 147.75,
+    "d": 4.0,
+    "place": "NHA",
+    "dlg": false,
+    "peak_db": -21.5,
+    "end_db": -54.5,
+    "lumas": [
+      103.5,
+      103.8,
+      97.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 39,
+    "shot": "05-01",
+    "t": 152.04,
+    "d": 4.0,
+    "place": "CONG_DEM",
+    "dlg": false,
+    "peak_db": -17.0,
+    "end_db": -43.7,
+    "lumas": [
+      50.2,
+      50.1,
+      50.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 40,
+    "shot": "05-02",
+    "t": 156.04,
+    "d": 3.08,
+    "place": "BEP_DEM",
+    "dlg": true,
+    "peak_db": -12.1,
+    "end_db": -47.1,
+    "lumas": [
+      53.5,
+      53.5,
+      53.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 41,
+    "shot": "05-03",
+    "t": 159.12,
+    "d": 4.0,
+    "place": "BEP_DEM",
+    "dlg": false,
+    "peak_db": -24.5,
+    "end_db": -41.0,
+    "lumas": [
+      51.7,
+      55.8,
+      59.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 42,
+    "shot": "05-04",
+    "t": 163.12,
+    "d": 6.0,
+    "place": "BEP_DEM",
+    "dlg": false,
+    "peak_db": -18.6,
+    "end_db": -61.7,
+    "lumas": [
+      40.1,
+      47.9,
+      48.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 43,
+    "shot": "05-05",
+    "t": 169.12,
+    "d": 4.0,
+    "place": "BEP_DEM",
+    "dlg": false,
+    "peak_db": -23.3,
+    "end_db": -38.5,
+    "lumas": [
+      43.5,
+      44.7,
+      46.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 44,
+    "shot": "05-06",
+    "t": 173.12,
+    "d": 3.33,
+    "place": "BEP_DEM",
+    "dlg": true,
+    "peak_db": -14.8,
+    "end_db": -22.4,
+    "lumas": [
+      45.1,
+      46.0,
+      46.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 45,
+    "shot": "05-07",
+    "t": 176.46,
+    "d": 2.21,
+    "place": "BEP_DEM",
+    "dlg": true,
+    "peak_db": -12.8,
+    "end_db": -46.6,
+    "lumas": [
+      48.4,
+      49.5,
+      46.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 46,
+    "shot": "05-08",
+    "t": 178.67,
+    "d": 6.0,
+    "place": "BEP_DEM",
+    "dlg": false,
+    "peak_db": -23.2,
+    "end_db": -46.7,
+    "lumas": [
+      47.2,
+      48.9,
+      48.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 47,
+    "shot": "05-09",
+    "t": 184.67,
+    "d": 3.5,
+    "place": "NA_GIUONG",
+    "dlg": true,
+    "peak_db": -15.0,
+    "end_db": -29.3,
+    "lumas": [
+      51.8,
+      53.9,
+      54.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 48,
+    "shot": "05b-01",
+    "t": 188.46,
+    "d": 8.0,
+    "place": "Bối cảnh · Công trường Hà Nội",
+    "dlg": false,
+    "peak_db": -18.2,
+    "end_db": -30.8,
+    "lumas": [
+      74.2,
+      76.5,
+      73.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 49,
+    "shot": "05b-02",
+    "t": 196.46,
+    "d": 10.0,
+    "place": "Bối cảnh · Lán trại công trình Hà Nội",
+    "dlg": false,
+    "peak_db": -19.7,
+    "end_db": -30.6,
+    "lumas": [
+      54.8,
+      57.7,
+      60.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 50,
+    "shot": "05b-03",
+    "t": 206.46,
+    "d": 8.29,
+    "place": "Bối cảnh · Lán trại công trình Hà Nội",
+    "dlg": true,
+    "peak_db": -12.5,
+    "end_db": -37.3,
+    "lumas": [
+      54.2,
+      54.1,
+      54.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 51,
+    "shot": "05b-04",
+    "t": 214.75,
+    "d": 4.71,
+    "place": "Bối cảnh · Lán trại công trình Hà Nội",
+    "dlg": true,
+    "peak_db": -14.2,
+    "end_db": -48.1,
+    "lumas": [
+      59.9,
+      61.0,
+      60.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 52,
+    "shot": "05b-05",
+    "t": 219.46,
+    "d": 8.0,
+    "place": "Bối cảnh · Bếp nhà Thật",
+    "dlg": true,
+    "peak_db": -11.8,
+    "end_db": -34.1,
+    "lumas": [
+      56.5,
+      57.5,
+      57.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 53,
+    "shot": "05b-06",
+    "t": 227.46,
+    "d": 5.0,
+    "place": "Bối cảnh · Lán trại công trình Hà Nội",
+    "dlg": true,
+    "peak_db": -12.7,
+    "end_db": -50.0,
+    "lumas": [
+      59.6,
+      61.8,
+      61.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 54,
+    "shot": "05b-07",
+    "t": 232.46,
+    "d": 5.29,
+    "place": "Bối cảnh · Bếp nhà Thật",
+    "dlg": true,
+    "peak_db": -12.7,
+    "end_db": -37.8,
+    "lumas": [
+      63.9,
+      64.1,
+      64.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 55,
+    "shot": "05b-08",
+    "t": 237.75,
+    "d": 8.0,
+    "place": "Bối cảnh · Lán trại công trình Hà Nội",
+    "dlg": false,
+    "peak_db": -19.3,
+    "end_db": -35.1,
+    "lumas": [
+      56.3,
+      60.1,
+      61.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 56,
+    "shot": "05b-09",
+    "t": 245.75,
+    "d": 8.29,
+    "place": "Bối cảnh · Phòng karaoke",
+    "dlg": true,
+    "peak_db": -11.5,
+    "end_db": -47.2,
+    "lumas": [
+      75.8,
+      75.2,
+      75.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 57,
+    "shot": "05b-10",
+    "t": 254.04,
+    "d": 8.0,
+    "place": "Bối cảnh · Lán trại công trình Hà Nội",
+    "dlg": false,
+    "peak_db": -26.2,
+    "end_db": -43.6,
+    "lumas": [
+      60.8,
+      57.0,
+      56.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 58,
+    "shot": "06-01",
+    "t": 262.33,
+    "d": 6.0,
+    "place": "BEP",
+    "dlg": false,
+    "peak_db": -15.9,
+    "end_db": -39.3,
+    "lumas": [
+      59.4,
+      64.0,
+      69.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 59,
+    "shot": "06-02",
+    "t": 268.33,
+    "d": 4.0,
+    "place": "NHA",
+    "dlg": false,
+    "peak_db": -22.7,
+    "end_db": -24.2,
+    "lumas": [
+      107.1,
+      107.1,
+      106.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 60,
+    "shot": "06-03",
+    "t": 272.33,
+    "d": 3.58,
+    "place": "NHA_TOI",
+    "dlg": true,
+    "peak_db": -11.3,
+    "end_db": -53.6,
+    "lumas": [
+      67.1,
+      67.5,
+      67.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 61,
+    "shot": "06-04",
+    "t": 275.92,
+    "d": 4.21,
+    "place": "NHA_TOI",
+    "dlg": true,
+    "peak_db": -13.9,
+    "end_db": -50.3,
+    "lumas": [
+      57.5,
+      57.7,
+      57.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 62,
+    "shot": "06-05",
+    "t": 280.12,
+    "d": 3.58,
+    "place": "NHA_TOI",
+    "dlg": true,
+    "peak_db": -14.9,
+    "end_db": -54.7,
+    "lumas": [
+      39.9,
+      41.6,
+      41.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 63,
+    "shot": "06-06",
+    "t": 283.71,
+    "d": 6.0,
+    "place": "NHA_TOI",
+    "dlg": false,
+    "peak_db": -20.6,
+    "end_db": -31.1,
+    "lumas": [
+      78.7,
+      78.4,
+      78.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 64,
+    "shot": "06-07",
+    "t": 289.71,
+    "d": 4.0,
+    "place": "CONG_DEM",
+    "dlg": false,
+    "peak_db": -21.4,
+    "end_db": -25.2,
+    "lumas": [
+      36.7,
+      39.3,
+      38.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 65,
+    "shot": "06-08",
+    "t": 293.71,
+    "d": 6.0,
+    "place": "KARAOKE",
+    "dlg": false,
+    "peak_db": -28.9,
+    "end_db": -58.1,
+    "lumas": [
+      70.6,
+      72.9,
+      76.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 66,
+    "shot": "06-09",
+    "t": 299.71,
+    "d": 4.0,
+    "place": "KARAOKE_NGOAI",
+    "dlg": false,
+    "peak_db": -36.2,
+    "end_db": -49.6,
+    "lumas": [
+      53.8,
+      52.8,
+      53.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 67,
+    "shot": "06-10",
+    "t": 303.71,
+    "d": 6.0,
+    "place": "KARAOKE_NGOAI",
+    "dlg": false,
+    "peak_db": -18.5,
+    "end_db": -47.4,
+    "lumas": [
+      37.5,
+      37.4,
+      37.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 68,
+    "shot": "07-01",
+    "t": 310.0,
+    "d": 6.0,
+    "place": "NGO_DEM",
+    "dlg": false,
+    "peak_db": -29.3,
+    "end_db": -36.6,
+    "lumas": [
+      45.9,
+      48.0,
+      52.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 69,
+    "shot": "07-02",
+    "t": 316.0,
+    "d": 4.0,
+    "place": "CONG_DEM",
+    "dlg": false,
+    "peak_db": -16.2,
+    "end_db": -34.4,
+    "lumas": [
+      45.2,
+      44.8,
+      45.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 70,
+    "shot": "07-03",
+    "t": 320.0,
+    "d": 2.5,
+    "place": "CONG_DEM",
+    "dlg": true,
+    "peak_db": -15.9,
+    "end_db": -52.4,
+    "lumas": [
+      50.7,
+      50.6,
+      50.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 71,
+    "shot": "07-04",
+    "t": 322.5,
+    "d": 3.96,
+    "place": "CONG_DEM",
+    "dlg": true,
+    "peak_db": -12.3,
+    "end_db": -22.9,
+    "lumas": [
+      37.9,
+      41.0,
+      41.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 72,
+    "shot": "07-05",
+    "t": 326.46,
+    "d": 3.08,
+    "place": "CONG_DEM",
+    "dlg": true,
+    "peak_db": -14.4,
+    "end_db": -45.2,
+    "lumas": [
+      56.2,
+      56.4,
+      57.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 73,
+    "shot": "07-06",
+    "t": 329.54,
+    "d": 4.71,
+    "place": "CONG_DEM",
+    "dlg": true,
+    "peak_db": -14.1,
+    "end_db": -58.9,
+    "lumas": [
+      40.9,
+      41.3,
+      43.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 74,
+    "shot": "07-07",
+    "t": 334.25,
+    "d": 3.96,
+    "place": "CONG_DEM",
+    "dlg": true,
+    "peak_db": -11.3,
+    "end_db": -30.9,
+    "lumas": [
+      43.7,
+      44.9,
+      44.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 75,
+    "shot": "07-08",
+    "t": 338.21,
+    "d": 2.5,
+    "place": "CONG_DEM",
+    "dlg": true,
+    "peak_db": -15.1,
+    "end_db": -46.2,
+    "lumas": [
+      35.7,
+      36.2,
+      36.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 76,
+    "shot": "07-09",
+    "t": 340.71,
+    "d": 5.42,
+    "place": "CONG_DEM",
+    "dlg": true,
+    "peak_db": -13.9,
+    "end_db": -31.4,
+    "lumas": [
+      50.0,
+      51.9,
+      51.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 77,
+    "shot": "07-10",
+    "t": 346.12,
+    "d": 6.0,
+    "place": "CONG_DEM",
+    "dlg": false,
+    "peak_db": -15.4,
+    "end_db": -50.1,
+    "lumas": [
+      51.4,
+      51.6,
+      51.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 78,
+    "shot": "07b-01",
+    "t": 352.42,
+    "d": 8.0,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": false,
+    "peak_db": -21.7,
+    "end_db": -41.6,
+    "lumas": [
+      106.1,
+      103.8,
+      103.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 79,
+    "shot": "07b-02",
+    "t": 360.42,
+    "d": 8.79,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": true,
+    "peak_db": -12.1,
+    "end_db": -46.6,
+    "lumas": [
+      98.8,
+      92.5,
+      93.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 80,
+    "shot": "07b-03",
+    "t": 369.21,
+    "d": 5.0,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": true,
+    "peak_db": -11.0,
+    "end_db": -58.5,
+    "lumas": [
+      111.1,
+      107.3,
+      104.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 81,
+    "shot": "07b-04",
+    "t": 374.21,
+    "d": 8.29,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": true,
+    "peak_db": -12.4,
+    "end_db": -41.6,
+    "lumas": [
+      113.0,
+      103.3,
+      102.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 82,
+    "shot": "07b-05",
+    "t": 382.5,
+    "d": 5.79,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": false,
+    "peak_db": -25.6,
+    "end_db": -29.1,
+    "lumas": [
+      102.4,
+      97.5,
+      97.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 83,
+    "shot": "07b-06",
+    "t": 388.29,
+    "d": 8.58,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": true,
+    "peak_db": -12.3,
+    "end_db": -56.0,
+    "lumas": [
+      106.5,
+      104.1,
+      103.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 84,
+    "shot": "07b-07",
+    "t": 396.88,
+    "d": 5.58,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": true,
+    "peak_db": -14.3,
+    "end_db": -53.4,
+    "lumas": [
+      97.3,
+      92.1,
+      92.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 85,
+    "shot": "07b-08",
+    "t": 402.46,
+    "d": 8.58,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": true,
+    "peak_db": -13.1,
+    "end_db": -48.8,
+    "lumas": [
+      116.7,
+      111.9,
+      109.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 86,
+    "shot": "07b-09",
+    "t": 411.04,
+    "d": 8.0,
+    "place": "Bối cảnh · Đầu ngõ làng buổi chiều",
+    "dlg": false,
+    "peak_db": -17.4,
+    "end_db": -31.8,
+    "lumas": [
+      103.9,
+      92.2,
+      91.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 87,
+    "shot": "07b-10",
+    "t": 419.04,
+    "d": 10.0,
+    "place": "Bối cảnh · Cổng nhà Thật",
+    "dlg": false,
+    "peak_db": -20.6,
+    "end_db": -59.4,
+    "lumas": [
+      79.7,
+      77.4,
+      77.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 88,
+    "shot": "08-01",
+    "t": 429.33,
+    "d": 4.0,
+    "place": "SAN_BA",
+    "dlg": false,
+    "peak_db": -20.4,
+    "end_db": -26.0,
+    "lumas": [
+      75.3,
+      77.7,
+      79.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 89,
+    "shot": "08-02",
+    "t": 433.33,
+    "d": 4.0,
+    "place": "NHA_BA",
+    "dlg": false,
+    "peak_db": -18.7,
+    "end_db": -40.5,
+    "lumas": [
+      48.5,
+      51.2,
+      52.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 90,
+    "shot": "08-03",
+    "t": 437.33,
+    "d": 4.0,
+    "place": "NHA_BA",
+    "dlg": false,
+    "peak_db": -18.4,
+    "end_db": -45.4,
+    "lumas": [
+      52.2,
+      52.3,
+      52.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 91,
+    "shot": "08-04",
+    "t": 441.33,
+    "d": 4.0,
+    "place": "NHA_BA",
+    "dlg": false,
+    "peak_db": -21.6,
+    "end_db": -40.1,
+    "lumas": [
+      90.1,
+      79.8,
+      91.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 92,
+    "shot": "08-05",
+    "t": 445.33,
+    "d": 4.0,
+    "place": "NHA_BA",
+    "dlg": false,
+    "peak_db": -20.0,
+    "end_db": -22.6,
+    "lumas": [
+      64.9,
+      64.7,
+      64.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 93,
+    "shot": "08-06",
+    "t": 449.33,
+    "d": 4.0,
+    "place": "NHA_BA",
+    "dlg": false,
+    "peak_db": -18.4,
+    "end_db": -41.6,
+    "lumas": [
+      60.3,
+      57.1,
+      59.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 94,
+    "shot": "08-07",
+    "t": 453.33,
+    "d": 4.0,
+    "place": "NHA_BA",
+    "dlg": false,
+    "peak_db": -24.9,
+    "end_db": -40.1,
+    "lumas": [
+      50.2,
+      48.8,
+      48.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 95,
+    "shot": "08-08",
+    "t": 457.33,
+    "d": 3.29,
+    "place": "SAN_BA",
+    "dlg": true,
+    "peak_db": -10.9,
+    "end_db": -48.5,
+    "lumas": [
+      98.1,
+      96.9,
+      96.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 96,
+    "shot": "08-09",
+    "t": 460.62,
+    "d": 4.0,
+    "place": "BEP",
+    "dlg": false,
+    "peak_db": -15.6,
+    "end_db": -28.4,
+    "lumas": [
+      59.6,
+      60.2,
+      61.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 97,
+    "shot": "09-01",
+    "t": 464.92,
+    "d": 3.21,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -13.3,
+    "end_db": -38.1,
+    "lumas": [
+      80.9,
+      83.0,
+      82.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 98,
+    "shot": "09-02",
+    "t": 468.12,
+    "d": 4.0,
+    "place": "TIEM",
+    "dlg": false,
+    "peak_db": -25.7,
+    "end_db": -34.9,
+    "lumas": [
+      86.1,
+      87.6,
+      85.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 99,
+    "shot": "09-03",
+    "t": 472.12,
+    "d": 3.92,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -14.0,
+    "end_db": -41.7,
+    "lumas": [
+      72.0,
+      75.8,
+      76.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 100,
+    "shot": "09-04",
+    "t": 476.04,
+    "d": 4.0,
+    "place": "TIEM",
+    "dlg": false,
+    "peak_db": -19.1,
+    "end_db": -30.8,
+    "lumas": [
+      84.9,
+      83.4,
+      84.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 101,
+    "shot": "09-05",
+    "t": 480.04,
+    "d": 3.75,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -14.4,
+    "end_db": -18.2,
+    "lumas": [
+      96.9,
+      100.1,
+      100.2
+    ],
+    "flags": [
+      "HOT_END:-18.2"
+    ]
+  },
+  {
+    "idx": 102,
+    "shot": "09-06",
+    "t": 483.79,
+    "d": 4.0,
+    "place": "TIEM",
+    "dlg": false,
+    "peak_db": -21.3,
+    "end_db": -28.7,
+    "lumas": [
+      79.0,
+      78.9,
+      77.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 103,
+    "shot": "09-07",
+    "t": 487.79,
+    "d": 4.42,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -14.2,
+    "end_db": -48.7,
+    "lumas": [
+      86.8,
+      84.8,
+      82.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 104,
+    "shot": "10-01",
+    "t": 492.5,
+    "d": 4.0,
+    "place": "TRUONG",
+    "dlg": false,
+    "peak_db": -30.7,
+    "end_db": -30.7,
+    "lumas": [
+      75.6,
+      75.0,
+      75.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 105,
+    "shot": "10-02",
+    "t": 496.5,
+    "d": 4.0,
+    "place": "TRUONG",
+    "dlg": false,
+    "peak_db": -26.3,
+    "end_db": -37.2,
+    "lumas": [
+      78.8,
+      78.7,
+      78.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 106,
+    "shot": "10-03",
+    "t": 500.5,
+    "d": 5.83,
+    "place": "TRUONG",
+    "dlg": true,
+    "peak_db": -12.8,
+    "end_db": -14.6,
+    "lumas": [
+      81.0,
+      81.3,
+      79.6
+    ],
+    "flags": [
+      "HOT_END:-14.6"
+    ]
+  },
+  {
+    "idx": 107,
+    "shot": "10-04",
+    "t": 506.33,
+    "d": 4.0,
+    "place": "TRUONG",
+    "dlg": true,
+    "peak_db": -11.4,
+    "end_db": -36.1,
+    "lumas": [
+      80.8,
+      81.6,
+      82.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 108,
+    "shot": "10-05",
+    "t": 510.33,
+    "d": 6.0,
+    "place": "DUONG_TRUONG",
+    "dlg": false,
+    "peak_db": -22.8,
+    "end_db": -32.0,
+    "lumas": [
+      126.2,
+      136.8,
+      138.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 109,
+    "shot": "10-06",
+    "t": 516.33,
+    "d": 3.79,
+    "place": "TRUONG",
+    "dlg": true,
+    "peak_db": -11.4,
+    "end_db": -33.6,
+    "lumas": [
+      86.6,
+      84.7,
+      85.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 110,
+    "shot": "10-07",
+    "t": 520.12,
+    "d": 3.17,
+    "place": "TRUONG",
+    "dlg": true,
+    "peak_db": -14.5,
+    "end_db": -19.5,
+    "lumas": [
+      85.9,
+      84.1,
+      83.6
+    ],
+    "flags": [
+      "HOT_END:-19.5"
+    ]
+  },
+  {
+    "idx": 111,
+    "shot": "10-08",
+    "t": 523.29,
+    "d": 8.0,
+    "place": "DUONG_TRUONG",
+    "dlg": false,
+    "peak_db": -23.9,
+    "end_db": -31.5,
+    "lumas": [
+      120.8,
+      116.8,
+      111.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 112,
+    "shot": "10-09",
+    "t": 531.29,
+    "d": 3.75,
+    "place": "NA_GIUONG",
+    "dlg": true,
+    "peak_db": -13.5,
+    "end_db": -28.9,
+    "lumas": [
+      91.4,
+      90.3,
+      90.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 113,
+    "shot": "11-01",
+    "t": 535.33,
+    "d": 6.0,
+    "place": "CONGTRUONG",
+    "dlg": false,
+    "peak_db": -28.7,
+    "end_db": -32.3,
+    "lumas": [
+      57.3,
+      70.9,
+      60.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 114,
+    "shot": "11-02",
+    "t": 541.33,
+    "d": 4.0,
+    "place": "CONGTRUONG",
+    "dlg": true,
+    "peak_db": -14.0,
+    "end_db": -34.3,
+    "lumas": [
+      67.1,
+      67.5,
+      68.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 115,
+    "shot": "11-03",
+    "t": 545.33,
+    "d": 4.5,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -12.0,
+    "end_db": -43.9,
+    "lumas": [
+      85.7,
+      84.8,
+      83.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 116,
+    "shot": "11-04",
+    "t": 549.83,
+    "d": 6.0,
+    "place": "CONGTRUONG",
+    "dlg": false,
+    "peak_db": -20.3,
+    "end_db": -31.6,
+    "lumas": [
+      74.1,
+      70.5,
+      70.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 117,
+    "shot": "11-05",
+    "t": 555.83,
+    "d": 6.0,
+    "place": "TIEM_NGOAI",
+    "dlg": false,
+    "peak_db": -21.2,
+    "end_db": -28.7,
+    "lumas": [
+      72.9,
+      70.8,
+      71.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 118,
+    "shot": "11-06",
+    "t": 561.83,
+    "d": 4.0,
+    "place": "TIEM_NGOAI",
+    "dlg": false,
+    "peak_db": -26.3,
+    "end_db": -46.6,
+    "lumas": [
+      67.9,
+      66.9,
+      66.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 119,
+    "shot": "11b-01",
+    "t": 566.12,
+    "d": 8.0,
+    "place": "Bối cảnh · Tiệm cầm đồ",
+    "dlg": true,
+    "peak_db": -12.7,
+    "end_db": -51.4,
+    "lumas": [
+      84.6,
+      84.5,
+      84.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 120,
+    "shot": "11b-02",
+    "t": 574.12,
+    "d": 5.58,
+    "place": "Bối cảnh · Tiệm cầm đồ",
+    "dlg": true,
+    "peak_db": -13.6,
+    "end_db": -50.1,
+    "lumas": [
+      86.4,
+      86.5,
+      86.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 121,
+    "shot": "11b-03",
+    "t": 579.71,
+    "d": 6.21,
+    "place": "Bối cảnh · Tiệm cầm đồ",
+    "dlg": true,
+    "peak_db": -14.5,
+    "end_db": -46.8,
+    "lumas": [
+      82.9,
+      83.2,
+      83.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 122,
+    "shot": "11b-04",
+    "t": 585.92,
+    "d": 8.58,
+    "place": "Bối cảnh · Tiệm cầm đồ",
+    "dlg": true,
+    "peak_db": -13.5,
+    "end_db": -59.0,
+    "lumas": [
+      95.2,
+      94.5,
+      96.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 123,
+    "shot": "11b-05",
+    "t": 594.5,
+    "d": 8.0,
+    "place": "Bối cảnh · Ngoài tiệm cầm đồ",
+    "dlg": false,
+    "peak_db": -28.5,
+    "end_db": -29.6,
+    "lumas": [
+      62.3,
+      61.3,
+      62.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 124,
+    "shot": "11b-06",
+    "t": 602.5,
+    "d": 10.0,
+    "place": "Bối cảnh · Công trường Hà Nội",
+    "dlg": false,
+    "peak_db": -22.7,
+    "end_db": -30.8,
+    "lumas": [
+      78.7,
+      74.7,
+      75.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 125,
+    "shot": "11b-07",
+    "t": 612.5,
+    "d": 8.58,
+    "place": "Bối cảnh · Công trường Hà Nội",
+    "dlg": true,
+    "peak_db": -11.7,
+    "end_db": -41.4,
+    "lumas": [
+      68.8,
+      68.0,
+      67.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 126,
+    "shot": "11b-08",
+    "t": 621.08,
+    "d": 10.0,
+    "place": "Bối cảnh · Lán trại công trình Hà Nội",
+    "dlg": false,
+    "peak_db": -15.3,
+    "end_db": -40.2,
+    "lumas": [
+      61.8,
+      62.3,
+      58.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 127,
+    "shot": "11b-09",
+    "t": 631.08,
+    "d": 8.0,
+    "place": "Bối cảnh · Lán trại công trình Hà Nội",
+    "dlg": false,
+    "peak_db": -16.1,
+    "end_db": -34.8,
+    "lumas": [
+      62.4,
+      63.6,
+      61.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 128,
+    "shot": "11b-10",
+    "t": 639.08,
+    "d": 8.0,
+    "place": "Bối cảnh · Tiệm cầm đồ",
+    "dlg": true,
+    "peak_db": -11.0,
+    "end_db": -46.0,
+    "lumas": [
+      81.6,
+      80.3,
+      80.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 129,
+    "shot": "11b-11",
+    "t": 647.08,
+    "d": 6.0,
+    "place": "Bối cảnh · Ngoài tiệm cầm đồ",
+    "dlg": false,
+    "peak_db": -23.8,
+    "end_db": -46.4,
+    "lumas": [
+      65.2,
+      65.5,
+      66.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 130,
+    "shot": "12-01",
+    "t": 653.38,
+    "d": 4.0,
+    "place": "BEP",
+    "dlg": false,
+    "peak_db": -18.3,
+    "end_db": -45.1,
+    "lumas": [
+      61.6,
+      65.9,
+      65.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 131,
+    "shot": "12-02",
+    "t": 657.38,
+    "d": 6.08,
+    "place": "SOI",
+    "dlg": true,
+    "peak_db": -13.7,
+    "end_db": -62.1,
+    "lumas": [
+      51.7,
+      52.5,
+      51.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 132,
+    "shot": "12-03",
+    "t": 663.46,
+    "d": 4.0,
+    "place": "CONGTRUONG",
+    "dlg": false,
+    "peak_db": -25.6,
+    "end_db": -29.5,
+    "lumas": [
+      78.5,
+      78.9,
+      79.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 133,
+    "shot": "12-04",
+    "t": 667.46,
+    "d": 3.58,
+    "place": "RAO",
+    "dlg": true,
+    "peak_db": -12.7,
+    "end_db": -45.2,
+    "lumas": [
+      103.0,
+      105.1,
+      103.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 134,
+    "shot": "12-05",
+    "t": 671.04,
+    "d": 6.0,
+    "place": "BEP_SANG",
+    "dlg": false,
+    "peak_db": -15.3,
+    "end_db": -54.7,
+    "lumas": [
+      71.2,
+      75.0,
+      70.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 135,
+    "shot": "13-01",
+    "t": 677.33,
+    "d": 4.0,
+    "place": "RAO_DEM",
+    "dlg": false,
+    "peak_db": -23.1,
+    "end_db": -32.8,
+    "lumas": [
+      48.3,
+      49.4,
+      47.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 136,
+    "shot": "13-02",
+    "t": 681.33,
+    "d": 4.42,
+    "place": "NA_GIUONG",
+    "dlg": true,
+    "peak_db": -14.4,
+    "end_db": -62.5,
+    "lumas": [
+      74.8,
+      74.9,
+      74.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 137,
+    "shot": "13-03",
+    "t": 685.75,
+    "d": 4.42,
+    "place": "NA_GIUONG",
+    "dlg": true,
+    "peak_db": -15.1,
+    "end_db": -56.0,
+    "lumas": [
+      75.5,
+      76.1,
+      77.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 138,
+    "shot": "13-04",
+    "t": 690.17,
+    "d": 4.0,
+    "place": "KARAOKE",
+    "dlg": false,
+    "peak_db": -27.6,
+    "end_db": -31.6,
+    "lumas": [
+      83.7,
+      83.5,
+      84.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 139,
+    "shot": "13-05",
+    "t": 694.17,
+    "d": 3.58,
+    "place": "NA_GIUONG",
+    "dlg": true,
+    "peak_db": -14.1,
+    "end_db": -16.4,
+    "lumas": [
+      64.1,
+      64.4,
+      65.0
+    ],
+    "flags": [
+      "HOT_END:-16.4"
+    ]
+  },
+  {
+    "idx": 140,
+    "shot": "13-06",
+    "t": 697.75,
+    "d": 5.33,
+    "place": "CONGTRUONG",
+    "dlg": true,
+    "peak_db": -11.8,
+    "end_db": -36.6,
+    "lumas": [
+      67.1,
+      68.4,
+      66.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 141,
+    "shot": "13-07",
+    "t": 703.08,
+    "d": 4.5,
+    "place": "RAO_DEM",
+    "dlg": true,
+    "peak_db": -14.1,
+    "end_db": -46.5,
+    "lumas": [
+      39.3,
+      39.5,
+      39.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 142,
+    "shot": "13-08",
+    "t": 707.58,
+    "d": 6.0,
+    "place": "SAN",
+    "dlg": false,
+    "peak_db": -30.2,
+    "end_db": -31.5,
+    "lumas": [
+      46.3,
+      46.7,
+      47.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 143,
+    "shot": "13-09",
+    "t": 713.58,
+    "d": 8.0,
+    "place": "DUONG_MUA",
+    "dlg": false,
+    "peak_db": -24.2,
+    "end_db": -37.6,
+    "lumas": [
+      44.6,
+      41.9,
+      37.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 144,
+    "shot": "13-10",
+    "t": 721.58,
+    "d": 6.0,
+    "place": "DUONG_MUA",
+    "dlg": false,
+    "peak_db": -21.9,
+    "end_db": -48.1,
+    "lumas": [
+      38.2,
+      38.2,
+      38.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 145,
+    "shot": "14-01",
+    "t": 727.88,
+    "d": 3.92,
+    "place": "TRAMYTE",
+    "dlg": true,
+    "peak_db": -11.9,
+    "end_db": -48.2,
+    "lumas": [
+      96.4,
+      96.5,
+      96.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 146,
+    "shot": "14-02",
+    "t": 731.79,
+    "d": 4.0,
+    "place": "TRAMYTE",
+    "dlg": false,
+    "peak_db": -18.0,
+    "end_db": -35.1,
+    "lumas": [
+      69.6,
+      56.3,
+      55.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 147,
+    "shot": "14-03",
+    "t": 735.79,
+    "d": 4.0,
+    "place": "TRAMYTE",
+    "dlg": false,
+    "peak_db": -21.4,
+    "end_db": -32.9,
+    "lumas": [
+      63.1,
+      64.9,
+      68.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 148,
+    "shot": "14-04",
+    "t": 739.79,
+    "d": 3.92,
+    "place": "TRAMYTE",
+    "dlg": true,
+    "peak_db": -14.9,
+    "end_db": -23.5,
+    "lumas": [
+      90.1,
+      89.8,
+      89.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 149,
+    "shot": "14-05",
+    "t": 743.71,
+    "d": 4.0,
+    "place": "TRAMYTE",
+    "dlg": false,
+    "peak_db": -27.7,
+    "end_db": -33.8,
+    "lumas": [
+      69.9,
+      72.1,
+      68.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 150,
+    "shot": "14-06",
+    "t": 747.71,
+    "d": 4.0,
+    "place": "TRAMYTE_CUA",
+    "dlg": false,
+    "peak_db": -21.3,
+    "end_db": -42.4,
+    "lumas": [
+      87.8,
+      88.0,
+      88.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 151,
+    "shot": "14-07",
+    "t": 751.71,
+    "d": 4.21,
+    "place": "TRAMYTE",
+    "dlg": true,
+    "peak_db": -12.1,
+    "end_db": -45.7,
+    "lumas": [
+      93.7,
+      93.9,
+      94.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 152,
+    "shot": "14-08",
+    "t": 755.92,
+    "d": 4.0,
+    "place": "TRAMYTE",
+    "dlg": false,
+    "peak_db": -24.5,
+    "end_db": -28.9,
+    "lumas": [
+      86.0,
+      84.2,
+      83.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 153,
+    "shot": "14-09",
+    "t": 759.92,
+    "d": 5.0,
+    "place": "TRAMYTE",
+    "dlg": true,
+    "peak_db": -15.8,
+    "end_db": -53.6,
+    "lumas": [
+      88.8,
+      88.7,
+      88.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 154,
+    "shot": "14-10",
+    "t": 764.92,
+    "d": 4.0,
+    "place": "TRAMYTE",
+    "dlg": false,
+    "peak_db": -21.7,
+    "end_db": -33.6,
+    "lumas": [
+      91.2,
+      90.9,
+      83.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 155,
+    "shot": "14-11",
+    "t": 768.92,
+    "d": 6.79,
+    "place": "TRAMYTE",
+    "dlg": true,
+    "peak_db": -13.7,
+    "end_db": -58.0,
+    "lumas": [
+      91.2,
+      92.5,
+      86.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 156,
+    "shot": "14b-01",
+    "t": 776.0,
+    "d": 8.0,
+    "place": "Bối cảnh · Hành lang trạm y tế xã",
+    "dlg": false,
+    "peak_db": -18.0,
+    "end_db": -26.5,
+    "lumas": [
+      86.4,
+      85.0,
+      83.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 157,
+    "shot": "14b-02",
+    "t": 784.0,
+    "d": 8.08,
+    "place": "Bối cảnh · Hành lang trạm y tế xã",
+    "dlg": true,
+    "peak_db": -12.9,
+    "end_db": -56.9,
+    "lumas": [
+      107.6,
+      99.8,
+      99.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 158,
+    "shot": "14b-03",
+    "t": 792.08,
+    "d": 5.79,
+    "place": "Bối cảnh · Hành lang trạm y tế xã",
+    "dlg": true,
+    "peak_db": -10.2,
+    "end_db": -50.7,
+    "lumas": [
+      78.9,
+      80.7,
+      80.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 159,
+    "shot": "14b-04",
+    "t": 797.88,
+    "d": 5.29,
+    "place": "Bối cảnh · Hành lang trạm y tế xã",
+    "dlg": true,
+    "peak_db": -13.3,
+    "end_db": -53.2,
+    "lumas": [
+      96.0,
+      93.3,
+      98.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 160,
+    "shot": "14b-05",
+    "t": 803.17,
+    "d": 9.42,
+    "place": "Bối cảnh · Hành lang trạm y tế xã",
+    "dlg": true,
+    "peak_db": -13.9,
+    "end_db": -56.1,
+    "lumas": [
+      100.2,
+      103.1,
+      97.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 161,
+    "shot": "14b-06",
+    "t": 812.58,
+    "d": 10.0,
+    "place": "Bối cảnh · Trạm y tế xã",
+    "dlg": false,
+    "peak_db": -22.1,
+    "end_db": -31.8,
+    "lumas": [
+      71.0,
+      74.1,
+      77.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 162,
+    "shot": "14b-07",
+    "t": 822.58,
+    "d": 7.5,
+    "place": "Bối cảnh · Hành lang trạm y tế xã",
+    "dlg": true,
+    "peak_db": -14.0,
+    "end_db": -60.3,
+    "lumas": [
+      84.8,
+      81.8,
+      81.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 163,
+    "shot": "14b-08",
+    "t": 830.08,
+    "d": 6.21,
+    "place": "Bối cảnh · Hành lang trạm y tế xã",
+    "dlg": true,
+    "peak_db": -15.2,
+    "end_db": -51.3,
+    "lumas": [
+      85.7,
+      86.2,
+      85.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 164,
+    "shot": "14b-09",
+    "t": 836.29,
+    "d": 8.0,
+    "place": "Bối cảnh · Hành lang trạm y tế xã",
+    "dlg": false,
+    "peak_db": -21.5,
+    "end_db": -28.1,
+    "lumas": [
+      109.4,
+      112.1,
+      108.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 165,
+    "shot": "14b-10",
+    "t": 844.29,
+    "d": 10.0,
+    "place": "Bối cảnh · Cửa trạm y tế xã",
+    "dlg": false,
+    "peak_db": -20.2,
+    "end_db": -50.5,
+    "lumas": [
+      97.9,
+      87.5,
+      93.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 166,
+    "shot": "15-01",
+    "t": 854.58,
+    "d": 4.0,
+    "place": "TIEM",
+    "dlg": false,
+    "peak_db": -19.1,
+    "end_db": -36.1,
+    "lumas": [
+      75.6,
+      75.9,
+      77.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 167,
+    "shot": "15-02",
+    "t": 858.58,
+    "d": 4.29,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -12.9,
+    "end_db": -47.7,
+    "lumas": [
+      68.2,
+      67.0,
+      67.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 168,
+    "shot": "15-03",
+    "t": 862.88,
+    "d": 3.96,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -15.6,
+    "end_db": -39.6,
+    "lumas": [
+      75.5,
+      76.0,
+      76.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 169,
+    "shot": "15-04",
+    "t": 866.83,
+    "d": 4.0,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -25.7,
+    "end_db": -35.9,
+    "lumas": [
+      69.4,
+      70.0,
+      69.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 170,
+    "shot": "15-05",
+    "t": 870.83,
+    "d": 7.0,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -11.1,
+    "end_db": -37.9,
+    "lumas": [
+      75.5,
+      73.0,
+      74.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 171,
+    "shot": "15-06",
+    "t": 877.83,
+    "d": 4.0,
+    "place": "TIEM",
+    "dlg": false,
+    "peak_db": -25.4,
+    "end_db": -35.8,
+    "lumas": [
+      82.3,
+      82.5,
+      82.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 172,
+    "shot": "15-07",
+    "t": 881.83,
+    "d": 5.5,
+    "place": "TIEM",
+    "dlg": true,
+    "peak_db": -13.2,
+    "end_db": -44.7,
+    "lumas": [
+      72.4,
+      72.6,
+      73.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 173,
+    "shot": "15-08",
+    "t": 887.33,
+    "d": 4.0,
+    "place": "TIEM_NGOAI",
+    "dlg": false,
+    "peak_db": -22.7,
+    "end_db": -30.5,
+    "lumas": [
+      71.8,
+      72.6,
+      73.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 174,
+    "shot": "15-09",
+    "t": 891.33,
+    "d": 6.0,
+    "place": "DE_CHIEU",
+    "dlg": false,
+    "peak_db": -12.5,
+    "end_db": -37.1,
+    "lumas": [
+      96.1,
+      100.0,
+      99.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 175,
+    "shot": "15b-01",
+    "t": 897.62,
+    "d": 8.0,
+    "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+    "dlg": false,
+    "peak_db": -25.7,
+    "end_db": -32.7,
+    "lumas": [
+      74.6,
+      71.6,
+      71.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 176,
+    "shot": "15b-02",
+    "t": 905.62,
+    "d": 8.79,
+    "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+    "dlg": true,
+    "peak_db": -12.4,
+    "end_db": -38.4,
+    "lumas": [
+      70.2,
+      72.3,
+      72.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 177,
+    "shot": "15b-03",
+    "t": 914.42,
+    "d": 7.71,
+    "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+    "dlg": true,
+    "peak_db": -11.7,
+    "end_db": -38.7,
+    "lumas": [
+      84.6,
+      84.7,
+      85.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 178,
+    "shot": "15b-04",
+    "t": 922.12,
+    "d": 8.0,
+    "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+    "dlg": false,
+    "peak_db": -25.5,
+    "end_db": -34.0,
+    "lumas": [
+      79.8,
+      76.2,
+      75.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 179,
+    "shot": "15b-05",
+    "t": 930.12,
+    "d": 4.17,
+    "place": "Bối cảnh · Chợ xe máy cũ thị trấn",
+    "dlg": false,
+    "peak_db": -25.8,
+    "end_db": -27.8,
+    "lumas": [
+      93.0,
+      99.3,
+      99.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 180,
+    "shot": "15b-06",
+    "t": 934.29,
+    "d": 8.0,
+    "place": "Bối cảnh · Công trường Hà Nội",
+    "dlg": true,
+    "peak_db": -11.5,
+    "end_db": -38.6,
+    "lumas": [
+      73.8,
+      74.1,
+      69.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 181,
+    "shot": "15b-07",
+    "t": 942.29,
+    "d": 9.42,
+    "place": "Bối cảnh · Công trường Hà Nội",
+    "dlg": true,
+    "peak_db": -11.2,
+    "end_db": -42.0,
+    "lumas": [
+      66.0,
+      65.0,
+      63.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 182,
+    "shot": "15b-08",
+    "t": 951.71,
+    "d": 8.0,
+    "place": "Bối cảnh · Công trường Hà Nội",
+    "dlg": false,
+    "peak_db": -25.4,
+    "end_db": -28.0,
+    "lumas": [
+      72.8,
+      72.6,
+      69.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 183,
+    "shot": "15b-09",
+    "t": 959.71,
+    "d": 8.0,
+    "place": "Bối cảnh · Đê sông Hồng",
+    "dlg": false,
+    "peak_db": -22.9,
+    "end_db": -29.5,
+    "lumas": [
+      112.8,
+      112.9,
+      112.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 184,
+    "shot": "15b-10",
+    "t": 967.71,
+    "d": 8.0,
+    "place": "Bối cảnh · Đê sông Hồng",
+    "dlg": false,
+    "peak_db": -23.1,
+    "end_db": -29.3,
+    "lumas": [
+      114.7,
+      116.7,
+      115.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 185,
+    "shot": "15b-11",
+    "t": 975.71,
+    "d": 8.0,
+    "place": "Bối cảnh · Cổng nhà Thật",
+    "dlg": false,
+    "peak_db": -17.1,
+    "end_db": -52.7,
+    "lumas": [
+      49.6,
+      48.1,
+      48.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 186,
+    "shot": "16-01",
+    "t": 984.0,
+    "d": 6.0,
+    "place": "CONG",
+    "dlg": false,
+    "peak_db": -26.2,
+    "end_db": -36.9,
+    "lumas": [
+      82.5,
+      82.3,
+      81.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 187,
+    "shot": "16-02",
+    "t": 990.0,
+    "d": 4.92,
+    "place": "CONG",
+    "dlg": true,
+    "peak_db": -11.1,
+    "end_db": -33.3,
+    "lumas": [
+      90.1,
+      89.8,
+      89.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 188,
+    "shot": "16-03",
+    "t": 994.92,
+    "d": 4.0,
+    "place": "CONG",
+    "dlg": false,
+    "peak_db": -26.9,
+    "end_db": -27.8,
+    "lumas": [
+      91.3,
+      90.9,
+      89.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 189,
+    "shot": "16-04",
+    "t": 998.92,
+    "d": 5.79,
+    "place": "CONG",
+    "dlg": true,
+    "peak_db": -12.5,
+    "end_db": -31.7,
+    "lumas": [
+      83.5,
+      82.7,
+      82.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 190,
+    "shot": "16-05",
+    "t": 1004.71,
+    "d": 4.0,
+    "place": "CONG",
+    "dlg": false,
+    "peak_db": -26.9,
+    "end_db": -39.0,
+    "lumas": [
+      86.3,
+      86.2,
+      86.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 191,
+    "shot": "16-06",
+    "t": 1008.71,
+    "d": 3.96,
+    "place": "CONG",
+    "dlg": true,
+    "peak_db": -14.8,
+    "end_db": -39.1,
+    "lumas": [
+      79.4,
+      79.4,
+      79.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 192,
+    "shot": "16-07",
+    "t": 1012.67,
+    "d": 4.08,
+    "place": "CONG",
+    "dlg": true,
+    "peak_db": -13.8,
+    "end_db": -31.8,
+    "lumas": [
+      82.2,
+      82.0,
+      81.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 193,
+    "shot": "16-08",
+    "t": 1016.75,
+    "d": 5.0,
+    "place": "CONG",
+    "dlg": true,
+    "peak_db": -10.5,
+    "end_db": -34.7,
+    "lumas": [
+      84.8,
+      84.9,
+      86.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 194,
+    "shot": "16-09",
+    "t": 1021.75,
+    "d": 4.58,
+    "place": "CONG",
+    "dlg": true,
+    "peak_db": -13.1,
+    "end_db": -41.5,
+    "lumas": [
+      55.7,
+      56.3,
+      56.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 195,
+    "shot": "16-10",
+    "t": 1026.33,
+    "d": 2.79,
+    "place": "CONG",
+    "dlg": true,
+    "peak_db": -14.5,
+    "end_db": -44.3,
+    "lumas": [
+      87.8,
+      88.2,
+      88.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 196,
+    "shot": "16-11",
+    "t": 1029.12,
+    "d": 3.5,
+    "place": "CONG",
+    "dlg": true,
+    "peak_db": -14.7,
+    "end_db": -28.3,
+    "lumas": [
+      68.9,
+      68.7,
+      69.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 197,
+    "shot": "16-12",
+    "t": 1032.62,
+    "d": 4.0,
+    "place": "CONG",
+    "dlg": false,
+    "peak_db": -29.2,
+    "end_db": -43.5,
+    "lumas": [
+      44.5,
+      45.6,
+      46.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 198,
+    "shot": "16b-01",
+    "t": 1036.92,
+    "d": 8.29,
+    "place": "Bối cảnh · Cổng nhà Thật",
+    "dlg": true,
+    "peak_db": -12.8,
+    "end_db": -46.8,
+    "lumas": [
+      64.6,
+      62.3,
+      60.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 199,
+    "shot": "16b-02",
+    "t": 1045.21,
+    "d": 9.08,
+    "place": "Bối cảnh · Cổng nhà Thật",
+    "dlg": true,
+    "peak_db": -11.0,
+    "end_db": -49.9,
+    "lumas": [
+      105.9,
+      103.5,
+      103.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 200,
+    "shot": "16b-03",
+    "t": 1054.29,
+    "d": 7.96,
+    "place": "Bối cảnh · Cổng nhà Thật",
+    "dlg": true,
+    "peak_db": -12.2,
+    "end_db": -30.3,
+    "lumas": [
+      92.4,
+      91.9,
+      92.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 201,
+    "shot": "16b-04",
+    "t": 1062.25,
+    "d": 9.0,
+    "place": "Bối cảnh · Sân nhà Thật",
+    "dlg": false,
+    "peak_db": -22.5,
+    "end_db": -37.2,
+    "lumas": [
+      85.9,
+      86.0,
+      86.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 202,
+    "shot": "16b-05",
+    "t": 1071.25,
+    "d": 6.42,
+    "place": "Bối cảnh · Cổng nhà Thật",
+    "dlg": true,
+    "peak_db": -14.4,
+    "end_db": -50.0,
+    "lumas": [
+      60.7,
+      63.5,
+      62.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 203,
+    "shot": "16b-06",
+    "t": 1077.67,
+    "d": 9.42,
+    "place": "Bối cảnh · Cổng nhà Thật",
+    "dlg": true,
+    "peak_db": -13.3,
+    "end_db": -45.5,
+    "lumas": [
+      88.2,
+      91.4,
+      95.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 204,
+    "shot": "16b-07",
+    "t": 1087.08,
+    "d": 7.5,
+    "place": "Bối cảnh · Sân nhà Thật",
+    "dlg": true,
+    "peak_db": -14.2,
+    "end_db": -51.4,
+    "lumas": [
+      95.9,
+      95.9,
+      95.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 205,
+    "shot": "16b-08",
+    "t": 1094.58,
+    "d": 8.0,
+    "place": "Bối cảnh · Sân nhà Thật",
+    "dlg": false,
+    "peak_db": -19.3,
+    "end_db": -27.7,
+    "lumas": [
+      94.9,
+      92.9,
+      88.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 206,
+    "shot": "16b-09",
+    "t": 1102.58,
+    "d": 7.71,
+    "place": "Bối cảnh · Sân nhà Thật",
+    "dlg": true,
+    "peak_db": -13.0,
+    "end_db": -48.3,
+    "lumas": [
+      88.3,
+      90.3,
+      90.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 207,
+    "shot": "16b-10",
+    "t": 1110.29,
+    "d": 8.0,
+    "place": "Bối cảnh · Sân nhà Thật",
+    "dlg": false,
+    "peak_db": -21.1,
+    "end_db": -39.8,
+    "lumas": [
+      94.1,
+      96.3,
+      97.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 208,
+    "shot": "17-01",
+    "t": 1118.58,
+    "d": 4.0,
+    "place": "NHA_DEM",
+    "dlg": false,
+    "peak_db": -18.3,
+    "end_db": -34.4,
+    "lumas": [
+      67.2,
+      67.5,
+      68.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 209,
+    "shot": "17-02",
+    "t": 1122.58,
+    "d": 4.0,
+    "place": "NHA_DEM",
+    "dlg": false,
+    "peak_db": -28.1,
+    "end_db": -29.6,
+    "lumas": [
+      63.1,
+      63.4,
+      64.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 210,
+    "shot": "17-03",
+    "t": 1126.58,
+    "d": 4.21,
+    "place": "NHA_DEM",
+    "dlg": true,
+    "peak_db": -14.8,
+    "end_db": -59.0,
+    "lumas": [
+      68.5,
+      66.9,
+      69.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 211,
+    "shot": "17-04",
+    "t": 1130.79,
+    "d": 4.0,
+    "place": "NHA_DEM",
+    "dlg": true,
+    "peak_db": -14.2,
+    "end_db": -32.6,
+    "lumas": [
+      75.2,
+      75.7,
+      75.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 212,
+    "shot": "17-05",
+    "t": 1134.79,
+    "d": 4.21,
+    "place": "NHA_DEM",
+    "dlg": true,
+    "peak_db": -14.6,
+    "end_db": -58.9,
+    "lumas": [
+      61.8,
+      62.3,
+      62.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 213,
+    "shot": "17-06",
+    "t": 1139.0,
+    "d": 3.08,
+    "place": "NHA_DEM",
+    "dlg": true,
+    "peak_db": -15.6,
+    "end_db": -56.9,
+    "lumas": [
+      59.0,
+      59.2,
+      59.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 214,
+    "shot": "17-07",
+    "t": 1142.08,
+    "d": 4.0,
+    "place": "NA_GIUONG",
+    "dlg": false,
+    "peak_db": -29.7,
+    "end_db": -34.3,
+    "lumas": [
+      93.4,
+      94.6,
+      96.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 215,
+    "shot": "17-08",
+    "t": 1146.08,
+    "d": 4.0,
+    "place": "DAULANG",
+    "dlg": false,
+    "peak_db": -23.6,
+    "end_db": -24.4,
+    "lumas": [
+      101.2,
+      101.2,
+      101.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 216,
+    "shot": "17-09",
+    "t": 1150.08,
+    "d": 2.79,
+    "place": "DAULANG",
+    "dlg": true,
+    "peak_db": -11.0,
+    "end_db": -49.7,
+    "lumas": [
+      83.1,
+      98.6,
+      100.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 217,
+    "shot": "17-10",
+    "t": 1152.88,
+    "d": 3.79,
+    "place": "DAULANG",
+    "dlg": true,
+    "peak_db": -12.6,
+    "end_db": -43.4,
+    "lumas": [
+      98.6,
+      99.1,
+      98.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 218,
+    "shot": "17-11",
+    "t": 1156.67,
+    "d": 6.0,
+    "place": "DAULANG",
+    "dlg": false,
+    "peak_db": -27.7,
+    "end_db": -54.1,
+    "lumas": [
+      87.5,
+      93.3,
+      93.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 219,
+    "shot": "17b-01",
+    "t": 1162.96,
+    "d": 10.0,
+    "place": "Bối cảnh · Xưởng may khu công nghiệp",
+    "dlg": false,
+    "peak_db": -25.0,
+    "end_db": -30.0,
+    "lumas": [
+      29.1,
+      34.4,
+      40.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 220,
+    "shot": "17b-02",
+    "t": 1172.96,
+    "d": 9.42,
+    "place": "Bối cảnh · Xưởng may khu công nghiệp",
+    "dlg": true,
+    "peak_db": -12.9,
+    "end_db": -36.6,
+    "lumas": [
+      62.9,
+      63.0,
+      64.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 221,
+    "shot": "17b-03",
+    "t": 1182.38,
+    "d": 8.0,
+    "place": "Bối cảnh · Xưởng may khu công nghiệp",
+    "dlg": false,
+    "peak_db": -22.0,
+    "end_db": -33.3,
+    "lumas": [
+      67.9,
+      66.5,
+      47.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 222,
+    "shot": "17b-04",
+    "t": 1190.38,
+    "d": 8.0,
+    "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+    "dlg": false,
+    "peak_db": -23.4,
+    "end_db": -37.5,
+    "lumas": [
+      51.6,
+      51.6,
+      51.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 223,
+    "shot": "17b-05",
+    "t": 1198.38,
+    "d": 8.0,
+    "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+    "dlg": false,
+    "peak_db": -13.8,
+    "end_db": -31.8,
+    "lumas": [
+      54.0,
+      56.1,
+      54.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 224,
+    "shot": "17b-06",
+    "t": 1206.38,
+    "d": 6.75,
+    "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+    "dlg": true,
+    "peak_db": -13.1,
+    "end_db": -29.8,
+    "lumas": [
+      50.3,
+      51.0,
+      52.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 225,
+    "shot": "17b-07",
+    "t": 1213.12,
+    "d": 7.79,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": true,
+    "peak_db": -14.1,
+    "end_db": -50.5,
+    "lumas": [
+      71.4,
+      71.5,
+      72.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 226,
+    "shot": "17b-08",
+    "t": 1220.92,
+    "d": 5.79,
+    "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+    "dlg": true,
+    "peak_db": -13.1,
+    "end_db": -37.9,
+    "lumas": [
+      57.7,
+      56.4,
+      55.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 227,
+    "shot": "17b-09",
+    "t": 1226.71,
+    "d": 7.71,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": true,
+    "peak_db": -10.9,
+    "end_db": -53.5,
+    "lumas": [
+      80.3,
+      78.5,
+      78.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 228,
+    "shot": "17b-10",
+    "t": 1234.42,
+    "d": 6.54,
+    "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+    "dlg": true,
+    "peak_db": -14.0,
+    "end_db": -34.4,
+    "lumas": [
+      55.3,
+      57.6,
+      57.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 229,
+    "shot": "17b-11",
+    "t": 1240.96,
+    "d": 8.0,
+    "place": "Bối cảnh · Cổng khu công nghiệp đêm Tết",
+    "dlg": false,
+    "peak_db": -21.5,
+    "end_db": -35.9,
+    "lumas": [
+      54.2,
+      56.9,
+      54.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 230,
+    "shot": "17c-01",
+    "t": 1249.25,
+    "d": 8.0,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": false,
+    "peak_db": -22.6,
+    "end_db": -37.4,
+    "lumas": [
+      72.6,
+      72.4,
+      72.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 231,
+    "shot": "17c-02",
+    "t": 1257.25,
+    "d": 8.0,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": false,
+    "peak_db": -19.0,
+    "end_db": -46.1,
+    "lumas": [
+      91.2,
+      90.2,
+      90.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 232,
+    "shot": "17c-03",
+    "t": 1265.25,
+    "d": 8.58,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": true,
+    "peak_db": -13.5,
+    "end_db": -49.8,
+    "lumas": [
+      81.8,
+      88.2,
+      90.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 233,
+    "shot": "17c-04",
+    "t": 1273.83,
+    "d": 8.0,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": false,
+    "peak_db": -21.9,
+    "end_db": -41.7,
+    "lumas": [
+      77.2,
+      75.5,
+      77.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 234,
+    "shot": "17c-05",
+    "t": 1281.83,
+    "d": 8.58,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": true,
+    "peak_db": -13.1,
+    "end_db": -42.7,
+    "lumas": [
+      82.8,
+      82.2,
+      81.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 235,
+    "shot": "17c-06",
+    "t": 1290.42,
+    "d": 8.29,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": true,
+    "peak_db": -13.8,
+    "end_db": -40.4,
+    "lumas": [
+      73.2,
+      72.8,
+      73.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 236,
+    "shot": "17c-07",
+    "t": 1298.71,
+    "d": 7.0,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": true,
+    "peak_db": -15.0,
+    "end_db": -39.0,
+    "lumas": [
+      88.7,
+      88.5,
+      88.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 237,
+    "shot": "17c-08",
+    "t": 1305.71,
+    "d": 8.0,
+    "place": "Bối cảnh · Sân nhà Thật",
+    "dlg": false,
+    "peak_db": -23.1,
+    "end_db": -35.2,
+    "lumas": [
+      30.1,
+      32.6,
+      29.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 238,
+    "shot": "17c-09",
+    "t": 1313.71,
+    "d": 5.21,
+    "place": "Bối cảnh · Góc giường của Na",
+    "dlg": true,
+    "peak_db": -14.6,
+    "end_db": -59.8,
+    "lumas": [
+      99.8,
+      99.6,
+      99.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 239,
+    "shot": "17c-10",
+    "t": 1318.92,
+    "d": 8.0,
+    "place": "Bối cảnh · Bàn thờ và mâm tất niên nhà Thật",
+    "dlg": false,
+    "peak_db": -20.9,
+    "end_db": -48.6,
+    "lumas": [
+      82.4,
+      85.8,
+      72.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 240,
+    "shot": "17d-01",
+    "t": 1327.21,
+    "d": 8.79,
+    "place": "Bối cảnh · Công trường Hà Nội",
+    "dlg": true,
+    "peak_db": -12.0,
+    "end_db": -42.8,
+    "lumas": [
+      72.3,
+      69.7,
+      71.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 241,
+    "shot": "17d-02",
+    "t": 1336.0,
+    "d": 6.79,
+    "place": "Bối cảnh · Công trường Hà Nội",
+    "dlg": true,
+    "peak_db": -12.5,
+    "end_db": -31.6,
+    "lumas": [
+      74.4,
+      76.4,
+      76.5
+    ],
+    "flags": []
+  },
+  {
+    "idx": 242,
+    "shot": "17d-03",
+    "t": 1342.79,
+    "d": 8.0,
+    "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+    "dlg": false,
+    "peak_db": -24.9,
+    "end_db": -33.8,
+    "lumas": [
+      83.7,
+      83.4,
+      83.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 243,
+    "shot": "17d-04",
+    "t": 1350.79,
+    "d": 10.0,
+    "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+    "dlg": true,
+    "peak_db": -12.4,
+    "end_db": -55.2,
+    "lumas": [
+      97.7,
+      99.9,
+      100.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 244,
+    "shot": "17d-05",
+    "t": 1360.79,
+    "d": 5.58,
+    "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+    "dlg": true,
+    "peak_db": -13.2,
+    "end_db": -52.6,
+    "lumas": [
+      91.7,
+      90.6,
+      88.7
+    ],
+    "flags": []
+  },
+  {
+    "idx": 245,
+    "shot": "17d-06",
+    "t": 1366.38,
+    "d": 8.0,
+    "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+    "dlg": false,
+    "peak_db": -19.3,
+    "end_db": -44.9,
+    "lumas": [
+      87.0,
+      84.1,
+      84.8
+    ],
+    "flags": []
+  },
+  {
+    "idx": 246,
+    "shot": "17d-07",
+    "t": 1374.38,
+    "d": 9.58,
+    "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+    "dlg": true,
+    "peak_db": -11.0,
+    "end_db": -44.7,
+    "lumas": [
+      89.4,
+      89.4,
+      90.2
+    ],
+    "flags": []
+  },
+  {
+    "idx": 247,
+    "shot": "17d-08",
+    "t": 1383.96,
+    "d": 8.0,
+    "place": "Bối cảnh · Sân nhà bà Sáu mùa xuân",
+    "dlg": false,
+    "peak_db": -28.2,
+    "end_db": -35.0,
+    "lumas": [
+      87.1,
+      85.5,
+      88.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 248,
+    "shot": "17d-09",
+    "t": 1391.96,
+    "d": 8.0,
+    "place": "Bối cảnh · Rào tre hai nhà",
+    "dlg": false,
+    "peak_db": -21.6,
+    "end_db": -26.8,
+    "lumas": [
+      102.5,
+      107.2,
+      111.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 249,
+    "shot": "17d-10",
+    "t": 1399.96,
+    "d": 8.0,
+    "place": "Bối cảnh · Cổng nhà Thật",
+    "dlg": false,
+    "peak_db": -24.0,
+    "end_db": -57.6,
+    "lumas": [
+      89.4,
+      90.2,
+      91.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 250,
+    "shot": "18-01",
+    "t": 1408.25,
+    "d": 6.0,
+    "place": "DE_XUAN",
+    "dlg": false,
+    "peak_db": -24.5,
+    "end_db": -38.8,
+    "lumas": [
+      118.3,
+      111.9,
+      115.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 251,
+    "shot": "18-02",
+    "t": 1414.25,
+    "d": 6.0,
+    "place": "LOP",
+    "dlg": false,
+    "peak_db": -21.5,
+    "end_db": -32.0,
+    "lumas": [
+      103.8,
+      103.6,
+      104.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 252,
+    "shot": "18-03",
+    "t": 1420.25,
+    "d": 4.0,
+    "place": "LOP_NGOAI",
+    "dlg": false,
+    "peak_db": -22.2,
+    "end_db": -32.5,
+    "lumas": [
+      126.1,
+      123.9,
+      122.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 253,
+    "shot": "18-04",
+    "t": 1424.25,
+    "d": 5.71,
+    "place": "SAN_CHIEU",
+    "dlg": true,
+    "peak_db": -11.9,
+    "end_db": -61.5,
+    "lumas": [
+      99.8,
+      99.5,
+      99.6
+    ],
+    "flags": []
+  },
+  {
+    "idx": 254,
+    "shot": "18-05",
+    "t": 1429.96,
+    "d": 4.0,
+    "place": "BEP",
+    "dlg": false,
+    "peak_db": -19.4,
+    "end_db": -30.9,
+    "lumas": [
+      67.4,
+      63.6,
+      66.4
+    ],
+    "flags": []
+  },
+  {
+    "idx": 255,
+    "shot": "18-06",
+    "t": 1433.96,
+    "d": 6.0,
+    "place": "NHA_TOI",
+    "dlg": false,
+    "peak_db": -22.8,
+    "end_db": -41.1,
+    "lumas": [
+      48.2,
+      47.9,
+      48.1
+    ],
+    "flags": []
+  },
+  {
+    "idx": 256,
+    "shot": "18-07",
+    "t": 1439.96,
+    "d": 4.21,
+    "place": "NHA_TOI",
+    "dlg": true,
+    "peak_db": -10.4,
+    "end_db": -56.4,
+    "lumas": [
+      57.1,
+      58.2,
+      58.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 257,
+    "shot": "18-08",
+    "t": 1444.17,
+    "d": 3.08,
+    "place": "NHA_TOI",
+    "dlg": true,
+    "peak_db": -13.9,
+    "end_db": -59.1,
+    "lumas": [
+      57.9,
+      58.9,
+      59.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 258,
+    "shot": "18-09",
+    "t": 1447.25,
+    "d": 3.29,
+    "place": "NHA_TOI",
+    "dlg": true,
+    "peak_db": -10.6,
+    "end_db": -43.0,
+    "lumas": [
+      54.5,
+      53.5,
+      53.3
+    ],
+    "flags": []
+  },
+  {
+    "idx": 259,
+    "shot": "18-10",
+    "t": 1450.54,
+    "d": 4.0,
+    "place": "NHA_TOI",
+    "dlg": false,
+    "peak_db": -27.6,
+    "end_db": -41.8,
+    "lumas": [
+      59.6,
+      60.1,
+      61.0
+    ],
+    "flags": []
+  },
+  {
+    "idx": 260,
+    "shot": "18-11",
+    "t": 1454.54,
+    "d": 3.08,
+    "place": "NHA_TOI",
+    "dlg": true,
+    "peak_db": -14.3,
+    "end_db": -49.2,
+    "lumas": [
+      46.4,
+      46.1,
+      45.9
+    ],
+    "flags": []
+  },
+  {
+    "idx": 261,
+    "shot": "18-12",
+    "t": 1457.62,
+    "d": 8.0,
+    "place": "NHA_TOI",
+    "dlg": false,
+    "peak_db": -21.1,
+    "end_db": -59.7,
+    "lumas": [
+      49.6,
+      37.2,
+      9.7
+    ],
+    "flags": [
+      "DARK:9.7"
+    ]
+  }
+]

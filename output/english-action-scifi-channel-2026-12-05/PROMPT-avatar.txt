@@ -1,9 +1,0 @@
-Tool: built-in image_gen
-
-Use case: logo-brand.
-Create one polished ORIGINAL square YouTube channel avatar for the proposed English-language action and science-fiction film brand FARSTRIKE CINEMA.
-This is the standalone SYMBOL ONLY, no letters spelling the name, no extra words, no border, no mockup. High-end cinematic identity, clear at 48 pixels.
-Design a compact bold geometric F monogram that also suggests a spacecraft hangar portal or a projection beam cutting through darkness. A strong ivory upright with two forward-slanting strokes, separated by a precise burnt-orange negative-space light slash. It must read as a confident custom F mark at a glance; do not turn it into a complicated illustration, winged emblem, shield, dragon, camera icon, generic play-button triangle or a copy of any existing studio logo.
-Center the symbol with generous breathing room, symbol occupies about 62 percent of the square, fits safely within a circular crop. Background uniform near-black charcoal #101315, mark warm ivory #E9E3D7, one restrained burnt-orange #E66A32 accent. Flat crisp edges with extremely subtle warm rim light, nearly vector-clean, no metallic bevel, no gradients inside the silhouette, no fake 3D, no embossing, no texture clutter, no watermark. Professional film distributor identity, timeless, simple and memorable.
-Square 1:1 output, intended delivery 800x800 and 150x150.
-

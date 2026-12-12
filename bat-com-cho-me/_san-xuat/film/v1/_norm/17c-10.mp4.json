@@ -1,1 +1,1 @@
-{"key": [2, "fadac504", {}, null, null, ""], "cut": 8.0, "plan": 8, "crop": [0, 0], "gain": 3.3, "lufs_in": -30.3}
+{"key": [5, [5, "fadac504", {"grade": "eq=brightness=-0.14:contrast=1.12:saturation=0.82:gamma=0.80,colortemperature=temperature=5200"}, null, null], 4.7, {"vout": 0.35, "aout": 0.35, "vin": 0.25}], "cut": 8.0, "plan": 8.0, "crop": [0, 0], "gain": 4.7, "lufs_in": -30.3, "floor": -47.3, "tail": 0.0, "deco": {"vout": 0.35, "aout": 0.35, "vin": 0.25}}

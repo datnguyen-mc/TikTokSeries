@@ -1,1 +1,1 @@
-{"key": [2, "5cf89b4d", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": -7.9, "lufs_in": -19.1}
+{"key": [5, [5, "5cf89b4d", {"grade": "eq=brightness=-0.04:contrast=1.08:saturation=0.74:gamma=0.72,colorbalance=rs=-0.07:gs=-0.01:bs=0.14:rm=-0.06:gm=0.00:bm=0.10"}, null, null], -10.8, {"vin": 0.35}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": -10.8, "lufs_in": -19.1, "floor": -31.9, "tail": 0.0, "deco": {"vin": 0.35}}

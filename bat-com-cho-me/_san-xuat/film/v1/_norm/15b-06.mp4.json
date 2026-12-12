@@ -1,1 +1,1 @@
-{"key": [2, "bf833d13", {}, null, null, ""], "cut": 8.0, "plan": 9.7, "crop": [32, 32], "gain": 2.2, "lufs_in": -21.2}
+{"key": [5, [5, "bf833d13", {}, null, null], 2.2, {"vin": 0.25}], "cut": 8.0, "plan": 9.7, "crop": [32, 32], "gain": 2.2, "lufs_in": -21.2, "floor": -41.3, "tail": 0.0, "deco": {"vin": 0.25}}

@@ -1,1 +1,1 @@
-{"key": [2, "dcfdbecc", {}, null, null, ""], "cut": 3.1666666666666665, "plan": 3.1, "crop": [0, 0], "gain": -6.4, "lufs_in": -12.6}
+{"key": [5, [5, "dcfdbecc", {"cut": 3.6}, null, null], -6.2, {}], "cut": 3.5833333333333335, "plan": 3.1, "crop": [0, 0], "gain": -6.2, "lufs_in": -12.8, "floor": -36.0, "tail": 0.3, "deco": {}}

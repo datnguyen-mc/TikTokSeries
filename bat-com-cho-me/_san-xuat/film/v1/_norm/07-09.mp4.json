@@ -1,1 +1,1 @@
-{"key": [2, "e68b399c", {"cut": 5.4}, null, null, ""], "cut": 5.416666666666667, "plan": 2.8, "crop": [0, 0], "gain": -4.6, "lufs_in": -14.4}
+{"key": [5, [5, "e68b399c", {"cut": 5.4, "grade": "eq=brightness=-0.01:contrast=1.05:saturation=0.82:gamma=0.86,colorbalance=rs=-0.04:gs=-0.01:bs=0.08:rm=-0.02:bm=0.04"}, null, null], -4.6, {}], "cut": 5.416666666666667, "plan": 2.8, "crop": [0, 0], "gain": -4.6, "lufs_in": -14.4, "floor": -48.3, "tail": 0.3, "deco": {}}

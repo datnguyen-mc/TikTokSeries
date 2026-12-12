@@ -1,1 +1,1 @@
-{"key": [2, "faceb2d7", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 3.9, "lufs_in": -30.9}
+{"key": [5, [5, "faceb2d7", {}, null, null], -1.1, {}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": -1.1, "lufs_in": -30.9, "floor": -37.5, "tail": 0.0, "deco": {}}

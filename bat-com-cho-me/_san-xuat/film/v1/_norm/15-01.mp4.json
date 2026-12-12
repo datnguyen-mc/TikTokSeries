@@ -1,1 +1,1 @@
-{"key": [2, "dad4226b", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 5.6, "lufs_in": -32.6}
+{"key": [5, [5, "dad4226b", {}, null, null], 5.7, {"vin": 0.35}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 5.7, "lufs_in": -32.6, "floor": -41.5, "tail": 0.0, "deco": {"vin": 0.35}}

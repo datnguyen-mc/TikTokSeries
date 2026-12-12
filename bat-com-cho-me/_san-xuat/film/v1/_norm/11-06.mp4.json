@@ -1,1 +1,1 @@
-{"key": [2, "f031e808", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": -2.2, "lufs_in": -24.8}
+{"key": [5, [5, "f031e808", {"grade": "eq=brightness=-0.03:contrast=1.06:saturation=0.80:gamma=0.82,colorbalance=rs=-0.04:bs=0.09:rm=-0.03:bm=0.06"}, null, null], -4.8, {"vout": 0.35, "aout": 0.35}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": -4.8, "lufs_in": -24.8, "floor": -29.1, "tail": 0.0, "deco": {"vout": 0.35, "aout": 0.35}}

@@ -1,1 +1,1 @@
-{"key": [2, "da9f280f", {}, null, null, ""], "cut": 6.0, "plan": 6, "crop": [0, 0], "gain": 5.2, "lufs_in": -32.2}
+{"key": [5, [5, "da9f280f", {}, null, null], 3.8, {}], "cut": 6.0, "plan": 6, "crop": [0, 0], "gain": 3.8, "lufs_in": -32.2, "floor": -37.7, "tail": 0.0, "deco": {}}

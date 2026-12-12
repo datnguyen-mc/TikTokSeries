@@ -1,1 +1,1 @@
-{"key": [2, "e076f7dd", {"cut": 5.0}, null, null, ""], "cut": 5.0, "plan": 3.6, "crop": [0, 0], "gain": -4.1, "lufs_in": -14.9}
+{"key": [5, [5, "e076f7dd", {"cut": 5.0}, null, null], -4.1, {}], "cut": 5.0, "plan": 3.6, "crop": [0, 0], "gain": -4.1, "lufs_in": -14.9, "floor": -52.9, "tail": 0.3, "deco": {}}

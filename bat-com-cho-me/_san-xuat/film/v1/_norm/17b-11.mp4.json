@@ -1,1 +1,1 @@
-{"key": [2, "ab82f99b", {}, null, null, ""], "cut": 8.0, "plan": 8, "crop": [0, 0], "gain": 1.0, "lufs_in": -28.0}
+{"key": [5, [5, "ab82f99b", {}, null, null], 1.5, {"vout": 0.35, "aout": 0.35}], "cut": 8.0, "plan": 8.0, "crop": [0, 0], "gain": 1.5, "lufs_in": -28.0, "floor": -40.5, "tail": 0.0, "deco": {"vout": 0.35, "aout": 0.35}}

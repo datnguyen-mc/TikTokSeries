@@ -1,1 +1,1 @@
-{"key": [2, "888a21c6", {}, null, null, ""], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 10.0, "lufs_in": -45.4}
+{"key": [5, [5, "888a21c6", {}, null, null], 10.0, {"vin": 0.35}], "cut": 4.0, "plan": 4, "crop": [0, 0], "gain": 10.0, "lufs_in": -45.4, "floor": -49.1, "tail": 0.0, "deco": {"vin": 0.35}}
